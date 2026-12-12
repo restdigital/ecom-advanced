@@ -38,7 +38,7 @@ Page de tête, 25 lignes au plus, dans cet ordre :
 Annexes, dans l'ordre : fichiers lus et dates ; écarts entre fichiers ; textes complets ; état des pages ; lots et présélection ; contrôle des pages et tableau de cohérence ; détail de la grille ; tests A/B planifiés ; `[À COMPLÉTER]`. Un tableau seulement quand il compare au moins 3 lignes de même nature ; jamais une liste à plus de deux niveaux.
 
 ## 3. Le propriétaire refuse ou retarde l'échantillon (ou une autre entrée bloquante)
-1. Chiffrer avec decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) : coût de l'entrée (ex. quelques unités d'échantillon) contre le chiffre d'affaires de la fenêtre perdue (date limite d'une saison ou d'une fête, calculée sur le délai maximal).
+1. Chiffrer avec decision-business (skill optionnel, si installé : decision-business (not published)) : coût de l'entrée (ex. quelques unités d'échantillon) contre le chiffre d'affaires de la fenêtre perdue (date limite d'une saison ou d'une fête, calculée sur le délai maximal).
 2. Avocat du diable sur le calcul.
 3. Présenter au propriétaire, qui tranche, 3 options au plus :
    - A (recommandée par défaut) : commander l'échantillon, mesurer, filmer ;

@@ -68,7 +68,7 @@ Chaque geste du §2 nomme sa référence. Marché et niche : `marches.md`, `nich
 ## 7. Frontières, texte complet (SKILL.md §7)
 - Affichage sur la fiche, le panier, la barre collante : ecom-page-produit (lit OFFRE.md et cite ses sections). Rejet ou maintien d'un palier : décidé dans OFFRE.md seulement (`ecom-page-produit/references/offres-lots.md` §1 renvoie ici).
 - Créas et campagne d'événement : ecom-ads. E-mails, SMS, réponses SAV : ecom-retention. `sale_price` du flux : ecom-google.
-- « On lance ce produit à ce prix ? », point mort, STOP ou CONTINUER : decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) (`decision-business/scripts/chiffrer.py`, avec `articles_par_commande` et `port_facture` du palier présélectionné).
+- « On lance ce produit à ce prix ? », point mort, STOP ou CONTINUER : decision-business (skill optionnel, si installé : decision-business (not published)) (`decision-business/scripts/chiffrer.py`, avec `articles_par_commande` et `port_facture` du palier présélectionné).
 - Ne crée aucune remise, aucun réglage, aucune appli dans Shopify et ne demande aucun devis : il écrit, l'agent boutique ou le propriétaire agit.
 
 ## 8. Passages abrégés de SKILL.md §0, §1, §3 et §10, texte d'origine

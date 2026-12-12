@@ -4,7 +4,7 @@ Lu depuis SKILL.md §3 bis, §4, §5 et §6, avant de relire une page de la bout
 
 ## §8 Frontières
 - Offre, prix, lots, garantie, livraison, après paiement : ecom-offre. E-mails, SMS, demande d'avis, SAV, litiges : ecom-retention. Nom, ton : ecom-marque. Étude : ecom-etude-cible. Produit : ecom-recherche-produit.
-- Pubs et budget de test : ecom-ads. Flux : ecom-google. Légal de la vente : `expert-ecom/references/legal-vente-fr.md`. Textes longs : skill optionnel copywriting-kit, si installé. Mise en ligne : publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure). Lancer : decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business).
+- Pubs et budget de test : ecom-ads. Flux : ecom-google. Légal de la vente : `expert-ecom/references/legal-vente-fr.md`. Textes longs : skill optionnel copywriting-kit, si installé. Mise en ligne : publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check). Lancer : decision-business (skill optionnel, si installé : decision-business (not published)).
 - **Mise en page et style visuel : design-horizon (skill optionnel, si installé : https://github.com/horizonchapter/design-horizon)**, après les textes et le budget du premier écran ; ce skill garde l'ordre des blocs, les textes, les hauteurs et la grille. Jamais : installer, payer, publier.
 
 ## §3 bis Pages de la boutique

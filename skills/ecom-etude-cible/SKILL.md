@@ -1,6 +1,6 @@
 ---
 name: ecom-etude-cible
-description: "Étude de cible e-commerce à partir d'avis clients réels : verbatims codés et comptés (n/N), désir, avatars en scènes de vie, douleurs, peurs et objections avec leur preuve, défaut BLOQUANT, nom du produit et mots de recherche du client, conscience et sophistication datées, coupable, mécanisme unique, angles FROID ou PAGE avec hooks proposés, concurrents, prix du marché, angle neuf quand le marché sature. À utiliser pour « étude de cible », « avatar client », « analyse ces avis », « trouve mes angles », « analyse mes concurrents », « qui est mon client », « pourquoi ils n'achètent pas », « peurs et objections », « mécanisme unique », « marché saturé », « mes angles s'usent », « formulaire après achat », « mets à jour l'étude », avant toute offre, page ou pub, et à chaque nouveau produit. Pas pour choisir le produit (ecom-recherche-produit), fixer prix et lots (ecom-offre), une page qui ne convertit pas (ecom-page-produit), décortiquer une pub (ecom-ads) ni les e-mails (ecom-retention)."
+description: "Étude des clients avant offre, page ou pub : avis, avatars, objections, concurrents, angles."
 ---
 # ecom-etude-cible 0.21.2 (non validé sur ventes réelles)
 

@@ -1,6 +1,6 @@
 ---
 name: ecom-offre
-description: "Construit l'offre d'une boutique avant la page et les pubs, et l'écrit dans strategie/OFFRE.md, seule source des prix : paliers ou packs sur le coût réel du colis commun, droits UE et TVA du flux d'import en pire cas, marge par pack, présélection et règle du trafic froid, bonus plutôt que remise, roue et codes créateurs chiffrés, garantie conforme au droit du marché, livraison offerte et son seuil, urgence vraie et précommande, après paiement, calendrier d'offres, jugement au profit par visiteur. Calculs par scripts/offre.py. À utiliser pour « fais mes lots », « mes packs », « prix des packs », « quel prix je mets sur mes packs », « quelle offre », « panier moyen », « upsell », « bundle », « complète ton lot », « garantie », « satisfait ou remboursé », « livraison offerte à partir de combien », « promo Black Friday sans casser ma marge », « promo de Noël », « mon offre ne vend pas ». Pas pour : est-ce rentable de lancer ce produit (decision-business) ; afficher l'offre sur la page (ecom-page-produit)."
+description: "Prix, lots, marge, upsell, bonus, garantie, livraison offerte, strategie/OFFRE.md."
 ---
 # ecom-offre (0.8.2, non validé sur données réelles)
 
@@ -67,7 +67,7 @@ Une référence se lit à l'étape dite, pas sur le thème. Après une compactio
 Faux compteur, fausse fin d'offre, faux stock, prix de référence jamais pratiqué, palier d'ancrage invendable, « gratuit » qui ne l'est pas, remise qui monte à chaque abandon, option pré-cochée, frais révélés au paiement, et la suite de la liste dans `references/construire-offre.md` §9. Chacun : « refusé : <ligne de `expert-ecom/references/pratiques-refusees.md`> » et la version honnête.
 
 ## 7. Frontières (texte complet : `references/procedure-et-regles.md` §7)
-- Affichage fiche, panier : ecom-page-produit ; rejet ou maintien d'un palier : OFFRE.md seulement. Créas : ecom-ads ; e-mails, SAV : ecom-retention ; `sale_price` du flux : ecom-google ; « on lance à ce prix ? » : decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business).
+- Affichage fiche, panier : ecom-page-produit ; rejet ou maintien d'un palier : OFFRE.md seulement. Créas : ecom-ads ; e-mails, SAV : ecom-retention ; `sale_price` du flux : ecom-google ; « on lance à ce prix ? » : decision-business (skill optionnel, si installé : decision-business (not published)).
 - Ne crée aucune remise, aucun réglage, aucune appli dans Shopify et ne demande aucun devis : il écrit, l'agent boutique ou le propriétaire agit.
 
 ## 8. Cas limites (texte complet : `references/procedure-et-regles.md` §5)

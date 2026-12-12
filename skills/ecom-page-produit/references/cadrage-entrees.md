@@ -9,7 +9,7 @@ Les pages qui vendent : la fiche d'abord, puis la boutique. Une ligne = une règ
 
 ## Terminé, mode PRÉPARATION et livrable
 - **Terminé (lancement test)** = copie NON publiée du thème · 0 interdit (§5) · 0 des 13 blocages de `references/grille-100.md` · premier écran au niveau lancement (§1) · pages de la boutique relues ou rédigées (§3 bis).
-- Suite du même Terminé : publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure) PASSE · commande test du propriétaire sur téléphone, de la pub au paiement · blocages relus par un autre agent (contrôle par un autre agent).
+- Suite du même Terminé : publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check) PASSE · commande test du propriétaire sur téléphone, de la pub au paiement · blocages relus par un autre agent (contrôle par un autre agent).
 - **Terminé (optimisé)** = lancement test + grille >= 85 % des points applicables (HYPOTHÈSE de méthode) + premier écran optimisé (§1) + test des 3 s humain + captures 390 et 1440 px + audit SEO de la page (skill optionnel seo-page-audit, si installé) + relecteur indépendant.
 - **Mode PRÉPARATION** (sans échantillon, SIRET, paiements ou accès) : Terminé dans `references/arbitrage-et-preparation.md` §2 ; décidé après lecture de MON-ENTREPRISE.md, STATE.md et DECISIONS.md datés.
 - **Quel livrable ?** Fiche seule (§1 à §4) ; boutique entière (§3 bis puis la fiche) ; autre page d'arrivée (`references/pages-dediees.md`) ; page en ligne qui ne vend pas : `references/diagnostic.md` d'abord.

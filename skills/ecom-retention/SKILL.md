@@ -1,6 +1,6 @@
 ---
 name: ecom-retention
-description: "De la première visite identifiée au service après-vente d'une boutique, préparé par l'agent et activé par le propriétaire : flows e-mail (bienvenue, abandons, confirmation, après achat, avis, cross-sell, saison suivante, VIP, winback), campagnes, Black Friday, segments, délivrabilité, consentement par pays (CNIL, CAN-SPAM, CASL, PECR), cookies et pixels, SMS, LTV, réponses aux clients et aux avis, retours, rétractation, chargebacks. À utiliser pour « e-mails de relance », « panier abandonné », « flow Klaviyo », « demande d'avis », « newsletter », « SMS », « Klaviyo ou Shopify Email », « mes e-mails tombent en spam », « fidéliser », « où est mon colis », « un client veut être remboursé », « réponds à ce client », « réponds à cet avis », « retour produit », « chargeback », « litige PayPal ». Pas pour les pubs de reciblage (ecom-ads), la page de remerciement (ecom-page-produit) ni l'offre ou le prix de réachat (ecom-offre). Remboursement : le propriétaire seul."
+description: "E-mails, SMS, SAV, avis, retours, chargebacks, fidélisation."
 ---
 # ecom-retention (0.9.2, non validé sur données réelles)
 

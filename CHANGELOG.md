@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-13
+- Descriptions courtes (moins de jetons chargés au démarrage), liens à jour. Aucune règle changée.
+
 ## 0.1.0 : 2026-11-29
 - First public release of the pack: 9 skills (`expert-ecom` base and 8 specialists), 9 scripts with `--test`, fictional examples, public sources only.
 - Status 0.x: tested on simulated cases, not validated on real sales. See `docs/VERIFICATION.md`.

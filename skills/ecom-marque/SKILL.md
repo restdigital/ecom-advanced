@@ -1,6 +1,6 @@
 ---
 name: ecom-marque
-description: "Crée l'identité d'une boutique e-commerce sans dépense inutile et l'écrit dans strategie/MARQUE.md : nom de marque distinct du nom du produit, disponibilité (INPI, EUIPO, USPTO, sociétés, domaine, pseudos), conflits, classes de Nice, dépôt (coûts, aides, opposition, ® et ™), logo lisible en 32 px, favicon, couleurs, polices, ton, pack de profil, descripteur bancaire, emballage, mentions EI et GPSR, marque pour les US, veille des clones. À utiliser pour « trouve un nom de marque », « nom de la boutique », « ce nom est libre ? », « dépose la marque », « INPI », « vraie marque », « identité de la boutique », « fais le logo », « favicon », « couleurs de la boutique », « police », « photo de profil », « bannière », « pseudo du compte », « descripteur bancaire », « ton de la marque », « tu ou vous », « logo certifié », « sticker », « packaging », « un site copie ma boutique ». Pas pour une chaîne vidéo (hors pack) ni l'interface (design-horizon)."
+description: "Nom, disponibilité, dépôt, logo, couleurs, ton et identité d'une boutique."
 ---
 # ecom-marque (0.9.2, non validé sur données réelles)
 

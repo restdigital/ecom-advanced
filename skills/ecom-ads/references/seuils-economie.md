@@ -1,6 +1,6 @@
 # Seuils et économie d'un test de pub (0.16.0, 2026-11-28)
 
-Propriétaire : ecom-ads. Le calcul se fait AVANT tout hook : si l'économie ne tient pas, aucune créa ne la sauvera. Étiquettes (échelle commune des 3 skills e-commerce) : VÉRIFIÉ (source + date ; « VÉRIFIÉ (source secondaire : nom, date) » pour un résumé ou un résultat de recherche), ESTIMÉ (déduction, ou « annoncé par X » sans preuve), HYPOTHÈSE (non testé), INCONNU. Sources : retours d'experts simulés (28/11/2026), test sur un cas de boutique d'exemple du 28/11, decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) `references/chiffrage.md`.
+Propriétaire : ecom-ads. Le calcul se fait AVANT tout hook : si l'économie ne tient pas, aucune créa ne la sauvera. Étiquettes (échelle commune des 3 skills e-commerce) : VÉRIFIÉ (source + date ; « VÉRIFIÉ (source secondaire : nom, date) » pour un résumé ou un résultat de recherche), ESTIMÉ (déduction, ou « annoncé par X » sans preuve), HYPOTHÈSE (non testé), INCONNU. Sources : retours d'experts simulés (28/11/2026), test sur un cas de boutique d'exemple du 28/11, decision-business (skill optionnel, si installé : decision-business (not published)) `references/chiffrage.md`.
 
 ## 1. Plafonds du propriétaire (lus en premier)
 - Chercher dans le DECISIONS.md du projet (dossier de la boutique, puis dossier du projet parent) : budget de test total, ROAS d'équilibre maximal accepté, marché visé, bénéfice voulu par commande. Citer chaque plafond avec sa date.

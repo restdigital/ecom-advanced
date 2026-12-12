@@ -22,10 +22,10 @@ Chiffres à relever dans Shopify Analytics sur 7 jours, puis 30 jours (rapport d
 - 10 ajouts ou plus et moins de 3 paiements commencés : le **panier** perd (frais, délai ou seuil découverts, tiroir cassé sur un lot, panier qui ne suit pas la carte).
 - 5 paiements commencés ou plus et 0 achat : le **paiement** perd (moyen manquant dans le navigateur intégré, frais au dernier écran, langue) ; commande test complète par le propriétaire avant toute autre idée.
 - Ajouts au panier au-dessus de 4 % et achats sous 0,4 % des sessions à 1 000 sessions : panier ou paiement, jamais la fiche.
-- Tout est sous les seuils à 1 000 sessions : angle, cible ou offre (dernière ligne du tableau suivant), et decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) pour continuer ou arrêter.
+- Tout est sous les seuils à 1 000 sessions : angle, cible ou offre (dernière ligne du tableau suivant), et decision-business (skill optionnel, si installé : decision-business (not published)) pour continuer ou arrêter.
 - On ne conclut jamais sur un jour, ni en mélangeant deux pubs qui envoient des promesses différentes : on lit le tunnel par pub (paramètre d'adresse de la pub).
 
-**Signaux qui ne demandent pas de volume** (outil gratuit de cartes de clic et d'enregistrements de session, `mise-en-oeuvre-shopify.md` §8 ; compte créé par le propriétaire, consentement cookies via publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure)) : sur 20 à 30 enregistrements sur téléphone (ESTIMÉ), noter en n/N :
+**Signaux qui ne demandent pas de volume** (outil gratuit de cartes de clic et d'enregistrements de session, `mise-en-oeuvre-shopify.md` §8 ; compte créé par le propriétaire, consentement cookies via publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check)) : sur 20 à 30 enregistrements sur téléphone (ESTIMÉ), noter en n/N :
 - combien de visiteurs **défilent jusqu'au bouton** et jusqu'à la réassurance ; moins de la moitié = le premier écran ne donne pas envie d'aller plus loin ou le bouton est sous la hauteur visible ;
 - combien **touchent les vignettes ou la galerie** (envie de voir le produit : bon signe ; mais touchent puis partent = l'image ne répond pas) ;
 - combien **sortent depuis le premier écran** en moins de 5 s (la page ne continue pas la pub) ;

@@ -106,7 +106,7 @@ Install the nine: they call each other, and `expert-ecom` must be there.
 
 Check the scripts: `python -B scripts/pnl.py --test` from inside `expert-ecom/` (same for the other scripts, each prints OK).
 
-Optional neighbours, used only if installed: [decision-business](https://github.com/horizonchapter/decision-business) (go or stop decisions), [design-horizon](https://github.com/horizonchapter/design-horizon) (store design), [publication-sure](https://github.com/horizonchapter/publication-sure) (checks before going live).
+Optional neighbours, used only if installed: decision-business (go or stop decisions), [design-horizon](https://github.com/horizonchapter/design-horizon) (store design), [publication-check](https://github.com/horizonchapter/publication-check) (checks before going live).
 
 The skills are written in French, because they are instructions for an agent; their market tables and copy registers cover French, English (US, UK) and other languages.
 
@@ -136,7 +136,7 @@ Neuf skills Claude pour faire tourner une boutique e-commerce de A à Z, pour n'
 
 ## ✦ See also
 
-[clearmind](https://github.com/horizonchapter/clearmind) · [decision-business](https://github.com/horizonchapter/decision-business) · [design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-sure](https://github.com/horizonchapter/publication-sure) · [filtre-ia](https://github.com/horizonchapter/filtre-ia)
+[clearmind](https://github.com/horizonchapter/clearmind) · [ecom-advanced](https://github.com/horizonchapter/ecom-advanced) · [design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-check](https://github.com/horizonchapter/publication-check) · [memoire-relais](https://github.com/horizonchapter/memoire-relais)
 
 ## ✦ License
 

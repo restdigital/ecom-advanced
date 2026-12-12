@@ -29,7 +29,7 @@ Même période, années passées (`veille-produit.md` §2 bis) : la courbe Trend
 - Hémisphère sud : un produit d'hiver peut tourner en Australie pendant l'été européen (ESTIMÉ, avis d'auteur, vidéo de juin 2025) ; autre marché, autre porte 1, hors cap tant que la boutique 1 ne tourne pas seule.
 
 ## 3. Date de lancement utile (à rebours)
-Date de mise en ligne au plus tard = début de la fenêtre - pire délai de livraison - délai d'échantillon (commande + réception + 5 jours de contrôle) - délai de mise en ligne (page, publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure), commande test). Si cette date est passée : la fenêtre est perdue pour la pub payée ; on le dit en tête, on garde l'organique et on prépare la fenêtre suivante. Aucun plan payé « spécial fête » à moins de 7 jours de la date limite (`expert-ecom/SKILL.md` §6).
+Date de mise en ligne au plus tard = début de la fenêtre - pire délai de livraison - délai d'échantillon (commande + réception + 5 jours de contrôle) - délai de mise en ligne (page, publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check), commande test). Si cette date est passée : la fenêtre est perdue pour la pub payée ; on le dit en tête, on garde l'organique et on prépare la fenêtre suivante. Aucun plan payé « spécial fête » à moins de 7 jours de la date limite (`expert-ecom/SKILL.md` §6).
 
 ## 4. Plan hors saison (obligatoire pour une saison courte)
 Une des trois voies, écrite dans la fiche avec sa date de décision :

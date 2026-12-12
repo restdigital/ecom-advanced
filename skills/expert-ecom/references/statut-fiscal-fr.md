@@ -42,7 +42,7 @@ Le pack ne suppose aucun statut (`parametres-projet.md`). §1 à §8 détaillent
 - Le plafond micro approche (à 80 % en cours d'année, HYPOTHÈSE de prudence).
 - Les dépenses (pub, produit) dépassent durablement la moitié du CA : en société, elles se déduisent, et une société assujettie récupère la TVA de la pub (le plancher de ROAS de `economie-unitaire.md` §4 baisse).
 - Un prestataire de paiement, une place de marché ou un pays de vente exige une structure (`marche-pays.md`, `marches-monde.md` §12).
-- La base chiffre les deux options côte à côte avec decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) ; elle ne choisit pas le statut.
+- La base chiffre les deux options côte à côte avec decision-business (skill optionnel, si installé : decision-business (not published)) ; elle ne choisit pas le statut.
 
 ## 7. Ce que la base refuse
 - Désactiver le calcul de taxes de Shopify « pour économiser une taxe cachée » : Shopify Tax ne fait que calculer. Prix pour une boutique de l'UE : gratuit jusqu'à 100 000 € de ventes cumulées (toutes ventes, tous pays ; pour une boutique créée après le 13/05/2026 le seuil est à vie, avant cette date il se remet à zéro chaque année jusqu'au 31/12/2026), puis 0,25 % par commande taxée sur Basic, Grow ou Advanced, plafonné à 0,99 € par commande, seulement dans les pays où la collecte est activée. VÉRIFIÉ (help.shopify.com/manual/taxes/shopify-tax/pricing, ouverte le 28/11/2026). La date de création de la boutique se lit dans l'admin Shopify. Le couper ne change pas la TVA due ; une aide Shopify dit aussi que le guichet OSS ne s'utilise qu'avec son service de taxes (ESTIMÉ, résumé de la recherche H). Revérifier chaque 1er janvier.

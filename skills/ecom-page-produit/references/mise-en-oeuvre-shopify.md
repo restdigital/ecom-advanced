@@ -59,7 +59,7 @@ Titre, adresse de la page (`/products/<mot-du-client>-...`), titre et descriptio
 ## 8. Ressources gratuites ou à très bas coût (une ligne chacune ; « achat = propriétaire »)
 | Usage | Ressource | Limite, prix |
 |---|---|---|
-| Où le pouce s'arrête | Outil gratuit de cartes de clic et d'enregistrements de session (ex. Microsoft Clarity) | Gratuit selon l'éditeur (HYPOTHÈSE, relire à la date) ; consentement cookies obligatoire (publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure)) ; compte créé par le propriétaire |
+| Où le pouce s'arrête | Outil gratuit de cartes de clic et d'enregistrements de session (ex. Microsoft Clarity) | Gratuit selon l'éditeur (HYPOTHÈSE, relire à la date) ; consentement cookies obligatoire (publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check)) ; compte créé par le propriétaire |
 | Entonnoir | Rapports d'analyse de Shopify (sessions, ajout au panier, paiement commencé, conversion) | Inclus ; noms des rapports à vérifier dans le compte |
 | Vitesse labo | Lighthouse dans le navigateur, PageSpeed Insights | Gratuit ; une boutique sous mot de passe peut bloquer PageSpeed (HYPOTHÈSE) : Lighthouse sur l'aperçu |
 | Vitesse terrain | Rapport de performance web de Shopify | Inclus, seulement avec du trafic |

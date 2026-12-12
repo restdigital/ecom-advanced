@@ -1,6 +1,6 @@
 ---
 name: ecom-ads
-description: "Media buyer et créatif e-commerce (Meta et TikTok, Reels compris) qui ne dépense jamais : économie d'abord (CPA maximal complet, ROAS d'équilibre, plafonds), analyse d'une pub en 10 s, hooks, formats, scripts, statiques, UGC, créas IA, structure selon le budget, coupe et garde, scaling, usure créative, comptes pub, organique, diagnostic chiffré. À utiliser pour « fais mes pubs », « trouve des hooks », « analyse cette pub d'un concurrent », « script de pub », « UGC », « quel format pour TikTok », « mon hook est usé », « tendances pubs », « pourquoi ma pub ne marche pas », « quoi tester cette semaine », « quand je coupe une créa », « ma pub marche, je scale ? », « structure de campagne », « Advantage+ », « compte pub bloqué », « combien mettre en pub », « analyse mes chiffres Meta », « organique TikTok de la boutique », « TikTok Shop ». Lancer et payer restent des gestes du propriétaire. Pas Google ni YouTube Shorts payant (ecom-google), ni les chaînes vidéo d'un atelier de montage."
+description: "Pubs Meta et TikTok : économie, hooks, scripts, créas, coupe et scaling, analyse d'une pub. Ne dépense jamais."
 ---
 # ecom-ads (0.20.2, non validé sur données réelles)
 
@@ -25,7 +25,7 @@ Livrable : `strategie/PLAN-PUBS-AAAA-MM-JJ.md` (avec chiffres : `DIAGNOSTIC-PUBS
 ## 0 bis. NON LANÇABLE et STOP (table unique)
 | Si... | Alors | Ce qui lève |
 |---|---|---|
-| ROAS d'équilibre (frais compris) au-dessus du plafond de ROAS ; plafond ou ROAS absent | **STOP** payant : organique, veille, briefs, hooks ; annexe « EXERCICE, NON LANÇABLE, STOP : ne rien dépenser » | prix, coût ou plafond changés, ou décision écrite datée (perte maximale) après decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) et avis contradictoire |
+| ROAS d'équilibre (frais compris) au-dessus du plafond de ROAS ; plafond ou ROAS absent | **STOP** payant : organique, veille, briefs, hooks ; annexe « EXERCICE, NON LANÇABLE, STOP : ne rien dépenser » | prix, coût ou plafond changés, ou décision écrite datée (perte maximale) après decision-business (skill optionnel, si installé : decision-business (not published)) et avis contradictoire |
 | CPA maximal HT sous le meilleur CPA plausible ou le central | NON LANÇABLE, alerte du script reprise | verdict decision-business, décision écrite de test d'accroches |
 | Budget au-dessus du plafond (ou plafond écrit pour un autre marché) | ramené dessous, ou « dépasse le plafond, accord du propriétaire requis » ; plafond d'un autre marché appliqué tel quel, question | accord écrit |
 | BLOQUANT ouvert (défaut mesuré ; sans étude, avis négatifs fiables ou tous au-dessus de 25 %) | créas oui, plan NON LANÇABLE | `ecom-page-produit/references/arbitrage-et-preparation.md` §1 |

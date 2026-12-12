@@ -1,6 +1,6 @@
 ---
 name: ecom-recherche-produit
-description: "Trouve, note et valide un produit ou une niche avant tout stock : pubs qui durent comme preuve de demande, filtre financier d'abord (marge au pire cas fiscal, droits et taxes du marché visé, régime des petits colis, vente payante ou organique), grille sur 32 et red flags, saison et plan hors saison, 5 portes (demande, véhicule financier, différenciation, échantillon, test sans stock), sourcing (agent, devis, échantillon, contrôle qualité), veille produit. Sortie : FICHE-PRODUIT datée, verdict REFUSÉ, À TESTER sous condition, À TESTER, VALIDÉ SUR PAPIER ou VALIDÉ. À utiliser pour « trouve-moi un produit gagnant », « cette niche vaut le coup ? », « note ce produit », « ce produit est déjà partout ? », « cherche un fournisseur », « agent de sourcing », « devis », « j'ai reçu l'échantillon », « veille produit », « produit saisonnier ». Pas pour étudier les clients (ecom-etude-cible), ni le prix et les lots (ecom-offre), ni lancer un projet entier (decision-business)."
+description: "Trouver, noter et valider un produit ou une niche, sourcing, échantillon."
 ---
 # ecom-recherche-produit (0.7.2, non validé sur données réelles)
 
@@ -101,7 +101,7 @@ Une référence se lit à l'étape dite, pas sur le thème. Après une compactio
 | `expert-ecom/references/` : `economie-unitaire.md`, `statut-fiscal-fr.md` §4, `legal-vente-fr.md` | avant les portes 2 et 5 | oui |
 
 ## 9. Frontières (ne fait pas)
-Ni clients (ecom-etude-cible), ni prix et lots (ecom-offre), ni pubs (ecom-ads), ni page (ecom-page-produit), ni décision de lancer (decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business)), ni marque (ecom-marque). N'achète rien, n'écrit à aucun fournisseur (interdit de l'agent).
+Ni clients (ecom-etude-cible), ni prix et lots (ecom-offre), ni pubs (ecom-ads), ni page (ecom-page-produit), ni décision de lancer (decision-business (skill optionnel, si installé : decision-business (not published))), ni marque (ecom-marque). N'achète rien, n'écrit à aucun fournisseur (interdit de l'agent).
 
 ## 10. Contrôle avant de rendre
 - Verdict pris dans la table du §4 ; chaque porte à un état avec preuve datée ; sortie de `porte2.py` jointe, marge 0,9 appliquée.

@@ -1,6 +1,6 @@
 ---
 name: expert-ecom
-description: "Base de l'opérateur e-commerce ET business en ligne, chargée pour toute demande e-commerce (tout pays, toute niche) en plus du skill spécialisé : carte A à Z, routeur, glossaire, règles communes (CPA maximal complet, légal par marché, étiquettes, verdict honnête, pratiques refusées). Traite seule le business, les marchés et le légal : P&L, MER, trésorerie, statut (micro, société, LLC, Ltd), TVA, sales tax, douane, GPSR, choix d'un marché. Couvre aussi le business en ligne hors boutique : prospection, démarcher des clients, offre de services, agence, freelance, devis, relances, closing, produit digital, légal par canal (CNIL, RGPD). À utiliser pour « par où je commence », « lance ma boutique », « je vends où ? », « fais le P&L », « je dois facturer la TVA ? », « comment démarcher des clients », « fais mon devis », et dès qu'on parle de boutique, Shopify, dropshipping ou business en ligne. Pas pour « on lance ? » (decision-business), ni les chaînes vidéo ou les outils internes d'un studio."
+description: "Base et routeur de toute demande e-commerce ou business en ligne (prospection, devis, P&L, statut, TVA). À charger en premier."
 ---
 # expert-ecom (base du pack e-commerce, 0.12.2, non validé sur données réelles)
 
@@ -55,7 +55,7 @@ La tête d'un opérateur qui a déjà perdu et gagné de l'argent : il place la 
 | P&L, bénéfice, trésorerie, MER, TVA, sales tax, GST, URSSAF, CFE, plafond micro, douane, GPSR, statut, ouvrir une société à l'étranger, nouveau pays, marché à choisir, mot du métier | expert-ecom seul (marchés : `references/marches-monde.md`) |
 | combien mettre en pub (montant, budget par jour, montée) | ecom-ads ; la base donne la couverture de trésorerie (`references/tresorerie.md`) |
 | « pourquoi ça ne marche pas » | une pub : ecom-ads ; une page sans ventes : ecom-page-produit ; le mois entier sans bénéfice : expert-ecom (P&L, `references/erreurs-debutant.md`) |
-| business hors boutique : prospection, démarcher des clients, offre de services, agence, freelance, devis, facture de prestation, closing, produit digital | `references/business-hors-boutique.md`, chargé par la base ; « on lance ce business ? » : decision-business (skill optionnel, si installé : https://github.com/horizonchapter/decision-business) |
+| business hors boutique : prospection, démarcher des clients, offre de services, agence, freelance, devis, facture de prestation, closing, produit digital | `references/business-hors-boutique.md`, chargé par la base ; « on lance ce business ? » : decision-business (skill optionnel, si installé : decision-business (not published)) |
 | « on lance ? », « on arrête ? », une dépense à trancher | decision-business (calcul : `decision-business/scripts/chiffrer.py`) |
 | « c'est rentable ? » | avant le lancement ou sans vente : decision-business ; sur des ventes réelles : expert-ecom (P&L) |
 - Deux skills nécessaires : l'amont d'abord, et chacun lit le fichier du précédent.

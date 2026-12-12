@@ -1,6 +1,6 @@
 ---
 name: ecom-google
-description: "Google pour une boutique e-commerce, sans dépense prématurée : Merchant Center (GMC) propre avant le lancement (mêmes prix, port, délais, retours et identité partout), flux produit (titre Shopping, GTIN, code-barres, MPN, catégorie, prix barré, script de contrôle), produit désapprouvé, refus et suspensions Merchant Center ou Google Ads (jamais un nouveau compte), avis et étoiles Google, montée Google Ads (fiches gratuites, Search marque, Shopping, PMax, CSS), CPC et ROAS d'un petit compte, Consent Mode. À utiliser pour « configure Merchant Center », « Google Merchant », « mettre mes produits sur Google », « Google Shopping », « mon produit est refusé sur Google », « compte Merchant suspendu », « Google Ads pour la boutique », « ouvrir un compte Google Ads », « campagne Search sur ma marque », « Performance Max », « mes ventes ne remontent pas dans Google Ads », « pourquoi Google ne vend pas ». Pas pour Meta ou TikTok (ecom-ads), le SEO du site (seo-audit), une fiche Google Business Profile ni GA4."
+description: "Google Ads et Merchant Center : flux, Shopping, refus, suspension, Search."
 ---
 # ecom-google (0.9.2, non validé sur données réelles)
 
@@ -34,7 +34,7 @@ Google au service de la boutique, sans dépense prématurée : Merchant Center p
 0 Verdict, mode, fichiers lus. 1 Grille de cohérence. 2 Flux et script. 3 Catégorie. 4 Titres. 5 Images. 6 Plan Google. 7 Mesure. 8 Gestes du propriétaire. 9 Règles datées.
 
 ## 3. Portes de décision (`detail-skill.md` §3)
-- **Relier Merchant Center** : grille verte, flux jugé (export réel ou API), publication-sure (skill optionnel, si installé : https://github.com/horizonchapter/publication-sure) PASSE, mot de passe retiré, commande test faite. Sinon PRÉPARATION.
+- **Relier Merchant Center** : grille verte, flux jugé (export réel ou API), publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check) PASSE, mot de passe retiré, commande test faite. Sinon PRÉPARATION.
 - **Premier euro** : les 5 portes de `google-ads-petit-compte.md` §1, sinon « marche 0 : fiches gratuites, 0 € ».
 - **Budget d'un test Shopping** : 3 CPA diffusables au moins par groupe (HYPOTHÈSE de méthode), budget quotidien = budget du test / jours (7 au moins) ; plafond dépassé : accord du propriétaire requis.
 - **Coupe** : 3 CPA diffusables dépensés sans vente ni ajout au panier : groupe coupé.
