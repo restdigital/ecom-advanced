@@ -94,7 +94,7 @@ France is one market among others. `expert-ecom/references/marches-monde.md` has
 **Claude Code** (all your projects)
 
 ```bash
-git clone https://github.com/horizonchapter/ecom-advanced.git
+git clone https://github.com/restdot/ecom-advanced.git
 cp -r ecom-advanced/skills/* ~/.claude/skills/
 ```
 
@@ -106,7 +106,7 @@ Install the nine: they call each other, and `expert-ecom` must be there.
 
 Check the scripts: `python -B scripts/pnl.py --test` from inside `expert-ecom/` (same for the other scripts, each prints OK).
 
-Optional neighbours, used only if installed: decision-business (go or stop decisions), [design-horizon](https://github.com/horizonchapter/design-horizon) (store design), [publication-check](https://github.com/horizonchapter/publication-check) (checks before going live).
+Optional neighbours, used only if installed: decision-business (go or stop decisions), [design-horizon](https://github.com/restdot/design-horizon) (store design), [publication-check](https://github.com/restdot/publication-check) (checks before going live).
 
 The skills are written in French, because they are instructions for an agent; their market tables and copy registers cover French, English (US, UK) and other languages.
 
@@ -136,7 +136,7 @@ Neuf skills Claude pour faire tourner une boutique e-commerce de A à Z, pour n'
 
 ## ✦ See also
 
-[clearmind](https://github.com/horizonchapter/clearmind) · [ecom-advanced](https://github.com/horizonchapter/ecom-advanced) · [design-horizon](https://github.com/horizonchapter/design-horizon) · [publication-check](https://github.com/horizonchapter/publication-check) · [memoire-relais](https://github.com/horizonchapter/memoire-relais)
+[clearmind](https://github.com/restdot/clearmind) · [ecom-advanced](https://github.com/restdot/ecom-advanced) · [design-horizon](https://github.com/restdot/design-horizon) · [publication-check](https://github.com/restdot/publication-check) · [memoire-relais](https://github.com/restdot/memoire-relais)
 
 ## ✦ License
 

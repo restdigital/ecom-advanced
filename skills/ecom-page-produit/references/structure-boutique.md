@@ -24,7 +24,7 @@ Load for "rends la boutique pro", "page d'accueil", "pages légales", "à propos
 4. Legal and help pages (§4 below).
 5. Thank-you page and tracking page (§5).
 6. Home (§3), collection, about, contact, 404.
-7. Store-wide consistency check (§6), then publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check).
+7. Store-wide consistency check (§6), then publication-check (optional skill, if installed: https://github.com/restdot/publication-check).
 A store with only the product page and legal pages sells; a store with a nice home page and generic legal pages gets blocked or disputed. Move to the next step only with the previous one finished.
 
 ## 3. Home page

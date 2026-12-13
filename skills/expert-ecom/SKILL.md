@@ -61,7 +61,7 @@ Stages: 1 Product, 2 Audience, 3 Offer, 4 Brand, 5 Legal and business status, 6 
 | « on lance ? », « on arrête ? », or a spending decision | decision-business (calculation: `decision-business/scripts/chiffrer.py`) |
 | « c'est rentable ? » | before launch or without sales: decision-business. With real sales: expert-ecom (P&L) |
 - If two skills are needed, load the upstream one first. Each reads the preceding skill's file.
-- Outside e-commerce scope: Claude Code “hook,” camera angle, movie or restaurant reviews, a video channel's logo or posts, tool subscription prices, a studio's internal tools. Agency prospects and customers: `references/business-hors-boutique.md`. Website design: design-horizon (optional skill, if installed: https://github.com/horizonchapter/design-horizon).
+- Outside e-commerce scope: Claude Code “hook,” camera angle, movie or restaurant reviews, a video channel's logo or posts, tool subscription prices, a studio's internal tools. Agency prospects and customers: `references/business-hors-boutique.md`. Website design: design-horizon (optional skill, if installed: https://github.com/restdot/design-horizon).
 
 ## 4. Shared e-commerce rules
 **Shared e-commerce rules** (identical word for word across the 9 e-commerce SKILL.md files, version 2026-11-28)

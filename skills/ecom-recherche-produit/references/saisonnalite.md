@@ -29,7 +29,7 @@ Same period, past years (`veille-produit.md` §2 bis): the Trends curve says WHE
 - Southern hemisphere: a winter product can run in Australia during the European summer (ESTIMÉ, author's opinion, video of June 2025); another market, another gate 1, out of scope as long as store 1 does not run on its own.
 
 ## 3. Useful launch date (backwards)
-Latest go-live date = start of window - worst delivery time - sample lead time (order + receipt + 5 days of checking) - go-live time (page, publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check), test order). If this date has passed: the window is lost for paid ads; say so at the top, keep organic and prepare the next window. No "holiday special" paid plan within 7 days of the deadline (`expert-ecom/SKILL.md` §6).
+Latest go-live date = start of window - worst delivery time - sample lead time (order + receipt + 5 days of checking) - go-live time (page, publication-check (optional skill, if installed: https://github.com/restdot/publication-check), test order). If this date has passed: the window is lost for paid ads; say so at the top, keep organic and prepare the next window. No "holiday special" paid plan within 7 days of the deadline (`expert-ecom/SKILL.md` §6).
 
 ## 4. Off-season plan (mandatory for a short season)
 One of three routes, written in the sheet with its decision date:

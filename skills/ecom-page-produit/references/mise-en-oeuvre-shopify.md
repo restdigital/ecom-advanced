@@ -69,7 +69,7 @@ Title, page URL (`/products/<mot-du-client>-...`), title and description for Goo
 ## 8. Free or very low-cost resources (one line each; "purchase = owner")
 | Use | Resource | Limit, price |
 |---|---|---|
-| Where the thumb stops | Free click-map and session-recording tool (e.g. Microsoft Clarity) | Free according to the publisher (HYPOTHÈSE, reread on date); cookie consent mandatory (publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check)); account created by the owner |
+| Where the thumb stops | Free click-map and session-recording tool (e.g. Microsoft Clarity) | Free according to the publisher (HYPOTHÈSE, reread on date); cookie consent mandatory (publication-check (optional skill, if installed: https://github.com/restdot/publication-check)); account created by the owner |
 | Funnel | Shopify analytics reports (sessions, add-to-cart, checkout started, conversion) | Included; report names to check in the account |
 | Lab speed | Lighthouse in the browser, PageSpeed Insights | Free; a password-protected store may block PageSpeed (HYPOTHÈSE): Lighthouse on the preview |
 | Field speed | Shopify web performance report | Included, only with traffic |

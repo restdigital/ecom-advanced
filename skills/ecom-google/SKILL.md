@@ -34,7 +34,7 @@ Google serving the store, with no premature spend: Merchant Center clean before 
 0 Verdict, mode, files read. 1 Consistency grid. 2 Feed and script. 3 Category. 4 Titles. 5 Images. 6 Google plan. 7 Tracking. 8 Owner actions. 9 Dated rules.
 
 ## 3. Decision gates (`detail-skill.md` §3)
-- **Link Merchant Center**: green grid, feed judged (real export or API), publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check) passed, password removed, test order done. Otherwise PRÉPARATION.
+- **Link Merchant Center**: green grid, feed judged (real export or API), publication-check (optional skill, if installed: https://github.com/restdot/publication-check) passed, password removed, test order done. Otherwise PRÉPARATION.
 - **First euro**: the 5 gates of `google-ads-petit-compte.md` §1, otherwise "step 0: free listings, 0 €".
 - **Budget of a Shopping test**: at least 3 affordable CPAs per group (method HYPOTHÈSE), daily budget = test budget / days (7 at least); limit exceeded: owner approval required.
 - **Cut**: 3 affordable CPAs spent with no sale or add to cart: group cut.

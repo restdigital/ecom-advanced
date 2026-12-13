@@ -25,7 +25,7 @@ Labels: column 2 VÉRIFIÉ (Littledata, medians of 457 Shopify stores over 90 da
 - Everything is below the thresholds at 1,000 sessions: angle, audience or offer (last line of the next table), and decision-business (optional skill, if installed: decision-business (not published)) to continue or stop.
 - Never conclude on one day, nor mixing two ads sending different promises: read the funnel per ad (ad's URL parameter).
 
-**Signals that need no volume** (free click-map and session-recording tool, `mise-en-oeuvre-shopify.md` §8; account created by the owner, cookie consent via publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check)): on 20 to 30 phone recordings (ESTIMÉ), note as n/N:
+**Signals that need no volume** (free click-map and session-recording tool, `mise-en-oeuvre-shopify.md` §8; account created by the owner, cookie consent via publication-check (optional skill, if installed: https://github.com/restdot/publication-check)): on 20 to 30 phone recordings (ESTIMÉ), note as n/N:
 - how many visitors **scroll to the button** and to the reassurance; fewer than half = the first screen does not make them want to go further or the button is below the visible height;
 - how many **touch thumbnails or gallery** (wanting to see the product: good sign; but touch then leave = the image does not answer);
 - how many **exit from the first screen** in under 5 s (the page does not continue the ad);

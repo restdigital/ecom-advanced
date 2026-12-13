@@ -4,8 +4,8 @@ Read from SKILL.md §3 bis, §4, §5 and §6, before reviewing a store page, loa
 
 ## §8 Boundaries
 - Offer, price, bundles, guarantee, delivery, post-purchase: ecom-offre. E-mails, SMS, review requests, after-sales, disputes: ecom-retention. Name, tone: ecom-marque. Study: ecom-etude-cible. Product: ecom-recherche-produit.
-- Ads and test budget: ecom-ads. Feed: ecom-google. Legal of the sale: `expert-ecom/references/legal-vente-fr.md`. Long texts: optional skill copywriting-kit, if installed. Going live: publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check). Launch: decision-business (optional skill, if installed: decision-business (not published)).
-- **Layout and visual style: design-horizon (optional skill, if installed: https://github.com/horizonchapter/design-horizon)**, after the texts and the first screen budget; this skill keeps the block order, the texts, the heights and the grid. Never: install, pay, publish.
+- Ads and test budget: ecom-ads. Feed: ecom-google. Legal of the sale: `expert-ecom/references/legal-vente-fr.md`. Long texts: optional skill copywriting-kit, if installed. Going live: publication-check (optional skill, if installed: https://github.com/restdot/publication-check). Launch: decision-business (optional skill, if installed: decision-business (not published)).
+- **Layout and visual style: design-horizon (optional skill, if installed: https://github.com/restdot/design-horizon)**, after the texts and the first screen budget; this skill keeps the block order, the texts, the heights and the grid. Never: install, pay, publish.
 
 ## §3 bis Store pages
 - Model decided first (star product or niche), built in the order of its §2; no ad to the home page; legal notice with "EI", terms of sale, returns, delivery, privacy, two-step withdrawal.

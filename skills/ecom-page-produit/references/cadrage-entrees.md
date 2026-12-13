@@ -9,7 +9,7 @@ For sales pages, start with the product page, then address the store. Each line 
 
 ## Terminé, PRÉPARATION mode and deliverable
 - **Terminé (lancement test)** = UNPUBLISHED theme copy · 0 prohibited practices (§5) · 0 of the 13 blockers in `references/grille-100.md` · first screen meets launch criteria (§1) · store pages reviewed or written (§3 bis).
-- Further requirements for the same Terminé status — publication-check (optional skill, if installed, https://github.com/horizonchapter/publication-check) PASSE · owner places a test order on a phone from ad through payment · another agent reviews the blockers (independent agent check).
+- Further requirements for the same Terminé status — publication-check (optional skill, if installed, https://github.com/restdot/publication-check) PASSE · owner places a test order on a phone from ad through payment · another agent reviews the blockers (independent agent check).
 - **Terminé (optimisé)** = test launch requirements met + score >= 85 % of applicable points (methodological HYPOTHÈSE) + optimized first screen (§1) + human 3 s test + screenshots at 390 and 1440 px + page SEO audit (optional seo-page-audit skill, if installed) + independent reviewer.
 - **Mode PRÉPARATION** (missing sample, SIRET establishment identifier, payments or access). See `references/arbitrage-et-preparation.md` §2 for Terminé criteria. Decide after reading dated versions of MON-ENTREPRISE.md, STATE.md and DECISIONS.md.
 - **Which deliverable?** Product page alone (§1 to §4), entire store (§3 bis followed by the product page), another landing page (`references/pages-dediees.md`) or a live page with no sales (start with `references/diagnostic.md`).
