@@ -1,119 +1,119 @@
-# Bibliothèque d'angles (41) et filtres
+# Angle library (41) and filters
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger pour générer et filtrer les angles (section 12 de l'étude) et les pistes neuves (section 14).
-En bref :
-1. La bibliothèque (41 angles, familles A à F) sert à GÉNÉRER ; seule une scène comptée n/N FONDE un angle.
-2. Chaque angle passe les 8 filtres, reçoit un rôle (FROID ou PAGE) et un statut (FONDÉ, À TESTER, GAGNANT, MORT).
-3. Tableau de la section 12 à colonnes fixes, taille du public comprise ; classement FROID dans un ordre fixe.
-4. L'étude PROPOSE image 0 et 3 hooks par angle FROID ; ecom-ads décide et teste.
-5. Premier test : au moins 2 types de preuve, 1 à 3 angles par famille.
-Règle d'usage : la bibliothèque sert à GÉNÉRER, jamais à PROUVER. Un angle n'entre dans l'étude qu'avec sa scène comptée n/N tirée des avis ; sinon il sort étiqueté À TESTER (HYPOTHÈSE).
-Colonne « Exemple » : propositions écrites pour illustrer, sur des produits FICTIFS de types différents (gourde isotherme pour enfant, soin capillaire, accessoire de ski, lit pour chat, chaussette de compression). Aucun chiffre ni aucune propriété d'une vraie boutique (prix, compatibilité, taille) : un exemple n'est jamais une source. Ce ne sont jamais des verbatims de clients.
-Origine : angles 1 à 37 compilés par la recherche du chantier de développement du pack (28/11/2026) à partir d'une formation et des classiques du copywriting (via résumés) ; angles 38 à 41 tirés de posts X et de vidéos TikTok lus le 28/11/2026. Un chiffre de formation reste ESTIMÉ. Détail des sources : `SOURCES.md`.
+Version: 0.17.0 (history: CHANGELOG.md). Load to generate and filter angles (section 12 of the study) and new leads (section 14).
+In short:
+1. The library (41 angles, families A to F) serves to GENERATE; only a scene counted n/N FOUNDS an angle.
+2. Each angle passes the 8 filters, receives a role (FROID (cold) or PAGE) and a status (FONDÉ, À TESTER, GAGNANT, MORT).
+3. Section 12 table with fixed columns, audience size included; FROID ranking in a fixed order.
+4. The study PROPOSES frame 0 and 3 hooks per FROID angle; ecom-ads decides and tests.
+5. First test: at least 2 types of proof, 1 to 3 angles per family.
+Usage rule: the library serves to GENERATE, never to PROVE. An angle only enters the study with its scene counted n/N drawn from the reviews; otherwise it comes out labelled À TESTER (HYPOTHÈSE).
+"Example" column: proposals written for illustration, on FICTIONAL products of different types (insulated bottle for a child, hair care, ski accessory, cat bed, compression sock). No figure or property of a real store (price, compatibility, size): an example is never a source. These are never customer verbatims. Ad lines in quotes are kept in French.
+Origin: angles 1 to 37 compiled by the research of the pack development project (28/11/2026) from a course and copywriting classics (via summaries); angles 38 to 41 drawn from X posts and TikTok videos read on 28/11/2026. A course figure remains ESTIMÉ. Source details: `SOURCES.md`.
 
-## A. Scène et situation (les plus durables)
-| # | Angle | Désir | Quand il marche | Exemple | Piège |
+## A. Scene and situation (the most durable)
+| # | Angle | Desire | When it works | Example | Trap |
 |---|---|---|---|---|---|
-| 1 | Scène de vie | Se reconnaître, revivre un moment | Toujours ; avec le callout, la famille de hook la plus durable selon des opérateurs (ESTIMÉ) | Quatre potes au télésiège, aucun n'a sa vraie tête | Scène sans verbatim derrière |
-| 2 | Callout de situation | « Il parle de moi » | Avatar qui se reconnaît à sa situation | Tu pars au ski avec ta bande cet hiver ? | Callout sur un attribut (âge, corps) : refus de pub |
-| 3 | Le spectateur | Être vu, faire réagir | Produit visible, social | Les gens du télésiège d'en face se retournent | Promettre une réaction qu'on ne peut pas montrer |
-| 4 | La réaction filmée | Voir l'effet sur l'autre | Effet sur autrui (drôle, surprise, cadeau) | Il ouvre le paquet, sa sœur pleure de rire | Réaction jouée qui sonne faux ; peur réelle d'un enfant |
-| 5 | Le moment souvenir | Garder une trace | Voyage, fête, événement | La photo de groupe du séjour, version quatre têtes | Photo qui n'existe pas encore |
-| 6 | Le rituel annuel | Tradition, appartenance | Événement qui revient | Le séjour de février a enfin son uniforme | Rituel supposé, non prouvé par verbatim |
-| 7 | Le défi | Jeu, compétition douce | Groupes, réseaux | Qui garde sa tête jusqu'à la dernière piste ? | Défi dangereux ou humiliant : jamais |
+| 1 | Life scene | Recognizing oneself, reliving a moment | Always; with the callout, the most durable hook family according to operators (ESTIMÉ) | "Quatre potes au télésiège, aucun n'a sa vraie tête" (four friends on the chairlift, none has their real head) | Scene with no verbatim behind it |
+| 2 | Situation callout | "They're talking about me" | Avatar who recognizes themselves by their situation | "Tu pars au ski avec ta bande cet hiver ?" (going skiing with your group this winter?) | Callout on an attribute (age, body): ad rejection |
+| 3 | The onlooker | Being seen, getting a reaction | Visible, social product | People on the opposite chairlift turn around | Promising a reaction you cannot show |
+| 4 | The filmed reaction | Seeing the effect on the other | Effect on others (funny, surprise, gift) | He opens the package, his sister cries with laughter | Acted reaction that rings false; real fear of a child |
+| 5 | The memory moment | Keeping a trace | Trip, party, event | The trip group photo, four-heads version | Photo that does not exist yet |
+| 6 | The yearly ritual | Tradition, belonging | Recurring event | The February trip finally has its uniform | Assumed ritual, not proven by verbatim |
+| 7 | The challenge | Play, gentle competition | Groups, social networks | Who keeps their head until the last run? | Dangerous or humiliating challenge: never |
 
-## B. Cause, ennemi, mécanisme (marchés stade 3 et 4)
-| # | Angle | Désir | Quand | Exemple | Piège |
+## B. Cause, enemy, mechanism (stage 3 and 4 markets)
+| # | Angle | Desire | When | Example | Trap |
 |---|---|---|---|---|---|
-| 8 | Le coupable | Ne pas être fautif, ennemi commun | Stade 2 à 4, cause vraie et nouvelle | Sur les pistes, tout le monde a la même tête noire | Coupable inventé ; déculpabiliser sans info réelle |
-| 9 | Déjà essayé, pourquoi ça a raté | Enfin une solution qui marche | Marché où une majorité a déjà essayé autre chose (ESTIMÉ, annoncé par une formation) | Le costume sur la combi : enlevé au premier télésiège | Dénigrer un concurrent nommé |
-| 10 | Mécanisme nommé | Comprendre pourquoi ça marche | Stade 3 | « La Tête de rechange » : un nom court pour ce qui est vrai et montrable (ex. imprimé sur toute la tête) | Mécanisme faux, ou vrai chez tout le monde ; propriété d'usage (sous un casque, au froid) avant le test filmé : CONDITIONNEL |
-| 11 | Mécanisme du problème | « Ah, c'était donc ça » | Stade 3-4, client conscient du problème | Pourquoi les déguisements de ski ne tiennent pas une matinée | Pseudo-science ; inutile sans problème réel |
-| 12 | Ancien contre nouveau | Espoir, nouveauté | Marché saturé (la nouveauté vraie redonne espoir) | Fini la même tête pour tout le groupe : une tête différente par personne | Faux « nouveau » ; chiffre de la gamme pris ailleurs que dans OFFRE.md |
-| 13 | Le gap du leader | Ne pas répéter l'erreur des autres | Avis 2-3 étoiles du leader qui répètent un défaut | La taille écrite en cm, pas « taille unique » | Promettre le gap avant de l'avoir mesuré |
-| 14 | Comparatif contre ses tentatives | Choisir sans risque | Client conscient des solutions | Gourde en plastique, en inox, de marque : ce qui tient une année de cartable | Comparer à des marques nommées sans preuve |
-| 15 | Redéfinir la catégorie | Voir le produit autrement | Catégorie usée ou mal comprise | Pas un déguisement : une tête de rechange pour le séjour | Redéfinir vers une promesse fausse |
+| 8 | The culprit | Not being at fault, common enemy | Stage 2 to 4, true and new cause | On the slopes, everyone has the same black head | Invented culprit; absolving guilt without real information |
+| 9 | Already tried, why it failed | Finally a solution that works | Market where a majority has already tried something else (ESTIMÉ, announced by a course) | The costume over the ski suit: taken off at the first chairlift | Disparaging a named competitor |
+| 10 | Named mechanism | Understanding why it works | Stage 3 | "La Tête de rechange" (the spare head): a short name for what is true and showable (e.g. printed over the whole head) | False mechanism, or true for everyone; usage property (under a helmet, in cold) before the filmed test: CONDITIONNEL |
+| 11 | Mechanism of the problem | "Oh, so that was it" | Stage 3-4, problem-aware customer | Why ski costumes don't last a morning | Pseudo-science; useless without a real problem |
+| 12 | Old versus new | Hope, novelty | Saturated market (true novelty restores hope) | No more the same head for the whole group: a different head per person | Fake "new"; range figure taken from somewhere other than OFFRE.md |
+| 13 | The leader's gap | Not repeating others' mistake | The leader's 2-3 star reviews repeating a flaw | Size written in cm, not "one size" | Promising the gap before measuring it |
+| 14 | Comparison against their attempts | Choosing without risk | Solution-aware customer | Plastic, steel, branded bottle: which one survives a school year | Comparing with named brands without proof |
+| 15 | Redefining the category | Seeing the product differently | Worn-out or misunderstood category | Not a costume: a spare head for the trip | Redefining toward a false promise |
 
-## C. Identité et émotion
-| # | Angle | Désir | Quand | Exemple | Piège |
+## C. Identity and emotion
+| # | Angle | Desire | When | Example | Trap |
 |---|---|---|---|---|---|
-| 16 | Ideal self | Devenir celui qu'on veut être | Gain après l'achat | Celui qui a ramené le délire du séjour | Le dire à sa place |
-| 17 | Ought self | Faire son devoir | Rôle de responsable | L'EVG au ski est demain. Le témoin n'a encore rien prévu | Culpabiliser ; adresser au lecteur sa situation familiale (« ton EVG ») : attribut, refus de pub |
-| 18 | Actual self | Être compris tel qu'il est | Douleur présente et forte | (faible sans douleur avant achat) | L'utiliser sans douleur réelle |
-| 19 | Tribu | Faire partie d'un groupe | Stade 5, marque forte, coûteux | La bande des têtes de rechange | Tribu décrétée sans communauté |
-| 20 | Statut léger | Être celui qui a l'idée | Objets qui se montrent | Celui qui débarque avec la tête que personne n'a | Moquer quelqu'un |
-| 21 | Autodérision | Rire de soi | Humour | Le pire skieur a la tête du champion | Moquer un trait réel |
-| 22 | Complicité à deux | Surprendre, partager | Couple, binôme | Elle se retourne. Ce n'est plus tout à fait lui | Peur ou malaise réels |
-| 23 | Le problème qui parle | Se reconnaître par le jeu | Format « en ce moment » (ESTIMÉ, annoncé par une formation, nov. 2026) | Le lit mural parle : « je suis la place que ton chat n'avait pas encore trouvée » | Format qui s'use vite |
+| 16 | Ideal self | Becoming who you want to be | Gain after purchase | The one who brought the trip's madness | Saying it on their behalf |
+| 17 | Ought self | Doing one's duty | Role of the person in charge | "L'EVG au ski est demain. Le témoin n'a encore rien prévu" (the ski stag party is tomorrow, the best man has planned nothing) | Guilt-tripping; addressing the reader's family situation ("your stag party"): attribute, ad rejection |
+| 18 | Actual self | Being understood as they are | Present and strong pain | (weak without a pre-purchase pain) | Using it without a real pain |
+| 19 | Tribe | Being part of a group | Stage 5, strong brand, costly | The spare-heads gang | Tribe declared with no community |
+| 20 | Light status | Being the one with the idea | Objects that get shown | The one who shows up with the head nobody has | Mocking someone |
+| 21 | Self-deprecation | Laughing at oneself | Humor | The worst skier has the champion's head | Mocking a real trait |
+| 22 | Complicity for two | Surprising, sharing | Couple, duo | She turns around. It's not quite him anymore | Real fear or discomfort |
+| 23 | The problem that talks | Recognizing oneself through play | "Right now" format (ESTIMÉ, announced by a course, Nov. 2026) | The wall bed speaks: "je suis la place que ton chat n'avait pas encore trouvée" (I am the spot your cat had not found yet) | Format that wears out fast |
 
-## D. Occasion, moment, offre
-| # | Angle | Désir | Quand | Exemple | Piège |
+## D. Occasion, moment, offer
+| # | Angle | Desire | When | Example | Trap |
 |---|---|---|---|---|---|
-| 24 | Le cadeau qui fait rire | Faire plaisir, avoir trouvé | Saison des cadeaux | Il ouvre le paquet. Il ne s'attendait pas à cette tête | Date de livraison non tenue |
-| 25 | Cadeau pour celui qui a tout | Sortir de la panne d'idée | Fin d'année | Le skieur qui a tout n'a pas encore cette tête | Vague, sans scène |
-| 26 | Secret Santa, petit budget | Respecter le budget, faire rire | Cadeaux d'équipe | Le Secret Santa qu'on porte au séjour | Prix qui ne colle pas au budget |
-| 27 | L'événement daté | Ne pas rater l'occasion | EVG, fermeture de station, carnaval | La descente de fermeture se fait déguisé | Urgence fausse |
-| 28 | La saison | Se préparer à temps | Avant les départs | La valise est presque prête. Il manque les têtes | Délai réel trop long |
-| 29 | L'offre en hook | Bonne affaire | Marché sophistiqué ; jamais la stratégie principale | La Bande de 4, une tête chacun | Prix barré faux |
-| 30 | Prix par personne | Rendre le prix évident | Lots de groupe | La bande de 4 revient à 15 € par tête (calcul exact sur l'offre réelle) | Prix de référence non vérifié |
-| 31 | Rareté justifiée | Ne pas manquer | Stock, série, réassort réels | Série limitée, prochaine après les vacances (seulement si vrai et daté) | Faux compteur, faux stock : interdit |
-| 32 | Le risque retiré | Acheter sans peur | Anxiété forte | Si elle ne va pas, retour sous X jours (la vraie politique) | Garantie plus large que les CGV |
+| 24 | The gift that makes you laugh | Pleasing, having found it | Gift season | He opens the package. He wasn't expecting that head | Delivery date not met |
+| 25 | Gift for the one who has everything | Getting past idea block | End of year | The skier who has everything doesn't have this head yet | Vague, no scene |
+| 26 | Secret Santa, small budget | Respecting the budget, getting laughs | Team gifts | The Secret Santa you wear on the trip | Price that doesn't fit the budget |
+| 27 | The dated event | Not missing the occasion | Stag party, resort closing, carnival | The closing-day descent is done in costume | Fake urgency |
+| 28 | The season | Preparing in time | Before departures | The suitcase is almost ready. The heads are missing | Real delay too long |
+| 29 | The offer in the hook | Good deal | Sophisticated market; never the main strategy | "La Bande de 4, une tête chacun" (the pack of 4, one head each) | Fake struck-through price |
+| 30 | Price per person | Making the price obvious | Group bundles | The pack of 4 comes to 15 € per head (exact calculation on the real offer) | Unverified reference price |
+| 31 | Justified scarcity | Not missing out | Real stock, series, restock | Limited series, next one after the holidays (only if true and dated) | Fake counter, fake stock: banned |
+| 32 | Risk removed | Buying without fear | Strong anxiety | If it doesn't fit, return within X days (the real policy) | Guarantee broader than the terms of sale |
 
-## E. Format et preuve (la preuve est l'angle)
-| # | Angle | Désir | Quand | Exemple | Piège |
+## E. Format and proof (the proof is the angle)
+| # | Angle | Desire | When | Example | Trap |
 |---|---|---|---|---|---|
-| 33 | Démonstration en 3 s | Voir pour croire | Bénéfice visible | On l'enfile en une seconde, le visage imprimé apparaît | Démo truquée ; démo d'un usage non testé sur l'échantillon |
-| 34 | Avant / après visuel | Voir la transformation | Effet visible immédiat | Visage normal, puis la même personne en tête de vieux | « Avant » humiliant ; corps et santé : interdit |
-| 35 | Visuel qui arrête le pouce | Curiosité | Ouverture de pub | Un « grand-père » qui enchaîne les sauts au snowpark | Image trompeuse sur le produit |
-| 36 | Preuve de vrais clients | Faire comme les autres | Avis et vidéos réels existants | Les vraies photos de groupe des clients | Faux avis, faux UGC, étoiles sans commandes |
-| 37 | Personnalisation par le choix | Que chacun ait la sienne | Lots, groupes | Une tête chacun. Qui est qui dans ta bande ? | Choix trop large qui bloque ; nombre de modèles lu ailleurs que dans OFFRE.md |
+| 33 | 3 s demonstration | Seeing to believe | Visible benefit | Put it on in one second, the printed face appears | Rigged demo; demo of a use not tested on the sample |
+| 34 | Visual before / after | Seeing the transformation | Immediately visible effect | Normal face, then the same person as an old man's head | Humiliating "before"; body and health: banned |
+| 35 | Thumb-stopping visual | Curiosity | Ad opening | A "grandfather" landing jump after jump at the snowpark | Misleading image of the product |
+| 36 | Proof from real customers | Doing what others do | Existing real reviews and videos | Customers' real group photos | Fake reviews, fake UGC, stars with no orders |
+| 37 | Personalization by choice | Everyone having their own | Bundles, groups | One head each. Who is who in your gang? | Choice too wide that blocks; number of models read from somewhere other than OFFRE.md |
 
-## F. Public et occasion déplacés (angles neufs)
-| # | Angle | Désir | Quand | Exemple | Source et statut |
+## F. Shifted audience and occasion (new angles)
+| # | Angle | Desire | When | Example | Source and status |
 |---|---|---|---|---|---|
-| 38 | Public de substitution | Garder son rituel sans ce qui le dessert | Des gens ont déjà le geste ou le moment, avec un produit qui les dessert | (soin capillaire) celles qui lissent déjà leurs cheveux au fer chaque matin et le subissent | Café Ryze vendu à un sous-public inattendu, post X d'un e-commerçant du 09/10/2026 : VÉRIFIÉ sur le post, chiffres = ESTIMÉ (annoncé par l'auteur) |
-| 39 | Même produit, autre passion | Le même travail dans une autre tribu | Le produit marche déjà dans une niche voisine | Cadeau pour collègue du bâtiment, supporters, festival, motards | Vidéo TikTok d'un créateur du 17/11/2026, vue le 28/11/2026 : méthode VÉRIFIÉE à l'écran, taux de réussite annoncé = ESTIMÉ (annoncé par l'auteur) |
-| 40 | La zone qu'on ne voit pas | Découvrir le problème caché | Le problème existe mais le client ne le regarde pas | Toutes les photos de groupe du séjour se ressemblent | Pubs images « natives », post X du 16/10/2026 : HYPOTHÈSE d'efficacité |
-| 41 | La question du sceptique | Voir l'objection levée par la preuve | Objection fréquente et filmable | « Encore un gadget ? » sur des images de fous rires (phrase à nous) | Vidéo Doofus du 28/10/2026 (209,5 k vues, VÉRIFIÉ yt-dlp le 28/11/2026) |
+| 38 | Substitute audience | Keeping their ritual without what hurts them | People already have the gesture or moment, with a product that does them a disservice | (hair care) those who already straighten their hair with an iron every morning and suffer from it | Ryze coffee sold to an unexpected sub-audience, X post by an e-commerce seller of 09/10/2026: VÉRIFIÉ on the post, figures = ESTIMÉ (announced by the author) |
+| 39 | Same product, another passion | The same job in another tribe | The product already works in a neighboring niche | Gift for a construction-site colleague, supporters, festival, bikers | TikTok video by a creator of 17/11/2026, seen on 28/11/2026: method VERIFIED on screen, announced success rate = ESTIMÉ (announced by the author) |
+| 40 | The zone nobody sees | Discovering the hidden problem | The problem exists but the customer does not look at it | All the trip group photos look alike | "Native" image ads, X post of 16/10/2026: HYPOTHÈSE of effectiveness |
+| 41 | The skeptic's question | Seeing the objection lifted by proof | Frequent, filmable objection | "Encore un gadget ?" (another gadget?) over shots of laughing fits (our own phrase) | Doofus video of 28/10/2026 (209.5k views, VÉRIFIÉ yt-dlp on 28/11/2026) |
 
-## Les 8 filtres (un angle les passe tous, sinon il est écarté ou marqué)
-1. Il repose sur une scène comptée n/N, pas sur un goût : le goût de l'agent ou du propriétaire n'est jamais une preuve.
-2. Le produit tient la promesse (sinon on achète du chiffre d'affaires et on paie des remboursements).
-3. Il parle à un seul avatar.
-4. Il se comprend sans micro-réflexion : la phrase dite du hook tient en 8 à 10 mots ; le texte à l'écran d'une pub et le titre du produit sur la page tiennent en 8 mots au plus (arbitrage commun du pack).
-5. Aucun attribut personnel du lecteur affirmé ou sous-entendu ; produit pour enfant : l'angle parle à l'acheteur adulte, jamais au mineur. BLOQUANT.
-6. Il n'est pas déjà pris mot pour mot par le concurrent n°1 (définition unique : `analyse-concurrents.md` § 1 ; même produit ou même travail, généralistes exclus, concepts distincts comptés, relevé daté). Sans accès aux bibliothèques : *non vérifié*, écrit.
-7. Il a une preuve montrable (vidéo, photo, mesure) ou la preuve à produire est écrite, avec son TYPE : démonstration (le produit fait la chose), preuve sociale (vrais clients, vraies réactions), transformation (l'avant et l'après réels), contraste (contre ce qu'il a déjà essayé), émotion (une histoire, une scène). Le type se choisit avant le format (vidéo ou image), jamais l'inverse. Une performance non testée sur l'échantillon (chaleur, anti-buée, tenue) rend l'angle CONDITIONNEL ; une preuve sociale sans vrais clients n'existe pas encore (mode PRÉPARATION d'ecom-page-produit).
-8. Angle FROID : il se décline en 3 hooks de familles différentes au moins (sinon c'est une phrase). Angle PAGE : il donne un bloc de page et sa place.
+## The 8 filters (an angle passes all of them, otherwise it is discarded or flagged)
+1. It rests on a scene counted n/N, not on a taste: the taste of the agent or of the owner is never proof.
+2. The product keeps the promise (otherwise you buy revenue and pay refunds).
+3. It speaks to a single avatar.
+4. It is understood without any mental effort: the spoken hook line fits in 8 to 10 words; the on-screen text of an ad and the product title on the page fit in 8 words at most (common arbitration of the pack).
+5. No personal attribute of the reader stated or implied; product for a child: the angle speaks to the adult buyer, never to the minor. BLOQUANT.
+6. It is not already taken word for word by competitor no. 1 (single definition: `analyse-concurrents.md` § 1; same product or same job, generalists excluded, distinct concepts counted, dated reading). Without access to the libraries: *non vérifié*, written.
+7. It has a showable proof (video, photo, measurement) or the proof to produce is written, with its TYPE: demonstration (the product does the thing), social proof (real customers, real reactions), transformation (the real before and after), contrast (against what they already tried), emotion (a story, a scene). The type is chosen before the format (video or image), never the reverse. A performance not tested on the sample (warmth, anti-fog, hold) makes the angle CONDITIONNEL; social proof without real customers does not exist yet (PRÉPARATION mode of ecom-page-produit).
+8. FROID angle: it breaks down into at least 3 hooks of different families (otherwise it is just a sentence). PAGE angle: it gives a page block and its place.
 
-## Rôle de chaque angle (colonne obligatoire de la section 12)
-| Rôle | Ce qu'il fait | Ce qui le classe | Familles qui y vont le mieux |
+## Role of each angle (mandatory column of section 12)
+| Role | What it does | What ranks it | Families that fit best |
 |---|---|---|---|
-| FROID | Arrêter le pouce d'un public qui n'a rien cherché | Ordre du tableau de la section 12, plus bas (avis fiables, total, taille du public, marge) | A (scène), C (identité), F (public déplacé), 33-35 |
-| PAGE (et reciblage) | Lever l'anxiété de celui qui arrive déjà intéressé | Fréquence de l'anxiété ou de l'objection sur les fiables | 13, 14, 32, 36, et toute objection BLOQUANTE |
-Un angle de réassurance (taille, buée, délai) est presque toujours PAGE : en tête d'une pub froide, il parle d'un problème que le public froid ne se pose pas encore (HYPOTHÈSE d'expert, test du cas de boutique d'exemple du 28/11/2026). Exception permise si le défaut EST le problème vécu avant l'achat (commentaires C qui le nomment, conscience N2) : l'angle passe en FROID avec la phrase d'exception écrite dans la section 12, et ne passe jamais devant un angle de scène à égalité. Chaque angle FROID donne son image 0 filmable en un plan (lieu, qui, geste, seconde où le produit apparaît) et ses 3 hooks, écrits dans l'étude en PROPOSITIONS (en EXPRESS et en mise à jour aussi) ; ecom-ads les reprend, les décline et les teste.
+| FROID | Stopping the thumb of an audience that searched for nothing | Order of the section 12 table, below (reliable reviews, total, audience size, margin) | A (scene), C (identity), F (shifted audience), 33-35 |
+| PAGE (and retargeting) | Lifting the anxiety of someone who arrives already interested | Frequency of the anxiety or objection among the reliable ones | 13, 14, 32, 36, and any BLOQUANT objection |
+A reassurance angle (size, fogging, delay) is almost always PAGE: at the head of a cold ad, it talks about a problem the cold audience does not yet have (expert HYPOTHÈSE, test on the example store case of 28/11/2026). Exception allowed if the flaw IS the problem lived before purchase (C comments naming it, awareness N2): the angle moves to FROID with the exception sentence written in section 12, and never goes ahead of a tied scene angle. Each FROID angle gives its filmable frame 0 in one shot (place, who, gesture, second when the product appears) and its 3 hooks, written in the study as PROPOSALS (in EXPRESS and update modes too); ecom-ads takes them up, varies them and tests them.
 
-## Statut de chaque angle (colonne de la section 12)
-- **FONDÉ** : scène portée par 5 avis entiers fiables ou plus, sur 2 sites ou plus (recompte par `compter.py`). Fondé ne veut pas dire rentable : c'est le marché qui juge.
-- **À TESTER** : en dessous, ou angle tiré de la bibliothèque sans scène comptée. Un angle tenu par un seul avis fiable, ou par une scène de confiance AUCUNE (douteux seulement), le dit dans sa ligne (*1 avis fiable*, *aucun avis fiable*) : il se teste en pub, il ne devient jamais un titre de page ni la promesse principale.
-- Plus d'avis fiables hors du classement (scène écartée parce que ses messages sont `général`, anciens ou hors usage) : l'écart s'écrit sous le tableau avec sa raison, le propriétaire tranche.
-- **GAGNANT** ou **MORT** : seulement après un test de pubs, avec la date, la métrique qui décide et le fichier `DIAGNOSTIC-PUBS-AAAA-MM-JJ.md` (règles : `demarrage.md` § 3). Ce sont des statuts d'angle, pas des étiquettes de fait.
+## Status of each angle (column of section 12)
+- **FONDÉ**: scene carried by 5 or more reliable whole reviews, on 2 sites or more (recount by `compter.py`). Founded does not mean profitable: the market judges.
+- **À TESTER**: below that, or an angle drawn from the library without a counted scene. An angle held by a single reliable review, or by a scene with confidence AUCUNE (doubtful only), says so in its line (*1 avis fiable*, *aucun avis fiable*): it is tested in ads, it never becomes a page title or the main promise.
+- More reliable reviews outside the ranking (scene discarded because its messages are `général`, old or off-use): the gap is written under the table with its reason, the owner decides.
+- **GAGNANT** or **MORT**: only after an ad test, with the date, the deciding metric and the file `DIAGNOSTIC-PUBS-AAAA-MM-JJ.md` (rules: `demarrage.md` § 3). These are angle statuses, not fact labels.
 
-## Tableau de la section 12 (colonnes fixes)
-`# | rôle | statut | raison d'acheter (1 phrase) | désir | avatar | conscience | offre visée (section d'OFFRE.md, sinon INCONNU) | verbatim [id] | n/N, dont k fiables | taille du public (source, date, ou INCONNU) | preuve montrable (type) | filtres ratés`. 5 angles FROID au plus, plus les PAGE (un par anxiété ou objection qui a sa réponse, 4 au plus) ; en EXPRESS : 3 FROID et 2 PAGE au plus.
-- **Classement FROID** : GAGNANT d'abord, puis nombre d'avis fiables de la scène, puis total, puis taille du public, puis marge connue de l'offre visée ; égalité restante écrite avec le choix de l'agent.
-- **Pourquoi la taille du public** : le nombre d'avis compte surtout les acheteurs des concurrents ; il ne dit ni combien de gens vivent la scène dans le pays, ni si elle arrête le pouce d'un inconnu. Un ancien estime donc la taille de chaque avatar avant de dépenser.
-- **Comment l'écrire** (gratuit, pays visé, daté) : une statistique publique ouverte (INSEE, fédération, organisme public), un indice Trends collé par le propriétaire (relatif, jamais un volume), le nombre d'annonceurs et de concepts actifs du marché sur cette scène (bibliothèque Meta), la taille d'une communauté qui vit la scène (groupe, forum). Chaque valeur porte sa source et son étiquette (VÉRIFIÉ si la page est ouverte, sinon ESTIMÉ) ; rien trouvé : INCONNU.
-- **Ce qu'elle décide** : elle départage deux angles proches avant la marge ; une taille INCONNUE ne départage rien. Elle n'est jamais une preuve de rentabilité ni une raison de passer devant un angle mieux compté. Un MORT n'y revient qu'avec la raison écrite (`demarrage.md` § 3). **PAGE** : fréquence de l'anxiété ou de l'objection sur les fiables, BLOQUANT d'abord.
-- **Sous le tableau, chaque angle FROID** : image 0 filmable en un plan (lieu, qui, geste, seconde où le produit apparaît) et 3 hooks de familles différentes (`ecom-ads/references/hooks.md`) : texte à l'écran (8 mots au plus), phrase dite (8 à 10 mots), 1er plan, numéro de type ; type selon le niveau de conscience mesuré, registre selon le stade (`expert-ecom/references/copy/titres-et-formules.md` § 2 et § 3). Angle PAGE : le bloc, sa place, au plus 1 hook de reciblage.
-- **Qui possède le hook final** : l'étude PROPOSE l'image 0 et les hooks (en EXPRESS et en mise à jour aussi), avec la scène comptée qui les fonde ; ecom-ads DÉCIDE, réécrit, décline et teste, et le hook qui part en pub est le sien (`ecom-ads`, plan de test). L'étude n'écrit ni script de pub, ni variantes, ni structure de campagne. Seule une consigne du propriétaire retire les hooks de l'étude (`demarrage.md` § 4).
-- **Mise à jour sans donnée nouvelle** : les hooks de l'ancienne étude sont repris tels quels s'ils passent les filtres ci-dessous et les décisions lues ; sinon retirés, avec la raison au tableau des écarts.
+## Section 12 table (fixed columns)
+`# | rôle | statut | raison d'acheter (1 phrase) | désir | avatar | conscience | offre visée (section d'OFFRE.md, sinon INCONNU) | verbatim [id] | n/N, dont k fiables | taille du public (source, date, ou INCONNU) | preuve montrable (type) | filtres ratés`. At most 5 FROID angles, plus the PAGE ones (one per anxiety or objection that has its answer, 4 at most); in EXPRESS: at most 3 FROID and 2 PAGE.
+- **FROID ranking**: GAGNANT first, then number of reliable reviews of the scene, then total, then audience size, then known margin of the targeted offer; any remaining tie is written with the agent's choice.
+- **Why audience size**: the number of reviews mainly counts competitors' buyers; it says neither how many people in the country live the scene, nor whether it stops a stranger's thumb. So a veteran estimates each avatar's size before spending.
+- **How to write it** (free, targeted country, dated): an open public statistic (INSEE, federation, public body), a Trends index pasted by the owner (relative, never a volume), the number of advertisers and active concepts in the market on this scene (Meta Ad Library), the size of a community living the scene (group, forum). Each value carries its source and label (VÉRIFIÉ if the page is opened, otherwise ESTIMÉ); nothing found: INCONNU.
+- **What it decides**: it breaks a tie between two close angles before margin; an INCONNU size breaks no tie. It is never proof of profitability nor a reason to go ahead of a better-counted angle. A MORT only returns with the written reason (`demarrage.md` § 3). **PAGE**: frequency of the anxiety or objection among the reliable ones, BLOQUANT first.
+- **Under the table, each FROID angle**: filmable frame 0 in one shot (place, who, gesture, second when the product appears) and 3 hooks of different families (`ecom-ads/references/hooks.md`): on-screen text (8 words at most), spoken line (8 to 10 words), 1st shot, type number; type according to the measured awareness level, register according to the stage (`expert-ecom/references/copy/titres-et-formules.md` § 2 and § 3). PAGE angle: the block, its place, at most 1 retargeting hook.
+- **Who owns the final hook**: the study PROPOSES frame 0 and the hooks (in EXPRESS and update modes too), with the counted scene that founds them; ecom-ads DECIDES, rewrites, varies and tests, and the hook that goes into an ad is theirs (`ecom-ads`, test plan). The study writes no ad script, no variants, no campaign structure. Only an instruction from the owner removes hooks from the study (`demarrage.md` § 4).
+- **Update without new data**: the hooks of the old study are reused as is if they pass the filters below and the decisions read; otherwise removed, with the reason in the gap table.
 
-## Composer le premier test
-- 1 à 3 angles par famille, pas 10 de la même (recherche interne du 28/11/2026, ESTIMÉ).
-- Au moins 2 types de preuve parmi les angles FROID : dans un même marché, certains acheteurs ont besoin de voir d'autres clients, d'autres une démonstration claire, d'autres une histoire (ESTIMÉ, annoncé par une formation). Si les avis montrent ces publics, chacun est un avatar à part de la section 2, compté.
-- Angle repris d'un autre pays (vu chez un concurrent étranger) : il entre seulement si sa scène est comptée dans les avis du pays visé ; un angle qui repose sur un sujet local (politique, fête ou habitude d'un autre pays) se transpose mal (ESTIMÉ, constat d'un praticien). On reprend l'angle et la structure de la démonstration, jamais les vidéos, images ou textes (`analyse-concurrents.md`, Règles).
-- Un test froid part des angles FROID ; il renvoie vers une page construite sur les angles PAGE.
-- Un angle qui gagne s'itère dans l'ordre de l'échelle d'innovation d'ecom-ads (`ecom-ads/references/usure-innovation.md`, section 4 : accroche, puis personne, puis format, puis angle, puis concept), une seule chose à la fois. Cet ordre n'est écrit qu'à cet endroit.
-- Équilibre conseillé : environ 50 % d'itération, 50 % d'idées nouvelles (ESTIMÉ, annoncé par une formation).
-- Le type de hook de chaque angle suit le niveau de conscience mesuré, son registre suit le stade : `expert-ecom/references/copy/titres-et-formules.md` § 2 et § 3.
+## Composing the first test
+- 1 to 3 angles per family, not 10 of the same (internal research of 28/11/2026, ESTIMÉ).
+- At least 2 types of proof among the FROID angles: within one market, some buyers need to see other customers, others a clear demonstration, others a story (ESTIMÉ, announced by a course). If the reviews show these audiences, each is a separate avatar of section 2, counted.
+- Angle taken from another country (seen at a foreign competitor): it only enters if its scene is counted in the reviews of the targeted country; an angle based on a local subject (politics, holiday or habit of another country) transposes badly (ESTIMÉ, a practitioner's finding). Take the angle and the structure of the demonstration, never the videos, images or texts (`analyse-concurrents.md`, Rules).
+- A cold test starts from the FROID angles; it sends to a page built on the PAGE angles.
+- A winning angle is iterated in the order of the ecom-ads innovation ladder (`ecom-ads/references/usure-innovation.md`, section 4: hook, then person, then format, then angle, then concept), one thing at a time. This order is written only in that place.
+- Advised balance: about 50% iteration, 50% new ideas (ESTIMÉ, announced by a course).
+- Each angle's hook type follows the measured awareness level, its register follows the stage: `expert-ecom/references/copy/titres-et-formules.md` § 2 and § 3.

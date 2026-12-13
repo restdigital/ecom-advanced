@@ -1,27 +1,27 @@
-# SMS : quand, comment, combien
+# SMS timing, content and costs
 
-À charger dès que le mot SMS apparaît. Rédigé le 2026-11-28 (0.1.0), complété le même jour (0.1.1, recherches H et J). Verdict par défaut : pas de SMS marketing la première saison ; le SMS se gagne sur des chiffres.
+Load this whenever SMS comes up. Written on 2026-11-28 (0.1.0), expanded the same day (0.1.1, research H and J). Default decision — skip marketing texts in the first season. Require figures that justify them.
 
-## 1. Droit
-- Consentement préalable pour un particulier, ou exception client existant, comme l'e-mail (VÉRIFIÉ, cnil.fr, page du 10/06/2026). Case SMS dédiée, distincte de la case e-mail (`legal-email-sms.md` §4).
-- Mention « STOP » (ou équivalent gratuit) à la fin de chaque SMS marketing : ESTIMÉ (pratique des opérateurs et de la charte AF2M, texte non ouvert). Règle : toujours présente ; le script `retention.py flows` refuse un SMS marketing sans elle.
-- Horaires : la charte « Business Messaging » 2026 de l'AF2M, applicable au 01/03/2026, garde la plage 8 h - 21 h 30, conseille du lundi au samedi et accepte, sans le conseiller, l'envoi le dimanche et les jours fériés ; les messages fonctionnels (livraison, authentification) ne sont pas concernés. ESTIMÉ (presse spécialisée, The Media Leader, lue en résultat le 28/11/2026 ; charte non ouverte ; revérifier le 2027-03-01).
-- **Règle prudente** : lundi au samedi, 10 h - 20 h, jamais le dimanche ni un jour férié. Le script signale tout envoi hors de cette plage et refuse un envoi hors 8 h - 21 h 30.
+## 1. Legal requirements
+- As with email, obtain prior consent from individuals unless the existing-customer exception applies (VÉRIFIÉ, cnil.fr, page dated 10/06/2026). Use a dedicated SMS checkbox separate from the email checkbox (`legal-email-sms.md` §4).
+- End every marketing text with « STOP » or an equivalent free opt-out method. ESTIMÉ (carrier practice and the AF2M charter, original text not accessed). Always include it. The `retention.py flows` script rejects marketing texts without it.
+- Sending hours. The AF2M 2026 “Business Messaging” charter, effective 01/03/2026, retains the 8 h - 21 h 30 window. It recommends Monday through Saturday and allows Sunday and public holiday sends without recommending them. Transactional messages (delivery, authentication) are exempt. ESTIMÉ (trade press, The Media Leader, search result read on 28/11/2026, charter not accessed, recheck on 2027-03-01).
+- **Conservative rule**. Send Monday through Saturday, 10 h - 20 h, never on Sundays or public holidays. The script flags sends outside this window and rejects sends outside 8 h - 21 h 30.
 
-## 2. Usages, du plus rentable au moins rentable (HYPOTHÈSE d'opérateur)
-1. Suivi de livraison (fonctionnel) : réduit les « où est mon colis » ; seulement si l'outil le fait sans abonnement.
-2. Paiement abandonné du lot le plus cher, un seul SMS, 1 à 4 h après l'abandon, contact consentant.
-3. Annonce rare : ouverture de saison, date limite de Noël vraie.
-Refusé : plusieurs SMS en quelques heures avec une remise qui monte (pratique de formation écartée : plaintes, coût, client dressé à attendre).
-Repère lu et écarté (guide d'opérateur et sous-page SMS, lus le 28/11/2026, ESTIMÉ, cadence d'auteur) : 4 SMS de panier abandonné, à 10 min, puis 4 h, 6 h et 14 h après le précédent, avec une remise de 10 % à 20 % sur tout le site. Calcul : un abandon à 18 h donne des SMS à 18 h 10, 22 h 10 et 4 h 10, deux hors de la plage du §1 ; la cadence ne tient donc qu'avec un report au créneau autorisé suivant, que l'outil doit savoir faire. Retenu : notre usage 2 (un SMS, consentement SMS coché, dans la plage prudente), un deuxième seulement après mesure en phase B.
+## 2. Uses in descending order of profitability (operator HYPOTHÈSE)
+1. Delivery tracking (transactional) reduces « où est mon colis » inquiries. Use only if the tool offers it without a subscription.
+2. If a buyer abandons checkout for the most expensive bundle, send a single text 1 to 4 h later, provided the buyer consented.
+3. Occasional announcements, such as the season opening or a genuine Christmas order cutoff.
+Reject the training tactic of sending several texts within hours with progressively larger discounts. It generates complaints, costs money and teaches customers to wait.
+Rejected benchmark (operator's guide and SMS subpage, read on 28/11/2026, ESTIMÉ, author's schedule) — 4 abandoned-cart texts, the first after 10 min, then 4 h, 6 h and 14 h after the previous text, offering a sitewide discount of 10 % to 20 %. For a cart abandoned at 18 h, the first messages would go out at 18 h 10, 22 h 10 and 4 h 10. Two fall outside the §1 window. This schedule only works if the tool can defer messages to the next permitted time slot. Use case 2 above instead (one text, SMS consent box checked, conservative window). Consider a second text only after measuring results in phase B.
 
-## 3. Coût et seuil de rentabilité
-- Prix par SMS vers la France : INCONNU au 28/11/2026 pour Klaviyo dans son nouveau système de prix (recherche G : ancien système à 7 crédits par SMS France contre 1 aux États-Unis, VÉRIFIÉ via l'aide Klaviyo citée ; environ 75 $ les 1 000 SMS France, ESTIMÉ, guide tiers). Le prix réel se lit sur la page de l'outil le jour de la décision.
-- Rentable si : (commandes récupérées x CM2 par commande) > (SMS envoyés x prix par SMS) + abonnement. Avant données : estimer les commandes récupérées au plus bas (HYPOTHÈSE : 1 % des destinataires) et refuser si le calcul ne passe pas.
-- Poids annoncé : le guide d'opérateur lu le 28/11/2026 dit avoir tiré 188 000 $ de CA des SMS en 12 mois sur une boutique, soit 8,3 fois leur coût (ESTIMÉ, annoncé par l'auteur, invérifiable, boutique d'un autre volume) : un ordre de grandeur, jamais une prévision.
-- Seuil de mise en route proposé : 100 commandes et un taux de paiement abandonné connu (HYPOTHÈSE). Tout abonnement ou recharge de crédits SMS = accord du propriétaire (interdit de l'agent).
+## 3. Cost and break-even point
+- Price per text to France under Klaviyo's new pricing model — INCONNU as of 28/11/2026. Research G found that the old model charged 7 credits per text to France versus 1 to the United States (VÉRIFIÉ via the cited Klaviyo Help page), or about 75 $ per 1 000 texts to France (ESTIMÉ, third-party guide). Check the actual price on the provider's page on the decision date.
+- Profitable if (recovered orders x CM2 per order) > (texts sent x price per text) + subscription. Until data is available, estimate recovered orders conservatively (HYPOTHÈSE — 1 % of recipients). Reject the proposal if the calculation fails.
+- Reported impact. The operator's guide read on 28/11/2026 claims SMS generated 188 000 $ in revenue over 12 months for one store, or 8,3 times the cost (ESTIMÉ, author's unverifiable claim, different store volume). Use this only as a rough indication of scale, never as a forecast.
+- Suggested starting threshold — 100 orders and a known checkout abandonment rate (HYPOTHÈSE). Every subscription or SMS credit top-up requires owner approval (the agent may not make the purchase).
 
-## 4. Écrire un SMS
-- 160 caractères au plus pour un SMS simple (au-delà, il compte double, ESTIMÉ selon les outils) ; accents et emojis peuvent réduire la limite (ESTIMÉ).
-- Nom de la marque en premier, une seule idée, un lien, « STOP » à la fin.
-- Même prix, même délai, même promesse que la page ; aucun faux chrono.
+## 4. Writing a text
+- Keep a single text to 160 characters at most. A longer message may count as two (ESTIMÉ, depending on the tool). Accents and emojis may lower the limit (ESTIMÉ).
+- Start with the brand name, convey one idea, include one link and end with « STOP ».
+- Match the page's price, lead time and promise. Never use a fake countdown.

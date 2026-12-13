@@ -1,48 +1,48 @@
-# Refus, avertissements, suspensions : lire, corriger, sortir
+# Disapprovals, warnings, suspensions: read, fix, get out
 
-Chargé pour « mon produit est refusé sur Google », « compte Merchant suspendu », « compte Google Ads suspendu », un avertissement reçu, et pour la routine de contrôle d'un compte en ligne. Rédigé le 2026-11-28, complété au tour 2 (Google Ads suspendu, §2 bis) ; revérifier le 2027-05-28.
+Loaded for "mon produit est refusé sur Google", "compte Merchant suspendu", "compte Google Ads suspendu", a received warning, and for the control routine of an online account. Written on 2026-11-28, completed in round 2 (suspended Google Ads, §2 bis); re-check on 2027-05-28.
 
-## 1. Trois niveaux, trois réponses
-- **Produit refusé** (un produit ne diffuse plus) : le motif est dans les diagnostics du produit. On corrige la donnée ou la page, puis le produit est réexaminé à la prochaine synchronisation ou sur demande. Gravité : locale.
-- **Avertissement** (le compte entier est menacé, avec une date) : Google prévient au moins 7 jours avant une suspension pour une offre indisponible, une image manipulée ou une allégation non fiable (VÉRIFIÉ, support.google.com/merchants/answer/6150127, lu le 2026-11-28). On traite le jour même, avant toute autre tâche.
-- **Compte suspendu** : plus rien ne diffuse, fiches gratuites comprises. Le motif est souvent large (« représentation trompeuse ») et sans détail.
+## 1. Three levels, three responses
+- **Disapproved product** (one product no longer serves): the reason is in the product diagnostics. Fix the data or the page, then the product is reviewed again at the next sync or on request. Severity: local.
+- **Warning** (the whole account is threatened, with a date): Google warns at least 7 days before a suspension for an unavailable offer, a manipulated image or an unreliable claim (VÉRIFIÉ, support.google.com/merchants/answer/6150127, read on 2026-11-28). Handle it the same day, before any other task.
+- **Suspended account**: nothing serves any more, free listings included. The reason is often broad ("misrepresentation") and without detail.
 
-## 2. Du symptôme à la cause (si X alors Y)
-- Si « prix non concordant » : une variante, une remise automatique ou un prix « comparé » donne un autre prix que la page, ou le lien `?variant=` ouvre le lot présélectionné au lieu de la variante annoncée (`merchant-center.md` §2, point 11) ; corriger dans Shopify ou le thème, jamais dans Merchant Center seul (sauf la règle de flux qui neutralise un barré de lot décidé, `flux-produit.md` §5).
-- Si « disponibilité non concordante » : stock Shopify faux ou produit sans stock chez le fournisseur ; mettre le stock réel.
-- Si « valeur incorrecte [identifier exists] » : Google pense qu'un code existe ; chercher le vrai GTIN auprès du fournisseur ou retirer le produit (`flux-produit.md` §4).
-- Si « GTIN non valide » : clé de contrôle, longueur ou préfixe ; repasser `scripts/controle_flux.py`.
-- Si « image refusée » : texte, logo ajouté, filigrane, bordure ou image trop petite ; refaire l'image principale (`merchant-center.md` §5).
-- Si « page de destination inaccessible » : mot de passe, blocage de pays ou de robots, redirection ; ouvrir la page en navigation privée depuis un autre réseau.
-- Si « allégation non fiable » : une promesse sans preuve dans le titre, la description ou l'image ; la retirer partout, pas seulement dans le flux.
-- Si « représentation trompeuse » : repasser TOUTE la grille de `merchant-center.md` §2 ; dans les témoignages, les causes les plus citées sont l'identité incomplète, des politiques absentes ou contradictoires, un délai caché et des prix différents (ESTIMÉ, forums Shopify, Search Engine Land, Feedonomics, lus en résultats le 2026-11-28).
-- Si refus en série juste après une promo : promo écrite dans le titre ou l'image, ou prix soldé sans dates ; retirer, puis `sale_price` daté.
-- Si suspension « comptes associés » : un compte lié (même e-mail, même moyen de paiement, même gestionnaire) est suspendu ; Google a une page d'aide dédiée (« Linked account suspension », 13030286, titre lu en résultat, contenu non ouvert : ESTIMÉ).
+## 2. From symptom to cause (if X then Y)
+- If "mismatched price": a variant, an automatic discount or a "compare at" price gives a different price from the page, or the `?variant=` link opens the preselected bundle instead of the advertised variant (`merchant-center.md` §2, point 11); fix in Shopify or the theme, never in Merchant Center alone (except the feed rule that neutralises a decided bundle crossed-out price, `flux-produit.md` §5).
+- If "mismatched availability": wrong Shopify stock or product out of stock at the supplier; put the real stock.
+- If "incorrect value [identifier exists]": Google thinks a code exists; get the real GTIN from the supplier or remove the product (`flux-produit.md` §4).
+- If "invalid GTIN": check digit, length or prefix; run `scripts/controle_flux.py` again.
+- If "image disapproved": text, added logo, watermark, border or image too small; redo the main image (`merchant-center.md` §5).
+- If "landing page not accessible": password, country or bot blocking, redirect; open the page in private browsing from another network.
+- If "unreliable claim": a promise without proof in the title, description or image; remove it everywhere, not only in the feed.
+- If "misrepresentation": go through the WHOLE grid of `merchant-center.md` §2 again; in testimonies, the most cited causes are incomplete identity, missing or contradictory policies, a hidden lead time and differing prices (ESTIMÉ, Shopify forums, Search Engine Land, Feedonomics, read as search results on 2026-11-28).
+- If serial disapprovals right after a promo: promo written in the title or image, or sale price without dates; remove, then dated `sale_price`.
+- If "linked accounts" suspension: a linked account (same email, same payment method, same manager) is suspended; Google has a dedicated help page ("Linked account suspension", 13030286, title read in results, content not opened: ESTIMÉ).
 
-## 2 bis. Google Ads suspendu (compte neuf surtout)
-Règles lues sur support.google.com/adspolicy/answer/13704200 (paiement et facturation, ouverte le 2026-11-28, VÉRIFIÉ) et support.google.com/google-ads/answer/9841640 (vue d'ensemble, lue le 2026-11-28, VÉRIFIÉ).
-| Symptôme | Cause | Geste du propriétaire (l'agent prépare) |
+## 2 bis. Suspended Google Ads (new account especially)
+Rules read on support.google.com/adspolicy/answer/13704200 (payment and billing, opened on 2026-11-28, VÉRIFIÉ) and support.google.com/google-ads/answer/9841640 (overview, read on 2026-11-28, VÉRIFIÉ).
+| Symptom | Cause | Owner's action (the agent prepares) |
 |---|---|---|
-| Annonces en pause, demande de confirmer le moyen de paiement (code, petit paiement ou pièce) | activité de paiement jugée suspecte ; pause temporaire, pas encore une suspension | répondre à la demande, sur le même moyen de paiement, dans les 30 jours ; seul un administrateur relance le compte |
-| Compte suspendu « paiement suspect » | même cause, non levée | vérification du paiement demandée par Google, puis UN recours, une fois la vérification faite ; un recours à la fois, plusieurs recours pour la même suspension peuvent ne pas être traités, et un abus suspend les recours 7 jours |
-| Compte suspendu « solde impayé » | facture ou prélèvement refusé, doute sur les paiements à venir | payer le solde depuis le compte (encore possible quand il est suspendu), puis UN recours (procédure « factures impayées », aide 3292269, titre vu en résultat, ESTIMÉ) |
-| Rejet de débit demandé à la banque sur un débit Google réel | litige bancaire = motif de suspension | ne jamais contester un débit réel ; une erreur de facturation passe par l'assistance de facturation |
-| « Contournement des systèmes » | nouveau compte après une suspension, comptes liés, données ou site maquillés pour l'examen | violation grave : pas de recours utile sans changement réel ; aucun nouveau compte |
-Conduite : ne pas changer de carte en boucle ni en ajouter plusieurs pour « débloquer » (chaque carte refusée s'ajoute à l'historique, ESTIMÉ, forums d'opérateurs) ; ne jamais recréer de compte : les comptes qui partagent un e-mail, un moyen de paiement ou un compte administrateur sont suspendus avec lui, et un nouveau compte créé par l'annonceur suspendu l'est aussi (VÉRIFIÉ, 13704200). Le compte suspendu reste lisible : on y lit le motif et sa date, notés dans le journal de la boutique avec la carte utilisée et la date du premier débit. Prévention sur un compte neuf : une seule carte au nom de l'entreprise individuelle, même nom et adresse que la validation de l'annonceur (`google-ads-petit-compte.md` §9), pas de code promotionnel acheté ni cumulé (motif cité par 13704200).
+| Ads paused, request to confirm the payment method (code, small payment or ID document) | payment activity judged suspicious; temporary pause, not yet a suspension | answer the request, on the same payment method, within 30 days; only an administrator restarts the account |
+| Account suspended "suspicious payment" | same cause, not lifted | payment verification requested by Google, then ONE appeal, once verification is done; one appeal at a time, several appeals for the same suspension may not be processed, and abuse suspends appeals for 7 days |
+| Account suspended "unpaid balance" | invoice or direct debit refused, doubt about future payments | pay the balance from the account (still possible when suspended), then ONE appeal ("unpaid invoices" procedure, help 3292269, title seen in results, ESTIMÉ) |
+| Chargeback requested from the bank on a real Google debit | bank dispute = reason for suspension | never dispute a real debit; a billing error goes through billing support |
+| "Circumventing systems" | new account after a suspension, linked accounts, data or site disguised for review | serious violation: no useful appeal without a real change; no new account |
+Conduct: do not change cards in a loop or add several to "unblock" (each refused card adds to the history, ESTIMÉ, operator forums); never recreate an account: accounts sharing an email, payment method or administrator account are suspended with it, and a new account created by the suspended advertiser is too (VÉRIFIÉ, 13704200). The suspended account remains readable: read the reason and its date there, noted in the store's log with the card used and the date of the first debit. Prevention on a new account: a single card in the name of the sole proprietorship, same name and address as the advertiser verification (`google-ads-petit-compte.md` §9), no bought or stacked promo code (reason cited by 13704200).
 
-## 3. Sortir d'une suspension (ordre exact)
-1. Ne rien créer de neuf. Chez Google Ads, les comptes liés à un compte suspendu peuvent l'être aussi, un nouveau compte peut être suspendu à son tour, et contourner les systèmes est une violation grave après laquelle on ne peut plus annoncer (VÉRIFIÉ, support.google.com/google-ads/answer/9841640, lu le 2026-11-28). Même logique côté Merchant Center (ESTIMÉ). Un second compte est refusé (`expert-ecom/references/pratiques-refusees.md` §4).
-2. Lire le motif exact et sa date dans Merchant Center ; noter, dans le journal de la boutique, la date, le motif et l'état du site ce jour-là (captures).
-3. Corriger tout le site, pas seulement le point nommé : grille complète, pages légales relues, flux repassé au script.
-4. Attendre que la correction soit en ligne (vérifiée en navigation privée), puis UNE demande de réexamen, faite par le propriétaire. Plusieurs demandes ratées allongent l'attente entre deux demandes (environ 7 jours après un second refus, ESTIMÉ, documentation WooCommerce et forum Shopify, 2026-11-28).
-5. Si le motif reste flou après correction : contacter l'assistance Merchant Center (geste du propriétaire), avec la liste datée des corrections.
-6. Pendant la suspension : aucun budget Google, et le plan bascule sur les autres canaux.
+## 3. Getting out of a suspension (exact order)
+1. Create nothing new. At Google Ads, accounts linked to a suspended account may be suspended too, a new account may be suspended in turn, and circumventing systems is a serious violation after which you can no longer advertise (VÉRIFIÉ, support.google.com/google-ads/answer/9841640, read on 2026-11-28). Same logic on Merchant Center (ESTIMÉ). A second account is refused (`expert-ecom/references/pratiques-refusees.md` §4).
+2. Read the exact reason and its date in Merchant Center; note, in the store's log, the date, the reason and the state of the site that day (screenshots).
+3. Fix the whole site, not only the point named: full grid, legal pages re-read, feed run through the script again.
+4. Wait until the fix is online (checked in private browsing), then ONE review request, made by the owner. Several failed requests lengthen the wait between two requests (about 7 days after a second refusal, ESTIMÉ, WooCommerce documentation and Shopify forum, 2026-11-28).
+5. If the reason remains unclear after the fix: contact Merchant Center support (owner's action), with the dated list of fixes.
+6. During the suspension: no Google budget, and the plan switches to the other channels.
 
-## 4. Routine d'un compte en ligne
-- Chaque jour où un prix ou un stock a bougé, et chaque matin d'une solde, 5 minutes : nouveaux produits refusés ou limités ; problèmes triés par nombre de produits touchés, le plus gros d'abord (une correction en lève souvent beaucoup) ; prix changés la veille identiques au site ; les 10 produits qui font les ventes approuvés et en stock (ESTIMÉ, routine d'agence lue le 2026-11-28, adaptée).
-- Chaque semaine : termes de recherche (négatifs à ajouter, mots à reprendre dans les titres), part d'impressions des produits qui vendent, avis.
-- Avant une solde ou une fête : zéro refus sur les produits qui vendent une semaine avant ; données produit (prix soldé daté compris) envoyées 3 à 5 jours ouvrés avant, jamais plus de 30 jours avant ; promotion soumise au moins 24 h avant, examen jusqu'à 72 h (VÉRIFIÉ, support.google.com/merchants/answer/10878280, ouverte le 2026-11-28 ; détail dans `flux-produit.md` §5) ; éléments de fête d'une Performance Max chargés au moins 2 semaines avant (VÉRIFIÉ, support.google.com/google-ads/answer/11546049, lu par la recherche G le 2026-11-28) ; aucun mot de l'événement (« Black Friday ») dans les titres.
-- Chaque changement de domaine, de nom, d'adresse ou de politique : contrôle complet, comme un raccordement.
+## 4. Routine of an online account
+- Every day a price or stock has moved, and every morning of a sale, 5 minutes: new disapproved or limited products; issues sorted by number of products affected, biggest first (one fix often lifts many); prices changed the previous day identical to the site; the 10 products making the sales approved and in stock (ESTIMÉ, agency routine read on 2026-11-28, adapted).
+- Every week: search terms (negatives to add, words to take up in titles), impression share of selling products, reviews.
+- Before a sale or holiday: zero disapprovals on selling products one week before; product data (dated sale price included) sent 3 to 5 working days before, never more than 30 days before; promotion submitted at least 24 h before, review up to 72 h (VÉRIFIÉ, support.google.com/merchants/answer/10878280, opened on 2026-11-28; detail in `flux-produit.md` §5); holiday assets of a Performance Max loaded at least 2 weeks before (VÉRIFIÉ, support.google.com/google-ads/answer/11546049, read by research G on 2026-11-28); no event word ("Black Friday") in titles.
+- Every change of domain, name, address or policy: full check, like a connection.
 
-## 5. Refusé, même pour sortir plus vite
-Un nouveau compte ou une nouvelle entité, un site miroir montré à Google et un autre aux clients, un GTIN emprunté, une adresse inventée, un délai raccourci pour l'examen puis rallongé, une demande de réexamen avant correction, des copies d'un même article dans le flux. Chacun transforme une suspension en fermeture définitive. La politique « abus du réseau » de Merchant Center cite nommément les annonces en double, les nouveaux comptes ou sites créés après un refus ou une suspension, la répartition d'offres non conformes sur plusieurs comptes et la manipulation des données pour passer les contrôles automatiques (VÉRIFIÉ, support.google.com/merchants/answer/6150118, ouverte le 2026-11-28). Liste commune et version honnête : `expert-ecom/references/pratiques-refusees.md`.
+## 5. Refused, even to get out faster
+A new account or new entity, a mirror site shown to Google and another to customers, a borrowed GTIN, an invented address, a lead time shortened for the review then lengthened, a review request before the fix, copies of the same item in the feed. Each turns a suspension into a permanent closure. Merchant Center's "network abuse" policy explicitly names duplicate listings, new accounts or sites created after a disapproval or suspension, spreading non-compliant offers across several accounts and manipulating data to pass automated checks (VÉRIFIÉ, support.google.com/merchants/answer/6150118, opened on 2026-11-28). Common list and honest version: `expert-ecom/references/pratiques-refusees.md`.

@@ -1,24 +1,24 @@
-# Google dans les niches non couvertes par `types-de-produit.md`
+# Google for niches outside the scope of `types-de-produit.md`
 
-Version 0.6.0, 2026-11-28. Complète les 8 types (beauté, maison, animaux, mode, gadget, produit cher, consommable, cadeau). Règles de métier ESTIMÉES (opérateur) ; chaque risque Merchant Center se confirme dans l'aide du pays. Marchés : `marches-google.md`.
+Version 0.6.0, 2026-11-28. This guide supplements the 8 categories (beauty, home, pets, fashion, gadgets, expensive products, consumables, gifts). These are practitioner estimates (ESTIMÉ). Check each Merchant Center risk against the help pages for the country in question. For market guidance, see `marches-google.md`.
 
-| Niche | Demande dans la recherche | Risque Merchant Center | Ce qui rend le payant tenable | Test d'ancien |
+| Niche | Search demand | Merchant Center risk | What makes paid advertising viable | Experienced practitioner's check |
 |---|---|---|---|---|
-| Santé et bien-être non médical | requêtes par problème (« mal de dos », « sommeil ») : forte mais très encadrée | allégations de santé = refus ; dispositif médical : règles par pays | produit simple, sans promesse ; titre au mot du client sans maladie | la fiche promet-elle un effet médical ? alors la reformuler ou ne pas lister |
-| Compléments | forte, marques en tête | restreints dans la plupart des pays ; ingrédients interdits par pays | rachat à 90 jours ; trésorerie lourde | jamais en premier projet |
-| Bijoux et montres | requêtes par matière, style, occasion ; marques de luxe dominantes | métal précieux sans titre ; marque de luxe imitée ; nickel | cadeau, saison de fêtes ; lot ou coffret | matière, poids et poinçon écrits ; le titre ne cite aucune marque tierce |
-| Cuisine | requêtes par usage et dimension | contact alimentaire, électrique : norme et prise du pays | accessoires à faible prix : lots | prise et tension du pays dans le titre ou la description |
-| Bébé et enfant | requêtes par âge et usage, fortement comparatives | normes de sécurité, alerte produit dangereux ; mention d'âge | produit conforme et documenté | documents de conformité en main avant le premier euro |
-| Sport et outdoor | requêtes par discipline, marque en tête | vêtements : attributs de taille ; équipements réglementés | saison : budget concentré | taille, genre, âge et couleur dans le flux |
-| Auto et moto | requêtes par modèle de véhicule ou référence | compatibilité fausse = retours et plaintes ; pièces homologuées | titre avec la référence et le modèle | la compatibilité est-elle vérifiée par véhicule ? |
-| Électronique, maison connectée | requêtes par fonction ; marques fortes | norme du pays (CE, UKCA, FCC, ISED), batterie, prise | vidéo en fiche ; garantie claire | norme du pays visé écrite |
-| Jardin | requêtes par usage, saisonnières ; hémisphères inversés | produits phytosanitaires interdits ; colis volumineux | saison locale | frais de port et de retour calculés pour le volume |
-| Produit cher (plus de 300 €) | recherche comparative, sessions longues | prix cohérent partout, retours lisibles, financement affiché selon le pays | reciblage, e-mail, avis longs | un visiteur revient-il avant d'acheter ? |
-| Abonnements, consommables | requêtes par marque et usage | abonnement : informations et résiliation visibles | rachat mesuré | part de rachat à 90 jours |
-| Digital en appoint | rare en Shopping | produits numériques : règles Shopping propres (ESTIMÉ, à lire) | mieux par recherche | TVA des services numériques par pays |
-| Cadeaux personnalisés | pic court avant fêtes | délai plus long que la date limite | date limite calculée | date limite tenable avec le pire délai |
+| Health and nonmedical wellness | Strong demand for problem-based searches (« mal de dos », « sommeil »), but tight restrictions apply | Health claims lead to rejection. Medical device rules vary by country | Simple product without claims. Use customers' language in the title without naming a disease | Does the listing promise a medical effect? If so, reword it or leave it unlisted |
+| Supplements | Strong demand led by brands | Restricted in most countries. Banned ingredients vary by country | Repeat purchases within 90 days. Substantial cash reserves needed | Never choose this as a first project |
+| Jewelry and watches | Searches by material, style and occasion. Luxury brands dominate | Precious metal without stated fineness, imitation luxury brands, nickel | Gifts, holiday season, bundles or boxed sets | State the material, weight and poinçon (hallmark). Keep third-party brands out of the title |
+| Kitchen | Searches by use and dimensions | Food contact rules and local electrical standards and plugs | Bundle low-priced accessories | Include the local plug type and voltage in the title or description |
+| Babies and children | Searches by age and use, with extensive comparisons | Safety standards, dangerous product alerts, age labeling | Documented product compliance | Obtain compliance documents before spending the first euro |
+| Sports and outdoors | Searches by sport, led by brands | Size attributes for clothing, regulated equipment | Concentrate spending in season | Include size, gender, age and color in the feed |
+| Cars and motorcycles | Searches by vehicle model or part number | Inaccurate compatibility leads to returns and complaints. Certain parts require type approval | Include the part number and model in the title | Has compatibility been verified for each vehicle? |
+| Electronics and smart home | Searches by function, strong brands | Local standards (CE, UKCA, FCC, ISED), battery, plug | Product page video and clear warranty | State the applicable standard in the target country |
+| Gardening | Seasonal searches by use. Seasons reverse across hemispheres | Prohibited plant protection products, bulky parcels | Local season | Calculate shipping and return costs based on volume |
+| Expensive products (over 300 €) | Comparison searches, long sessions | Consistent pricing everywhere, clear return terms, financing displayed according to local rules | Retargeting, email, detailed reviews | Do visitors return before buying? |
+| Subscriptions and consumables | Searches by brand and use | Make subscription details and cancellation visible | Measured repeat purchases | Repeat purchase rate at 90 days |
+| Supplementary digital products | Rare on Shopping | Specific Shopping rules for digital products (ESTIMÉ, read before use) | Search is a better fit | Check TVA (VAT) on digital services by country |
+| Personalized gifts | Short peak before holidays | Lead time pushes delivery past the deadline | Calculate the order cutoff | Verify that the cutoff works even with the longest delivery time |
 
-Règles transversales :
-1. Un produit restreint dans UN des pays ciblés est exclu pour ce pays (`shoppingAdsExcludedCountries`), pas retiré partout.
-2. La demande de recherche change d'un pays à l'autre : un mot du client en français n'a pas d'équivalent exact en allemand ou en espagnol ; le titre se réécrit à partir des avis du pays.
-3. Aucune marque de référence n'est citée ici : à relever dans les résultats Google du pays (INCONNU tant qu'on ne les a pas lus).
+Rules across niches
+1. If a product is restricted in ONE target country, exclude it for that country (`shoppingAdsExcludedCountries`). Keep it listed elsewhere.
+2. Search demand varies by country. French customer wording has no exact German or Spanish equivalent. Rewrite the title using reviews from the target country.
+3. No benchmark brands are listed here. Identify them in local Google results and mark them INCONNU until you have reviewed those results.

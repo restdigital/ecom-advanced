@@ -1,14 +1,14 @@
-# Index des références : quand lire chacune (texte complet)
+# Reference index and complete reading guide
 
-Lu depuis SKILL.md §7, quand le tableau du SKILL.md ne suffit pas à choisir une référence.
+Use this from SKILL.md §7 when its table does not give enough information to choose a reference.
 
-- `references/business-hors-boutique.md` : prospection, démarchage, offre de services, agence, freelance, devis, statut et cotisations de services, produit digital.
-- `references/carte-a-z.md` : « par où je commence », étape suivante, porte de montée (§4), 2e produit, marché ou délégation (§6).
-- `references/pratiques-refusees.md` : dès qu'une source, un concurrent ou le propriétaire propose une « astuce » ; avant tout plan, page, pub ou e-mail.
-- `references/erreurs-debutant.md` : bilan d'un test, plan d'un débutant, un business qui vend sans gagner.
-- `references/regles-datees.md` : avant de citer une règle de plateforme, un taux ou un seuil.
-- `references/copy/` (lu par la page, les pubs, Google et les e-mails) : `titres-et-formules.md` (titre, hook écrit, objet), `frameworks-corps.md` (corps de texte), `preuves-et-objections.md` (FAQ, réassurance, garantie), `mots-fr.md` (registre, mots à risque, loi Toubon), `mots-en-us.md` (FTC, États-Unis), `mots-en-gb.md` (Royaume-Uni, Australie, Nouvelle-Zélande), `mots-autres-langues.md` (allemand, espagnol, italien, néerlandais, polonais, nordiques, portugais, arabe) : celui de la langue du marché, `protocole-ia.md` (faire écrire une IA).
-- `references/marches-monde.md` : dès qu'un marché est visé, comparé ou ouvert (taxes, légal, paiement, port, pub, niches ; Autriche § 8.2 bis) ; `references/identite-par-pays.md` : mentions du vendeur par pays et par forme (EI, Ltd, GmbH, LLC), lues par Google, la marque, les e-mails et les pages ;
-- `references/parametres-projet.md` : tout calcul ou plan dont un plafond, un marché, une devise, un fournisseur ou un statut n'est pas écrit ; `references/reglementation-par-type.md` : tout nouveau produit, avant la page et la pub.
-- `references/regard-critique-types.md` : « pourquoi ça ne convertit pas », bilan de test, produit d'un autre type que le premier, règle à adapter au produit.
-- un cas réel non publié ici : CONTRE-EXEMPLE (ce qui ne convertit pas et pourquoi), jamais un modèle, jamais une source de faits ni de chiffres, jamais ouvert pour écrire un P&L.
+- Read `references/business-hors-boutique.md` for prospecting, outreach, service offers, agencies, freelancing, quotes, legal status and social contributions for services, and digital products.
+- Read `references/carte-a-z.md` for « par où je commence », the next step, the scaling gate (§4), a 2nd product, market expansion or delegation (§6).
+- Read `references/pratiques-refusees.md` whenever a source, competitor or owner suggests a “trick” and before any plan, page, ad or email.
+- Read `references/erreurs-debutant.md` to review test results, a beginner's plan or a business with sales but no profit.
+- Read `references/regles-datees.md` before citing a platform rule, rate or threshold.
+- Use `references/copy/` for pages, ads, Google and email. Read `titres-et-formules.md` for headlines, written hooks and subject lines, `frameworks-corps.md` for body copy and `preuves-et-objections.md` for FAQs, reassurance and guarantees. Choose the market language guide from `mots-fr.md` (register, risky wording, loi Toubon on French language use), `mots-en-us.md` (FTC, United States), `mots-en-gb.md` (United Kingdom, Australia, New Zealand) and `mots-autres-langues.md` (German, Spanish, Italian, Dutch, Polish, Nordic languages, Portuguese, Arabic). Use `protocole-ia.md` for AI-assisted writing.
+- Read `references/marches-monde.md` whenever targeting, comparing or entering a market (taxes, legal requirements, payment, shipping, advertising, niches, Austria § 8.2 bis). Use `references/identite-par-pays.md` for seller disclosures by country and legal form (EI, Ltd, GmbH, LLC) across Google, branding, emails and pages.
+- Read `references/parametres-projet.md` for calculations or plans with an undocumented cap, market, currency, supplier or legal status. Read `references/reglementation-par-type.md` for every new product before creating the page and ads.
+- Read `references/regard-critique-types.md` for « pourquoi ça ne convertit pas », test reviews, products that differ in type from the first product and rules that need adapting.
+- Treat a real case omitted from this publication as a CONTRE-EXEMPLE (what fails to convert and why). Never use it as a model or source of facts or figures. Never open it when preparing a P&L.

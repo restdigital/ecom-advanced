@@ -1,33 +1,33 @@
-# Ton de marque
+# Brand tone of voice
 
-À charger pour « ton de la marque », « tu ou vous », une rupture de ton entre pub, page et SAV ; MARQUE.md §7. Rédigé le 2026-11-28. Les mots eux-mêmes (mots creux, mots risqués, loi Toubon) sont dans `expert-ecom/references/copy/mots-fr.md` (ou, selon la langue du marché, `mots-en-us.md`, `mots-en-gb.md`, `mots-autres-langues.md`) ; ici, le réglage.
+Load this for « ton de la marque », « tu ou vous » or a mismatch in tone between ads, the website and customer service (SAV). Record the result in MARQUE.md §7. Written 2026-11-28. For specific wording, including empty phrases, risky terms and the loi Toubon (French language law), see `expert-ecom/references/copy/mots-fr.md` or, depending on the market's language, `mots-en-us.md`, `mots-en-gb.md` or `mots-autres-langues.md`. This file explains how to set the tone.
 
-## 1. Le cadre : 4 curseurs
-Nielsen Norman Group mesure le ton sur 4 axes continus : formel ou familier, sérieux ou drôle, respectueux ou irrévérencieux, factuel ou enthousiaste. Dans leur test sur 50 Américains, changer seulement le ton d'un texte a changé de façon nette mais modeste la sympathie et la formalité perçues (écarts d'environ 0,5 à 1 point sur 5) ; la confiance n'y est pas mesurée (VÉRIFIÉ, nngroup.com « The Four Dimensions of Tone of Voice », ouvert le 28/11/2026). Conséquence : le ton règle la sympathie, il ne remplace ni la preuve ni la réassurance.
+## 1. A framework with 4 scales
+Nielsen Norman Group measures tone along 4 continuous scales from formal to casual, serious to funny, respectful to irreverent and matter-of-fact to enthusiastic. In a test with 50 Americans, changing only the tone of a text produced clear but modest shifts in perceived friendliness and formality (roughly 0,5 to 1 point out of 5). The test did not measure trust (VÉRIFIÉ, nngroup.com “The Four Dimensions of Tone of Voice”, accessed 28/11/2026). Tone shapes how likable the brand seems. Buyers still need evidence and reassurance.
 
-## 2. Méthode (20 minutes, résultat dans MARQUE.md §7)
-1. Placer la marque sur chaque curseur, de 1 à 5, avec une ligne de raison tirée de l'étude (section 2 : langue de pensée et identités de l'avatar ; section 6 : mots du client).
-2. Lister 5 mots qui décrivent la marque et 5 mots qu'elle refuse d'être, chacun relié à une raison de l'étude.
-3. Trancher tutoiement ou vouvoiement : celui de l'acheteur dans les avis et les commentaires ; sans preuve, celui de la pub qui sera diffusée, marqué HYPOTHÈSE. Puis le même partout (page, pub, e-mail, SAV, emballage).
-4. Écrire 3 phrases témoins, en nos mots : une accroche, une réponse à un client dont le colis est en retard, une ligne d'e-mail après achat. Un texte qui ne sonne pas comme elles est réécrit avant d'être publié.
-5. Écrire la règle « voix fixe, ton variable » de la marque (§3).
+## 2. Method (20 minutes, record the result in MARQUE.md §7)
+1. Score the brand from 1 to 5 on each scale. Justify each score in one line using the study (section 2 for the persona's internal language and identities, section 6 for customers' own words).
+2. List 5 words that describe the brand and 5 that describe what it refuses to be. Support each choice with a reason from the study.
+3. Choose tutoiement or vouvoiement (informal tu or formal vous) based on how buyers address others in reviews and comments. Without evidence, use the form in the planned ad and label it HYPOTHÈSE. Keep it consistent across the website, ads, email, customer service and packaging.
+4. Write 3 benchmark sentences in the brand's own words. Include a hook, a reply to a customer whose parcel is late and a line from a post-purchase email. Rewrite anything that sounds inconsistent with these examples before publishing.
+5. Write the brand's rule for a consistent voice and adaptable tone (§3).
 
-## 3. Voix fixe, ton qui s'adapte au moment
-La voix (le personnage, ses valeurs, son tu ou vous) ne bouge jamais. Le ton glisse selon l'état du client :
-- **Pub et réseaux** : le curseur « drôle » peut monter ; le respect reste au même niveau.
-- **Page produit** : drôle sur l'image et le titre ; factuel sur ce qui rassure (taille, matière, délai, retours, paiement).
-- **SAV, retard, remboursement** : sérieux et factuel, jamais une blague ; on nomme le problème, la date, la solution.
-- **E-mails** : celui de la page ; l'e-mail de retard suit le SAV.
-- **Emballage et carte** : celui de la pub, une ligne.
-Si un canal casse la voix (pub drôle, page catalogue froid, SAV sec), le client croit changer de boutique : c'est une rupture qui coûte la vente.
+## 3. Keep the voice consistent and adapt the tone to the moment
+The voice (personality, values and choice of tu or vous) stays constant. Adjust the tone to the customer's state of mind.
+- **Ads and social media** — You can dial up the humor. Keep the same level of respect.
+- **Product page** — Use humor in the image and headline. Stick to facts when reassuring buyers about size, materials, delivery time, returns and payment.
+- **Customer service, delays and refunds** — Be serious and factual. Never joke. State the problem, date and solution.
+- **Emails** — Match the page's tone. For delay notifications, use the customer service tone.
+- **Packaging and insert card** — Use the ad's tone in a single line.
+If the voice changes across channels (funny ad, cold catalog page, curt support), customers feel as though they have switched stores. That break can cost the sale.
 
-## 4. Erreurs de ton
-- Se moquer du corps, de l'âge ou de la vie du client : blesse et fait refuser la pub (`ecom-ads/references/conformite-pub.md`).
-- Inventer un créateur ou un récit de création : la page À propos dit qui vend vraiment (prénom réel ou pas de prénom).
-- Traduction automatique pour un autre pays : un acheteur y lit un site douteux (`marque-us.md`).
-- Empiler les mots enthousiastes : « incroyable », « révolutionnaire » sonnent vendeur et font fuir.
-- Reprendre les formules du marché saturé (« nouveau et amélioré », « temps limité », « garanti », « dernière chance », « vu à la télé ») : c'est le bruit que tous les concurrents font, la marque s'y perd, et chacune est trompeuse si elle n'est pas vraie (`expert-ecom/references/pratiques-refusees.md` §1 et §2). À la place, une preuve concrète montrée (matière, taille, délai, retour).
-- Répondre en public à une plainte sur le ton de la pub : une réponse publique (commentaire, avis) prend le ton du SAV (§3), courte, avec le problème nommé et la solution ; on ne masque pas une plainte de client, on y répond (filtre de commentaires : insultes, spam et liens seulement, `ecom-ads`).
-- Tons différents d'un agent à l'autre : les agents lisent MARQUE.md §7 avant d'écrire.
+## 4. Tone mistakes
+- Mocking a customer's body, age or life hurts people and leads to ad rejection (`ecom-ads/references/conformite-pub.md`).
+- Inventing a founder or origin story. The À propos page must identify the actual seller. Use a real first name or omit it.
+- Using machine translation for another country makes the site look suspicious to buyers (`marque-us.md`).
+- Piling on enthusiastic words like « incroyable » and « révolutionnaire » sounds salesy and drives buyers away.
+- Repeating overused market clichés (« nouveau et amélioré », « temps limité », « garanti », « dernière chance », « vu à la télé ») makes the brand blend in with competitors. Each claim is misleading if untrue (`expert-ecom/references/pratiques-refusees.md` §1 and §2). Show concrete evidence about materials, size, delivery time or returns.
+- Answering a public complaint in the tone of an ad. Public replies to comments or reviews should use the customer service tone (§3), stay brief and state the problem and solution. Respond to customer complaints and leave them visible. Filter only insults, spam and links (`ecom-ads`).
+- Letting tone vary from agent to agent. Every agent reads MARQUE.md §7 before writing.
 
-Un rendu complet sur une vraie boutique (mode B) est rangé dans `exemples/` : il montre la forme, jamais une règle ni un fait à reprendre.
+A complete assessment of a real store (mode B) is available in `exemples/`. Use it for structure only. Never reuse its rules or facts.

@@ -1,104 +1,104 @@
-# Coder et compter (§ 1 et § 2 du SKILL.md, en détail)
+# Coding and counting (§ 1 and § 2 of SKILL.md, in detail)
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger avant de remplir le tableau `codage`, et pour relire le codage d'un autre agent.
-En bref :
-1. Un avis par ligne dans `avis-bruts-AAAA-MM-JJ.md`, classes A (comptées), C (à part), V et M (jamais) (§ 0).
-2. Négatif, fiable, général et valeur sont quatre champs indépendants (§ 2) ; gros volume : tirage par couches (§ 1 bis).
-3. Groupes du BLOQUANT fixés avant le codage (§ 3) ; verdict à trois chiffres calculé par `compter.py` (§ 3 bis).
-4. Confiance d'une scène = sites distincts parmi ses avis fiables (§ 4) ; mots comptés avec le script (§ 5).
-5. Seuls verbatims, hooks et questions vont entre « » (§ 6) ; règles par section de l'étude (§ 7).
+Version: 0.17.0 (history: CHANGELOG.md). Load before filling in the `codage` table, and to reread another agent's coding.
+In brief:
+1. One review per line in `avis-bruts-AAAA-MM-JJ.md`, classes A (counted), C (apart), V and M (never) (§ 0).
+2. Negative, reliable, general and value are four independent fields (§ 2); large volume: stratified sampling (§ 1 bis).
+3. BLOQUANT groups fixed before coding (§ 3); three-figure verdict computed by `compter.py` (§ 3 bis).
+4. Confidence of a scene = distinct sites among its reliable reviews (§ 4); words counted with the script (§ 5).
+5. Only verbatims, hooks and questions go between « » (§ 6); rules by study section (§ 7).
 
-## 0. Fichier d'avis (sorti du § 1 du SKILL.md)
-- Nouvelle collecte = nouveau fichier `avis-bruts-AAAA-MM-JJ.md` daté de la collecte ; l'étude cite le nom exact du fichier qu'elle compte. Mise à jour sans collecte : le dernier fichier, sous son nom.
-- Ligne : `[A017] source | note/5 | date | fiabilité | texte`, sur UNE ligne. Premier mot de la source = le site (`amazon.fr #3`, `formulaire #1043`) ; note absente : `INCONNUE` ; jamais d'élision « [...] » : couper en deux fragments. Un id ne sert qu'une fois.
-- Classes déclarées en tête du fichier. A : avis, questions d'acheteurs, forums, formulaire, sondage, appels, SAV et retours sans nom ni e-mail ; avis probablement arrangé : `douteux (raison)`. C : commentaires sous des pubs ou des posts. V : vendeurs et marques, e-mails de concurrents compris. M : mots du propriétaire. V et M jamais comptés.
-- En tête aussi : avis affichés par site (nombre, note moyenne, date, *négatifs tous collectés : oui/non*), base du taux affiché du § 3 bis.
-- Colonne « mot pour mot » jamais traduite ; une traduction va à côté, étiquetée.
+## 0. Review file (moved out of § 1 of SKILL.md)
+- New collection = new file `avis-bruts-AAAA-MM-JJ.md` dated at collection; the study cites the exact name of the file it counts. Update without collection: the last file, under its name.
+- Line: `[A017] source | note/5 | date | fiabilité | texte`, on ONE line. The first word of the source = the site (`amazon.fr #3`, `formulaire #1043`); missing rating: `INCONNUE`; never an elision « [...] »: split into two fragments. An id is used only once.
+- Classes declared at the top of the file. A: reviews, buyers' questions, forums, form, survey, calls, customer service and returns without name or e-mail; probably arranged review: `douteux (raison)`. C: comments under ads or posts. V: sellers and brands, competitor e-mails included. M: the owner's words. V and M never counted.
+- Also at the top: reviews displayed per site (number, average rating, date, *négatifs tous collectés : oui/non*), basis of the displayed rate of § 3 bis.
+- The « mot pour mot » (word for word) column is never translated; a translation goes beside it, labelled.
 
-## 1. Unités
-- Un avis = le texte entier d'un auteur. Un fragment = un morceau d'avis ; N compte alors des fragments et l'écrit en tête. L'avis d'origine se note dans la source ; inconnu : le dire en tête.
-- Une source = un site. Plusieurs messages du même site = une seule source pour la confiance.
-- Les seuils (30 avis, 5 avis pour un avatar ou un angle FONDÉ) ne se franchissent qu'en avis entiers fiables. En fragments, tout reste HYPOTHÈSE.
-- **Statut de la base** (en tête de l'étude ; un statut, pas une étiquette de fait) : *BASE SUFFISANTE* = 30 avis entiers fiables ou plus ; sinon *BASE FAIBLE*, et chaque compte de l'étude est HYPOTHÈSE. Même définition partout (SKILL.md § 1, Sortie, grille ligne 3).
-- **Seuils du skill** : règles de décision choisies par le pack, pas des faits. Ils s'écrivent *seuil du skill, non validé sur ventes*, jamais VÉRIFIÉ ni ESTIMÉ, même quand un repère d'opérateur les a inspirés. Le 25 % vient de un arbitrage de méthode. Liste complète :
-  - base et avatars : 30 avis entiers fiables ; 100 visés en COMPLET ; un tiers de négatifs ; 5 avis fiables pour un avatar ou un angle FONDÉ ;
-  - BLOQUANT : 25 % (un quart) ; 10 négatifs ; 30 négatifs (fin de la sensibilité) ; 5 % (minoritaire) ;
-  - âge et durée : 18 mois (avis ancien) ; 14 jours (relevé réutilisable, n°1 périmé) ; 7 jours (écart entre deux relevés) ; 5 jours (pub trop récente pour compter) ; 60 jours (refaire l'étude) ;
-  - volumes : 300 avis, 150 négatifs par site, 5 avis par couche (gros volume, § 1 bis) ; 3 commentaires (objection qui revient sous nos pubs) ; 10 réponses au formulaire ; 30 commentaires lus pour la conscience ;
-  - temps : 3 h (EXPRESS), 5 h (arrêt), 1 à 2 jours (COMPLET).
+## 1. Units
+- A review = the whole text of an author. A fragment = a piece of a review; N then counts fragments and states it at the top. The original review is noted in the source; unknown: say so at the top.
+- A source = a site. Several messages from the same site = a single source for confidence.
+- The thresholds (30 reviews, 5 reviews for a FONDÉ avatar or angle) can only be crossed with reliable whole reviews. In fragments, everything remains HYPOTHÈSE.
+- **Base status** (at the top of the study; a status, not a fact label): *BASE SUFFISANTE* = 30 reliable whole reviews or more; otherwise *BASE FAIBLE*, and every count of the study is HYPOTHÈSE. Same definition everywhere (SKILL.md § 1, Output, grid line 3).
+- **Skill thresholds** (seuils du skill): decision rules chosen by the pack, not facts. They are written *seuil du skill, non validé sur ventes*, never VÉRIFIÉ or ESTIMÉ, even when an operator benchmark inspired them. The 25% comes from a method arbitration. Full list:
+  - base and avatars: 30 reliable whole reviews; 100 targeted in COMPLET; one third negatives; 5 reliable reviews for a FONDÉ avatar or angle;
+  - BLOQUANT: 25% (a quarter); 10 negatives; 30 negatives (end of sensitivity); 5% (minority);
+  - age and duration: 18 months (old review); 14 days (reusable record, no. 1 outdated); 7 days (gap between two records); 5 days (ad too recent to count); 60 days (redo the study);
+  - volumes: 300 reviews, 150 negatives per site, 5 reviews per stratum (large volume, § 1 bis); 3 comments (objection that keeps returning under our ads); 10 form answers; 30 comments read for awareness;
+  - time: 3 h (EXPRESS), 5 h (stop), 1 to 2 days (COMPLET).
 
-## 1 bis. Gros volume (site à plus de 300 avis affichés)
-Cas courant chez un leader. Coder 1 000 avis à la main n'apporte rien de plus qu'un tirage bien fait ; un tirage mal fait fausse tout.
-- **Négatifs (notes 1 à 3)** : tous collectés jusqu'à 150 par site ; ils portent le BLOQUANT. Au-delà, tirage par couches comme ci-dessous.
-- **Couches** : note (1, 2, 3, 4, 5) x période (trimestre de l'avis) x site. Dans chaque couche, prendre les avis dans l'ordre chronologique, un sur k (k = affichés de la couche / visés), jamais les « plus utiles » (extrêmes).
-- **Taille visée** : 100 avis A en COMPLET, dont un tiers de négatifs au moins ; au moins 5 avis par couche non vide, ou toute la couche si elle en a moins.
-- **En tête du fichier d'avis** : un tableau `site | note | période | affichés | collectés | k`. Sans ce tableau, l'étude n'est pas un tirage : elle s'écrit *échantillon non tiré (choix de l'agent)* et ne donne aucun taux sur les avis affichés.
-- **Ce que `compter.py` sait** : rien des poids. Il recompte le fichier tel qu'il est (n/N non pondérés) et calcule le verdict sur N, ce qui reste prudent (les négatifs y sont surreprésentés).
-- **Taux sur les avis affichés** (à la main, à côté de la ligne du groupe) : ê = somme, couche par couche, de (plaintes du groupe dans la couche x affichés / collectés), écrit `· ê ≈ <x>/T avis affichés (pondéré, ESTIMÉ, calcul)`. Il informe ; il ne change jamais le verdict du script.
-- **Comptes des scènes** (désir, douleurs, avatars) : n/N du fichier, avec la mention *échantillon par couches, négatifs surreprésentés* en tête ; une scène surtout tenue par des négatifs ne se dit jamais « majoritaire chez les acheteurs ».
+## 1 bis. Large volume (site with more than 300 displayed reviews)
+Common case with a leader. Coding 1,000 reviews by hand brings nothing more than a well-drawn sample; a badly drawn sample distorts everything.
+- **Negatives (ratings 1 to 3)**: all collected up to 150 per site; they carry the BLOQUANT. Beyond that, stratified sampling as below.
+- **Strata**: rating (1, 2, 3, 4, 5) x period (quarter of the review) x site. In each stratum, take the reviews in chronological order, one in k (k = displayed in the stratum / targeted), never the "most helpful" ones (extremes).
+- **Target size**: 100 A reviews in COMPLET, of which at least one third negatives; at least 5 reviews per non-empty stratum, or the whole stratum if it has fewer.
+- **At the top of the review file**: a table `site | note | période | affichés | collectés | k`. Without this table, the study is not a sample: it is written *échantillon non tiré (choix de l'agent)* and gives no rate on displayed reviews.
+- **What `compter.py` knows**: nothing about weights. It recounts the file as it is (unweighted n/N) and computes the verdict on N, which stays cautious (negatives are over-represented there).
+- **Rate on displayed reviews** (by hand, next to the group line): ê = sum, stratum by stratum, of (group complaints in the stratum x displayed / collected), written `· ê ≈ <x>/T avis affichés (pondéré, ESTIMÉ, calcul)`. It informs; it never changes the script's verdict.
+- **Scene counts** (desire, pains, avatars): n/N of the file, with the mention *échantillon par couches, négatifs surreprésentés* at the top; a scene held mostly by negatives is never called "majority among buyers".
 
-## 2. Négatif, fiable, général, valeur
-Ces quatre champs sont indépendants : *fiable* dit si l'auteur est crédible, *général* dit de quoi il parle, *négatif* dit s'il se plaint, *valeur* dit ce qu'il rapporte.
-- **Libellé-mot et langues à mots composés** : `*mot* n/N` compte les avis dont le texte contient le mot entier (pluriel s/x compris). En allemand, néerlandais et langues nordiques le client écrit des composés (« Plastikgeruch », « Hartplastik ») : lancer `compter.py --sous-chaine`, qui compte le mot partout dans le texte, et l'écrire en section 0. Un mot trop court (« Box ») en sous-chaîne attrape trop : prendre une scène du codage à la place.
-- **Négatif** : note de 1 à 3. Note INCONNUE : négatif seulement si le texte décrit un défaut, une déception, un retour ou une plainte ; la ligne du codage porte alors `plainte`. Phrase mixte (bien mais défaut) = négatif seulement quand la note est INCONNUE ; avec une note connue de 4 ou 5, la note décide : l'avis n'est pas négatif, mais la plainte reste codée dans son groupe (`groupe=`) et compte dans « tous avis ». Conseil, question, effet voulu = pas négatif.
-- **Fiabilité** : `fiable`, ou `douteux` suivi de la raison (doublon, avis offert, traduction automatique, pas d'achat vérifié, texte générique, plusieurs avis du même jour, avis affiché par la marque sur son site). Un douteux est gardé et compté à part.
-- **Ancienneté** : avis d'avant un changement CONNU de fournisseur, de version ou de taille du produit : `douteux (ancienne version)` (sorti du ratio des fiables, gardé dans tous les négatifs). Avis de plus de 18 mois (seuil du skill, non validé sur ventes) sans changement connu : `fiable ; ancien (plus de 18 mois)` ; il compte normalement. Un groupe du BLOQUANT dont plus de la moitié des plaintes sont anciennes l'écrit à côté de ses ratios (*plaintes surtout anciennes : défaut peut-être corrigé, mesure sur l'échantillon d'abord*). Date de l'avis inconnue : rien à marquer, le dire en tête.
-- **Général** : message de forum, conseil ou question sur la catégorie en général (« les gourdes fuient dans le sac »), pas sur un produit acheté. Le codage porte `général` dans la note. Règle de décision :
-  - jamais `plainte`, jamais dans un `groupe=` du BLOQUANT, jamais dans le classement des douleurs du produit ;
-  - il compte en PEUR (à l'usage), CROYANCE, DÉJÀ ESSAYÉ, VOCABULAIRE ou DÉCLENCHEUR, et peut fonder une objection à prévenir sur la page ;
-  - un conseil pour éviter un problème prouve une peur de la catégorie, pas un défaut du marché : il s'écrit ainsi dans l'étude.
-- Test rapide avant chaque ligne : « cet auteur a-t-il eu CE produit (ou le même article) entre les mains ? » Non : `général`.
-- **Valeur du client** (note `valeur=`, sur une ligne au moins de l'avis) : `valeur=réachat` (il dit avoir racheté, ou la commande Shopify le montre), `valeur=lot` (il a pris un lot de 2 ou plus, ou en parle), `valeur=unité` (une seule unité, souvent en promotion). Sources : texte de l'avis, export des commandes sans nom, réponse au formulaire. Inconnue : rien. Une boutique qui scale vit des clients qui reviennent et qui prennent le lot : leur voix pèse plus.
-  - Sous-compte écrit à côté d'un compte : `*scène* n/N, dont k fiables, dont r à forte valeur` (r = avis `réachat` ou `lot`), recompté par `compter.py` ; toujours écrit juste après `dont k fiables`, sinon le script ne le lit pas. Obligatoire pour le désir principal (section 1) et pour la scène qui fonde chaque avatar (section 2) dès qu'une valeur est connue ; sinon *valeur INCONNUE*, écrit une fois en section 7 ou 2.
-  - Règle de décision : à compte égal (écart de 2 avis fiables au plus), l'avatar ou le désir au plus fort r mène. Un r ne rend jamais FONDÉ une scène sous 5 avis fiables.
-  - Avis de tiers (concurrents, places de marché) : valeur presque toujours inconnue ; seul un « j'en ai racheté » écrit compte.
+## 2. Negative, reliable, general, value
+These four fields are independent: *reliable* (fiable) says whether the author is credible, *general* (général) says what they talk about, *negative* (négatif) says whether they complain, *value* (valeur) says what they bring in.
+- **Word label and compound-word languages**: `*mot* n/N` counts the reviews whose text contains the whole word (s/x plural included). In German, Dutch and Nordic languages the customer writes compounds (« Plastikgeruch », « Hartplastik »): run `compter.py --sous-chaine`, which counts the word anywhere in the text, and write it in section 0. A word that is too short (« Box ») as a substring catches too much: use a coding scene instead.
+- **Negative**: rating 1 to 3. Rating INCONNUE: negative only if the text describes a flaw, a disappointment, a return or a complaint; the coding line then carries `plainte`. Mixed sentence (good but flaw) = negative only when the rating is INCONNUE; with a known rating of 4 or 5, the rating decides: the review is not negative, but the complaint stays coded in its group (`groupe=`) and counts in « tous avis ». Advice, question, intended effect = not negative.
+- **Reliability**: `fiable`, or `douteux` followed by the reason (duplicate, review for a free product, machine translation, no verified purchase, generic text, several reviews the same day, review displayed by the brand on its site). A doubtful one is kept and counted apart.
+- **Age**: review from before a KNOWN change of supplier, version or product size: `douteux (ancienne version)` (removed from the reliable ratio, kept in all negatives). Review older than 18 months (skill threshold, not validated on sales) with no known change: `fiable ; ancien (plus de 18 mois)`; it counts normally. A BLOQUANT group where more than half the complaints are old writes it next to its ratios (*plaintes surtout anciennes : défaut peut-être corrigé, mesure sur l'échantillon d'abord*). Review date unknown: nothing to mark, say it at the top.
+- **General**: forum message, advice or question about the category in general (« les gourdes fuient dans le sac »), not about a purchased product. The coding carries `général` in the note. Decision rule:
+  - never `plainte`, never in a `groupe=` of the BLOQUANT, never in the ranking of product pains;
+  - it counts in FEAR (in use), BELIEF, ALREADY TRIED, VOCABULARY or TRIGGER (PEUR, CROYANCE, DÉJÀ ESSAYÉ, VOCABULAIRE, DÉCLENCHEUR), and can found an objection to pre-empt on the page;
+  - advice to avoid a problem proves a fear of the category, not a market flaw: it is written that way in the study.
+- Quick test before each line: "has this author had THIS product (or the same item) in their hands?" No: `général`.
+- **Customer value** (note `valeur=`, on at least one line of the review): `valeur=réachat` (they say they bought again, or the Shopify order shows it), `valeur=lot` (they took a bundle of 2 or more, or talk about it), `valeur=unité` (a single unit, often on promotion). Sources: review text, order export without names, form answer. Unknown: nothing. A store that scales lives on customers who come back and who take the bundle: their voice weighs more.
+  - Sub-count written next to a count: `*scène* n/N, dont k fiables, dont r à forte valeur` (r = `réachat` or `lot` reviews), recounted by `compter.py`; always written right after `dont k fiables`, otherwise the script does not read it. Mandatory for the main desire (section 1) and for the scene that founds each avatar (section 2) as soon as a value is known; otherwise *valeur INCONNUE*, written once in section 7 or 2.
+  - Decision rule: at equal count (gap of 2 reliable reviews at most), the avatar or desire with the highest r leads. An r never makes FONDÉ a scene under 5 reliable reviews.
+  - Third-party reviews (competitors, marketplaces): value almost always unknown; only a written « j'en ai racheté » counts.
 
-## 3. Groupes du BLOQUANT (écrits en section 0 AVANT le codage)
-Un groupe = des plaintes que règle la même mesure ou la même preuve. La liste se fixe avant de coder, chacun avec sa mesure et sa règle d'entrée en une ligne ; c'est elle que le relecteur contrôle.
-- Une plainte va dans le groupe dont la mesure la réglerait. Couture qui serre le nez = ajustement (une dimension la règle) ; couture qui craque = finition (un test de résistance la règle) ; « pas de relief, image plate » = conformité visuelle (photo du produit reçu).
-- Deux mesures pour une plainte : deux lignes de codage, une par groupe (`compter.py` ne lit que le premier `groupe=` d'une note).
-- Un groupe nouveau découvert pendant le codage : ajouté à la liste avec la mention *ajouté pendant le codage* et sa raison, avant tout calcul de ratio.
-- Interdit : fusionner ou séparer des groupes après avoir vu les ratios pour passer ou rater le seuil. Un regroupement fait après coup s'écrit avec les deux calculs, avant et après.
+## 3. BLOQUANT groups (written in section 0 BEFORE coding)
+A group = complaints settled by the same measurement or the same proof. The list is fixed before coding, each with its measurement and its entry rule in one line; it is what the reviewer checks.
+- A complaint goes into the group whose measurement would settle it. A seam that pinches the nose = fit (a dimension settles it); a seam that rips = finish (a strength test settles it); « pas de relief, image plate » = visual conformity (photo of the product received).
+- Two measurements for one complaint: two coding lines, one per group (`compter.py` only reads the first `groupe=` of a note).
+- A new group discovered during coding: added to the list with the mention *ajouté pendant le codage* and its reason, before any ratio calculation.
+- Forbidden: merging or splitting groups after seeing the ratios in order to pass or miss the threshold. A regrouping made after the fact is written with both calculations, before and after.
 
-Liste de départ par type de produit (à adapter, jamais à remplir de force) :
-| Type de produit | Groupes de départ et leur mesure |
+Starting list by product type (to adapt, never to fill by force):
+| Product type | Starting groups and their measurement |
 |---|---|
-| Porté sur le corps (vêtement, chaussette, bonnet, bijou, accessoire) | ajustement (mètre ruban, dimensions mini et maxi) ; conformité visuelle (photo du produit reçu sans retouche face aux visuels) ; matière et confort (épaisseur mesurée, toucher, odeur, gratte) ; finition (couture, impression après lavage : test de lavage) ; performance annoncée (chaleur, étanchéité : test filmé) |
-| Objet qui fonctionne (gadget, petit appareil) | ne marche pas ou panne (test sur plusieurs cycles) ; autonomie ; prise en main et notice ; bruit ; conformité et sécurité (marquage, GPSR : `expert-ecom/references/legal-vente-fr.md`) |
-| Contenant, maison, déco | fuite ou étanchéité (test filmé) ; dimensions réelles contre photo (mesure) ; matière et odeur ; solidité ; nettoyage |
-| Tous les produits, en plus | livraison et délai (date de commande et de réception) ; SAV et retour (délai de réponse réel) ; prix et valeur perçue (relevé des prix du marché) |
-Soin, cosmétique, bien-être : pas de groupe « effet » mesuré par l'agent ; une plainte de réaction ou de tolérance remonte en tête comme signal de viabilité (conformité), jamais comme un angle.
+| Worn on the body (clothing, sock, beanie, jewellery, accessory) | fit (tape measure, min and max dimensions); visual conformity (unretouched photo of the product received against the visuals); material and comfort (measured thickness, feel, smell, itch); finish (seam, print after washing: wash test); announced performance (warmth, waterproofing: filmed test) |
+| Object that functions (gadget, small appliance) | does not work or breaks (test over several cycles); run time; ease of handling and instructions; noise; conformity and safety (marking, GPSR: `expert-ecom/references/legal-vente-fr.md`) |
+| Container, home, decor | leak or watertightness (filmed test); actual dimensions against photo (measurement); material and smell; sturdiness; cleaning |
+| All products, in addition | delivery and lead time (order and receipt date); customer service and returns (actual reply time); price and perceived value (record of market prices) |
+Care, cosmetics, wellness: no "effect" group measured by the agent; a reaction or tolerance complaint goes to the top as a viability signal (conformity), never as an angle.
 
-## 3 bis. Verdict d'un groupe (calculé par `compter.py`, recopié tel quel)
-Trois chiffres par groupe, sur une ligne : `<groupe> a/b négatifs fiables · c/d tous négatifs · e/N tous avis`. a et c = plaintes du groupe parmi les négatifs ; e = avis A codés dans le groupe, négatifs ou non ; N = tous les avis A du fichier. Le troisième chiffre dit combien d'acheteurs se plaignent, les deux premiers seulement de quoi se plaignent les mécontents.
-1. **Seuil** (seuil du skill, arbitrage RC3 point 5) : au-dessus si a x 4 > b ou c x 4 > d.
-2. **Moins de 10 négatifs** : aucun verdict, ni BLOQUANT ni « aucun BLOQUANT ». Un groupe au-dessus du seuil s'écrit *BLOQUANT non mesurable (n négatifs), à vérifier en priorité* ; il se traite comme un BLOQUANT (mesure sur l'échantillon due avant tout lancement) et la collecte de négatifs entre dans les manques de fin. Les autres groupes : *non mesurable*.
-3. **Sensibilité, de 10 à 29 négatifs** (méthode fixe) : groupe au-dessus du seuil, retirer 1 plainte du groupe et ajouter 1 négatif hors groupe, sur les deux ratios ; s'il repasse sous le seuil : *BLOQUANT fragile*, qui reste BLOQUANT. Groupe sous le seuil : ajouter 1 négatif dans le groupe ; s'il passe au-dessus : *non bloquant fragile*, à surveiller au prochain lot d'avis. Dès 30 négatifs, pas de sensibilité.
-4. **Taux absolu** (seuil plancher, seuil du skill) : BLOQUANT avec e x 20 <= N (5 % des avis ou moins) : *BLOQUANT minoritaire*. Il reste BLOQUANT (même mesure, même levée), mais il se traite comme une objection PAGE au bouton : jamais un signal de viabilité, jamais l'angle d'une pub froide. Quand l'en-tête du fichier d'avis donne le nombre d'avis affichés de chaque site (relevé daté) et que TOUS les négatifs de ces sites ont été collectés, la ligne ajoute `· e/T avis affichés` (ESTIMÉ, calcul) et le test du 5 % se fait sur T ; sinon sur N (le fichier, qui surreprésente les négatifs, donne un taux plus haut : prudent). Exemple de lecture : 4 plaintes de taille sur 12 négatifs d'un produit noté 4,8 sur 300 avis affichés = *BLOQUANT fragile, minoritaire* (4/300).
-5. Chaque qualificatif rendu par le script (*non mesurable*, *fragile*, *minoritaire*) est écrit dans l'étude, sinon `compter.py` sort en code 1. Ils se cumulent (*BLOQUANT fragile, minoritaire*).
+## 3 bis. Verdict of a group (computed by `compter.py`, copied as is)
+Three figures per group, on one line: `<groupe> a/b négatifs fiables · c/d tous négatifs · e/N tous avis`. a and c = complaints of the group among the negatives; e = A reviews coded in the group, negative or not; N = all A reviews of the file. The third figure says how many buyers complain, the first two only what the unhappy complain about.
+1. **Threshold** (skill threshold, arbitration RC3 point 5): above if a x 4 > b or c x 4 > d.
+2. **Fewer than 10 negatives**: no verdict, neither BLOQUANT nor « aucun BLOQUANT ». A group above the threshold is written *BLOQUANT non mesurable (n négatifs), à vérifier en priorité*; it is treated as a BLOQUANT (measurement on the sample due before any launch) and the collection of negatives goes into the final gaps. The other groups: *non mesurable*.
+3. **Sensitivity, from 10 to 29 negatives** (fixed method): group above the threshold, remove 1 complaint from the group and add 1 negative outside the group, on both ratios; if it goes back under the threshold: *BLOQUANT fragile*, which remains BLOQUANT. Group under the threshold: add 1 negative in the group; if it goes above: *non bloquant fragile*, to watch in the next batch of reviews. From 30 negatives, no sensitivity.
+4. **Absolute rate** (floor threshold, skill threshold): BLOQUANT with e x 20 <= N (5% of reviews or less): *BLOQUANT minoritaire*. It stays BLOQUANT (same measurement, same lifting), but it is treated as a PAGE objection at the button: never a viability signal, never the angle of a cold ad. When the review file header gives the number of reviews displayed on each site (dated record) and ALL the negatives of these sites have been collected, the line adds `· e/T avis affichés` (ESTIMÉ, calcul) and the 5% test is done on T; otherwise on N (the file, which over-represents negatives, gives a higher rate: cautious). Reading example: 4 size complaints out of 12 negatives of a product rated 4.8 on 300 displayed reviews = *BLOQUANT fragile, minoritaire* (4/300).
+5. Each qualifier returned by the script (*non mesurable*, *fragile*, *minoritaire*) is written in the study, otherwise `compter.py` exits with code 1. They accumulate (*BLOQUANT fragile, minoritaire*).
 
-## 4. Confiance d'une scène (sortie de `compter.py`)
-Sites distincts parmi les avis FIABLES de la scène : ÉLEVÉE = 3 ou plus ; MOYENNE = 2, ou un seul site qui est le formulaire ou le sondage (réponse à une question) ; FAIBLE = 1 ; AUCUNE = 0 (scène tenue seulement par des douteux ou des lignes C).
-- AUCUNE : la scène peut nourrir une proposition À TESTER, jamais mener un avatar, un angle FROID classé devant un autre, ni un titre de page.
-- Un thème peut regrouper des scènes si c'est écrit, avec les comptes de chaque scène à côté.
+## 4. Confidence of a scene (output of `compter.py`)
+Distinct sites among the scene's RELIABLE reviews: ÉLEVÉE = 3 or more; MOYENNE = 2, or a single site that is the form or survey (answer to a question); FAIBLE = 1; AUCUNE = 0 (scene held only by doubtful ones or C lines).
+- AUCUNE: the scene can feed a À TESTER proposal, never lead an avatar, a COLD angle ranked ahead of another, or a page headline.
+- A theme may group scenes if this is written, with each scene's counts next to it.
 
-## 5. Compter un mot (champ lexical, nom du produit, mots de recherche)
-- `*mot* n/N, dont k fiables` : `compter.py` compte les avis dont le texte contient le mot entier, pluriel en s ou x compris. Le mot s'écrit comme dans les avis (avec ses accents) ; la forme tapée sans accent se note à côté, en italique, sans compte.
-- Langue : dans une étude de la France, un mot trouvé seulement dans des avis en anglais n'est pas un mot du client français. Écrire après le compte `, dont j en français` (compté à la main, le script ne le lit pas) ; un mot à j = 0 ne mène ni le titre ni un hook.
-- Synonyme : un mot de suggestion (*humour*) n'est jamais rattaché au compte d'un autre mot (*délire*). Ce sont deux lignes, l'une avec son compte, l'autre à 0/N.
-- Compte ancien d'une autre étude ou d'un autre fichier, sans ligne source : jamais écrit `*libellé* n/N` (le script le lirait) ; il s'écrit `13 sur 28 (ancien, non recomptable)`, une fois, en section 0.
+## 5. Counting a word (lexical field, product name, search words)
+- `*mot* n/N, dont k fiables`: `compter.py` counts the reviews whose text contains the whole word, s or x plural included. The word is written as in the reviews (with its accents); the form typed without accents is noted beside it, in italics, without a count.
+- Language: in a study of France, a word found only in reviews in English is not a word of the French customer. Write after the count `, dont j en français` (counted by hand, the script does not read it); a word with j = 0 leads neither the headline nor a hook.
+- Synonym: a suggestion word (*humour*) is never attached to the count of another word (*délire*). They are two lines, one with its count, the other at 0/N.
+- Old count from another study or file, without a source line: never written `*libellé* n/N` (the script would read it); it is written `13 sur 28 (ancien, non recomptable)`, once, in section 0.
 
-## 6. Citations et sortie de `verifier_verbatims.py`
-- Entre « » : seulement les verbatims (avec id), les hooks et les questions proposés. Tout le reste (mot isolé, suggestion de recherche, phrase de décision, ancien compte, consigne) va en *italique*.
-- Le script liste à part les phrases sans id de moins de 3 mots : chacune est un oubli d'italique, à corriger avant de rendre. Les phrases plus longues et les questions restent à vérifier à la main : chacune doit être un hook ou une question de la section 5 ou 12.
-- Erreur vue : citer entre « » la consigne du propriétaire ou un mot comme *pourquoi* ; la liste du script grossit et le relecteur cesse de la lire.
+## 6. Quotes and output of `verifier_verbatims.py`
+- Between « »: only the verbatims (with id), the proposed hooks and questions. Everything else (isolated word, search suggestion, decision sentence, old count, instruction) goes in *italics*.
+- The script lists separately the sentences without id of fewer than 3 words: each one is a forgotten italic, to fix before delivering. Longer sentences and questions remain to check by hand: each must be a hook or a question of section 5 or 12.
+- Error seen: quoting between « » the owner's instruction or a word like *pourquoi*; the script's list grows and the reviewer stops reading it.
 
-## 7. Règles de comptage par section (sorties du SKILL.md)
-- Un commentaire très aimé compte une fois ; ses réactions vont dans la source.
-- Un avatar repose sur 5 avis fiables au moins qui portent son trait ; en fragments, aucun seuil n'est franchi (HYPOTHÈSE). Âge, prénom, revenu absents des avis : N/A ou HYPOTHÈSE fondée. Utilisateur mineur : l'acheteur adulte mène.
-- Biais écrits en tête : extrêmes surreprésentés, SAV et retours = problèmes, commentaires = non-acheteurs, formulaire et appels = objection franchie ; sources qui dominent.
-- Ligne douteuse citée : « (douteux) » après le verbatim ; ligne V ou M : « (vendeur) » ou « (propriétaire) », jamais présentée comme un client.
-- Section 3 : aucune douleur d'avant l'achat dans les avis : écrire *0/N douleur d'avant l'achat*, puis le tableau titré *frictions d'usage*.
-- Section 4 : chaque case des 4 forces liste ses thèmes avec leur `n/N`, sans les additionner ; puis peurs avant l'achat et à l'usage.
-- Section 5 : clé = la famille (1 à 7, `expert-ecom/references/copy/preuves-et-objections.md` § 2) ; objections produit puis achat, les bloquantes d'abord ; réponses à la 3e question, au sondage et aux appels comptées à part ; boutique sans vente : questions prêtes. Liste des ids négatifs (fiables, douteux) recopiée de la section 0.
-- Section 6 : chaque verbatim porte son **origine** (nos clients / tiers). Nom du produit : le mot du client pour le produit et la catégorie, face au titre du site (8 mots au plus) ; écart en tête.
+## 7. Counting rules by section (outputs of SKILL.md)
+- A heavily liked comment counts once; its reactions go in the source.
+- An avatar rests on at least 5 reliable reviews that carry its trait; in fragments, no threshold is crossed (HYPOTHÈSE). Age, first name, income absent from the reviews: N/A or grounded HYPOTHÈSE. Minor user: the adult buyer leads.
+- Biases written at the top: extremes over-represented, customer service and returns = problems, comments = non-buyers, form and calls = objection already overcome; dominant sources.
+- Doubtful line quoted: « (douteux) » after the verbatim; V or M line: « (vendeur) » or « (propriétaire) », never presented as a customer.
+- Section 3: no pre-purchase pain in the reviews: write *0/N douleur d'avant l'achat*, then the table titled *frictions d'usage*.
+- Section 4: each box of the 4 forces lists its themes with their `n/N`, without adding them up; then fears before purchase and in use.
+- Section 5: key = the family (1 to 7, `expert-ecom/references/copy/preuves-et-objections.md` § 2); product objections then purchase objections, blocking ones first; answers to the 3rd question, the survey and calls counted apart; store without sales: questions ready. List of negative ids (reliable, doubtful) copied from section 0.
+- Section 6: each verbatim carries its **origin** (our customers / third parties). Product name: the customer's word for the product and the category, against the site's title (8 words at most); gap at the top.

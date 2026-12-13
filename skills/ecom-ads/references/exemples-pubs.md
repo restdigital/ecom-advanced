@@ -1,61 +1,68 @@
-# Exemples réels décortiqués (0.16.0, lus le 2026-11-28)
+# Real examples dissected (0.16.0, read on 2026-11-28)
 
-Source : 10 vidéos TikTok choisies comme « pubs qui marchent », vues en entier le 2026-11-28 (images à 4 par seconde sur 0-3 s puis 1 par seconde ; son analysé par analyse-video-complete) ; 9 posts X d'e-commerçants lus le même jour (texte et images, vidéos des posts NON regardées). Vues, likes, partages : VÉRIFIÉ (métadonnées publiques du 28/11, elles bougent). Payé ou non (Spark Ads) : INCONNU. Structures décrites, aucun texte, script ou image recopié. Sections de musique et coupes sur les temps : ESTIMÉ (détection automatique, environ 80 ms).
+> Contents — Read through this list, then read the relevant range (offset/limit). Lines · heading.
+> - 14-32 · 1. Ten TikTok videos, structure in 4 boxes
+> - 34-46 · 2. What the 8 organic product videos that get…
+> - 48-50 · 3. The two cases where the eye gets it wrong
+> - 52-64 · 4. X posts by e-commerce sellers (read on 28/11, videos not…
+> - 66-70 · 5. To add (known gap as of 2026-11-28)
 
-## 1. Dix vidéos TikTok, structure en 4 cases
-| # | Produit, format | 0-1 s | 1-3 s (attente) | Relance | Fin, preuve | Chiffres (28/11) |
+Source: 10 TikTok videos chosen as "ads that work", watched in full on 2026-11-28 (frames at 4 per second over 0-3 s then 1 per second; sound analysed by analyse-video-complete); 9 X posts by e-commerce sellers read the same day (text and images, post videos NOT watched). Views, likes, shares: VÉRIFIÉ (public metadata of 28/11, they move). Paid or not (Spark Ads): INCONNU. Structures described, no text, script or image copied. Music sections and cuts on the beat: ESTIMÉ (automatic detection, about 80 ms).
+
+## 1. Ten TikTok videos, structure in 4 boxes
+| # | Product, format | 0-1 s | 1-3 s (wait) | Re-hook | Ending, proof | Figures (28/11) |
 |---|---|---|---|---|---|---|
-| 1 | Accessoire textile imprimé (marque tierce) ; déballage ASMR puis groupe | Sachet imprimé (le paquet EST le produit) lancé dans le cadre | Main qui ouvre ; texte ironique de sceptique entre guillemets | 8,5 s : première coupe, jour vers nuit ; 11,9 s : musique +15 dB (VÉRIFIÉ) sur le groupe | Groupe masqué au soleil couchant ; 8,5 s sans coupe = rien de truqué | 15 s, 209 k vues, likes 8,7 % |
-| 2 | Lit mural pour chat ; « le concept » raté puis « le résultat » | Prototype en carton contre le mur, le chat arrive | Le chat saute : on attend la chute | 3 s : le carton tombe ; 5 s : « VS » relance une 2e attente | Le chat adopte le vrai produit et s'endort (preuve impossible à forcer) | 13,6 s, 10,8 M, 4,7 % |
-| 3 | Peluches vache ; mignon, gag visuel, sans texte | Peluche tirée d'un sac cadeau | Pattes qui « courent » dans le vide | 1,65 s : musique en section forte ; 4 et 6 s : autre coloris, même cadre | Boucle de 8,9 s ; partages 1,71 % (le plus haut) | 8,9 s, 1,6 M, 7,2 % |
-| 4 | Coach dropshipping (pas une pub) ; face caméra + exemples incrustés | Ordre court + miniatures virales avec vues | Premier exemple | Une coupe toutes les 3 s, phrase-mécanisme répétée 4 fois | Montre la vidéo 1 déjà reprise dans une autre niche : signal d'usure (HYPOTHÈSE) | 55 s, 151 k, 10 % |
-| 5 | Bouchons de valve lumineux ; « l'idée… / Vs… / le produit final » | Geste absurde sur une roue de supercar, violet saturé | 2,25 s : l'objet tombe | 7,8 s : drop musical sur le produit final ; 15 s : « marche aussi sur les motos » ouvre un 2e public | Installation en gros plan (lève « c'est compliqué ? ») ; résultat de nuit sur 2 véhicules | 17,6 s, 2,2 M, 9,6 % |
-| 6 | Compilation éducative de 3 hooks nommés (pas une pub) | Camion trop chargé vers un pont | Collision imminente | Nouveau hook toutes les 6 s | 3 mécanismes : tension, gamification (« lequel je commande ? » puis « tous »), faux message d'ami façon Snapchat | 18,9 s, 683 k, 4,4 % |
-| 7 | Faux cils magnétiques ; réponse à un commentaire + démonstration | Deux bandes qui se collent seules (aimant visible) ; bulle « réponse au commentaire » d'un compte de célébrité | 1,8 s : passage à l'œil en très gros plan | 6,5 s : résultat et « lien en bio » | Démonstration sans coupe ; la question posée (étanche ?) n'est jamais montrée | 8,7 s, 7,6 M, 1,3 % |
-| 8 | Visière de douche pour extensions de cils ; démonstration en situation | Objet souple inconnu déroulé devant le visage | Pose et sangle | 2,95 s : coupe sur la douche ; 4 s : musique monte | Avant, pendant, après, même personne ; mot à commenter : 1 866 commentaires | 10,7 s, 6,1 M, 3,3 % |
-| 9 | Peluche au crochet faite main ; fabrication en accéléré | Aiguille près de l'œil, gros plan | Un plan par seconde | 10 coupes sur 18 sur un temps de musique (contre environ 27 % au hasard, ESTIMÉ) | Révélation de la peluche finie dans l'atelier ; vente datée réelle dans la description | 25 s, 4,9 M, 10,4 % |
-| 10 | Défroisseur automatique ; frise des époques (1843 / 1943 / 2027) | Vieux fer étrange au-dessus d'un pot | Deuxième époque | 5 s : saut au « futur » ; 12 s : la chemise gonfle (moment « wow ») | Plis qui disparaissent en continu ; 1,1 s par plan, le plus rapide | 19,9 s, 26,9 M, 1,2 % |
+| 1 | Printed textile accessory (third-party brand); ASMR unboxing then group | Printed pouch (the package IS the product) thrown into frame | Hand opening it; ironic sceptic text in quotation marks | 8.5 s: first cut, day to night; 11.9 s: music +15 dB (VÉRIFIÉ) on the group | Masked group at sunset; 8.5 s without a cut = nothing faked | 15 s, 209k views, likes 8.7% |
+| 2 | Cat wall bed; failed "concept" then "the result" | Cardboard prototype against the wall, the cat arrives | The cat jumps: we wait for the fall | 3 s: the cardboard falls; 5 s: "VS" restarts a 2nd wait | The cat adopts the real product and falls asleep (proof impossible to force) | 13.6 s, 10.8M, 4.7% |
+| 3 | Cow plush toys; cute, visual gag, no text | Plush pulled out of a gift bag | Legs "running" in mid-air | 1.65 s: music in a strong section; 4 and 6 s: other colour, same framing | 8.9 s loop; shares 1.71% (the highest) | 8.9 s, 1.6M, 7.2% |
+| 4 | Dropshipping coach (not an ad); face to camera + inserted examples | Short command + viral thumbnails with views | First example | A cut every 3 s, mechanism phrase repeated 4 times | Shows video 1 already reused in another niche: wear-out signal (HYPOTHÈSE) | 55 s, 151k, 10% |
+| 5 | Light-up valve caps; "the idea… / Vs… / the final product" | Absurd gesture on a supercar wheel, saturated purple | 2.25 s: the object falls | 7.8 s: music drop on the final product; 15 s: "also works on motorbikes" opens a 2nd audience | Close-up installation (removes "is it complicated?"); night result on 2 vehicles | 17.6 s, 2.2M, 9.6% |
+| 6 | Educational compilation of 3 named hooks (not an ad) | Overloaded truck heading for a bridge | Imminent collision | New hook every 6 s | 3 mechanisms: tension, gamification ("which one do I order?" then "all"), fake Snapchat-style message from a friend | 18.9 s, 683k, 4.4% |
+| 7 | Magnetic false eyelashes; reply to a comment + demonstration | Two strips sticking together on their own (magnet visible); "reply to comment" bubble from a celebrity account | 1.8 s: move to the eye in extreme close-up | 6.5 s: result and "link in bio" | Demonstration without a cut; the question asked (waterproof?) is never shown | 8.7 s, 7.6M, 1.3% |
+| 8 | Shower visor for eyelash extensions; demonstration in situation | Unknown flexible object unrolled in front of the face | Putting it on and strap | 2.95 s: cut to the shower; 4 s: music rises | Before, during, after, same person; word to comment: 1,866 comments | 10.7 s, 6.1M, 3.3% |
+| 9 | Handmade crochet plush; sped-up making | Needle near the eye, close-up | One shot per second | 10 cuts out of 18 on a music beat (against about 27% by chance, ESTIMÉ) | Reveal of the finished plush in the workshop; real dated sale in the description | 25 s, 4.9M, 10.4% |
+| 10 | Automatic garment steamer; timeline of eras (1843 / 1943 / 2027) | Strange old iron over a pot | Second era | 5 s: jump to the "future"; 12 s: the shirt inflates ("wow" moment) | Creases disappearing continuously; 1.1 s per shot, the fastest | 19.9 s, 26.9M, 1.2% |
 
-Liens : 1 https://www.tiktok.com/@getdoofus/video/7701850737361308959 · 2 https://www.tiktok.com/@lunoopets/video/7678759435069607176 · 3 https://www.tiktok.com/@cub_forest/video/7710172354369899807 · 4 https://vm.tiktok.com/ZGdXEdNGd/ · 5 https://vm.tiktok.com/ZN8uHDb3j/ · 6 https://vm.tiktok.com/ZN8uHf2PM/ · 7 https://vm.tiktok.com/ZN8ucvU52/ · 8 https://vm.tiktok.com/ZN8ucoSoM/ · 9 https://vm.tiktok.com/ZN8uoNPBd/ · 10 https://vm.tiktok.com/ZN8uuaYMK/
+Links: 1 https://www.tiktok.com/@getdoofus/video/7701850737361308959 · 2 https://www.tiktok.com/@lunoopets/video/7678759435069607176 · 3 https://www.tiktok.com/@cub_forest/video/7710172354369899807 · 4 https://vm.tiktok.com/ZGdXEdNGd/ · 5 https://vm.tiktok.com/ZN8uHDb3j/ · 6 https://vm.tiktok.com/ZN8uHf2PM/ · 7 https://vm.tiktok.com/ZN8ucvU52/ · 8 https://vm.tiktok.com/ZN8ucoSoM/ · 9 https://vm.tiktok.com/ZN8uoNPBd/ · 10 https://vm.tiktok.com/ZN8uuaYMK/
 
-Porte des 3 s (SKILL, porte 2) : les vidéos 2, 5 et 10 sont des STRUCTURES en EXCEPTION (raté ou vieille méthode d'abord) : le produit lui-même arrive à environ 5 s (2 : « VS » ; 10 : « aujourd'hui ») et à 7,8 s (5 : produit final), donc sous 8 s (seconde ESTIMÉE sur les planches du 28/11). Les 5 autres vidéos produit (1, 3, 7, 8, 9) montrent l'objet (produit, paquet, matière ou geste) avant 3 s ; 4 et 6 ne sont pas des pubs produit.
+3 s gate (SKILL, gate 2): videos 2, 5 and 10 are STRUCTURES under EXCEPTION (failure or old method first): the product itself arrives at about 5 s (2: "VS"; 10: "today") and at 7.8 s (5: final product), so under 8 s (second ESTIMÉ on the contact sheets of 28/11). The 5 other product videos (1, 3, 7, 8, 9) show the object (product, package, material or gesture) before 3 s; 4 and 6 are not product ads.
 
-Ce que « marche » veut dire ici : ces vidéos font des VUES en organique TikTok ; leurs ventes et leur durée en pub sont INCONNUES. Deux des dix ne sont pas des pubs produit (4 coach, 6 compilation éducative). Les constantes du §2 valent pour l'organique TikTok seulement, tant que des pubs Meta payantes n'ont pas été décortiquées (§6).
+What "works" means here: these videos get VIEWS in TikTok organic; their sales and their duration as ads are INCONNU. Two of the ten are not product ads (4 coach, 6 educational compilation). The constants of §2 hold for TikTok organic only, as long as paid Meta ads have not been dissected (§6).
 
-## 2. Ce que les 8 vidéos produit organiques qui font des vues ont en commun (classé)
-1. Mouvement dès 0 s, produit ou problème visible en 1re seconde, ni logo ni visage qui parle : 8 sur 8 (VÉRIFIÉ).
-2. Montrer le produit qui marche, en continu, sans le dire : 8 sur 8 (VÉRIFIÉ).
-3. Une seule phrase écrite en haut, toute la vidéo, sans voix off : 7 sur 8 (VÉRIFIÉ).
-4. Contraste avant le produit (raté, vieille méthode, sceptique, problème vécu) : 6 sur 8 (VÉRIFIÉ).
-5. Musique qui monte sur la révélation : 6 sur 8 (ESTIMÉ ; VÉRIFIÉ +15 dB pour la 1).
-6. Court : 9 à 25 s, la moitié sous 14 s ; fin sur le plus beau plan : 8 sur 8 (VÉRIFIÉ).
-7. Offre absente de la vidéo (appel dans la description ou mot à commenter) : 8 sur 8 en organique (VÉRIFIÉ). En pub payante, prévoir l'appel et l'offre en fin.
-8. Le public se reconnaît (nommé dans le texte ou montré dans sa scène) : 7 sur 8.
-9. Variantes dans le même cadre : 3 sur 8.
-10. Coupes calées sur la musique : nettes dans 1 seule (la 9).
-11. Autorité empruntée : 1 pub, authenticité INCONNUE.
-La structure « l'idée ratée / VS / le résultat » apparaît chez deux marques à 3 mois d'écart (27/08 et 23/11/2026) : format qui circule (fréquence réelle INCONNUE), donc à surveiller pour l'usure.
+## 2. What the 8 organic product videos that get views have in common (ranked)
+1. Movement from 0 s, product or problem visible in the 1st second, no logo and no talking face: 8 out of 8 (VÉRIFIÉ).
+2. Show the product working, continuously, without saying it: 8 out of 8 (VÉRIFIÉ).
+3. A single sentence written at the top, the whole video, no voice-over: 7 out of 8 (VÉRIFIÉ).
+4. Contrast before the product (failure, old method, sceptic, lived problem): 6 out of 8 (VÉRIFIÉ).
+5. Music rising on the reveal: 6 out of 8 (ESTIMÉ; VÉRIFIÉ +15 dB for no. 1).
+6. Short: 9 to 25 s, half of them under 14 s; ends on the most beautiful shot: 8 out of 8 (VÉRIFIÉ).
+7. Offer absent from the video (call to action in the description or word to comment): 8 out of 8 in organic (VÉRIFIÉ). In a paid ad, plan the call to action and the offer at the end.
+8. The audience recognises itself (named in the text or shown in its own scene): 7 out of 8.
+9. Variants in the same framing: 3 out of 8.
+10. Cuts timed to the music: clear in only 1 (no. 9).
+11. Borrowed authority: 1 ad, authenticity INCONNUE.
+The structure "the failed idea / VS / the result" appears at two brands 3 months apart (27/08 and 23/11/2026): a format that is circulating (real frequency INCONNUE), so watch it for wear-out.
 
-## 3. Les deux cas où l'œil se trompe
-- **Vidéo 7 (célébrité)** : le propriétaire y a vu « la preuve d'une top modèle ». À l'écran : seulement le nom de compte dans la bulle ; la personne filmée n'est jamais présentée comme elle ; authenticité du commentaire INCONNUE (aucun article liant la marque et la célébrité trouvé le 28/11). Le levier réel : la confiance arrive avant la démonstration, et la question est celle que la cliente se pose. Version honnête : répondre en vidéo au vrai commentaire d'un vrai client, ou d'une personne connue seulement si elle a vraiment commenté et qu'on a le droit de l'utiliser.
-- **Vidéo 9 (doux, mignon)** : le propriétaire a noté « hook rapide en tempo avec la musique » : confirmé par la mesure (10 coupes sur 18 sur un temps). Le « fait main » ne se transpose pas à un produit qu'on n'a pas fabriqué.
+## 3. The two cases where the eye gets it wrong
+- **Video 7 (celebrity)**: the owner saw in it "proof from a top model". On screen: only the account name in the bubble; the person filmed is never presented as that celebrity; authenticity of the comment INCONNUE (no article linking the brand and the celebrity found on 28/11). The real lever: trust arrives before the demonstration, and the question is the one the customer is asking herself. Honest version: reply on video to a real comment from a real customer, or from a well-known person only if they really commented and you have the right to use it.
+- **Video 9 (soft, cute)**: the owner noted "fast hook in tempo with the music": confirmed by measurement (10 cuts out of 18 on a beat). "Handmade" does not carry over to a product you did not make.
 
-## 4. Posts X d'e-commerçants (lus le 28/11, vidéos non regardées)
-Chiffres des auteurs = affirmations de vendeurs de tutoriels ou d'outils : ESTIMÉ au mieux. 4 posts sur 9 sont des appâts à engagement (« commente X »), ignorés.
-| Post | Mécanisme retenu | Où il sert |
+## 4. X posts by e-commerce sellers (read on 28/11, videos not watched)
+Authors' figures = claims by sellers of tutorials or tools: ESTIMÉ at best. 4 posts out of 9 are engagement bait ("comment X"), ignored.
+| Post | Mechanism retained | Where it serves |
 |---|---|---|
-| Drama ads (@eliasrrecom, 27/10/2026) | Mini-feuilleton émotionnel : conflit, effondrement ou choc lisible en une image dès 0 s ; signal « commentaires qui réclament la suite » | formats.md (drama), analyse-10s.md §4 ; fiction jouée seulement |
-| Cible élargie (@Diego_exits, 09/10/2026) | Parler à un sous-public qui a déjà le rituel avec un produit qui le dessert ; pub dessin animé en 10 temps ; texte et titre fixes, seule la créa change | angles.md, plan de test |
-| Formats statiques S à F (@Ecombos_Ai, 10/10/2026) | Plus le format ressemble à une preuve d'un tiers, plus il monte ; badge creux et faux produit IA en bas | formats.md §3 (HYPOTHÈSE) |
-| Pubs images natives (@Ecombos_Ai, 16/10/2026) | « Pas X, pas Y (déjà essayé) → la vraie raison → la solution » ; la zone qu'on ne voit jamais rendue visible | hooks.md, formats.md |
-| Pubs IA (@qwertyu_alex, 17/10/2026) | Un message, beaucoup de styles (réaliste, 3D, 2D, pâte à modeler, organe personnifié) ; le son comme variable de test | plan de test |
-| Dessin animé (@theodorsan, 21/10/2026) | Bénéfice transformé en blague sans dialogue (« même le plus improbable en veut ») ; personnages récurrents en série | formats.md |
-| Explicatif animé (@CEO_Vlad, 26/10/2026) | Montrer le mécanisme invisible ; un seul personnage du début à la fin | formats.md |
-| Grands-parents (@CEO_Vlad, 23/10/2026) | Le visage que la niche n'utilise pas casse le motif ; 7 variantes par type de produit ; script de 30 à 45 s ; test « même script, autre visage » ; jamais présenté comme un vrai client | hooks.md (visage inattendu), formats.md §4 |
-| Rayon de supermarché (@EyeforRetail_, 09/10/2026) | Répétition de l'emballage par variante = présence | faible ; visuel de lot |
+| Drama ads (@eliasrrecom, 27/10/2026) | Emotional mini-serial: conflict, breakdown or shock readable in one image from 0 s; signal "comments demanding the next part" | formats.md (drama), analyse-10s.md §4; acted fiction only |
+| Broadened target (@Diego_exits, 09/10/2026) | Talk to a sub-audience that already has the ritual with a product that serves it badly; cartoon ad in 10 beats; fixed text and title, only the creative changes | angles.md, test plan |
+| Static formats S to F (@Ecombos_Ai, 10/10/2026) | The more the format looks like third-party proof, the higher it ranks; hollow badge and fake AI product at the bottom | formats.md §3 (HYPOTHÈSE) |
+| Native image ads (@Ecombos_Ai, 16/10/2026) | "Not X, not Y (already tried) → the real reason → the solution"; the area you never see made visible | hooks.md, formats.md |
+| AI ads (@qwertyu_alex, 17/10/2026) | One message, many styles (realistic, 3D, 2D, modelling clay, personified organ); sound as a test variable | test plan |
+| Cartoon (@theodorsan, 21/10/2026) | Benefit turned into a joke without dialogue ("even the most unlikely one wants it"); recurring characters as a series | formats.md |
+| Animated explainer (@CEO_Vlad, 26/10/2026) | Show the invisible mechanism; a single character from start to finish | formats.md |
+| Grandparents (@CEO_Vlad, 23/10/2026) | The face the niche does not use breaks the pattern; 7 variants per product type; 30 to 45 s script; test "same script, different face"; never presented as a real customer | hooks.md (unexpected face), formats.md §4 |
+| Supermarket shelf (@EyeforRetail_, 09/10/2026) | Repetition of the packaging per variant = presence | weak; bundle visual |
 
-## 5. À ajouter (manque connu au 2026-11-28)
-- **Condition de complétude du skill : au moins 10 pubs Meta PAYANTES relevées et datées**, actives en France depuis plus de 30 jours, sur 3 verticaux au moins (dont la niche de la boutique et 2 voisines), chacune décortiquée avec la fiche d'analyse-10s.md. Tant qu'elles manquent, les gabarits de ce fichier reposent sur de l'organique : chaque plan le dit en une ligne (« gabarits non prouvés en payant »).
-- Protocole de relevé (30 minutes, gratuit ; consultation sans compte pour les pubs actives en UE : ESTIMÉ, à confirmer au premier relevé) : Bibliothèque publicitaire Meta, pays France, « toutes les pubs », mot-clé de la catégorie ; garder une pub si « diffusion commencée le » date de plus de 30 jours ET plusieurs variantes ; noter annonceur, date de début, nombre de variantes, portée UE si affichée, plateformes, 3 premières secondes, format, offre, page d'arrivée, date du relevé. Durée et variantes disent « l'annonceur continue de payer », jamais « elle est rentable » (ESTIMÉ).
-- État au 2026-11-28 : NON FAIT. Cause : la Bibliothèque refuse la lecture automatique (HTTP 403 au WebFetch du 28/11/2026). Solution : relevé dans un navigateur par l'agent de veille ou le propriétaire, puis lignes ajoutées ici avec leur date. Même état pour le TikTok Creative Center (`tendances.md`).
-- Jeu de contrôle non circulaire : 3 à 5 pubs qui ne sont PAS dans ce fichier. Protocole : le propriétaire écrit son avis (ça marche ou non, pourquoi, en 3 lignes) AVANT de lire la fiche ; on compare point par point ; chaque écart corrige la grille. Tant que ce contrôle n'est pas fait, la grille « reconnaît » plus qu'elle ne « voit ».
+## 5. To add (known gap as of 2026-11-28)
+- **Completeness condition of the skill: at least 10 PAID Meta ads recorded and dated**, active in France for more than 30 days, across at least 3 verticals (including the store's niche and 2 neighbouring ones), each dissected with the analyse-10s.md sheet. As long as they are missing, the templates in this file rest on organic: each plan says so in one line ("templates not proven in paid").
+- Recording protocol (30 minutes, free; viewing without an account for ads active in the EU: ESTIMÉ, to confirm at the first recording): Meta Ad Library, country France, "all ads", category keyword; keep an ad if "started running on" is more than 30 days old AND several variants; note advertiser, start date, number of variants, EU reach if shown, platforms, first 3 seconds, format, offer, landing page, recording date. Duration and variants say "the advertiser keeps paying", never "it is profitable" (ESTIMÉ).
+- State as of 2026-11-28: NOT DONE. Cause: the Library refuses automated reading (HTTP 403 on WebFetch of 28/11/2026). Solution: recording in a browser by the monitoring agent or the owner, then rows added here with their date. Same state for the TikTok Creative Center (`tendances.md`).
+- Non-circular control set: 3 to 5 ads that are NOT in this file. Protocol: the owner writes their opinion (does it work or not, why, in 3 lines) BEFORE reading the sheet; compare point by point; each gap corrects the grid. As long as this check is not done, the grid "recognises" more than it "sees".

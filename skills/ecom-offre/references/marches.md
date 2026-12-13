@@ -1,93 +1,93 @@
-Version 0.7.0, 2026-11-28. À charger dès que l'offre se fait pour un marché que le projet nomme ou qu'il ne nomme pas : `calendrier-offres.md` (calendrier commercial français), `garantie-livraison.md` et `construire-offre.md` §6 (droit français) ne valent que pour la France. Marché, devise, statut fiscal, origine du fournisseur : lus dans le projet (`strategie/`, DECISIONS.md, `administratif/`), jamais « France » ni « micro-entreprise » par défaut ; rien d'écrit : poser la question ou présenter les options avec leur conséquence sur la marge (§1). Atlas général : `expert-ecom/references/marches-monde.md` (écrit par un autre agent ; absent : le dire). Étiquettes : VÉRIFIÉ seulement pour une page ouverte ce jour ; sinon ESTIMÉ ou HYPOTHÈSE ; INCONNU quand rien n'est trouvé.
+Version 0.7.0, 2026-11-28. Load as soon as the offer is made for a market the project names or does not name: `calendrier-offres.md` (French commercial calendar), `garantie-livraison.md` and `construire-offre.md` §6 (French law) hold only for France. Market, currency, tax status, supplier origin: read in the project (`strategie/`, DECISIONS.md, `administratif/`), never "France" or "micro-enterprise" by default; nothing written: ask the question or present the options with their consequence on margin (§1). General atlas: `expert-ecom/references/marches-monde.md` (written by another agent; absent: say so). Labels: VÉRIFIÉ only for a page opened that day; otherwise ESTIMÉ or HYPOTHÈSE; INCONNU when nothing is found.
 
-# L'offre selon le marché
+# The offer by market
 
-## 1. Les paramètres de marché à écrire dans OFFRE.md (section 3, bloc JSON) avant tout calcul
-| Clé du bloc | Sens | Si absente |
+## 1. Market parameters to write in OFFRE.md (section 3, JSON block) before any calculation
+| Block key | Meaning | If absent |
 |---|---|---|
-| `marche` | pays ou zone de vente | demander ; le script alerte |
-| `devise` | devise de vente et des montants du bloc | demander ; le script alerte |
-| `tva_pire_cas_pct` (ou `taux_tva_vente_pct`, clé de pnl.py) | taux de TVA, GST ou taxe de vente à retirer du prix si la boutique y est assujettie | le script prend 20 % comme repli d'exemple, signalé : à remplacer |
-| `statut_tva` | `franchise`, `assujetti` ou `taxe_en_sus` (prix hors taxe, taxe de vente ajoutée à la caisse : États-Unis, Canada) selon le statut lu dans `administratif/` ; même vocabulaire que `expert-ecom/scripts/pnl.py` | question au propriétaire |
-| `origine` | `hors_UE` ou `importe` (pire cas) ; fournisseur dans la zone de vente : `UE`, `domestique`, `meme_zone` ou `local` (ni droits ni TVA du flux) | `hors_UE` dit comme pire cas |
-| `seuil_forfait_douane` | valeur d'un colis au-delà de laquelle le forfait ou la franchise du marché ne vaut plus | 150 (valeur d'exemple) : à remplacer |
-| `tva_import_tranchee` | décision écrite sur la TVA du flux d'import ; `non_applicable` si aucun import taxé | colonne pire cas TVA |
-Aucune valeur n'est une décision tant qu'un fichier du projet ne la porte ; « défaut du pack » à côté d'un chiffre non sourcé.
+| `marche` | sales country or zone | ask; the script alerts |
+| `devise` | sales currency and currency of the block amounts | ask; the script alerts |
+| `tva_pire_cas_pct` (or `taux_tva_vente_pct`, key of pnl.py) | VAT, GST or sales tax rate to remove from price if the store is liable | the script takes 20% as example fallback, flagged: replace it |
+| `statut_tva` | `franchise`, `assujetti` or `taxe_en_sus` (price excluding tax, sales tax added at checkout: United States, Canada) according to status read in `administratif/`; same vocabulary as `expert-ecom/scripts/pnl.py` | question to the owner |
+| `origine` | `hors_UE` or `importe` (worst case); supplier in the sales zone: `UE`, `domestique`, `meme_zone` or `local` (no flow duties or VAT) | `hors_UE` stated as worst case |
+| `seuil_forfait_douane` | parcel value beyond which the market's flat rate or exemption no longer holds | 150 (example value): replace it |
+| `tva_import_tranchee` | written decision on import-flow VAT; `non_applicable` if no taxed import | worst-case VAT column |
+No value is a decision until a project file carries it; "pack default" next to an unsourced figure.
 
-## 2. Prix, devise et taxe : ce que le prix contient selon le marché
-| Marché | Le prix affiché inclut-il la taxe ? | Conséquence sur la marge | Habitude de prix (ESTIMÉ, HYPOTHÈSE d'opérateur) |
+## 2. Price, currency and tax: what the price contains by market
+| Market | Does the displayed price include tax? | Consequence on margin | Pricing habit (ESTIMÉ, operator HYPOTHÈSE) |
 |---|---|---|---|
-| États-Unis | non : la taxe de vente s'ajoute à la caisse ; la boutique collecte seulement dans les États où elle a un « nexus » (seuil économique le plus fréquent : 100 000 $ de ventes, ou 200 opérations selon l'État ; Californie, New York, Texas : 500 000 $ ; Alabama et Mississippi : 250 000 $ ; extrait de recherche 2026 non ouvert, ESTIMÉ) | la marge se calcule sur le prix affiché ; la taxe est collectée pour l'État, pas un revenu | prix en .99 ou .95 ; paliers ronds en cadeau |
-| Canada | non (TPS, TVH, TVP, TVQ selon la province) | idem ; seuil d'inscription à la TPS de 30 000 CAD de ventes canadiennes (ESTIMÉ) | .99 |
-| Royaume-Uni | oui (TVA 20 %) ; une boutique étrangère vendant des envois de 135 £ ou moins collecte la TVA britannique à la caisse (régime en place depuis 2021, ESTIMÉ) | retirer la TVA du prix si la boutique est assujettie | .99 ou .95 |
-| UE | oui (TVA du pays de livraison, de 17 % à 27 %) ; guichet unique (OSS et IOSS) pour les envois de 150 € ou moins | retirer la TVA du pays de livraison, taux différent par pays : une grille par pays ; seuil de 10 000 € de ventes transfrontalières à l'UE avant d'appliquer la TVA du pays du client (ESTIMÉ) | France .90 ou .99 ; Allemagne .95 ou .99 ; prix psychologiques courants |
-| Suisse | oui (TVA 8,1 % : ESTIMÉ) ; seuil de 100 000 CHF (VÉRIFIÉ, estv.admin.ch, 28/11/2026) | idem | prix arrondis, souvent .00 ou .90 |
-| Australie, Nouvelle-Zélande | oui (GST 10 % et 15 % : ESTIMÉ) ; vendeur étranger inscrit à partir de 75 000 AUD sur 12 mois (extrait ATO non ouvert, ESTIMÉ) | idem | .95 ou .99 |
-| Golfe | oui (TVA 5 % et 15 % : ESTIMÉ) | idem ; prix en monnaie locale (AED, SAR) ou en dollars | prix ronds ; promotions fortes à date fixe |
-| Amérique latine | oui, avec des impôts d'importation lourds au Brésil (INCONNU pour le détail) | les droits à la livraison cassent la marge ou la conversion : devis dédouané | paiement en N fois sans frais affiché |
-Règles de calcul : (1) on compare toujours deux lignes, le prix toutes taxes comprises et le prix hors taxe ; (2) l'encaissé se lit après retrait de la taxe pour une boutique assujettie, sans retrait pour une franchise (le script le fait avec `tva_vente_pct`) ; (3) un prix en devise étrangère porte un taux de change daté et une marge de change (ESTIMÉ : 1 à 3 % de frais de conversion chez le prestataire, à lire dans la boutique) ; (4) un prix unique converti « au jour » varie : fixer des prix locaux par marché, jamais une conversion automatique non lue.
+| United States | no: sales tax is added at checkout; the store collects only in states where it has a "nexus" (most frequent economic threshold: 100,000 $ in sales, or 200 transactions depending on state; California, New York, Texas: 500,000 $; Alabama and Mississippi: 250,000 $; 2026 search excerpt not opened, ESTIMÉ) | margin is calculated on the displayed price; tax is collected for the state, not revenue | prices ending .99 or .95; round tiers as gift |
+| Canada | no (GST, HST, PST, QST depending on province) | same; GST registration threshold of 30,000 CAD of Canadian sales (ESTIMÉ) | .99 |
+| United Kingdom | yes (VAT 20%); a foreign store selling consignments of 135 £ or less collects British VAT at checkout (regime in place since 2021, ESTIMÉ) | remove VAT from price if the store is liable | .99 or .95 |
+| EU | yes (VAT of the delivery country, 17% to 27%); one-stop shop (OSS and IOSS) for consignments of 150 € or less | remove delivery-country VAT, rate differs by country: one grid per country; threshold of 10,000 € of cross-border EU sales before applying the customer's country VAT (ESTIMÉ) | France .90 or .99; Germany .95 or .99; common psychological prices |
+| Switzerland | yes (VAT 8.1%: ESTIMÉ); threshold of 100,000 CHF (VÉRIFIÉ, estv.admin.ch, 28/11/2026) | same | rounded prices, often .00 or .90 |
+| Australia, New Zealand | yes (GST 10% and 15%: ESTIMÉ); foreign seller registered from 75,000 AUD over 12 months (ATO excerpt not opened, ESTIMÉ) | same | .95 or .99 |
+| Gulf | yes (VAT 5% and 15%: ESTIMÉ) | same; price in local currency (AED, SAR) or dollars | round prices; strong promotions on fixed dates |
+| Latin America | yes, with heavy import taxes in Brazil (INCONNU for detail) | duties on delivery break margin or conversion: landed-cost quote | payment in N interest-free instalments displayed |
+Calculation rules: (1) always compare two lines, the price including all taxes and the price excluding tax; (2) the amount collected is read after removing tax for a liable store, without removal for a franchise (the script does this with `tva_vente_pct`); (3) a price in foreign currency carries a dated exchange rate and an exchange margin (ESTIMÉ: 1 to 3% conversion fees at the provider, to read in the store); (4) a single price converted "at the day's rate" varies: set local prices per market, never an unread automatic conversion.
 
-## 3. Coût de livraison, droits et douane par marché (la ligne « transport » et « droits » du bloc JSON)
-| Marché | Ce qui change | Étiquette |
+## 3. Delivery cost, duties and customs by market (the "transport" and "duties" lines of the JSON block)
+| Market | What changes | Label |
 |---|---|---|
-| États-Unis | exonération de droits sur les petits colis supprimée : suspension de l'exonération « de minimis » (800 $) pour les envois hors voie postale par décision du 24 juin 2026, pour les envois postaux à partir du 24 juillet 2026 ; droits de douane du tarif en vigueur payés à l'import (sujets à variation rapide) ; devis dédouané, boutique ou transporteur déclarant | ESTIMÉ (extraits Federal Register et cabinets, non ouverts) ; à revérifier avant chaque offre |
-| Union européenne | droit forfaitaire de 3 € par article distinct (par code tarifaire) pour les colis de 150 € ou moins, du 1er juillet 2026 au 1er juillet 2028, payé par le vendeur ou l'importateur ; TVA via IOSS ou à la livraison ; au-dessus de 150 € : droits normaux | VÉRIFIÉ (commission.europa.eu, 28/11/2026) pour le forfait ; la France annonce un frais de traitement distinct par colis : INCONNU ici, ligne à rouvrir |
-| Royaume-Uni | exonération de droits de 135 £ en cours de suppression (annoncée le 13/07/2026, date d'effet INCONNUE : la page ne la donne pas) ; la TVA s'applique déjà à toutes les valeurs | VÉRIFIÉ (gov.uk) pour l'annonce |
-| Canada | franchise limitée aux envois de 20 CAD ou moins ; au-delà, droits et taxes à l'import (ESTIMÉ) | ESTIMÉ |
-| Australie | GST collectée par la boutique pour les envois de 1 000 AUD ou moins ; au-dessus, perçue à la frontière | ESTIMÉ (extrait ATO non ouvert) |
-| Suisse | petits envois exonérés tant que la boutique n'est pas assujettie ; au-delà du seuil, tout envoi porte la TVA suisse | VÉRIFIÉ (estv.admin.ch) pour le seuil |
-| Golfe, Amérique latine | seuils de franchise et droits propres à chaque pays | INCONNU : devis transporteur obligatoire |
-La livraison offerte au-delà d'un seuil se calcule en devise et par marché : seuil = au-dessus du panier moyen de ce marché (`garantie-livraison.md` §3, qui suit la même méthode) ; la valeur de ce seuil n'est jamais copiée d'un marché à l'autre (États-Unis : seuils souvent de 50 à 100 $, Europe : 50 à 100 €, HYPOTHÈSE d'opérateur à tester).
-Mode de livraison à l'étranger : DDP (la boutique paie droits et taxes, prix « tout compris » au client) ou DDU (le client paie à la livraison : refus de colis et mauvaise note fréquents, HYPOTHÈSE d'opérateur) ; l'offre écrit lequel et le coût des deux.
+| United States | duty exemption on small parcels removed: suspension of the "de minimis" exemption (800 $) for non-postal consignments by decision of 24 June 2026, for postal consignments from 24 July 2026; customs duties of the tariff in force paid at import (subject to rapid change); landed quote, store or carrier declaring | ESTIMÉ (Federal Register and law firm excerpts, not opened); re-verify before each offer |
+| European Union | flat duty of 3 € per distinct item (per tariff code) for parcels of 150 € or less, from 1 July 2026 to 1 July 2028, paid by the seller or importer; VAT via IOSS or on delivery; above 150 €: normal duties | VÉRIFIÉ (commission.europa.eu, 28/11/2026) for the flat duty; France announces a separate handling fee per parcel: INCONNU here, line to reopen |
+| United Kingdom | 135 £ duty exemption being removed (announced 13/07/2026, effective date INCONNUE: the page does not give it); VAT already applies to all values | VÉRIFIÉ (gov.uk) for the announcement |
+| Canada | exemption limited to consignments of 20 CAD or less; above, import duties and taxes (ESTIMÉ) | ESTIMÉ |
+| Australia | GST collected by the store for consignments of 1,000 AUD or less; above, collected at the border | ESTIMÉ (ATO excerpt not opened) |
+| Switzerland | small consignments exempt as long as the store is not liable; beyond the threshold, every consignment carries Swiss VAT | VÉRIFIÉ (estv.admin.ch) for the threshold |
+| Gulf, Latin America | exemption thresholds and duties specific to each country | INCONNU: carrier quote mandatory |
+Free shipping above a threshold is calculated in currency and per market: threshold = above that market's average cart (`garantie-livraison.md` §3, which follows the same method); the value of this threshold is never copied from one market to another (United States: thresholds often 50 to 100 $, Europe: 50 to 100 €, operator HYPOTHÈSE to test).
+Delivery mode abroad: DDP (store pays duties and taxes, "all included" price to the customer) or DDU (customer pays on delivery: parcel refusal and bad rating frequent, operator HYPOTHÈSE); the offer writes which one and the cost of both.
 
-## 4. Moyens de paiement et coût (ligne `paiement_pct` et `paiement_fixe`)
-Chaque moyen a son coût propre : cartes, PayPal, paiement fractionné (Klarna, Afterpay, Affirm), iDEAL, Bancontact, BLIK, TWINT, Pix, paiement à la livraison. Valeurs : lues dans le tableau de bord du prestataire pour CE pays (jamais une moyenne d'un autre pays) ; sans lecture, HYPOTHÈSE avec l'écart ±1 point dans les sensibilités du script. Le paiement fractionné coûte souvent plus que la carte (HYPOTHÈSE d'opérateur : 3 à 6 % du panier) mais relève le panier ; il se chiffre comme une mécanique. Paiement à la livraison : ajouter frais du transporteur, taux de refus (HYPOTHÈSE d'opérateur 15 à 30 % selon le marché) et retour du colis dans le coût par commande réelle. Les moyens par marché : `ecom-page-produit/references/marches.md` §4.
+## 4. Payment methods and cost (line `paiement_pct` and `paiement_fixe`)
+Each method has its own cost: cards, PayPal, instalments (Klarna, Afterpay, Affirm), iDEAL, Bancontact, BLIK, TWINT, Pix, cash on delivery. Values: read in the provider's dashboard for THIS country (never an average from another country); without reading, HYPOTHÈSE with the ±1 point spread in the script's sensitivities. Instalments often cost more than card (operator HYPOTHÈSE: 3 to 6% of cart) but raise the cart; costed as a mechanic. Cash on delivery: add carrier fees, refusal rate (operator HYPOTHÈSE 15 to 30% depending on market) and parcel return into the cost per real order. Methods per market: `ecom-page-produit/references/marches.md` §4.
 
-## 5. Garantie, retours et rétractation : la promesse selon le droit du pays
-| Marché | Droit minimal que l'offre ne peut pas retirer | Conséquence sur l'offre |
+## 5. Guarantee, returns and withdrawal: the promise according to country law
+| Market | Minimum right the offer cannot remove | Consequence on the offer |
 |---|---|---|
-| UE | 14 jours de rétractation pour la vente à distance (délai étendu à 12 mois si l'information manque), garantie légale de conformité de 2 ans, bouton de rétractation en ligne depuis le 19 juin 2026 (VÉRIFIÉ, source secondaire : hlc.com) | une garantie commerciale s'ajoute, ne remplace pas ; frais de retour : le consommateur peut les supporter s'il en est informé ; produit personnalisé exclu |
-| Royaume-Uni | 14 jours d'annulation (Consumer Contracts Regulations) ; droits du Consumer Rights Act sur la qualité | idem |
-| États-Unis | aucun droit fédéral de rétractation ; la politique de retour est une promesse commerciale à tenir, publiée ; garantie écrite soumise à la loi Magnuson-Moss | le « satisfait ou remboursé » est un choix d'offre, donc un coût à chiffrer ; son absence réduit la conversion (HYPOTHÈSE d'opérateur) |
-| Canada | variable par province (Québec : loi de protection du consommateur) | politique écrite par province si ventes ciblées |
-| Australie, Nouvelle-Zélande | garanties du consommateur non excluables ; interdit d'écrire « pas de remboursement » | la garantie de l'offre s'ajoute ; ne jamais la contredire |
-| Suisse | pas de rétractation légale pour la vente en ligne de biens (ESTIMÉ) | retour = promesse commerciale |
-| Golfe, Amérique latine | règles locales (Brésil : 7 jours de rétractation à distance, ESTIMÉ) | INCONNU : à instruire par pays |
-Le coût d'un retour (port aller et retour, remise en stock ou perte, perte du produit) entre dans le CM2 du palier ; un taux de retour par niche est lu dans la boutique, jamais pris d'un autre marché (HYPOTHÈSE d'opérateur : la mode a le taux le plus haut, la consommable le plus bas).
+| EU | 14 days of withdrawal for distance selling (extended to 12 months if information is missing), 2-year legal guarantee of conformity, online withdrawal button since 19 June 2026 (VÉRIFIÉ, secondary source: hlc.com) | a commercial guarantee adds, does not replace; return costs: the consumer may bear them if informed; personalised product excluded |
+| United Kingdom | 14 days to cancel (Consumer Contracts Regulations); Consumer Rights Act rights on quality | same |
+| United States | no federal right of withdrawal; the return policy is a commercial promise to keep, published; written warranty subject to the Magnuson-Moss Act | "satisfaction or money back" is an offer choice, hence a cost to quantify; its absence reduces conversion (operator HYPOTHÈSE) |
+| Canada | varies by province (Quebec: consumer protection law) | written policy per province if targeted sales |
+| Australia, New Zealand | consumer guarantees cannot be excluded; forbidden to write "no refunds" | the offer guarantee adds; never contradict it |
+| Switzerland | no legal withdrawal for online sale of goods (ESTIMÉ) | return = commercial promise |
+| Gulf, Latin America | local rules (Brazil: 7 days of distance withdrawal, ESTIMÉ) | INCONNU: to investigate per country |
+The cost of a return (shipping both ways, restocking or loss, product loss) enters the tier's CM2; a return rate by niche is read in the store, never taken from another market (operator HYPOTHÈSE: fashion has the highest rate, consumables the lowest).
 
-## 6. Calendrier commercial selon le marché (remplace le calendrier français hors France)
-| Événement | Marchés | Repère (ESTIMÉ ; dates à recalculer par script pour l'année) |
+## 6. Commercial calendar by market (replaces the French calendar outside France)
+| Event | Markets | Benchmark (ESTIMÉ; dates to recalculate by script for the year) |
 |---|---|---|
-| Black Friday et Cyber Monday | États-Unis (origine), UE, Royaume-Uni, Australie, Canada, Brésil ; « White Friday » dans le Golfe | quatrième vendredi de novembre ; ventes de pic de l'année dans la plupart des marchés |
-| Boxing Day | Royaume-Uni, Canada, Australie, NZ | 26 décembre |
-| Fête des mères | États-Unis, Canada, Australie : deuxième dimanche de mai ; Royaume-Uni : dimanche de la mi-carême (mars) ; France : dernier dimanche de mai ; Allemagne : deuxième dimanche de mai ; Espagne : premier dimanche de mai | fêtes différentes : jamais une date commune |
-| Fête des pères | États-Unis, Canada, Royaume-Uni : troisième dimanche de juin ; Australie et NZ : début septembre ; Allemagne : Ascension | idem |
-| Saint-Valentin | presque partout le 14 février | |
-| Ramadan et Aïd | Golfe et pays musulmans : dates lunaires qui avancent d'environ 11 jours par an | pic de ventes cadeaux, produits maison et mode ; calendrier lunaire à lire |
-| 11.11 (jour des célibataires) | Asie, repris dans le Golfe | |
-| Soldes d'État | France (fenêtres fixées par la loi), Italie et Espagne (régionales), Allemagne et Royaume-Uni : aucune fenêtre légale | une boutique qui s'adresse à la France n'annonce « soldes » que dans les fenêtres légales |
-| Retour à l'école | États-Unis : août ; Royaume-Uni : septembre ; Australie : janvier | |
-| Saint-Nicolas, Sinterklaas | Pays-Bas, Belgique : 5 décembre | cadeaux avant cette date |
-| Fête des enfants | Pologne : 1er juin | |
-| Noël | hémisphère nord : hiver ; Australie et NZ : été | produits de saison inversés |
-| Date limite de commande | par transporteur et par pays | script `calendrier-offres.md` §5 avec le délai du transporteur du pays, pas celui de la France |
-Une offre « événement » pour plusieurs marchés : une version par marché, avec sa date et sa devise.
+| Black Friday and Cyber Monday | United States (origin), EU, United Kingdom, Australia, Canada, Brazil; "White Friday" in the Gulf | fourth Friday of November; year's peak sales in most markets |
+| Boxing Day | United Kingdom, Canada, Australia, NZ | 26 December |
+| Mother's Day | United States, Canada, Australia: second Sunday of May; United Kingdom: mid-Lent Sunday (March); France: last Sunday of May; Germany: second Sunday of May; Spain: first Sunday of May | different holidays: never a common date |
+| Father's Day | United States, Canada, United Kingdom: third Sunday of June; Australia and NZ: early September; Germany: Ascension | same |
+| Valentine's Day | almost everywhere on 14 February | |
+| Ramadan and Eid | Gulf and Muslim countries: lunar dates advancing about 11 days per year | gift, home and fashion sales peak; lunar calendar to read |
+| 11.11 (Singles' Day) | Asia, adopted in the Gulf | |
+| State-regulated sales | France (windows set by law), Italy and Spain (regional), Germany and United Kingdom: no legal window | a store addressing France announces "soldes" only within legal windows |
+| Back to school | United States: August; United Kingdom: September; Australia: January | |
+| Saint Nicholas, Sinterklaas | Netherlands, Belgium: 5 December | gifts before this date |
+| Children's Day | Poland: 1 June | |
+| Christmas | northern hemisphere: winter; Australia and NZ: summer | seasonal products reversed |
+| Order deadline | by carrier and by country | script `calendrier-offres.md` §5 with the country carrier's delivery time, not France's |
+An "event" offer for several markets: one version per market, with its date and currency.
 
-## 7. Statut juridique de la vente et ce que cela change pour l'offre (le propriétaire décide ; l'agent chiffre)
-| Statut | Effet sur l'offre | Étiquette |
+## 7. Legal status of the sale and what it changes for the offer (the owner decides; the agent quantifies)
+| Status | Effect on the offer | Label |
 |---|---|---|
-| Micro-entreprise (France) | plafond de chiffre d'affaires annuel ; franchise de TVA tant qu'il n'est pas dépassé : pas de TVA de vente à retirer, mais aucune TVA récupérable ; vendre dans d'autres pays de l'UE au-delà de 10 000 € de ventes transfrontalières impose la TVA du pays du client (guichet unique) | ESTIMÉ ; règle chiffrée à relire : `expert-ecom/references/statut-fiscal-fr.md` |
-| Société en France (SASU, SAS, SARL) | TVA de vente reversée, TVA d'achat et de pub récupérée ; charges sociales du dirigeant hors du CM2 | ESTIMÉ |
-| Société américaine (LLC) | collecte de taxe de vente par État selon les seuils, numéro EIN, compte bancaire américain, paiements en dollars, pas de TVA ; retour d'argent vers un résident étranger : fiscalité à instruire (INCONNU, avis d'un comptable) | ESTIMÉ |
-| Société britannique (Ltd) | immatriculation possible à distance ; TVA à 20 % au-dessus du seuil d'inscription (90 000 £ en 2024 : ESTIMÉ, à rouvrir) | ESTIMÉ |
-| Société dans un autre pays (UAE zone franche, Estonie...) | coûts d'ouverture, domiciliation, comptabilité : non chiffrés ici | INCONNU |
-Ouvrir une société à l'étranger : jamais décidé ni exécuté par l'agent (création de compte, argent) ; il écrit la comparaison chiffrée (coûts d'ouverture et de tenue, TVA, banque, paiements) et la soumet au propriétaire (décision-business pour le verdict). Un statut non écrit dans le projet : question, jamais hypothèse silencieuse.
+| Micro-enterprise (France) | annual revenue cap; VAT exemption as long as not exceeded: no sales VAT to remove, but no VAT recoverable; selling in other EU countries beyond 10,000 € of cross-border sales imposes the customer's country VAT (one-stop shop) | ESTIMÉ; quantified rule to reread: `expert-ecom/references/statut-fiscal-fr.md` |
+| Company in France (SASU, SAS, SARL) | sales VAT remitted, purchase and ad VAT recovered; director's social charges outside CM2 | ESTIMÉ |
+| US company (LLC) | sales tax collection by state according to thresholds, EIN number, US bank account, payments in dollars, no VAT; repatriation of money to a foreign resident: tax to investigate (INCONNU, accountant's opinion) | ESTIMÉ |
+| British company (Ltd) | remote registration possible; VAT at 20% above registration threshold (90,000 £ in 2024: ESTIMÉ, to reopen) | ESTIMÉ |
+| Company in another country (UAE free zone, Estonia...) | opening, domiciliation, accounting costs: not quantified here | INCONNU |
+Opening a company abroad: never decided or executed by the agent (account creation, money); it writes the quantified comparison (opening and upkeep costs, VAT, bank, payments) and submits it to the owner (decision-business for the verdict). A status not written in the project: question, never a silent assumption.
 
-## 8. Règles de publicité qui contraignent l'offre (par marché)
-Une promesse d'offre (garantie, essai, « gratuit », prix barré) doit passer les règles de la plateforme ET du pays. Meta, Google et TikTok ont des politiques par catégorie (santé, finance, produits restreints) et par pays ; TikTok Shop n'est ouvert que dans certains pays (liste : à lire sur la plateforme à la date, INCONNU ici). Compléments : `ecom-ads/references` et `expert-ecom/references/regles-datees.md`. Allégations de santé, avant/après, remises « jusqu'à » et durées de promotion : règles de la zone (UE : annonce de réduction par rapport au prix le plus bas des 30 jours ; Royaume-Uni : prix tout compris et interdiction des faux avis depuis le 6 avril 2025, ESTIMÉ ; États-Unis : prix de comparaison réel et publicité véridique, règle des avis de la FTC en vigueur, pénalité civile pouvant dépasser 50 000 $ par infraction, extrait de recherche non ouvert, ESTIMÉ).
+## 8. Advertising rules constraining the offer (by market)
+An offer promise (guarantee, trial, "free", struck price) must pass the platform's AND the country's rules. Meta, Google and TikTok have policies by category (health, finance, restricted products) and by country; TikTok Shop is open only in certain countries (list: to read on the platform on the date, INCONNU here). Complements: `ecom-ads/references` and `expert-ecom/references/regles-datees.md`. Health claims, before/after, "up to" discounts and promotion durations: zone rules (EU: reduction announcement against the lowest price of the last 30 days; United Kingdom: all-inclusive price and ban on fake reviews since 6 April 2025, ESTIMÉ; United States: genuine comparison price and truthful advertising, FTC reviews rule in force, civil penalty possibly exceeding 50,000 $ per violation, search excerpt not opened, ESTIMÉ).
 
-## 9. Règles datées de ce fichier (à reporter dans `expert-ecom/references/regles-datees.md`)
-Forfait de 3 € dans l'UE (VÉRIFIÉ, 2026-11-28, à revérifier 2027-01-15) ; fin de l'exonération britannique (annoncée 2026-07-13, date d'effet INCONNUE, 2027-01-15) ; suspension de l'exonération « de minimis » aux États-Unis (ESTIMÉ, 2026-11-28, 2027-01-15) ; bouton de rétractation UE (2026-11-28, 2027-02-01) ; seuil suisse (2026-11-28, 2027-03-01) ; tous les autres taux et seuils de ce fichier : ESTIMÉ, 2026-11-28, à revérifier 2027-03-01.
+## 9. Dated rules of this file (to carry over to `expert-ecom/references/regles-datees.md`)
+3 € flat duty in the EU (VÉRIFIÉ, 2026-11-28, re-verify 2027-01-15); end of British exemption (announced 2026-07-13, effective date INCONNUE, 2027-01-15); suspension of the US "de minimis" exemption (ESTIMÉ, 2026-11-28, 2027-01-15); EU withdrawal button (2026-11-28, 2027-02-01); Swiss threshold (2026-11-28, 2027-03-01); all other rates and thresholds of this file: ESTIMÉ, 2026-11-28, re-verify 2027-03-01.
 
-## 10. Ce qui reste INCONNU
-Frais de traitement nationaux en plus du forfait européen ; date d'effet de la fin de l'exonération britannique ; taux de refus du paiement à la livraison dans le Golfe et en Amérique latine ; droits d'importation du Brésil et du Mexique ; règles locales de rétractation hors UE et Royaume-Uni ; exonération et seuils des pays nordiques hors UE.
+## 10. What remains INCONNU
+National handling fees on top of the European flat duty; effective date of the end of the British exemption; cash-on-delivery refusal rates in the Gulf and Latin America; Brazilian and Mexican import duties; local withdrawal rules outside the EU and United Kingdom; exemption and thresholds of non-EU Nordic countries.

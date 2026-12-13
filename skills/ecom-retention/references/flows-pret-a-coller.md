@@ -1,25 +1,25 @@
-Version 0.7.0, 2026-11-29. Textes originaux écrits pour ce skill (anti-copie : aucun modèle d'une source). À charger au geste 4 du SKILL : l'agent COPIE le bloc de la langue de la boutique, remplace chaque `<A_REMPLIR : ...>`, puis passe le flow en JSON dans `scripts/retention.py flows`. Ce fichier donne le texte ; quand, à qui et pourquoi : `flows-email.md` ; pied légal par pays : §0 ci-dessous ; l'envoi reste au propriétaire.
+Version 0.7.0, 2026-11-29. Original texts written for this skill (anti-copy: no template from a source). Load at step 4 of SKILL: the agent COPIES the block in the store's language, replaces each `<A_REMPLIR : ...>`, then passes the flow as JSON into `scripts/retention.py flows`. This file gives the text; when, to whom and why: `flows-email.md`; legal footer per country: §0 below; sending remains the owner's job.
 
-# Flows prêts à coller, français et anglais
+# Ready-to-paste flows, French and English
 
-## 0. Règles d'emploi (lire avant de coller)
-1. **Une langue par destinataire**, celle de la boutique pour ce marché (`marches.md`) ; une boutique qui vend en deux langues a deux flows, jamais un e-mail bilingue. Anglais : orthographe du pays (US : color, ship ; UK, CA, AU : colour, post), prix et date au format du pays, `<A_REMPLIR>` identique dans les deux langues.
-2. **Tutoiement ou vouvoiement** : celui de MARQUE.md §7 ; les blocs FR sont écrits au vouvoiement, remplacer « vous / votre » par « tu / ton » si MARQUE.md le dit (accorder les verbes). L'anglais n'a pas ce choix : le registre se règle par les contractions (« we're » pour direct, « we are » pour sobre).
-3. **Interdits repris du SKILL §7** : aucun « Re: » ni « Fwd: », aucun faux chrono, aucun stock « qui part vite », aucune remise sans ligne « Relances » dans OFFRE.md. Les blocs n'en contiennent aucune ; la ligne `<A_REMPLIR : remise OFFRE.md §... ou supprimer cette phrase>` n'apparaît qu'au dernier e-mail d'un flow.
-4. **Preuve** : `<PREUVE>` = UN fait de CETTE boutique (avis d'un acheteur avec son accord, délai mesuré, garantie écrite). Jamais un avis d'une autre boutique ni d'un marketplace. Sans preuve : supprimer la ligne, ne rien inventer.
-5. **Transactionnels (A1b, A2, A1c, A1d)** : aucun produit poussé, aucun code, aucun lien `/products/`. Marketing : base légale du flow dans le JSON.
-6. **Pied légal à ajouter à tout e-mail marketing** (le transactionnel porte seulement l'identité et l'adresse de contact) :
-| Zone du destinataire | Bloc à coller en pied |
+## 0. Usage rules (read before pasting)
+1. **One language per recipient**, the store's for that market (`marches.md`); a store selling in two languages has two flows, never a bilingual e-mail. English: the country's spelling (US: color, ship; UK, CA, AU: colour, post), price and date in the country's format, `<A_REMPLIR>` identical in both languages.
+2. **Tu or vous**: that of MARQUE.md §7; the FR blocks are written with vouvoiement, replace « vous / votre » with « tu / ton » if MARQUE.md says so (make verbs agree). English has no such choice: the register is set by contractions (« we're » for direct, « we are » for sober).
+3. **Bans taken from SKILL §7**: no « Re: » or « Fwd: », no fake countdown, no stock « selling fast », no discount without a « Relances » line in OFFRE.md. The blocks contain none; the line `<A_REMPLIR : remise OFFRE.md §... ou supprimer cette phrase>` only appears in the last e-mail of a flow.
+4. **Proof**: `<PREUVE>` = ONE fact of THIS store (a buyer's review with their consent, measured delay, written guarantee). Never a review from another store or a marketplace. Without proof: delete the line, invent nothing.
+5. **Transactional (A1b, A2, A1c, A1d)**: no product pushed, no code, no `/products/` link. Marketing: legal basis of the flow in the JSON.
+6. **Legal footer to add to every marketing e-mail** (transactional ones carry only identity and contact address):
+| Recipient zone | Block to paste in the footer |
 |---|---|
 | UE, Royaume-Uni (FR / EN) | « Vous recevez ce message parce que vous avez accepté de recevoir nos actualités. Se désinscrire : <LIEN>. <A_REMPLIR : raison sociale, adresse postale, e-mail de contact> » / « You are receiving this because you agreed to hear from us. Unsubscribe: <LINK>. <A_REMPLIR: legal name, postal address, contact email> » |
-| Allemagne, Autriche (DE) | pied allemand avec Impressum et rappel du double opt-in confirmé : `textes-allemand-et-pays.md` §2 ; aucun flow marketing actif sans `double_opt_in: true` |
-| Royaume-Uni (EN) | bloc EN ci-dessus avec nom légal, numéro Companies House et siège si Ltd (`expert-ecom/references/identite-par-pays.md`) ; « soft opt-in » seulement pour un client ou une personne en négociation d'achat (PECR) |
-| États-Unis (EN) | identique + adresse postale physique valable obligatoire (CAN-SPAM, `marches.md` §2) ; le lien de désinscription fonctionne au moins 30 jours après l'envoi (ESTIMÉ, `marches.md` §2, à relire) |
-| Canada (EN / FR) | identité de l'expéditeur, adresse postale, moyen de contact et mécanisme de désabonnement (CASL, `marches.md` §2) ; Québec : version française aussi |
-| Australie, Nouvelle-Zélande (EN) | identité et coordonnées de l'expéditeur + désabonnement fonctionnel (`marches.md` §2) |
-Autres zones : `marches.md` §2 et §12 (INCONNU : demander au propriétaire un avis local avant d'envoyer).
+| Germany, Austria (DE) | German footer with Impressum and reminder of the confirmed double opt-in: `textes-allemand-et-pays.md` §2; no marketing flow active without `double_opt_in: true` |
+| United Kingdom (EN) | EN block above with legal name, Companies House number and registered office if Ltd (`expert-ecom/references/identite-par-pays.md`); « soft opt-in » only for a customer or a person negotiating a purchase (PECR) |
+| United States (EN) | same + valid physical postal address mandatory (CAN-SPAM, `marches.md` §2); the unsubscribe link works at least 30 days after sending (ESTIMÉ, `marches.md` §2, to reread) |
+| Canada (EN / FR) | sender identity, postal address, means of contact and unsubscribe mechanism (CASL, `marches.md` §2); Quebec: French version too |
+| Australia, New Zealand (EN) | sender identity and contact details + working unsubscribe (`marches.md` §2) |
+Other zones: `marches.md` §2 and §12 (INCONNU: ask the owner for a local opinion before sending).
 
-## A1b. Expédition avec suivi (transactionnel, déclencheur : numéro de suivi saisi, délai 0)
+## A1b. Shipping with tracking (transactional, trigger: tracking number entered, delay 0)
 **FR** : Objet 1 : « Votre commande <A_REMPLIR : numéro> est en route » · Objet 2 : « Colis expédié : suivez-le ici » · Aperçu : « Livraison estimée entre <date min> et <date max>. »
 > Bonjour <prénom>,
 > Votre commande est partie. Voici son suivi : <LIEN DE SUIVI>.
@@ -34,9 +34,9 @@ Autres zones : `marches.md` §2 et §12 (INCONNU : demander au propriétaire un 
 > Questions? Just reply to this email and we'll get back to you within <FILL: 24> business hours.
 > <signature>
 
-Cas limite : suivi resté à « étiquette créée » plus de 4 jours : trame SAV (`sav-scripts-pret-a-coller.md`, cas 4), pas un nouvel e-mail automatique.
+Edge case: tracking stuck at « label created » for more than 4 days: after-sales template (`sav-scripts-pret-a-coller.md`, case 4), not a new automatic e-mail.
 
-## A2. « Toujours en route » (transactionnel, déclencheur : pas de scan de livraison à expédition + `<pire délai mesuré> - 2` jours)
+## A2. « Still on the way » (transactional, trigger: no delivery scan at shipping + `<pire délai mesuré> - 2` days)
 **FR** : Objet 1 : « Votre colis voyage encore, voici où il en est » · Objet 2 : « Un point sur votre livraison »
 > Bonjour <prénom>,
 > Votre colis n'est pas encore arrivé : c'est dans le délai annoncé (jusqu'au <date max>). Dernière position connue : <STATUT DU SUIVI> (<date>). Suivi : <LIEN>.
@@ -47,8 +47,8 @@ Cas limite : suivi resté à « étiquette créée » plus de 4 jours : trame SA
 > Your package hasn't arrived yet, and it's still within the delivery window we gave you (up to <max date>). Last known status: <TRACKING STATUS> (<date>). Track it: <LINK>.
 > If it isn't with you by <max date>, reply to this email and we'll look into it together and come back with a fix within <FILL: 24> business hours.
 
-## A3. Paiement abandonné (marketing sur consentement coché ; 1 h puis 25 h ; un seul e-mail par 24 h)
-Principe : lever l'objection n°1 de l'étude (section 5), jamais de remise ici sauf OFFRE.md « Relances » ; le second e-mail change d'angle (preuve, puis question).
+## A3. Abandoned checkout (marketing on ticked consent; 1 h then 25 h; a single e-mail per 24 h)
+Principle: lift objection no. 1 of the study (section 5), never a discount here unless OFFRE.md « Relances »; the second e-mail changes angle (proof, then question).
 **FR 1 (1 h)** : Objets : « Votre commande est restée en plan » / « <prénom>, il reste une dernière étape » · Aperçu : « Votre sélection est gardée au chaud. »
 > Bonjour <prénom>,
 > Vous avez choisi <produit> et le paiement n'a pas abouti. Votre sélection est conservée : <LIEN DE REPRISE>.
@@ -73,7 +73,7 @@ Principe : lever l'objection n°1 de l'étude (section 5), jamais de remise ici 
 > Your cart is still here: <LINK>. If something is holding you back (size, shipping time, material), reply to this email; a real person reads it.
 > <FILL: offer from OFFRE.md "Relances" or delete this line>
 
-## A6. Bienvenue (inscription hors achat, case libre ; 0 h, puis 49 h)
+## A6. Welcome (signup outside purchase, free box; 0 h, then 49 h)
 **FR 1** : Objets : « Bienvenue chez <marque> » / « Voici comment <marque> fonctionne » · Aperçu : « Trois choses à savoir avant de commander. »
 > Bonjour <prénom>,
 > Merci de nous rejoindre. Trois choses à savoir sur <marque> :
@@ -94,40 +94,40 @@ Principe : lever l'objection n°1 de l'étude (section 5), jamais de remise ici 
 **EN 2 (49 h)** : Subject: "The question we get most"
 > Hi <first name>, most customers wonder: <objection #1>. Short answer: <answer + proof>. <PRODUCT OR FAQ LINK>.
 
-## A4. Après achat : bien l'utiliser (client existant, filtre `filtre_case_cochee` ; livraison réelle + 1 jour)
-Écrit seulement si le geste est validé sur l'échantillon ; sinon `<A_VALIDER échantillon>` et flow ÉTEINT.
+## A4. After purchase: use it well (existing customer, filter `filtre_case_cochee`; actual delivery + 1 day)
+Written only if the gesture is validated on the sample; otherwise `<A_VALIDER échantillon>` and flow OFF.
 **FR** : Objets : « Pour profiter au mieux de <produit> » / « 3 gestes pour bien démarrer »
 > Bonjour <prénom>, votre <produit> est arrivé. Pour qu'il vous serve longtemps : <GESTE 1 validé>, <GESTE 2 validé>, <GESTE 3 validé>. Un souci à la réception ? Répondez ici, avant tout retour.
 **EN** : Subjects: "Getting the most from your <product>" / "3 quick tips to start"
 > Hi <first name>, your <product> has arrived. To get the most from it: <TESTED TIP 1>, <TESTED TIP 2>, <TESTED TIP 3>. Any problem on arrival? Reply here before sending anything back.
 
-## A5. Demande d'avis (client existant ; livraison réelle + 3 à 7 jours ; même message pour tous, sans tri des contents)
+## A5. Review request (existing customer; actual delivery + 3 to 7 days; same message for all, no filtering of happy ones)
 **FR** : Objets : « Votre avis nous aide, et il aide les suivants » / « Comment s'est passé votre <produit> ? »
 > Bonjour <prénom>, vous utilisez <produit> depuis quelques jours. Racontez-nous, en une minute : <LIEN AVIS>. Nous publions tous les avis, bons ou moins bons. <MENTION DE CONTRÔLE DES AVIS de la page légale>. Un problème ? Écrivez-nous d'abord à <contact>, nous réglons.
 **EN** : Subjects: "Your feedback helps us, and the next customer" / "How's your <product> working out?"
 > Hi <first name>, you've had <product> for a few days now. Tell us how it's going in a minute: <REVIEW LINK>. We publish every review, good or not so good. <REVIEW-POLICY NOTE from the policy page>. Something wrong? Email <contact> first and we'll fix it.
-Interdits : récompense contre un avis positif, lien différent selon la note, demande de retirer un avis.
+Banned: reward in exchange for a positive review, different link depending on the rating, asking to remove a review.
 
-## B2. Panier abandonné (phase B ; contact identifié + cookies acceptés ; 4 h, puis 26 h)
+## B2. Abandoned cart (phase B; identified contact + cookies accepted; 4 h, then 26 h)
 **FR** : Objets : « Votre panier vous attend » / « <prénom>, vous aviez oublié quelque chose ? »
 > Bonjour <prénom>, vous avez laissé <produit> dans votre panier : <LIEN>. Livré en <délai mesuré>, <PHRASE SÛRE retours>. <PREUVE>. 
 **EN** : Subjects: "Your cart is waiting" / "<first name>, did you forget something?"
 > Hi <first name>, you left <product> in your cart: <LINK>. Delivered in <measured time>. <SAFE RETURNS WORDING>. <PROOF>.
 
-## B3. Compléter la commande (phase B ; commande payée + 7 jours ; seulement si OFFRE.md a un lot ou un complément réel)
+## B3. Complete the order (phase B; paid order + 7 days; only if OFFRE.md has a real bundle or add-on)
 **FR** : Objets : « Ce qui va bien avec <produit> » / « Pour aller plus loin avec <produit> »
 > Bonjour <prénom>, beaucoup de clients qui ont pris <produit> ajoutent ensuite <complément>, parce que <RAISON FACTUELLE, mesurée ou issue de l'étude>. <LIEN>. Aucune obligation : votre première commande suffit déjà.
 **EN** : Subjects: "What goes well with <product>" / "Take <product> a step further"
 > Hi <first name>, many people who bought <product> go on to add <add-on>, because <FACTUAL REASON, measured or from the study>. <LINK>. No pressure: your first order is plenty on its own.
-Le chiffre « beaucoup de clients » exige `chiffre_source` (Shopify) ; sans mesure, écrire « certains ».
+The figure « beaucoup de clients » (many customers) requires `chiffre_source` (Shopify); without measurement, write « certains » (some).
 
-## C1. Réachat ou saison suivante (phase C ; consommable : fin d'usage prévue ; saisonnier : 6 à 8 semaines avant la saison)
+## C1. Repurchase or next season (phase C; consumable: expected end of use; seasonal: 6 to 8 weeks before the season)
 **FR** : Objets : « C'est bientôt le moment de <action du client> » / « Votre <produit> : on prévoit la suite ? »
 > Bonjour <prénom>, vous avez reçu votre <produit> en <mois>. Il dure en général <durée mesurée ou HYPOTHÈSE dite>. Pour ne pas en manquer : <LIEN>. <A_REMPLIR : offre de réachat OFFRE.md ou supprimer>
 **EN** : Subjects: "Almost time for <customer action>" / "Your <product>: planning the next one?"
 > Hi <first name>, you got your <product> in <month>. It typically lasts <measured duration or stated ASSUMPTION>. So you don't run out: <LINK>. <FILL: repurchase offer from OFFRE.md or delete>
 
-## C2. Inactifs (winback ; 12 mois sans achat, ou cycle du produit x 2 ; deux e-mails puis extinction)
+## C2. Inactive (winback; 12 months without purchase, or product cycle x 2; two e-mails then stop)
 **FR 1** : Objets : « Ça fait un moment, <prénom> » / « Du nouveau chez <marque> depuis votre dernière visite »
 > Bonjour <prénom>, nous ne nous sommes pas écrit depuis <durée>. Depuis, <NOUVEAUTÉ RÉELLE, une seule>. <LIEN>. Si nos messages ne vous servent plus, un clic suffit pour les arrêter : <LIEN DÉSINSCRIPTION>.
 **FR 2 (+10 jours)** : Objet : « Dernier message de notre part, sauf si vous le voulez »
@@ -136,16 +136,16 @@ Le chiffre « beaucoup de clients » exige `chiffre_source` (Shopify) ; sans mes
 > Hi <first name>, we haven't been in touch for <duration>. Since then: <ONE REAL NEWS ITEM>. <LINK>. If our emails aren't useful anymore, one click stops them: <UNSUBSCRIBE LINK>.
 **EN 2 (+10 days)** : Subject: "Our last email, unless you want more"
 > Hi <first name>, we don't want to crowd your inbox. Want to keep hearing from <brand>? Yes: <LINK>. If we don't hear back, we'll stop sending.
-Après le second : désinscrire réellement (C4), ne pas relancer par un autre canal.
+After the second: really unsubscribe (C4), do not follow up through another channel.
 
-## C3. VIP (3 commandes ou panier cumulé au seuil mesuré ; un seul e-mail, sans remise croissante)
+## C3. VIP (3 orders or cumulative basket at the measured threshold; a single e-mail, no increasing discount)
 **FR** : Objet : « Merci, <prénom> : une petite attention » 
 > Bonjour <prénom>, vous êtes l'un de nos clients les plus fidèles. Merci. <A_REMPLIR : avantage réel et déjà écrit dans OFFRE.md (accès anticipé, échantillon, livraison), jamais un chiffre de rareté inventé>.
 **EN** : Subject: "Thank you, <first name>: a little something"
 > Hi <first name>, you're one of our most loyal customers, and we're grateful. <FILL: real perk already written in OFFRE.md (early access, sample, shipping), never an invented scarcity figure>.
 
-## Contrôle de collage (30 secondes)
-- [ ] Tous les `<...>` remplacés ; chiffres avec `chiffre_source` ; verbatim avec `verbatim_source` (acheteur de la boutique).
-- [ ] Deux objets, aperçu, un bouton, une sortie ; pied légal de la zone du destinataire (§0.6).
-- [ ] Même promesse, mêmes prix, mêmes délais que la page et OFFRE.md ; langue et orthographe du pays.
-- [ ] `python scripts/retention.py flows <fichier.json>` : 0 erreur.
+## Paste check (30 seconds)
+- [ ] All `<...>` replaced; figures with `chiffre_source`; verbatim with `verbatim_source` (store buyer).
+- [ ] Two subjects, preview, one button, one exit; legal footer of the recipient's zone (§0.6).
+- [ ] Same promise, same prices, same delays as the page and OFFRE.md; language and spelling of the country.
+- [ ] `python scripts/retention.py flows <fichier.json>`: 0 errors.

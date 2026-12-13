@@ -1,37 +1,37 @@
-# Avatar et angles pour la pub (0.16.0, 2026-11-28)
+# Customer personas and advertising angles (0.16.0, 2026-11-28)
 
-Le propriétaire des angles et de leurs preuves est ecom-etude-cible : ce fichier sert à PROPOSER et à traduire un angle en hooks et formats, jamais de preuve. On lit toute la dernière étude datée (sections 0 à 16), dont coupable (8), mécanisme (9) et gaps (11), qui nourrissent la famille « Cause, ennemi, mécanisme ». Sources : recherche interne sur l'étude de cible (repères de praticiens, chiffres ESTIMÉ ; Schwartz via résumés, Jobs to Be Done, lus le 28/11), posts X d'octobre 2026. Règle du pack : le skill propose avatar et hooks, le propriétaire tranche.
+ecom-etude-cible owns the angles and their supporting evidence. Use this file to PROPOSE angles and turn them into hooks and formats. It never counts as evidence. Read the latest dated study in full (sections 0 to 16), including coupable (culprit, 8), mécanisme (mechanism, 9) and gaps (11). These inform the “Cause, enemy, mechanism” family. Sources include internal audience research (practitioner benchmarks, figures ESTIMÉ, Schwartz via summaries and Jobs to Be Done, reviewed 28/11) and X posts from October 2026. Under the pack's rules, the skill proposes the persona and hooks. The owner decides.
 
-## 1. Proposer un avatar (format de rendu)
-Pour chacun des 3 avatars proposés (1 principal, 2 en réserve) : qui il est · scène de vie (avec n/N de l'étude) · désir · qui paie, qui utilise, qui décide · niveau de conscience (N1 = unaware à N5 = most aware, mesuré sinon HYPOTHÈSE) · point de vue émotionnel (actuel, idéal, devoir) · où il traîne (plateforme) · **économie : offre visée, panier attendu, marge par commande, CPA maximal (seuils-economie.md)** · pourquoi lui d'abord · preuve. Un seul avatar par pub. À preuve égale, l'avatar qui mène au palier le plus rentable passe en premier test. Sans étude : avatars en HYPOTHÈSE, aucun plan de test.
-Mineurs : si l'avatar inclut des mineurs (ex. adolescentes pour une peluche), viser l'acheteur adulte (le parent qui offre) : la publicité ciblée sur des mineurs est limitée par les plateformes et interdite par profilage dans l'UE (règlement DSA, article 28 : de mémoire, à relire avant d'en faire une règle). Un avatar mineur donne un ciblage impossible et des pubs refusées.
+## 1. Propose a persona (output format)
+For each of the 3 proposed personas (1 primary, 2 backups), specify who they are · an everyday situation (with n/N from the study) · desire · who pays, who uses the product and who decides · awareness level (N1 = unaware through N5 = most aware, measured where possible, otherwise HYPOTHÈSE) · emotional perspective (actual, ideal or ought self) · where they spend time (platform) · **economics including target offer, expected order value, margin per order and maximum CPA (seuils-economie.md)** · why to prioritize them · evidence. Use one persona per ad. When evidence is equally strong, test the persona most likely to choose the most profitable tier first. Without a study, label personas HYPOTHÈSE and do not produce a test plan.
+Minors — If the persona includes minors (e.g. teenage girls interested in a plush toy), target the adult buyer (the parent giving the gift). Platforms restrict advertising to minors, and the EU prohibits profiling-based targeting of minors (règlement DSA, the Digital Services Act, article 28, recalled from memory, check the text before applying it as a rule). A minor persona leads to unusable targeting and rejected ads.
 
-## 2. Familles d'angles et leur traduction en pub
-| Famille | Angles typiques | Hooks (hooks.md) | Formats (formats.md) | Piège |
+## 2. Angle families and how to turn them into ads
+| Family | Typical angles | Hooks (hooks.md) | Formats (formats.md) | Pitfall |
 |---|---|---|---|---|
-| Scène et situation (la plus durable) | scène de vie, situation interpellée, le spectateur, la réaction filmée, le souvenir, le rituel, le défi | 4, 5, 11, 12, 13, 17, 30 | montage tendance, réaction, groupe, POV | scène inventée sans verbatim |
-| Cause, ennemi, mécanisme (marchés saturés) | coupable, déjà essayé, mécanisme nommé, mécanisme du problème, ancien contre nouveau, gap du leader, redéfinition | 20, 23, 24, 25, 26, 27 | problème - solution, explicatif animé, frise des époques, idée ratée, comparaison | coupable faux ; dénigrer un concurrent |
-| Identité et émotion | soi idéal, soi du devoir, appartenance, statut léger, autodérision, complicité | 10, 14, 16, 19, 22 | UGC, drama, visage inattendu, fondateur | attribut personnel ; culpabiliser |
-| Occasion et offre | cadeau, cadeau pour celui qui a tout, petit budget, événement daté, saison, offre, prix par personne, rareté vraie, risque retiré | 34, 35, 36, 37 | déballage, offre d'abord, réaction, statique badge d'offre | fausse urgence, prix barré faux |
-| Preuve (la preuve est l'angle) | démonstration en 3 s, avant / après, visuel qui arrête le pouce, vrais clients, choix personnalisé | 1, 2, 6, 9, 32 | démonstration, démonstration en situation, même cadre toutes les variantes, réponse à un commentaire | démo truquée, faux UGC |
+| Scene and situation (most durable) | Everyday scene, calling out a situation, the observer, a filmed reaction, memory, ritual, challenge | 4, 5, 11, 12, 13, 17, 30 | Trending edit, reaction, group, POV | Inventing a scene without a supporting quote |
+| Cause, enemy, mechanism (saturated markets) | Culprit, past attempts, named mechanism, underlying cause of the problem, old vs. new, market leader's gap, reframing | 20, 23, 24, 25, 26, 27 | Problem and solution, animated explainer, timeline across eras, failed idea, comparison | Blaming the wrong cause or disparaging a competitor |
+| Identity and emotion | Ideal self, ought self, belonging, subtle status, self-deprecating humor, shared understanding | 10, 14, 16, 19, 22 | UGC, drama, unexpected face, founder | Attributing personal characteristics or inducing guilt |
+| Occasion and offer | Gift, gift for someone who has everything, small budget, dated event, season, offer, price per person, genuine scarcity, removing risk | 34, 35, 36, 37 | Unboxing, offer first, reaction, static ad with an offer badge | False urgency, fictitious crossed-out price |
+| Proof (the evidence itself is the angle) | Demo in 3 s, before / after, scroll-stopping visual, real customers, personalized choice | 1, 2, 6, 9, 32 | Demo, real-world demo, identical framing for every variant, reply to a comment | Staged results, fake UGC |
 
-## 3. Les 8 filtres avant de proposer un angle
-1. Il repose sur une scène comptée (n/N), pas sur un goût.
-2. Le produit tient la promesse.
-3. Il parle à un seul avatar.
-4. Il se dit dans la phrase dite d'un hook, de 8 à 10 mots (le texte à l'écran reste à 8 mots au plus ; règle commune des 3 skills e-commerce).
-5. Il ne prête aucun attribut personnel au lecteur.
-6. Il n'est pas déjà pris mot pour mot par le concurrent n°1 (l'annonceur qui a le plus de pubs actives dans la Bibliothèque Meta du pays, à la date du relevé, nommé et daté ; sans relevé : le dire). Le relevé le plus récent gagne sur l'étude de cible ; écart signalé au propriétaire d'ecom-etude-cible.
-7. Il a une preuve montrable (vidéo, photo, mesure).
-8. Il se décline en 3 hooks au moins.
+## 3. Apply these 8 checks before proposing an angle
+1. Base it on a situation counted in the study (n/N). Personal taste is insufficient.
+2. The product delivers on the promise.
+3. It speaks to a single persona.
+4. It fits in a spoken hook of 8 to 10 words (on-screen text remains limited to 8 words under the rule shared by the 3 e-commerce skills).
+5. It attributes no personal characteristics to the reader.
+6. Competitor no. 1 has not used the exact wording. Identify the advertiser with the most active ads in the country's Meta Ad Library on the survey date. Give the name and date, or state that no survey was conducted. The latest survey takes precedence over the audience study. Flag discrepancies to the owner of ecom-etude-cible.
+7. You can show the evidence (video, photo, measurement).
+8. You can develop at least 3 hooks from it.
 
-## 4. Conscience et sophistication donnent le format
-| | Marché jeune (stades 1-2) | Marché saturé (stades 3-5) |
+## 4. Choose the format based on awareness and market sophistication
+| | Emerging market (stages 1-2) | Saturated market (stages 3-5) |
 |---|---|---|
-| Client peu conscient | scène de vie + promesse simple | contenu qui raconte, mécanisme nommé |
-| Client très conscient | preuve + offre forte | preuve, mécanisme amplifié, garantie, identité ; offre en appoint |
-Erreur la plus fréquente (un praticien, 18/11/2026) : une promesse simple de stade 1 sur un marché de stade 3 ou 4.
-Avant le premier produit rentable : diagnostic du niveau de conscience oui, quotas de créas par niveau non ; la variété des concepts suffit et l'algorithme répartit (ESTIMÉ, avis d'un opérateur qui ne travaille la répartition qu'à très gros volume). Une fois en échelle, couvrir chaque niveau de conscience ; un compte qui ne parle qu'aux clients déjà convaincus les vide et finit par acheter ses ventes avec des remises (ESTIMÉ, guide d'opérateur).
+| Low customer awareness | Everyday scene + simple promise | Storytelling, named mechanism |
+| High customer awareness | Proof + strong offer | Proof, emphasis on the mechanism, guarantee, identity, with the offer in a supporting role |
+Most common mistake (a practitioner, 18/11/2026) — Using a simple stage 1 promise in a stage 3 or 4 market.
+Before the first profitable product, diagnose awareness levels without setting creative quotas for each level. Vary the concepts and let the algorithm allocate delivery (ESTIMÉ, advice from a practitioner who manages allocation only at very high volume). When scaling, cover every awareness level. An account that speaks only to convinced buyers exhausts that audience and ends up relying on discounts to buy sales (ESTIMÉ, practitioner's guide).
 
-## 5. Trouver un angle neuf quand tout est pris
-Lire les commentaires des pubs concurrentes (le public que personne ne vise) ; changer de porteur de l'émotion (celui qui offre, le spectateur) ; changer de « travail » du produit (autre occasion, autre moment) ; cible de substitution : des gens qui ont déjà le geste ou le rituel avec un produit qui les dessert (cas d'une marque de café, post X du 09/10/2026, chiffres ESTIMÉ (annoncé par l'auteur du post)) ; le défaut des avis 2-3 étoiles du leader devient l'angle ; une vraie nouveauté nommée « nouvelle ». Chaque piste sort en HYPOTHÈSE jusqu'à sa preuve dans l'étude.
+## 5. Find a fresh angle when every angle seems taken
+Read comments on competitors' ads to find audiences nobody targets. Shift the emotional focus to the gift giver or observer. Change the job the product does by choosing another occasion or time. Target people who already perform the action or ritual with a product that works against them (coffee brand case, X post dated 09/10/2026, figures ESTIMÉ as reported by the author). Turn a flaw mentioned in the leader's 2-3 star reviews into an angle. Describe a genuinely new feature as « nouvelle ». Label each idea HYPOTHÈSE until the study supports it.

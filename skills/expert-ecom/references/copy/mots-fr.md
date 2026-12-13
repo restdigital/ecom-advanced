@@ -1,38 +1,38 @@
-# Mots en français : registre, mots utiles, mots creux, mots à risque
+# French wording, register, useful terms, filler and risky claims
 
-Lu par tout skill qui écrit un texte public de la boutique. Rédigé le 2026-11-28. Le mot du client compté dans l'étude gagne toujours sur toute liste ci-dessous.
+Use whenever a skill writes public store copy. Written 2026-11-28. Words customers actually use, counted in the study, always take precedence over these lists.
 
-## 1. Registre
-- Tutoiement ou vouvoiement : celui de l'acheteur réel et de la pub, puis le même partout (page, pub, e-mail, SAV, emballage). Le choix est écrit dans MARQUE.md.
-- Phrase courte, mot courant, une idée par phrase ; viser un lecteur de 10 ans (ESTIMÉ, repère de formation).
-- Un seul nom pour l'objet d'un bout à l'autre, celui que fixe MARQUE.md ou DECISIONS.md du projet (lu ce jour), jamais un synonyme pour varier.
+## 1. Register
+- Choose tutoiement or vouvoiement (informal or formal address) to match real buyers and the ad. Use it consistently across pages, ads, email, customer support and packaging. Record the choice in MARQUE.md.
+- Use short sentences, ordinary words and one idea per sentence. Aim for a reading age of 10 (ESTIMÉ, training benchmark).
+- Read the project's MARQUE.md or DECISIONS.md today. Use its chosen product name throughout without introducing synonyms for variety.
 
-## 2. Mots qui rassurent ou font agir (HYPOTHÈSE d'expert : à tester, jamais à empiler)
-- Réassurance par le fait : une date de livraison plutôt qu'un délai en jours, une durée de retour chiffrée, le pays d'expédition, « paiement sécurisé », « sans compte » si vrai.
-- Action : choisir, ajouter, recevoir, offrir, commander avant une date.
-- Clarté : centimètres, degrés, jours ; prix par personne pour un lot.
+## 2. Words that reassure or prompt action (expert HYPOTHÈSE to test, never stack)
+- Reassure with facts. Give a delivery date instead of a number of days, a precise return window, the dispatch country, « paiement sécurisé » and « sans compte » when true.
+- Action verbs and phrases include choisir, ajouter, recevoir, offrir, commander avant une date.
+- Use clear units such as centimètres, degrés, jours. Give the price per person for bundles.
 
-## 3. Mots creux (à couper)
-- Vendeur : révolutionnaire, incroyable, qualité premium, innovant, unique sans preuve, le meilleur.
-- Jargon et anglicismes que le client ne dit pas.
-- Tics d'IA : triplets d'adjectifs, tirets longs en série, « découvrez notre », « plongez dans ». Passer un contrôle anti-style-IA (skill optionnel filtre-ia, si installé : filtre-ia (not published)) sur tout texte public.
+## 3. Empty language to cut
+- Sales clichés include révolutionnaire, incroyable, qualité premium, innovant, unique without evidence, le meilleur.
+- Cut jargon and English borrowings customers never use.
+- AI writing habits include adjective triplets, repeated long dashes, « découvrez notre » and « plongez dans ». Check all public copy for AI writing habits (optional filtre-ia skill if installed, filtre-ia (not published)).
 
-## 4. Mots juridiquement risqués (à n'écrire qu'avec la preuve)
-| Mot | Risque | Règle |
+## 4. Legally risky wording (use only with evidence)
+| Term | Risk | Rule |
 |---|---|---|
-| « gratuit » | L.121-4 point 19 (VÉRIFIÉ, Légifrance, 28/11/2026) | « offert » pour un objet inclus dans un lot payant ; « gratuit » seulement si le client ne paie rien d'autre que l'inévitable |
-| « garanti » | promesse sans garantie écrite | seulement avec une garantie écrite dans les CGV |
-| « n°1 », « le meilleur », « le seul » | superlatif invérifiable | seulement avec une preuve publiable |
-| « chaud », « protège », « anti-UV », « anti-buée », « étanche » | allégation non testée ; peut faire entrer le produit dans un régime réglementé | seulement après test sur l'échantillon ou certificat |
-| « fabriqué en France » | faux sur l'origine | seulement si vrai et documenté |
-| « éco », « durable », « responsable » | allégations environnementales génériques encadrées (directive (UE) 2024/825, application pleine annoncée au 27/09/2026, ESTIMÉ) | jamais sans preuve précise |
-| « avis vérifiés » | L.121-4 point 27 (VÉRIFIÉ) | seulement avec une vraie procédure |
-| « dernière chance », « stock limité » | L.121-4 point 7 et fausse rareté | seulement si daté et vrai |
+| « gratuit » | L.121-4 point 19 (VÉRIFIÉ, Légifrance, 28/11/2026) | Use « offert » for an item included in a paid bundle and « gratuit » only if the customer pays nothing beyond unavoidable costs. |
+| « garanti » | Promise without a written guarantee | Require a written guarantee in the CGV (terms of sale). |
+| « n°1 », « le meilleur », « le seul » | Unverifiable superlative | Require publishable evidence. |
+| « chaud », « protège », « anti-UV », « anti-buée », « étanche » | Untested claim that may bring the product under a regulatory regime | Require sample testing or certification. |
+| « fabriqué en France » | Misrepresentation of origin | Require a true, documented claim. |
+| « éco », « durable », « responsable » | Restrictions on generic environmental claims (directive (UE) 2024/825, full application announced for 27/09/2026, ESTIMÉ) | Always require specific evidence. |
+| « avis vérifiés » | L.121-4 point 27 (VÉRIFIÉ) | Require an actual verification process. |
+| « dernière chance », « stock limité » | L.121-4 point 7 and false scarcity | Require a genuine, dated constraint. |
 
-## 5. Loi Toubon
-- Toute publicité écrite, parlée ou audiovisuelle vendue en France emploie le français ; d'autres langues peuvent s'ajouter (loi n° 94-665 du 04/08/1994, art. 2 ; ESTIMÉ, texte lu en extrait ; revérifier le 2027-05-28). Un slogan en anglais a sa traduction française ; un nom de marque reste libre (HYPOTHÈSE juridique).
+## 5. Loi Toubon (French language requirements)
+- Written, spoken and audiovisual advertising for sales in France must use French. Other languages may appear alongside it (loi n° 94-665 du 04/08/1994, art. 2, ESTIMÉ, excerpt reviewed, recheck on 2027-05-28). Provide a French translation for an English slogan. Brand names remain unrestricted (legal HYPOTHÈSE).
 
-## 6. Écrire pour un autre pays
-- Jamais de traduction mot à mot : la fiche client se refait dans la langue du pays (avis, forums, pubs locales).
-- Un angle qui marche dans un pays peut ne rien dire dans un autre.
-- États-Unis : `mots-en-us.md` (FTC, Made in USA, Prop 65) ; Royaume-Uni, Australie, Nouvelle-Zélande : `mots-en-gb.md` ; autres langues : `mots-autres-langues.md`.
+## 6. Writing for another country
+- Never translate word for word. Rebuild the customer profile in the country's language from local reviews, forums and ads.
+- An angle that works in one country can mean nothing in another.
+- For the United States use `mots-en-us.md` (FTC, Made in USA, Prop 65), for the United Kingdom, Australia and New Zealand use `mots-en-gb.md`, and for other languages use `mots-autres-langues.md`.

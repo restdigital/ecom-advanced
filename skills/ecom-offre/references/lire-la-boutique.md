@@ -1,42 +1,42 @@
-# Lire avant d'écrire : fichiers du projet, mots du propriétaire, boutique en ligne
+# Read before writing: project files, the owner's words, the online store
 
-À charger au geste 1 de la procédure (SKILL §2), avant toute offre neuve ou reprise. Rédigé le 2026-11-28 pour ecom-offre 0.1.0, complété le 2026-11-28 pour 0.3.0 (grille fixe des écarts, forfait et paiements, boutique non lue) et pour 0.4.0 (MON-ENTREPRISE.md, frais de litige, mots d'une boutique réelle sortis vers `exemples/`). But : relever les écarts sans rien demander au propriétaire ; chaque fichier lu est cité avec sa date dans OFFRE.md section 0.
+Load at action 1 of the procedure (SKILL §2), before any new or reworked offer. Written on 2026-11-28 for ecom-offre 0.1.0, completed on 2026-11-28 for 0.3.0 (fixed discrepancy grid, plan and payments, store not read) and for 0.4.0 (MON-ENTREPRISE.md, dispute fees, words from a real store moved out to `exemples/`). Goal: spot discrepancies without asking the owner anything; every file read is cited with its date in OFFRE.md section 0.
 
-## 1. Fichiers à lire, dans cet ordre, et ce qu'on y cherche
-1. `STATE.md` et `DECISIONS.md` du projet : prix, paliers, livraison, garantie, roue, cadeau, plafonds, marché. La dernière décision écrite fait foi.
-2. `DECISIONS.md` du projet : plafond de budget et de ROAS, marché visé, avec leur date.
-3. **`retours.md` de 02-ecommerce et du dossier de la boutique** : les mots exacts du propriétaire sur les prix, les packs, la garantie, la livraison, la roue. Ils pèsent comme des décisions écrites (règle commune 3). Chercher au moins : « pack », « bande », « offert », « remise », « rembours », « jours », « roue », « barré ». Chaque mot repris va sur une ligne de la section 0 : date, citation courte, ce qu'elle décide.
-4. L'OFFRE.md existant (date de version), l'étude (sections 0, 5, 12, 13 et 15 seulement), la FICHE-PRODUIT, MARQUE.md, FOURNISSEUR.md ou le devis.
-5. La boutique en ligne (§2), quand un connecteur Shopify en lecture existe.
-6. `administratif/MON-ENTREPRISE.md` (ou son équivalent) : statut, cotisations, versement libératoire, ACRE, pour la somme `cotisations_pct` (`couts-par-palier.md` §1).
-Les mots relevés d'une boutique réelle ne s'écrivent jamais ici : ils vieillissent. Ils vont dans OFFRE.md section 0 avec leur date.
+## 1. Files to read, in this order, and what to look for
+1. The project's `STATE.md` and `DECISIONS.md`: prices, tiers, shipping, guarantee, wheel, gift, ceilings, market. The latest written decision is authoritative.
+2. The project's `DECISIONS.md`: budget and ROAS ceiling, targeted market, with their date.
+3. **`retours.md` of 02-ecommerce and of the store folder**: the owner's exact words on prices, packs, guarantee, shipping, the wheel. They weigh as much as written decisions (common rule 3). Search at least for: « pack », « bande », « offert », « remise », « rembours », « jours », « roue », « barré ». Each word taken up goes on a line of section 0: date, short quote, what it decides.
+4. The existing OFFRE.md (version date), the study (sections 0, 5, 12, 13 and 15 only), the FICHE-PRODUIT, MARQUE.md, FOURNISSEUR.md or the quote.
+5. The online store (§2), when a read-capable Shopify connector exists.
+6. `administratif/MON-ENTREPRISE.md` (or its equivalent): legal status, social contributions, versement libératoire, ACRE, for the sum `cotisations_pct` (`couts-par-palier.md` §1).
+Words noted from a real store are never written here: they age. They go in OFFRE.md section 0 with their date.
 
-## 2. Boutique en ligne : lecture seule, requêtes à lancer
-Le connecteur Shopify sert à LIRE ; aucune mutation, aucune remise créée, aucun réglage changé (ecom-offre écrit, l'agent boutique ou le propriétaire active). Avant chaque requête, vérifier les noms de champs avec l'outil de schéma du connecteur (API Admin GraphQL 2026-10 lue le 2026-11-28 ; revérifier le 2027-05-28).
-- **Remises en place** : requête `discountNodes` (automatiques et codes, titre, statut, dates, combinaisons). `automaticDiscountNodes` est déprécié (VÉRIFIÉ, shopify.dev, lu le 28/11/2026). On en tire : remise de lot réelle par quantité, codes qui circulent (`remise_moyenne`), remises cumulables qui rendent un palier moins cher que l'affiché.
-- **Livraison** : requête `deliveryProfiles` (zones, méthodes, tarifs, conditions de montant ou de poids). Avec la livraison pilotée par les marchés, le paiement ignore les profils du marchand (VÉRIFIÉ, shopify.dev, DeliveryProfile, lu le 28/11/2026) : lire aussi les réglages de marché. On en tire : port réel par palier, seuil de gratuité réel, ligne « offerte » sans condition.
-- **Prix des variantes** : `products` avec `variants` (`price`, `compareAtPrice`) (ESTIMÉ, noms à confirmer par le schéma). Un `compareAtPrice` rempli sur une boutique neuve = prix barré affiché, à signaler (règle unique d'`ecom-page-produit/references/legal-fr.md`).
-- **Politiques** : `shop` puis ses politiques de remboursement et d'expédition (ESTIMÉ, champ à confirmer par le schéma). On en tire : durée de retour, qui paie le retour, conditions (« non portée »).
-- **Forfait et paiements** : forfait de la boutique (`shop` puis son plan, ESTIMÉ, champ à confirmer par le schéma) et moyens de paiement actifs (Shopify Payments ou passerelle tierce, PayPal). Sans réponse du connecteur : réglages Paiements de l'admin, lus par l'agent boutique ou le propriétaire. On en tire `paiement_pct` et `paiement_fixe` (`couts-par-palier.md` §4 bis).
-- **Ventes** (dès qu'il y en a) : commandes de la période avec quantités et remises, pour la part réelle de chaque palier (`part`) et la remise moyenne réelle.
+## 2. Online store: read only, queries to run
+The Shopify connector is for READING; no mutation, no discount created, no setting changed (ecom-offre writes, the store agent or the owner activates). Before each query, check the field names with the connector's schema tool (Admin GraphQL API 2026-10 read on 2026-11-28; re-verify on 2027-05-28).
+- **Discounts in place**: query `discountNodes` (automatic and codes, title, status, dates, combinations). `automaticDiscountNodes` is deprecated (VÉRIFIÉ, shopify.dev, read on 28/11/2026). This gives: actual bundle discount per quantity, codes in circulation (`remise_moyenne`), stackable discounts that make a tier cheaper than displayed.
+- **Shipping**: query `deliveryProfiles` (zones, methods, rates, amount or weight conditions). With market-driven shipping, checkout ignores the merchant's profiles (VÉRIFIÉ, shopify.dev, DeliveryProfile, read on 28/11/2026): also read the market settings. This gives: actual shipping cost per tier, actual free shipping threshold, the "free" line without condition.
+- **Variant prices**: `products` with `variants` (`price`, `compareAtPrice`) (ESTIMÉ, names to be confirmed by the schema). A filled `compareAtPrice` on a new store = struck-through price displayed, to be flagged (single rule of `ecom-page-produit/references/legal-fr.md`).
+- **Policies**: `shop` then its refund and shipping policies (ESTIMÉ, field to be confirmed by the schema). This gives: return period, who pays the return, conditions (« non portée »).
+- **Plan and payments**: the store's plan (`shop` then its plan, ESTIMÉ, field to be confirmed by the schema) and active payment methods (Shopify Payments or third-party gateway, PayPal). If the connector gives no answer: the admin's Payments settings, read by the store agent or the owner. This gives `paiement_pct` and `paiement_fixe` (`couts-par-palier.md` §4 bis).
+- **Sales** (as soon as there are any): orders of the period with quantities and discounts, for the actual share of each tier (`part`) and the actual average discount.
 
-## 3. Compter les mécaniques en place
-Après lecture, compter ce qui parle de prix sur la boutique : paliers, seuil de livraison offerte, cadeau de palier, roue, codes, prix barré, offre après paiement, minuteur. Plus de deux = écart en section 0, avec ce qu'on propose de suspendre et le coût de chacune sorti du script (`construire-offre.md` §4).
+## 3. Count the mechanics in place
+After reading, count what talks about price on the store: tiers, free shipping threshold, tier gift, wheel, codes, struck-through price, post-purchase offer, countdown timer. More than two = discrepancy in section 0, with what you propose to suspend and the cost of each one taken from the script (`construire-offre.md` §4).
 
-## 4. Grille fixe des écarts, puis ce qu'on en fait
-On compare chaque ligne entre OFFRE.md existant, DECISIONS.md, STATE.md, retours.md, l'étude, la FICHE-PRODUIT, FOURNISSEUR et la boutique. Chaque ligne reçoit « aligné » ou « écart » dans OFFRE.md section 0 : une ligne absente du tableau est une ligne oubliée, pas une ligne alignée.
-1. Prix de chaque palier et quantités vendues (palier implicite du panier compris : 3 unités quand les cartes disent 1, 2 et 4).
-2. **Nombre de modèles, variantes ou visages vendus** (catalogue annoncé, cliquable sur la page, en stock chez le fournisseur). Un écart ici change le mix and match, la rupture d'une variante et les visuels.
-3. Port par palier, seuil de livraison offerte (texte du site, réglages Shopify, OFFRE.md).
-4. Délai de livraison affiché et délai mesuré (échantillon, commande test).
-5. Garantie : durée, conditions, qui paie le retour.
-6. Bonus et cadeaux promis (texte du site contre objet existant).
-7. Roue, codes et remises automatiques en place.
-8. Marché et langue visés.
-9. Frais de paiement : forfait Shopify, passerelle, part des cartes hors Europe, frais de litige (`couts-par-palier.md` §4 bis et §4 ter).
-10. Dates : ouverture, événement, fin d'offre.
-11. Nombre de mécaniques en place (§3).
-Pour chaque écart : la version de chaque source avec sa date, la version retenue (la décision écrite la plus récente du propriétaire, sauf interdit), ce qu'il reste à aligner et qui le fait. Une décision du propriétaire ne se change jamais en silence : écart, coût calculé, proposition, dans « Décisions attendues du propriétaire ».
+## 4. Fixed discrepancy grid, then what to do with it
+Compare each line across the existing OFFRE.md, DECISIONS.md, STATE.md, retours.md, the study, the FICHE-PRODUIT, FOURNISSEUR and the store. Each line gets « aligné » or « écart » in OFFRE.md section 0: a line missing from the table is a forgotten line, not an aligned one.
+1. Price of each tier and quantities sold (including the cart's implicit tier: 3 units when the cards say 1, 2 and 4).
+2. **Number of models, variants or faces sold** (announced catalogue, clickable on the page, in stock at the supplier). A discrepancy here changes the mix and match, the stockout of a variant and the visuals.
+3. Shipping cost per tier, free shipping threshold (site text, Shopify settings, OFFRE.md).
+4. Displayed delivery time and measured delivery time (sample, test order).
+5. Guarantee: duration, conditions, who pays the return.
+6. Promised bonuses and gifts (site text against the existing object).
+7. Wheel, codes and automatic discounts in place.
+8. Targeted market and language.
+9. Payment fees: Shopify plan, gateway, share of non-European cards, dispute fees (`couts-par-palier.md` §4 bis and §4 ter).
+10. Dates: opening, event, end of offer.
+11. Number of mechanics in place (§3).
+For each discrepancy: each source's version with its date, the version kept (the owner's most recent written decision, unless forbidden), what remains to be aligned and who does it. An owner decision is never changed silently: discrepancy, computed cost, proposal, in « Décisions attendues du propriétaire ».
 
-## 5. Boutique non lue
-Connecteur absent ou en erreur : on écrit quand même, mais la première ligne d'OFFRE.md dit « boutique non lue le <date> (cause) : réglages pris de <fichier, date> ». Chaque valeur reprise d'un fichier porte « VÉRIFIÉ (<fichier> du <date>), non relu dans Shopify ». Ces valeurs forment la liste « à relire dans Shopify » des Décisions attendues ; la première lecture du connecteur remplace la liste et relance le script le jour même.
+## 5. Store not read
+Connector absent or in error: write anyway, but the first line of OFFRE.md says « boutique non lue le <date> (cause) : réglages pris de <fichier, date> ». Each value taken from a file carries « VÉRIFIÉ (<fichier> du <date>), non relu dans Shopify ». These values form the « à relire dans Shopify » list of the Décisions attendues; the first connector read replaces the list and reruns the script the same day.

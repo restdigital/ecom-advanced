@@ -1,75 +1,75 @@
-# Sourcing : fournisseur, agent, devis, échantillon, contrôle qualité, délais
+# Sourcing: supplier, agent, quote, sample, quality control, lead times
 
-À charger pour « trouve un fournisseur », « agent », « devis », « j'ai reçu l'échantillon », et à la porte 4. Rédigé le 2026-11-28, revu le 2026-11-28 (relecture d'un ancien), complété en 0.1.3 (colis de plus de 150 €, filières REP, AQL, coût rendu, échantillon de référence, stock de la variante), puis en 0.1.4 (seuils de délai, numéro de suivi, lot à variantes par unité). Rappel : l'agent prépare les questions et la commande ; écrire à un fournisseur ou à un agent, commander et payer sont des gestes du propriétaire.
+Load for « trouve un fournisseur », « agent », « devis », « j'ai reçu l'échantillon », and at gate 4. Written on 2026-11-28, revised on 2026-11-28 (review by a veteran), completed in 0.1.3 (parcels above 150 €, EPR schemes, AQL, landed cost, reference sample, variant stock), then in 0.1.4 (lead time thresholds, tracking number, bundle with per-unit variants). Reminder: the agent prepares the questions and the order; writing to a supplier or an agent, ordering and paying are the owner's actions.
 
-## 1. Quand changer de mode d'approvisionnement (règles de bascule, repères de volume ESTIMÉ, annoncés par une formation, `SOURCES.md`)
-On part du mode le moins engageant et on ne monte qu'au signal écrit ; chaque bascule change le coût complet, donc on relance `scripts/porte2.py` avec le nouveau devis (coût rendu, §3) avant de basculer.
-- **Tant que le produit n'a pas passé la porte 5** : plateforme d'expédition directe (AliExpress, CJdropshipping) ou agent qui accepte les petits volumes, rien payé d'avance, une fois l'échantillon jugé et le délai chronométré à la ligne standard. Ce qu'on accepte : prix et délai moins tenus. Ce qu'on refuse : un stock « pour avoir un meilleur prix ».
-- **Si les commandes arrivent chaque jour (repère : une dizaine)** : agent attitré, pour le prix, le contrôle des lots et l'encart dans le colis. Un agent sérieux refuse souvent trois colis par jour : ne pas le solliciter avant.
-- **Si le volume tient plusieurs semaines (repère : 50 par jour et plus)** : quelques centaines d'unités payées d'avance chez l'agent, pour raccourcir le délai et éviter la rupture, seulement si la trésorerie le permet (`expert-ecom/references/tresorerie.md`).
-- **Si le volume dépasse durablement une centaine par jour** : stock chez un logisticien dans l'UE (livraison en quelques jours), après un calcul de stockage écrit.
-Les formations disent de passer par un agent dès le premier jour et écartent les plateformes grand public (opinion d'auteur, ESTIMÉ) ; pour un test à 150 €, une plateforme suffit si le délai réel est mesuré, et l'agent vient quand les commandes sont quotidiennes. Avant de monter le budget sur un produit qui marche : l'agent doit pouvoir tenir 2 à 3 fois le volume du jour, par écrit (repère d'une formation, ESTIMÉ).
+## 1. When to change supply mode (switching rules, volume benchmarks ESTIMÉ, claimed by a training course, `SOURCES.md`)
+Start from the least committing mode and only move up on the written signal; each switch changes the full cost, so rerun `scripts/porte2.py` with the new quote (landed cost, §3) before switching.
+- **As long as the product has not passed gate 5**: direct shipping platform (AliExpress, CJdropshipping) or an agent that accepts small volumes, nothing paid in advance, once the sample is judged and the lead time timed on the standard line. What you accept: price and lead time less well held. What you refuse: stock "to get a better price".
+- **If orders come in every day (benchmark: about ten)**: dedicated agent, for price, batch control and the insert in the parcel. A serious agent often refuses three parcels a day: do not approach them before.
+- **If volume holds for several weeks (benchmark: 50 a day and more)**: a few hundred units paid in advance at the agent, to shorten lead time and avoid stockouts, only if cash allows it (`expert-ecom/references/tresorerie.md`).
+- **If volume durably exceeds about a hundred a day**: stock at a logistics provider in the EU (delivery in a few days), after a written storage calculation.
+Training courses say to go through an agent from day one and rule out consumer platforms (author opinion, ESTIMÉ); for a 150 € test, a platform is enough if the real lead time is measured, and the agent comes when orders are daily. Before raising the budget on a working product: the agent must be able to hold 2 to 3 times the day's volume, in writing (benchmark from a training course, ESTIMÉ).
 
-## 2. Lire et classer une fiche fournisseur
-1. Note et NOMBRE d'avis : sous 20 avis, la note ne classe rien (une fiche à 5,0 sur 3 avis est sans valeur statistique).
-2. Taux d'avis positifs de la boutique, ancienneté, nombre de vendus, nombre de variantes stables.
-3. Avis avec photos : la photo client contre la photo de la fiche ; défauts répétés listés (matière, taille, impression, odeur).
-4. Description : matière, dimensions, entretien, pays d'expédition, délai annoncé, port par colis.
-5. Variantes à risque : personnage ou marque reconnaissable, visage d'une personne réelle (red flags de `grille-produit.md` §3) : écartées ou mises en question.
-6. Classer par : conformité prouvée par les photos clients, puis nombre d'avis au-dessus du seuil, puis délai, puis prix. Le moins cher n'est jamais le premier critère.
-7. Retenir un fournisseur ET un de secours (même produit, autre boutique) : une fiche qui disparaît arrête la boutique le jour même.
+## 2. Reading and ranking a supplier listing
+1. Rating and NUMBER of reviews: under 20 reviews, the rating ranks nothing (a listing at 5.0 on 3 reviews has no statistical value).
+2. The shop's positive review rate, age, number sold, number of stable variants.
+3. Reviews with photos: customer photo against listing photo; list repeated defects (material, size, print, smell).
+4. Description: material, dimensions, care, shipping country, announced lead time, shipping per parcel.
+5. Risky variants: recognisable character or brand, face of a real person (red flags of `grille-produit.md` §3): removed or questioned.
+6. Rank by: conformity proven by customer photos, then number of reviews above the threshold, then lead time, then price. The cheapest is never the first criterion.
+7. Keep one supplier AND a backup (same product, another shop): a listing that disappears stops the store the same day.
 
-## 3. Ce qu'une demande de devis doit faire écrire (liste d'informations, en anglais simple, rédigée par l'agent avec nos mots)
-- Lien exact du produit et des variantes ; quantité visée par jour (honnête : « test »).
-- Prix unitaire ; MOQ (quantité minimum) du fournisseur et de l'agent ; port PAR COLIS pour chaque palier (1, 2, 4 unités partent-elles ensemble ?) ; jours de préparation, jours de route.
-- Nom de la ligne de transport (la ligne standard des vrais clients, pas l'express), transporteur du dernier kilomètre en France (La Poste ou Colissimo attendu) et suivi relayé jusqu'à la livraison, avec le trajet réel et le pays de départ visibles (masquer l'origine est refusé : `expert-ecom/references/pratiques-refusees.md` §5 ; un suivi aux couleurs de la boutique est accepté).
-- Délai de remise du numéro de suivi après la commande : il doit remonter dans Shopify, puis vers PayPal si PayPal est activé ; sans suivi transmis, un auteur cite des retenues d'environ 20 % des fonds pendant plusieurs jours (ESTIMÉ, annoncé, vidéo de juillet 2025 ; règle de trésorerie : `expert-ecom/references/tresorerie.md`).
-- Lot d'un produit à tailles ou couleurs : chaque unité du lot peut-elle avoir sa propre variante dans le même colis, au même port ? (la buy box d'un lot le demande, ecom-offre et ecom-page-produit)
-- Poids et dimensions EMBALLÉS, par palier (c'est eux qui fixent le port, pas le poids du produit nu).
-- Une vidéo filmée dans leur entrepôt, sur une unité prise au stock, pas les visuels de la fiche.
-- Niveaux de qualité : prix et photos de chaque niveau proposé par l'usine (souvent 2 ou 3 : bas, moyen, haut), et lequel sera envoyé, écrit. Sans précision, un agent peut chiffrer le haut et expédier le bas (ESTIMÉ, annoncé par un formateur). Le niveau moyen suffit souvent : le choix se juge sur l'échantillon, pas sur le prix.
-- Prix et délai d'un échantillon.
-- Qui paie les 3 € de droit et les 2 € de frais de traitement UE (colis de 150 € ou moins) ; envoi rendu droits acquittés (DDP), écrit noir sur blanc, ou sous IOSS ; le client paiera-t-il quelque chose à la livraison (réponse attendue : non, par écrit).
-- Valeur déclarée en douane par colis et par palier. Colis de plus de 150 € : ni forfait de 3 € ni IOSS ; devis DDP écrit qui chiffre le code TARIC et son taux de droits, la TVA d'import et les frais de dédouanement du transporteur (`validation-5-portes.md` §2 point 1 bis).
-- GPSR, pour TOUT produit (pas seulement les catégories réglementées) : nom et adresse de l'opérateur économique établi dans l'UE, et cette adresse sur l'étiquette ou l'emballage. Sans réponse écrite, c'est probablement le vendeur qui devient responsable (HYPOTHÈSE, `expert-ecom/references/legal-vente-fr.md` §3).
-- Filière REP du produit et des emballages (textile, jouet, sport et loisirs, ameublement, électrique : `grille-produit.md` §4 bis) : qui est le metteur sur le marché en France, son identifiant unique (IDU) s'il en a un, logo Triman et information de tri prévus ou non (`expert-ecom/references/legal-vente-fr.md` §4).
-- Matière et composition en fibres, dimensions (tour de tête, longueur, poids), documents de conformité si la catégorie en demande.
-- Origine des images imprimées (si le produit en porte) : générées, libres ou sous droits.
-- Retour d'un article défectueux : qui paie, comment. Niveau de contrôle de chaque lot écrit au devis : un niveau AQL de la norme d'échantillonnage (ISO 2859-1), par exemple 0 défaut critique, 2,5 majeur et 4,0 mineur au niveau d'inspection général II, valeurs courantes des sociétés d'inspection pour des biens de consommation (ESTIMÉ, savoir d'opérateur) ; la liste des défauts critiques, majeurs et mineurs du produit est écrite par nous, celui du BLOQUANT en critique.
-- Stock disponible de chaque variante chez le fournisseur et délai de réassort : la variante menée qui manque arrête les ventes.
-- Options de marque (encart, emballage) : seulement à titre d'information, rien n'est commandé avant la porte 5.
-Chaque réponse s'écrit « ESTIMÉ (annoncé par le fournisseur, date) » dans la section 6 de la fiche ; elle sert de repli, elle ne vaut jamais une mesure.
-**Coût rendu par colis** (landed cost) : achat + port + droits ou devis DDP + frais de traitement + paiement, par palier, écrit en section 6. C'est lui, jamais le prix unitaire de la fiche fournisseur, qui compare deux fournisseurs et qui entre dans `porte2.py`.
+## 3. What a quote request must get written (list of information, in simple English, written by the agent in our words)
+- Exact link of the product and variants; targeted quantity per day (honest: "test").
+- Unit price; MOQ (minimum order quantity) of the supplier and the agent; shipping PER PARCEL for each tier (do 1, 2, 4 units ship together?); preparation days, transit days.
+- Name of the shipping line (the standard line of real customers, not express), last-mile carrier in France (La Poste or Colissimo expected) and tracking relayed up to delivery, with the real route and country of departure visible (hiding the origin is refused: `expert-ecom/references/pratiques-refusees.md` §5; tracking in the store's colours is accepted).
+- Delay in providing the tracking number after the order: it must reach Shopify, then PayPal if PayPal is activated; without tracking sent, one author cites holds of about 20% of funds for several days (ESTIMÉ, claimed, July 2025 video; cash rule: `expert-ecom/references/tresorerie.md`).
+- Bundle of a product with sizes or colours: can each unit of the bundle have its own variant in the same parcel, at the same shipping cost? (the buy box of a bundle requires it, ecom-offre and ecom-page-produit)
+- PACKED weight and dimensions, per tier (they set the shipping cost, not the weight of the bare product).
+- A video filmed in their warehouse, on a unit taken from stock, not the listing visuals.
+- Quality levels: price and photos of each level offered by the factory (often 2 or 3: low, medium, high), and which one will be sent, in writing. Without this, an agent may quote the high one and ship the low one (ESTIMÉ, claimed by a trainer). The medium level is often enough: the choice is judged on the sample, not on price.
+- Price and lead time of a sample.
+- Who pays the 3 € duty and the 2 € EU handling fee (parcel of 150 € or less); shipment delivered duty paid (DDP), written in black and white, or under IOSS; will the customer pay anything on delivery (expected answer: no, in writing).
+- Value declared at customs per parcel and per tier. Parcel above 150 €: neither 3 € flat duty nor IOSS; written DDP quote that costs the TARIC code and its duty rate, the import VAT and the carrier's customs clearance fees (`validation-5-portes.md` §2 point 1 bis).
+- GPSR, for EVERY product (not only regulated categories): name and address of the economic operator established in the EU, and this address on the label or packaging. Without a written answer, the seller probably becomes responsible (HYPOTHÈSE, `expert-ecom/references/legal-vente-fr.md` §3).
+- EPR scheme (filière REP) of the product and packaging (textile, toy, sport and leisure, furniture, electrical: `grille-produit.md` §4 bis): who places it on the market in France, their unique identifier (IDU) if they have one, Triman logo and sorting information planned or not (`expert-ecom/references/legal-vente-fr.md` §4).
+- Material and fibre composition, dimensions (head circumference, length, weight), conformity documents if the category requires them.
+- Origin of printed images (if the product carries any): generated, free or under rights.
+- Return of a defective item: who pays, how. Level of control of each batch written in the quote: an AQL level of the sampling standard (ISO 2859-1), for example 0 critical defect, 2.5 major and 4.0 minor at general inspection level II, common values of inspection companies for consumer goods (ESTIMÉ, operator knowledge); the list of critical, major and minor defects of the product is written by us, the BLOQUANT one as critical.
+- Available stock of each variant at the supplier and restocking lead time: a missing lead variant stops sales.
+- Brand options (insert, packaging): for information only, nothing is ordered before gate 5.
+Each answer is written « ESTIMÉ (annoncé par le fournisseur, date) » in section 6 of the record; it serves as a fallback, it is never worth a measurement.
+**Landed cost per parcel** (coût rendu): purchase + shipping + duties or DDP quote + handling fee + payment, per tier, written in section 6. It is this, never the unit price of the supplier listing, that compares two suppliers and goes into `porte2.py`.
 
-## 4. L'échantillon (porte 4)
-**Commande (préparée par l'agent, passée par le propriétaire)** : 1 à 3 unités, chez 2 fournisseurs si possible ; les variantes les plus vendues et la plus à risque (couleur claire, impression fine, plus grande taille). L'échantillon est **commandé comme un client** : même fournisseur, même transporteur, même option de livraison que les commandes réelles, livré à l'adresse du propriétaire en France. Un échantillon envoyé en express (DHL, envoi prioritaire de l'agent) ne mesure que la qualité : le délai reste ESTIMÉ jusqu'à une commande à la ligne standard. Noter la date et l'heure de commande : c'est le point zéro du délai.
-**À réception, jour 0 :**
-1. Délai réel = réception moins commande, en jours ouvrés ; noter la ligne réellement utilisée (lue sur l'étiquette et le suivi), le transporteur du dernier kilomètre, l'état du colis et ce que le client aurait payé à la porte (doit être 0 €). Étiquette : adresse de l'opérateur GPSR présente ou non, composition en fibres présente ou non.
-2. Photos de contrôle à côté des photos de la fiche (conformité seulement). Les prises de vue pour la page et les pubs suivent `ecom-page-produit/references/shot-list.md`, pas ce fichier.
-3. Mesures au mètre ruban, en cm, écrites (ex. tour de tête mini et maxi, ouverture des yeux) ; matière et étiquette de composition ; odeur, coutures, finition de l'impression.
-**Jours 1 à 5 : usage réel** : porté ou utilisé comme le client le ferait (sous un casque, au froid, au lavage si l'étiquette le permet) ; ce qui se dégrade est écrit.
-**Défaut BLOQUANT** : les deux ratios sont lus dans la dernière ETUDE-CIBLE (sans étude : « BLOQUANT présumé (ESTIMÉ) », SKILL.md §7). Si l'un dépasse 25 %, la mesure qui le règle est faite sur l'échantillon et écrite. Mesure qui confirme le défaut : porte 4 ROUGE. Levée : règle unique de `ecom-page-produit/references/arbitrage-et-preparation.md` §1, non réécrite ici.
-**Verdict de l'échantillon** : conforme, conforme avec écart (à montrer sur la page), ou non conforme (nouveau fournisseur). Chaque mesure faite par le propriétaire sur l'objet est VÉRIFIÉ (mesure du propriétaire, date).
-**Échantillon de référence** (golden sample) : l'unité conforme retenue est gardée par le propriétaire, étiquetée (date, fournisseur, variante), jamais portée ni vendue ; ses mesures et photos de contrôle vont en section 6. Chaque lot et chaque réassort se jugent contre elle, et une seconde unité identique peut être laissée à l'agent pour qu'il compare sur place.
+## 4. The sample (gate 4)
+**Order (prepared by the agent, placed by the owner)**: 1 to 3 units, from 2 suppliers if possible; the best-selling variants and the riskiest one (light colour, fine print, largest size). The sample is **ordered like a customer**: same supplier, same carrier, same delivery option as real orders, delivered to the owner's address in France. A sample sent express (DHL, the agent's priority shipping) only measures quality: the lead time remains ESTIMÉ until an order on the standard line. Note the date and time of the order: it is the zero point of the lead time.
+**On receipt, day 0:**
+1. Real lead time = receipt minus order, in working days; note the line actually used (read on the label and tracking), the last-mile carrier, the state of the parcel and what the customer would have paid at the door (must be 0 €). Label: GPSR operator address present or not, fibre composition present or not.
+2. Check photos next to the listing photos (conformity only). The shots for the page and ads follow `ecom-page-produit/references/shot-list.md`, not this file.
+3. Tape-measure measurements, in cm, written (e.g. min and max head circumference, eye opening); material and composition label; smell, seams, print finish.
+**Days 1 to 5: real use**: worn or used as the customer would (under a helmet, in the cold, washed if the label allows); what deteriorates is written down.
+**BLOQUANT flaw**: both ratios are read in the latest ETUDE-CIBLE (without a study: « BLOQUANT présumé (ESTIMÉ) », SKILL.md §7). If one exceeds 25%, the measurement that settles it is made on the sample and written. Measurement confirming the flaw: gate 4 ROUGE. Lifting: single rule of `ecom-page-produit/references/arbitrage-et-preparation.md` §1, not rewritten here.
+**Sample verdict**: compliant, compliant with a gap (to show on the page), or non-compliant (new supplier). Each measurement made by the owner on the object is VÉRIFIÉ (owner's measurement, date).
+**Reference sample** (golden sample): the compliant unit kept is held by the owner, labelled (date, supplier, variant), never worn or sold; its measurements and check photos go in section 6. Each batch and each restock is judged against it, and a second identical unit can be left with the agent so they can compare on site.
 
-## 5. Contrôle qualité en production (dès l'agent ou le stock)
-Nos étapes, dans l'ordre où l'argent est en jeu :
-1. **Avant de payer un lot** : la liste des défauts et le niveau AQL écrits au devis (§3) font foi ; le défaut du BLOQUANT est classé critique (0 accepté). Le repère « 2 % de défauts par lot » d'une formation (ESTIMÉ) ne remplace pas ce niveau : il se compare, après le premier lot, à notre propre taux mesuré.
-1 bis. **Inspection avant expédition** : dès le premier lot payé d'avance, contrôle par l'agent ou par une société d'inspection, au niveau AQL écrit, contre l'échantillon de référence ; son coût entre dans le coût rendu (montant INCONNU tant qu'aucun devis n'est demandé).
-2. **Le jour du départ** : l'agent envoie la vidéo du carton ouvert et de 3 unités prises au hasard, mesurées sur le défaut écrit et posées à côté de l'échantillon de référence ; sans vidéo, le lot ne part pas (Le propriétaire valide).
-3. **À chaque réassort** : le contrôle du point 2 se refait. Une usine ou un agent peut baisser la qualité au moment où le volume monte, et les mauvais avis arrivent alors par paquets (ESTIMÉ, constat d'un formateur) ; l'agent s'engage par écrit à prévenir d'un changement de matière ou d'usine.
-4. **Après livraison** : le taux de remboursement, la note, les messages du SAV et les réponses du formulaire après achat (ecom-retention) sont lus chaque semaine ; s'il monte ou si la note passe sous 3,5, le budget ne monte plus et on remonte au lot en cause (`sop-decisions.md`).
-5. **Emballage personnalisé** : seulement après la porte 5 ; avant, on paie des boîtes qui ne servent à rien.
+## 5. Quality control in production (from the agent or stock stage)
+Our steps, in the order in which money is at stake:
+1. **Before paying a batch**: the defect list and AQL level written in the quote (§3) are authoritative; the BLOQUANT defect is classed critical (0 accepted). The "2% defects per batch" benchmark of a training course (ESTIMÉ) does not replace this level: it is compared, after the first batch, with our own measured rate.
+1 bis. **Pre-shipment inspection**: from the first batch paid in advance, check by the agent or an inspection company, at the written AQL level, against the reference sample; its cost goes into the landed cost (amount INCONNU as long as no quote is requested).
+2. **On departure day**: the agent sends a video of the opened carton and of 3 units taken at random, measured on the written defect and placed next to the reference sample; without the video, the batch does not leave (the owner approves).
+3. **At each restock**: the check of point 2 is redone. A factory or agent can lower quality just when volume rises, and bad reviews then arrive in batches (ESTIMÉ, a trainer's observation); the agent commits in writing to warn of any change of material or factory.
+4. **After delivery**: refund rate, rating, customer service messages and post-purchase form answers (ecom-retention) are read every week; if it rises or the rating drops below 3.5, the budget no longer rises and you go back to the batch in question (`sop-decisions.md`).
+5. **Custom packaging**: only after gate 5; before, you pay for boxes that serve no purpose.
 
-## 6. Délais
-- **Seuils de décision** (pire délai mesuré, commande à livraison, jours ouvrés, ligne standard ; HYPOTHÈSE d'opérateur, recalibrée après 3 produits) : 12 jours au plus, porte 4 possible en VERTE ; 13 à 20, ORANGE ; plus de 20, ROUGE en pub payante et ORANGE en organique (`validation-5-portes.md` §4, avec la raison : diffusion bridée par Meta quand les acheteurs se plaignent des délais, VÉRIFIÉ). Un délai annoncé de plus de 20 jours ouvrés active déjà le red flag « délai long » au geste 1 (`grille-produit.md` §3).
-- Repères Chine vers France : 15 à 45 jours en envoi standard, 5 à 10 jours ouvrés depuis un entrepôt UE d'une plateforme : ESTIMÉ (comparatif de blog commercial, 05/2026, contradictoire avec d'autres). Le seul chiffre qui compte est le délai mesuré.
-- Délai affiché au client = pire délai mesuré à la ligne standard (échantillon commandé comme un client, puis premières commandes) + traitement du fournisseur. Le vendeur répond du délai annoncé, même quand le fournisseur expédie (`expert-ecom/references/legal-vente-fr.md` §1).
-- Un délai qui dépasse l'annonce : message proactif aux clients en attente (préparé par ecom-retention, envoyé par le propriétaire) et aucune nouvelle vente à ce délai.
+## 6. Lead times
+- **Decision thresholds** (worst measured time, order to delivery, working days, standard line; operator HYPOTHÈSE, recalibrated after 3 products): 12 days at most, gate 4 can be VERTE; 13 to 20, ORANGE; more than 20, ROUGE for paid ads and ORANGE for organic (`validation-5-portes.md` §4, with the reason: distribution throttled by Meta when buyers complain about lead times, VÉRIFIÉ). An announced lead time of more than 20 working days already triggers the "long lead time" red flag at action 1 (`grille-produit.md` §3).
+- China to France benchmarks: 15 to 45 days by standard shipping, 5 to 10 working days from a platform's EU warehouse: ESTIMÉ (commercial blog comparison, 05/2026, contradicting others). The only figure that counts is the measured lead time.
+- Lead time displayed to the customer = worst measured time on the standard line (sample ordered like a customer, then first orders) + supplier processing. The seller answers for the announced lead time, even when the supplier ships (`expert-ecom/references/legal-vente-fr.md` §1).
+- A lead time exceeding the announcement: proactive message to waiting customers (prepared by ecom-retention, sent by the owner) and no new sale at that lead time.
 
-## 7. Pièges de sourcing
-- Photos de la fiche qui ne sont pas celles du produit envoyé ; variantes qui changent sans prévenir ; même usine derrière 5 boutiques au même prix.
-- Lot calculé comme N fois le port d'une unité sans devis du colis commun.
-- Ajouter un petit cadeau d'une autre catégorie dans le colis : 5 € de droits en plus.
-- Croire un « délai 7 jours » d'une fiche sans l'avoir mesuré.
-- Payer un emballage, un logo ou un stock avant la porte 5.
+## 7. Sourcing traps
+- Listing photos that are not those of the product sent; variants that change without warning; the same factory behind 5 shops at the same price.
+- Bundle computed as N times the shipping of one unit without a quote for the common parcel.
+- Adding a small gift from another category in the parcel: 5 € more in duties.
+- Believing a "7-day delivery" of a listing without having measured it.
+- Paying for packaging, a logo or stock before gate 5.

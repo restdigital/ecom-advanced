@@ -1,48 +1,48 @@
-# Modèle de boutique et paliers de marque
+# Store model and brand tiers
 
-À charger pour « générique ou marque ? », « passer à une vraie marque », et pour remplir MARQUE.md §1. Rédigé le 2026-11-28. Les jugements sur les modèles sont des avis d'opérateurs (ESTIMÉ) : aucune étude indépendante ne compare les trois modèles.
+Load for "generic or brand?", "move to a real brand", and to fill MARQUE.md §1. Written on 2026-11-28. The judgements on the models are operator opinions (ESTIMÉ): no independent study compares the three models.
 
-## 1. Trois modèles, trois promesses
-- **Boutique générale** (catalogue sans lien) : faite pour tester vite beaucoup de produits. La confiance y est faible, la marque impossible, la revente du site sans valeur. On ne la conseille pas à un débutant qui fait de la pub payante : le visiteur sent le catalogue en deux secondes.
-- **Boutique à un produit ou de niche** (un produit et ses variantes, ou une niche) : le bon départ pour un débutant. Un nom propre, un wordmark, deux couleurs, des mentions complètes suffisent à paraître sérieux. Plixo, le cas fictif de `nom-de-marque.md` §7, est de ce type.
-- **Marque** (nom déposé, gamme, emballage, contenu, communauté) : la plus forte confiance et la meilleure revente, mais elle se paie avant de rapporter. Elle se finance par la trésorerie d'une boutique qui tourne, jamais par un premier budget.
+## 1. Three models, three promises
+- **General store** (unrelated catalogue): made to test many products quickly. Trust is low, a brand impossible, resale of the site worthless. Not advised for a beginner running paid ads: the visitor senses the catalogue in two seconds.
+- **One-product or niche store** (one product and its variants, or a niche): the right start for a beginner. A proper name, a wordmark, two colours and complete legal notices are enough to look serious. Plixo, the fictional case of `nom-de-marque.md` §7, is of this type.
+- **Brand** (registered name, range, packaging, content, community): the strongest trust and the best resale, but it is paid for before it earns. It is financed by the cash of a running store, never by a first budget.
 
-## 2. Règles de décision
-1. Si le budget total tient dans le plafond d'un débutant (celui de DECISIONS.md), alors boutique à un produit ou de niche, identité minimale : aucune dépense de marque.
-2. Si l'étude de cible mesure un stade de sophistication 5 (le client achète une identité, pas un résultat), alors ne pas entrer sur ce terrain avec un budget de lancement : chercher un sous-public ou un mécanisme précis (ecom-etude-cible, pistes neuves). Gagner au stade 5 demande une notoriété payée pour elle-même, hors de portée d'un indépendant (ESTIMÉ, annoncé par des opérateurs).
-3. Ne jamais confondre **marque crédible** (obligatoire dès le jour 1 : nom cohérent, logo propre, contact réel, mentions, avis vrais) et **marque identitaire** (communauté, statut : pas un objectif de lancement).
-4. Une boutique générale qui veut « devenir une marque » : on ne renomme pas le catalogue, on ouvre une boutique de niche sur le produit qui a vendu, après décision (decision-business (skill optionnel, si installé : decision-business (not published)), avis contradictoire).
-5. **Boutique de niche « brandée »** (une niche large, plusieurs produits, un seul nom) : c'est le modèle d'un opérateur suivi par une formation (ESTIMÉ, avis d'auteur). On le traite comme le modèle 2 étendu : un deuxième produit sous le même nom seulement quand le premier est rentable et que son suivi prend peu de temps (un seul cap) ; le nom choisi au départ ne doit pas fermer la niche (critère 6 de `nom-de-marque.md`).
-6. **Sous-nicher après coup** : si un type de produit porte l'essentiel des ventes (repère proposé : plus de 60 % du chiffre sur 30 jours, HYPOTHÈSE propre au skill, à valider), proposer de recentrer l'identité sur lui (collections, bannières, phrase de présentation, parfois le nom) pour gagner en conversion (HYPOTHÈSE d'auteur, un seul exemple cité). Un changement de nom suit le coût du §6 de `nom-de-marque.md` et passe par decision-business.
-7. **Valeur de revente** : une boutique restée en pur dropshipping (photos du fournisseur, aucun stock, aucun emballage) se revendrait moins cher (ESTIMÉ, avis d'auteur, aucune transaction citée). Ce n'est pas un objectif de lancement ; c'est une raison de plus pour des photos propres dès le palier 0 et un emballage au palier 2 ou 3, si le calcul le permet.
-8. **Budget d'une « vraie marque »** : un opérateur annonce qu'il ne lance pas une marque destinée à être revendue sous environ 15 000 € de créas et de tests (ESTIMÉ, annoncé dans une vidéo de formation). Repère présenté, jamais imposé : le plafond de DECISIONS.md fait foi ; ce montant situe le palier 3, il ne s'ajoute à aucun plan.
-9. **Ne pas prendre une marque géante pour modèle d'identité** : on se compare à un concurrent récent de taille moyenne qui dépense en pub et tient, pas à une marque à plusieurs millions dont l'image repose sur des années de notoriété payée (ESTIMÉ, avis d'auteur ; cohérent avec la règle 2).
+## 2. Decision rules
+1. If the total budget fits within a beginner's ceiling (the one in DECISIONS.md), then one-product or niche store, minimal identity: no brand spending.
+2. If the target study measures a sophistication stage 5 (the customer buys an identity, not a result), then do not enter this ground with a launch budget: look for a precise sub-audience or mechanism (ecom-etude-cible, new avenues). Winning at stage 5 requires awareness paid for its own sake, out of reach for an independent (ESTIMÉ, claimed by operators).
+3. Never confuse a **credible brand** (mandatory from day 1: consistent name, own logo, real contact, legal notices, genuine reviews) with an **identity brand** (community, status: not a launch objective).
+4. A general store that wants to "become a brand": do not rename the catalogue, open a niche store on the product that sold, after a decision (decision-business (optional skill, if installed: decision-business (not published)), opposing opinion).
+5. **"Branded" niche store** (a broad niche, several products, a single name): this is the model of an operator followed by a training course (ESTIMÉ, author opinion). Treat it as extended model 2: a second product under the same name only when the first is profitable and monitoring it takes little time (a single course); the name chosen at the start must not close off the niche (criterion 6 of `nom-de-marque.md`).
+6. **Sub-niching after the fact**: if one product type carries most of the sales (proposed benchmark: more than 60% of revenue over 30 days, HYPOTHÈSE specific to the skill, to be validated), propose refocusing the identity on it (collections, banners, presentation sentence, sometimes the name) to gain conversion (author HYPOTHÈSE, a single example quoted). A name change follows the cost of §6 of `nom-de-marque.md` and goes through decision-business.
+7. **Resale value**: a store that has stayed pure dropshipping (supplier photos, no stock, no packaging) would reportedly resell for less (ESTIMÉ, author opinion, no transaction quoted). It is not a launch objective; it is one more reason for own photos from tier 0 and packaging at tier 2 or 3, if the calculation allows it.
+8. **Budget of a "real brand"**: an operator states they do not launch a brand intended for resale below about 15,000 € of creatives and tests (ESTIMÉ, claimed in a training video). A benchmark presented, never imposed: the ceiling in DECISIONS.md is authoritative; this amount situates tier 3, it is not added to any plan.
+9. **Do not take a giant brand as identity model**: compare yourself with a recent mid-size competitor that spends on ads and holds up, not with a multi-million brand whose image rests on years of paid awareness (ESTIMÉ, author opinion; consistent with rule 2).
 
-## 3. Les paliers (déclencheurs = repères, pas garanties)
-- **Tant que le palier 1 n'est pas atteint** (pub ou organique), on reste au palier 0 et on ne paie rien : le nom écrit proprement, l'initiale ou le symbole en favicon, deux couleurs, une photo de profil unique, les mentions avec EI, le descripteur bancaire, le ton écrit, le colis neutre demandé au fournisseur.
-- **Dès que la boutique a fait 10 commandes avec une CM3 positive sur 14 jours glissants** (lu sur Shopify et la banque), on passe au palier 1. Ce seuil est une HYPOTHÈSE propre à ecom-marque, à valider par le mainteneur du pack ; il ne se confond pas avec la phase 2 d'expert-ecom (10 commandes OU 200 € de pub dépensés), qui déclenche la revue des skills et ne dit rien de la rentabilité du produit. Au palier 1 : dépôt verbal en une classe, e-mail sur le domaine partout, page À propos sincère, et un sticker ou une carte seulement si le calcul de `pack-lancement.md` §4 le permet.
-- **Quand la boutique tient environ 10 commandes par jour pendant 3 semaines** (HYPOTHÈSE d'opérateur), palier 2 : une charte d'une page, un emballage simple marqué si son coût par commande passe, une gamme sous le même nom.
-- **Quand le produit est stable, que la trésorerie couvre 2 mois de pub d'avance et que l'avis contradictoire a rendu son avis**, palier 3 : emballage complet, deuxième marché, dépôt dans l'UE ou aux US, chaque dépense chiffrée. Condition de plus : au moins 2 des 3 mesures de la marque (§3 bis) montent 3 mois de suite (HYPOTHÈSE de méthode, à valider) ; sinon la boutique est tirée par la pub seule et l'argent d'identité attend. Une page d'accueil de marque installée (phrase de sensation, corps réels variés, vidéos de clientes, histoire vraie des fondateurs) appartient à ce palier, pas au lancement (observé sur des marques établies, recherche K, captures 2024-2025).
-- Exception à l'ordre : un contenu qui décolle, pub ou vidéo organique, avance le dépôt (`verification-depot.md` §8).
+## 3. The tiers (triggers = benchmarks, not guarantees)
+- **As long as tier 1 is not reached** (ads or organic), stay at tier 0 and pay nothing: the name written properly, the initial or symbol as favicon, two colours, a single profile picture, legal notices with EI, the bank descriptor, the written tone, the plain parcel requested from the supplier.
+- **As soon as the store has made 10 orders with a positive CM3 over 14 rolling days** (read on Shopify and the bank), move to tier 1. This threshold is a HYPOTHÈSE specific to ecom-marque, to be validated by the pack maintainer; it is not to be confused with phase 2 of expert-ecom (10 orders OR 200 € of ad spend), which triggers the skills review and says nothing about the product's profitability. At tier 1: word mark filing in one class, e-mail on the domain everywhere, a sincere About page, and a sticker or card only if the calculation of `pack-lancement.md` §4 allows it.
+- **When the store holds about 10 orders a day for 3 weeks** (operator HYPOTHÈSE), tier 2: a one-page style guide, simple branded packaging if its cost per order fits, a range under the same name.
+- **When the product is stable, cash covers 2 months of ads in advance and the opposing opinion has been given**, tier 3: full packaging, second market, filing in the EU or the US, each expense costed. One more condition: at least 2 of the 3 brand measures (§3 bis) rise 3 months in a row (HYPOTHÈSE of method, to be validated); otherwise the store is pulled by ads alone and identity money waits. An established brand home page (sensation phrase, varied real bodies, customer videos, the founders' true story) belongs to this tier, not to launch (observed on established brands, research K, 2024-2025 captures).
+- Exception to the order: content that takes off, ad or organic video, brings the filing forward (`verification-depot.md` §8).
 
-## 3 bis. Mesurer la marque (à partir du palier 2, MARQUE.md §1, relevé le 1er de chaque mois)
-Sans ces chiffres, le passage au palier 3 se décide au ressenti. Trois mesures, sur la même période chaque mois, écrites avec leur source et leur date :
-| Mesure | Où la lire | Ce qu'elle dit |
+## 3 bis. Measuring the brand (from tier 2, MARQUE.md §1, recorded on the 1st of each month)
+Without these figures, the move to tier 3 is decided by feel. Three measures, over the same period each month, written with their source and date:
+| Measure | Where to read it | What it says |
 |---|---|---|
-| Recherches du nom | Google Search Console, rapport Performances, filtre « requête contient » le nom et ses graphies du §2 de MARQUE.md : clics et impressions du mois | des gens cherchent la marque sans pub (ESTIMÉ sur le chemin de menu, à constater ; accès = compte du propriétaire) |
-| Part du trafic direct | Shopify, Statistiques, sessions par source : sessions « direct » / sessions totales, 30 jours | des visiteurs reviennent en tapant l'adresse ; HYPOTHÈSE : une partie du « direct » vient de liens non balisés (e-mails, applis), donc on lit la tendance, pas le niveau |
-| Taux de réachat | Shopify, rapport des clients (clients récurrents : 2 commandes ou plus) sur 90 jours glissants | la marque garde ses clients ; nom exact du rapport ESTIMÉ, à constater |
-Une mesure non relevée s'écrit « non relevée », jamais estimée. Chacune se lit sur Shopify ou Google, jamais sur le tableau de bord d'une plateforme publicitaire.
+| Searches for the name | Google Search Console, Performance report, filter "query contains" the name and its spellings from §2 of MARQUE.md: clicks and impressions of the month | people search for the brand without ads (ESTIMÉ on the menu path, to be observed; access = owner's account) |
+| Share of direct traffic | Shopify, Analytics, sessions by source: "direct" sessions / total sessions, 30 days | visitors come back by typing the address; HYPOTHÈSE: part of "direct" comes from untagged links (e-mails, apps), so read the trend, not the level |
+| Repurchase rate | Shopify, customers report (returning customers: 2 orders or more) over 90 rolling days | the brand keeps its customers; exact report name ESTIMÉ, to be observed |
+A measure not recorded is written « non relevée », never estimated. Each one is read on Shopify or Google, never on an advertising platform's dashboard.
 
-Règles de passage :
-- On ne saute pas un palier « parce que ça fera pro » : chaque euro avant validation manque au test des créas.
-- Un palier se mesure sur Shopify et le compte bancaire (`expert-ecom/references/pnl-tableau-de-bord.md`), jamais sur le ROAS affiché par la plateforme.
-- Une formation payante place le colis entièrement personnalisé autour de la centaine de commandes quotidiennes (ESTIMÉ, annoncé par cette formation) : c'est un ordre de grandeur, pas une règle ; notre règle est le calcul du coût par commande (`pack-lancement.md` §4).
+Rules for moving up:
+- Do not skip a tier "because it will look pro": every euro before validation is missing from the creative tests.
+- A tier is measured on Shopify and the bank account (`expert-ecom/references/pnl-tableau-de-bord.md`), never on the ROAS displayed by the platform.
+- A paid training course places the fully custom parcel around a hundred daily orders (ESTIMÉ, claimed by that course): it is an order of magnitude, not a rule; our rule is the calculation of cost per order (`pack-lancement.md` §4).
 
-## 4. Erreurs de débutant sur le modèle
-- Payer un designer, un emballage ou un dépôt UE avant la première vente.
-- Vendre « un style de vie » sur une boutique à un produit : le client ne voit ni le produit ni sa raison d'acheter.
-- Copier l'identité d'une grande marque de la niche « pour faire pareil » : même code, aucune différence, risque de confusion.
-- Lancer une deuxième boutique « plus brandée » au lieu de finir la première (un seul projet à la fois).
+## 4. Beginner mistakes on the model
+- Paying a designer, packaging or an EU filing before the first sale.
+- Selling "a lifestyle" on a one-product store: the customer sees neither the product nor their reason to buy.
+- Copying the identity of a big brand of the niche "to do the same": same codes, no difference, risk of confusion.
+- Launching a second, "more branded" store instead of finishing the first (one project at a time).
 
-Un rendu complet sur une vraie boutique (mode B) est rangé dans `exemples/` : il montre la forme, jamais une règle ni un fait à reprendre.
+A full output on a real store (mode B) is filed in `exemples/`: it shows the format, never a rule or a fact to reuse.

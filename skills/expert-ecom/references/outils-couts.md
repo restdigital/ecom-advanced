@@ -1,41 +1,41 @@
-# Outils et coûts (gratuit d'abord, tout achat = accord du propriétaire)
+# Tools and costs (free options first, owner approval for every purchase)
 
-À charger dès qu'un plan cite un outil ou une appli payante. Rédigé le 2026-11-28, revu le 2026-11-28. Chaque prix porte son étiquette : VÉRIFIÉ quand la page officielle a été ouverte, ESTIMÉ sinon (extraits de recherche, souvent contradictoires) ; la page officielle est relue le jour de l'achat. Règle : l'agent ne paie, ne s'abonne, ne lance aucun essai qui demande une carte ; il prépare la demande, le propriétaire décide pour CET achat.
+Read whenever a plan mentions a paid tool or app. Written 2026-11-28, reviewed 2026-11-28. Label each price VÉRIFIÉ when the official page was opened and ESTIMÉ otherwise (search snippets often conflict). Reopen the official page on the purchase date. Rule — the agent never pays, subscribes or starts a trial requiring a card. Prepare the request and let the owner decide on THIS purchase.
 
-## 1. Règle d'achat
-1. Une semaine de travail avec les outils gratuits d'abord, et une ligne écrite : « ce que l'outil apporterait de plus, en euros ou en heures ».
-2. Un outil = un gain mesuré : avant et après (temps, conversion, vitesse de la boutique).
-3. Avant la première vente : aucun abonnement hors Shopify, sauf ce qu'exige la loi : adhésion au médiateur de la consommation, fonction de rétractation si le natif ne la fait pas, plateforme de réception des factures électroniques. Chacun est une dépense : ligne dans le P&L (`abonnements`, montant TTC, au prorata du mois) et accord du propriétaire.
-4. Codes promo d'affiliation trouvés dans une formation (outils d'espionnage, thèmes, applis de lots) : conflit d'intérêts de son auteur, jamais une recommandation ; l'outil se recoupe avec une source sans affiliation avant toute demande d'achat.
-5. Un mois d'outil d'espionnage coûte souvent plus que l'échantillon et le premier test réunis.
-6. **Plan Shopify** : quand le CA monte, comparer chaque mois abonnement plus frais par commande de chaque plan : le plan au-dessus peut revenir moins cher ; par le calcul, jamais par habitude (ESTIMÉ, avis d'opérateur). Un plan supérieur peut aussi être le prix d'une fonction (ex. expériences A/B, `economie-unitaire.md` §7).
-7. **Thème payant « tout compris » contre thème gratuit + applis** : comparer le coût réel sur 12 mois et la vitesse mesurée ; thème pris à la source officielle seulement.
+## 1. Purchase rules
+1. Work with free tools for a week first. Write one line answering « ce que l'outil apporterait de plus, en euros ou en heures ».
+2. Measure one benefit per tool before and after adoption (time, conversion, store speed).
+3. Before the first sale, limit subscriptions to Shopify and legal necessities. These may include joining a médiateur de la consommation (consumer mediation service), adding a rétractation (withdrawal) function if unavailable natively, and receiving electronic invoices through a platform. Each expense requires a P&L entry (`abonnements`, TTC or tax-inclusive amount, prorated for the month) and owner approval.
+4. Affiliate codes in training courses (competitive intelligence tools, themes, bundle apps) indicate a conflict of interest for the author. Never treat them as endorsements. Cross-check the tool against an unaffiliated source before requesting a purchase.
+5. A month of competitive intelligence software often costs more than the sample and first test combined.
+6. **Shopify plan.** As revenue grows, compare each plan's subscription plus per-order fees monthly. Calculate whether upgrading saves money (ESTIMÉ, practitioner opinion). A higher plan may also be necessary for a feature such as A/B experiments (`economie-unitaire.md` §7).
+7. **All-inclusive paid theme versus free theme plus apps.** Compare actual costs over 12 months and measured performance. Obtain themes only from official sources.
 
-## 2. Gratuits
-| Outil | Sert à | Limite |
+## 2. Free tools
+| Tool | Purpose | Limit |
 |---|---|---|
-| Bibliothèque publicitaire Meta | pubs actives, date de début, portée estimée pour l'UE | champs exacts à revérifier tous les 6 mois |
-| TikTok Creative Center | top pubs, top produits, tendances par pays | connexion conseillée |
-| Google Trends | saison et tendance sur 5 ans | indice relatif, pas des volumes |
-| Amazon (meilleures ventes, avis 2 et 3 étoiles) | défauts, mots du client | pas une preuve de demande en pub |
-| AliExpress (ventes, avis avec photos) | prix d'entrée, défauts | jamais une preuve de demande |
-| shop.app | tranche de commandes du mois d'une boutique | US et Canada seulement |
-| Wayback Machine, archive d'e-mails de marques | offres et prix passés des concurrents | inspiration, jamais copie |
-| Rapport des cohortes de l'admin Shopify | réachat | aucune |
-| Shopify Email (affiché « Shopify Messaging ») | e-mails de la boutique | 10 000 e-mails gratuits par mois puis 1 $ les 1 000 (VÉRIFIÉ par ecom-retention, help.shopify.com ouverte le 28/11/2026 : `ecom-retention/references/outils-retention.md`) |
+| Meta Ad Library | Active ads, start dates, estimated EU reach | Recheck available fields every 6 months |
+| TikTok Creative Center | Top ads, top products, trends by country | Sign-in recommended |
+| Google Trends | Seasonality and trends over 5 years | Relative index without absolute volumes |
+| Amazon (bestsellers, 2- and 3-star reviews) | Defects and customer language | Cannot establish demand through paid ads |
+| AliExpress (sales, photo reviews) | Entry price and defects | Never evidence of demand |
+| shop.app | Store's monthly order volume range | US and Canada only |
+| Wayback Machine, brand email archives | Competitors' previous offers and prices | Inspiration only, never copy |
+| Shopify admin cohort report | Repeat purchases | None |
+| Shopify Email (displayed as “Shopify Messaging”) | Store emails | 10 000 free emails per month, then 1 $ per 1 000 (VÉRIFIÉ by ecom-retention, help.shopify.com accessed 28/11/2026, `ecom-retention/references/outils-retention.md`) |
 
-## 3. Payants (repères, à relire avant achat)
-| Outil | Usage | Prix relevé | Étiquette |
+## 3. Paid tools (benchmarks to recheck before purchase)
+| Tool | Use | Observed price | Label |
 |---|---|---|---|
-| Shopify Basic | la boutique | 36 € par mois payé au mois ; 27 € par mois payé à l'année (324 € d'avance) | VÉRIFIÉ (shopify.com/fr/pricing, ouverte le 28/11/2026) ; l'annuel immobilise du cash avant toute vente (`tresorerie.md`) : seulement après un premier mois rentable |
-| Médiateur de la consommation | obligatoire pour vendre à des particuliers (`legal-vente-fr.md` §5) | souvent 30 à 150 € pour 3 ans selon le médiateur et le nombre de salariés ; d'autres sites annoncent environ 40 à 50 € par an ; frais éventuels par dossier de médiation à lire dans la grille | ESTIMÉ (blogs et fiches de fédérations, 2021 à 2026, lus en extrait le 28/11/2026 ; grille officielle d'un médiateur référencé par la CECMC à ouvrir) ; **adhésion = dépense : accord du propriétaire pour CET achat**, l'agent compare deux médiateurs et prépare le dossier |
-| Plateforme agréée de facturation électronique | réception obligatoire depuis le 01/09/2026, émission et e-reporting au 01/09/2027 (`statut-fiscal-fr.md` §8) | INCONNU (offres gratuites annoncées pour les petites entreprises, non vérifiées) | INCONNU ; choix = accord du propriétaire |
-| Minea | espionnage pubs et boutiques | à partir d'environ 49 € par mois, offres hautes contradictoires | ESTIMÉ (page de prix en extrait et sites tiers, 28/11/2026) |
-| TrendTrack | espionnage, suivi de boutiques | environ 42 à 159 $ par mois selon l'offre | ESTIMÉ (sites tiers, 2026) |
-| Kalodata | données de ventes TikTok Shop US seulement (pas l'Europe) | environ 46 à 130 $ par mois | ESTIMÉ (sites tiers) |
-| Brandsearch, Afterlib | espionnage | INCONNU | INCONNU |
-| Shopify Tax (UE) | calcul de la TVA | gratuit jusqu'à 100 000 € de ventes cumulées, puis 0,25 % par commande taxée, plafonné à 0,99 € | VÉRIFIÉ (help.shopify.com, 28/11/2026) |
-| Klaviyo | e-mail et SMS | gratuit jusqu'à 250 profils actifs et 500 e-mails par mois, puis 20 $ par mois pour 500 profils | VÉRIFIÉ par ecom-retention (klaviyo.com/pricing ouverte le 28/11/2026, `ecom-retention/references/outils-retention.md`) |
-| Applis d'offres, d'après-paiement, d'avis | buybox, upsell, avis | voir ecom-page-produit (references, applis et vitesse) et ecom-offre | ESTIMÉ |
-| Dépôt de marque | INPI, EUIPO, USPTO | voir ecom-marque | ESTIMÉ ou VÉRIFIÉ selon l'office |
-| Échantillons | contrôle du produit | 15 à 40 € en général | ESTIMÉ (formation) |
+| Shopify Basic | Store | 36 € per month billed monthly or 27 € per month billed annually (324 € upfront) | VÉRIFIÉ (shopify.com/fr/pricing, accessed 28/11/2026). Annual billing ties up cash before sales (`tresorerie.md`). Wait until after the first profitable month. |
+| Médiateur de la consommation (consumer mediator) | Required for consumer sales (`legal-vente-fr.md` §5) | Often 30 to 150 € for 3 years depending on mediator and employee count. Other sites quote about 40 to 50 € per year. Check the fee schedule for per-case charges. | ESTIMÉ (blog and federation excerpts from 2021 to 2026 read on 28/11/2026, official fee schedule of a CECMC-listed mediator still to consult). **Membership is an expense requiring owner approval for THIS purchase.** The agent compares two mediators and prepares the application. |
+| Plateforme agréée de facturation électronique (approved e-invoicing platform) | Receipt mandatory since 01/09/2026, issuance and e-reporting from 01/09/2027 (`statut-fiscal-fr.md` §8) | INCONNU (announced free small-business offers unverified) | INCONNU, owner approval required for selection |
+| Minea | Ad and store intelligence | From about 49 € per month, conflicting higher-tier prices | ESTIMÉ (pricing page excerpt and third-party sites, 28/11/2026) |
+| TrendTrack | Competitive intelligence and store tracking | About 42 to 159 $ per month by plan | ESTIMÉ (third-party sites, 2026) |
+| Kalodata | TikTok Shop sales data for the US only, excluding Europe | About 46 to 130 $ per month | ESTIMÉ (third-party sites) |
+| Brandsearch, Afterlib | Competitive intelligence | INCONNU | INCONNU |
+| Shopify Tax (EU) | TVA (VAT) calculation | Free up to 100 000 € in cumulative sales, then 0,25 % per taxed order capped at 0,99 € | VÉRIFIÉ (help.shopify.com, 28/11/2026) |
+| Klaviyo | Email and SMS | Free up to 250 active profiles and 500 emails per month, then 20 $ per month for 500 profiles | VÉRIFIÉ by ecom-retention (klaviyo.com/pricing accessed 28/11/2026, `ecom-retention/references/outils-retention.md`) |
+| Offer, post-purchase and review apps | Buy box, upsells, reviews | See ecom-page-produit (references, apps and speed) and ecom-offre | ESTIMÉ |
+| Dépôt de marque (trademark filing) | INPI, EUIPO, USPTO | See ecom-marque | ESTIMÉ or VÉRIFIÉ depending on office |
+| Samples | Product checks | Usually 15 to 40 € | ESTIMÉ (training) |

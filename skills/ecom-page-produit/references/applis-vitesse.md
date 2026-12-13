@@ -1,58 +1,58 @@
-# Applis Shopify et vitesse : natif d'abord, une appli = un gain mesuré
+# Shopify apps and speed: native first, one app = one measured gain
 
-À charger pour « quelles applis Shopify », « il me faut une appli de lots ? », « ma boutique est lente », avant toute installation et avant toute capture de vitesse. Version 0.16.0, 2026-11-28 (historique : `CHANGELOG.md`). Prix : VÉRIFIÉ seulement à la date dite ; tout prix se relit sur la page de l'éditeur le jour de l'achat. Tout achat ou abonnement, même à 1 € ou en essai qui demande une carte = accord du propriétaire pour CET achat (interdit de l'agent) ; l'agent n'installe rien, il propose l'appli, son coût et le gain attendu.
+Load for "which Shopify apps", "do I need a bundle app?", "my store is slow", before any installation and before any speed capture. Version 0.16.0, 2026-11-28 (history: `CHANGELOG.md`). Price: VÉRIFIÉ only on the stated date; every price is re-read on the publisher's page the day of purchase. Any purchase or subscription, even at €1 or in a trial that asks for a card = owner consent for THIS purchase (forbidden to the agent); the agent installs nothing, it proposes the app, its cost and the expected gain.
 
-## 1. Règles de décision
-1. **Natif, puis code léger, puis appli.** Chaque bloc du skill a son chemin natif dans `mise-en-oeuvre-shopify.md` §2 ; une appli ne se propose que si le natif ne fait pas le bloc, écrit avec le bloc qu'elle remplace.
-2. **Une appli = un objectif = un gain mesuré** avant et après (vitesse ET ajout au panier ou conversion). Sans mesure possible (trafic trop faible), l'appli attend ; exception : avis vérifiés, nécessaires dès les premières livraisons.
-3. **Une seule appli par besoin** ; l'offre après paiement ne tolère d'ailleurs qu'une appli à la fois (`ecom-offre/references/apres-paiement.md` §3).
-4. **Le poids vient surtout des applis et des images**, rarement du thème (ESTIMÉ, annoncé par une formation ; cohérent avec la pratique) : on mesure avant d'accuser le thème.
-5. **Thème payant « tout compris » contre thème gratuit + applis** : comparer le coût réel sur 12 mois et la vitesse mesurée sur l'aperçu ; achat = accord du propriétaire. Thème depuis sa source officielle seulement (Theme Store ou site de l'auteur), jamais une copie même nettoyée ; toute règle de thème plus stricte du propriétaire (`<dossier de la boutique>/DECISIONS.md`, rang 2) s'ajoute ; le thème en place se lit dans le STATE de la boutique.
-6. **Avant toute installation** : lire les autorisations demandées par l'appli (données clients, commandes), la date de la dernière mise à jour, et l'historique d'incident connu. Un incident d'accès non autorisé chez un éditeur d'offres après paiement a été signalé en octobre 2026, appli remise en ligne ensuite (ESTIMÉ, source secondaire : récap de formation citant l'éditeur).
-7. **Désinstaller proprement** : à la désinstallation, vérifier qu'il ne reste ni extrait de code ni script dans le thème (copie du thème, recherche du nom de l'appli dans les fichiers).
+## 1. Decision rules
+1. **Native, then light code, then app.** Each skill block has its native path in `mise-en-oeuvre-shopify.md` §2; an app is proposed only if native does not do the block, written with the block it replaces.
+2. **One app = one objective = one measured gain** before and after (speed AND add to cart or conversion). Without possible measurement (traffic too low), the app waits; exception: verified reviews, needed from the first deliveries.
+3. **A single app per need**; the post-payment offer tolerates only one app at a time anyway (`ecom-offre/references/apres-paiement.md` §3).
+4. **Weight comes mostly from apps and images**, rarely from the theme (ESTIMÉ, announced by a course; consistent with practice): measure before blaming the theme.
+5. **"All-inclusive" paid theme vs free theme + apps**: compare the real cost over 12 months and the speed measured on the preview; purchase = owner consent. Theme from its official source only (Theme Store or author's site), never a copy, even cleaned; any stricter theme rule of the owner (`<store folder>/DECISIONS.md`, rank 2) is added; the theme in place is read in the store's STATE.
+6. **Before any installation**: read the permissions requested by the app (customer data, orders), the date of the last update, and known incident history. An unauthorised access incident at a post-payment offers publisher was reported in October 2026, app put back online afterwards (ESTIMÉ, secondary source: course recap citing the publisher).
+7. **Uninstall cleanly**: on uninstall, check that no code snippet or script remains in the theme (theme copy, search for the app name in files).
 
-## 2. Coûts de base et applis citées (au 2026-11-28)
-- **Forfait Shopify Basic** : 36 €/mois, 27 €/mois en paiement annuel ; carte en ligne 1,5 % + 0,25 € (cartes Amex et internationales 2,7 % + 0,25 €) ; passerelle de paiement externe : +2 % ; essai de 3 jours puis 1 €/mois pendant 3 mois (VÉRIFIÉ, shopify.com/fr/tarifs, lu le 28/11/2026 ; revérifier avant tout achat).
-- **Lots (paliers, mélange de variantes)** : recette native gratuite d'abord (`mise-en-oeuvre-shopify.md` §4). Appli si le natif ne suffit pas : Kaching Bundles, Starter 14,99 $/mois jusqu'à 1 000 $ de revenu ajouté, Scale 29,99 $, Pro 59,99 $, essai 7 jours (VÉRIFIÉ (apps.shopify.com, fiche Kaching Bundles, ouverte par la recherche C le 28/11/2026)). Alternatives annoncées gratuites : prix et limites INCONNU.
-- **Tiroir panier** : celui du thème (Horizon, Dawn) d'abord ; appli de tiroir dont le prix dépend des commandes mensuelles, environ 29,99 à 54,99 $/mois (ESTIMÉ, agrégateurs tiers).
-- **Offre après paiement et page de remerciement** : bloc natif de la page de remerciement à tester d'abord (HYPOTHÈSE) ; appli spécialisée à partir de 34,99 $/mois, essai 30 jours (VÉRIFIÉ (apps.shopify.com, fiche AfterSell, ouverte par la recherche C le 28/11/2026)). Le choix de l'offre et son prix plancher : ecom-offre.
-- **Avis vérifiés** : l'appli d'avis maison de Shopify (Product Reviews) a été retirée, les avis cessant d'être affichés le 06/05/2024 (VÉRIFIÉ (source secondaire : forum Shopify, réponses du personnel, et Trusted Shops), lu le 28/11/2026). Une appli tierce est donc nécessaire ; plan gratuit avec avis illimités, photos et vidéos chez Judge.me (VÉRIFIÉ (apps.shopify.com, fiche Judge.me, ouverte par la recherche C le 28/11/2026)). Réglage : publication de tous les avis sans tri, date, « achat vérifié », répartition 1 à 5 (`legal-fr.md`). Les e-mails de demande d'avis : ecom-retention.
-- **Cartes de clic, enregistrements de session** : outil gratuit selon l'éditeur (HYPOTHÈSE, relire à la date), compte créé par le propriétaire, consentement cookies obligatoire.
-- **Barre d'achat collante** : réglage du thème ou petit code, 0 €.
-- **Test A/B** : Rollouts natif d'abord, mais son type Experiment exige le forfait Grow, 105 €/mois ou 79 €/mois en annuel (VÉRIFIÉ, aide Shopify et shopify.com/fr/tarifs, lus le 28/11/2026 ; `mise-en-oeuvre-shopify.md` §7) ; aucune appli de test payante ni changement de forfait sous le volume de `diagnostic.md` §5.
-- **Optimisation d'images** : Shopify sert déjà chaque image dans le format le plus léger que le navigateur accepte (AVIF, WebP ou JPEG) et convertit les GIF en WebP animé (ESTIMÉ : changelog développeurs de Shopify de 2022 vu en résultats de recherche le 28/11/2026, page non ouverte ; des forums signalent des exceptions). Donc pas d'appli de compression proposée avant une mesure qui montre un fichier servi trop lourd ; une formation conseille de convertir en WebP avant l'envoi et d'ajouter une appli de compression (ESTIMÉ) : inutile si la mesure est bonne, on envoie le fichier propre de `shot-list.md` §3.
-- **Guide des tailles** : tableau en cm dans la fiche express ou une page d'aide (natif, 0 €) ; une appli de recommandation de taille seulement si l'étude montre que la taille est l'objection n°1 ET que le tableau ne suffit pas aux tests.
-- **Constructeur de pages d'arrivée** (listicle, advertorial) : outil payant, seulement quand une page dédiée est décidée (`pages-dediees.md` §1) ; achat = le propriétaire.
-- **Numéros de suivi envoyés à PayPal** : si PayPal est activé, les numéros de suivi doivent arriver à PayPal pour limiter litiges et retenues de fonds (ESTIMÉ, annoncé par une formation) ; Shopify ne le ferait pas seul, une appli de synchronisation s'en charge (ESTIMÉ, forum PayPal et fiches d'applis vus en résultats de recherche le 28/11/2026 ; aucune page d'aide Shopify trouvée : à vérifier dans l'admin avant d'acheter). Choix et réglage : ecom-retention (`references/sav-retours-litiges.md`), achat = le propriétaire.
-- **Chat de la boutique** : Shopify Inbox, gratuit, édité par Shopify (VÉRIFIÉ, fiche de l'App Store lue le 28/11/2026) ; règles d'usage : `confiance-et-paiement.md` §2, ligne Contact ; impact vitesse non publié par l'éditeur : mesurer avant et après (§4).
-- **Aperçu de personnalisation en direct** (produit personnalisé seulement) : prix INCONNU, à relire sur la fiche de l'appli le jour du choix ; achat = le propriétaire ; vitesse mesurée.
-- **Suivi de colis aux couleurs de la boutique** : accepté, avec un tableau des temps de transit pour surveiller l'agent ; le mode qui masque les étapes ou l'origine du colis est refusé (`legal-fr.md`, ligne « Suivi du colis »).
-- **E-mail, SMS, fidélité** : ecom-retention (`references/outils-retention.md`), jamais choisis ici.
+## 2. Base costs and cited apps (as of 2026-11-28)
+- **Shopify Basic plan**: €36/month, €27/month paid annually; online card 1.5% + €0.25 (Amex and international cards 2.7% + €0.25); external payment gateway: +2%; 3-day trial then €1/month for 3 months (VÉRIFIÉ, shopify.com/fr/tarifs, read on 28/11/2026; re-check before any purchase).
+- **Bundles (tiers, variant mix)**: free native recipe first (`mise-en-oeuvre-shopify.md` §4). App if native is not enough: Kaching Bundles, Starter $14.99/month up to $1,000 of added revenue, Scale $29.99, Pro $59.99, 7-day trial (VÉRIFIÉ (apps.shopify.com, Kaching Bundles listing, opened by research C on 28/11/2026)). Alternatives announced as free: price and limits INCONNU.
+- **Cart drawer**: the theme's (Horizon, Dawn) first; drawer app whose price depends on monthly orders, about $29.99 to $54.99/month (ESTIMÉ, third-party aggregators).
+- **Post-payment offer and thank-you page**: native thank-you page block to test first (HYPOTHÈSE); specialised app from $34.99/month, 30-day trial (VÉRIFIÉ (apps.shopify.com, AfterSell listing, opened by research C on 28/11/2026)). Choice of offer and its floor price: ecom-offre.
+- **Verified reviews**: Shopify's in-house review app (Product Reviews) was retired, reviews ceasing to display on 06/05/2024 (VÉRIFIÉ (secondary source: Shopify forum, staff answers, and Trusted Shops), read on 28/11/2026). A third-party app is therefore needed; free plan with unlimited reviews, photos and videos at Judge.me (VÉRIFIÉ (apps.shopify.com, Judge.me listing, opened by research C on 28/11/2026)). Setting: publish all reviews without filtering, date, "achat vérifié", 1 to 5 distribution (`legal-fr.md`). Review request emails: ecom-retention.
+- **Click maps, session recordings**: tool free according to the publisher (HYPOTHÈSE, re-read at date), account created by the owner, cookie consent mandatory.
+- **Sticky buy bar**: theme setting or small code, €0.
+- **A/B test**: native Rollouts first, but its Experiment type requires the Grow plan, €105/month or €79/month annually (VÉRIFIÉ, Shopify help and shopify.com/fr/tarifs, read on 28/11/2026; `mise-en-oeuvre-shopify.md` §7); no paid testing app or plan change below the volume of `diagnostic.md` §5.
+- **Image optimisation**: Shopify already serves each image in the lightest format the browser accepts (AVIF, WebP or JPEG) and converts GIFs to animated WebP (ESTIMÉ: Shopify developer changelog of 2022 seen in search results on 28/11/2026, page not opened; forums report exceptions). So no compression app proposed before a measurement showing a served file that is too heavy; a course advises converting to WebP before upload and adding a compression app (ESTIMÉ): useless if the measurement is good, send the clean file of `shot-list.md` §3.
+- **Size guide**: table in cm in the express listing or a help page (native, €0); a size recommendation app only if the study shows size is objection no. 1 AND the table is not enough in tests.
+- **Landing page builder** (listicle, advertorial): paid tool, only when a dedicated page is decided (`pages-dediees.md` §1); purchase = the owner.
+- **Tracking numbers sent to PayPal**: if PayPal is enabled, tracking numbers must reach PayPal to limit disputes and fund holds (ESTIMÉ, announced by a course); Shopify would not do it alone, a sync app handles it (ESTIMÉ, PayPal forum and app listings seen in search results on 28/11/2026; no Shopify help page found: check in admin before buying). Choice and setting: ecom-retention (`references/sav-retours-litiges.md`), purchase = the owner.
+- **Store chat**: Shopify Inbox, free, published by Shopify (VÉRIFIÉ, App Store listing read on 28/11/2026); usage rules: `confiance-et-paiement.md` §2, Contact line; speed impact not published by the publisher: measure before and after (§4).
+- **Live personalisation preview** (personalised product only): price INCONNU, re-read on the app listing the day of the choice; purchase = the owner; speed measured.
+- **Store-branded parcel tracking**: accepted, with a table of transit times to monitor the agent; the mode that hides the stages or origin of the parcel is refused (`legal-fr.md`, "Suivi du colis" line).
+- **Email, SMS, loyalty**: ecom-retention (`references/outils-retention.md`), never chosen here.
 
-## 3. À ne jamais installer
-Minuteur de compte à rebours (fausse urgence), notifications « X personnes regardent » ou « Y vient d'acheter » non réelles, faux compteur de stock, applis de faux avis ou d'import d'avis d'autres boutiques ou de marketplaces présentés comme les nôtres, import d'un fichier d'avis écrits par nous (conseillé dans une vidéo d'applis vue le 28/11/2026), minuteur de panier de 10 à 15 minutes, suivi qui masque les étapes du colis, roue ou fenêtre qui recouvre la fiche à l'arrivée, traducteur automatique (une traduction mot à mot se lit « vendeur étranger »). Raisons : `expert-ecom/references/pratiques-refusees.md`.
+## 3. Never to install
+Countdown timer (fake urgency), unreal "X personnes regardent" or "Y vient d'acheter" notifications, fake stock counter, fake review apps or apps importing reviews from other stores or marketplaces presented as ours, import of a file of reviews written by us (advised in an apps video seen on 28/11/2026), 10 to 15 minute cart timer, tracking that hides parcel stages, wheel or popup that covers the listing on arrival, automatic translator (a word-for-word translation reads as "foreign seller"). Reasons: `expert-ecom/references/pratiques-refusees.md`.
 
-## 4. Vitesse : seuils et mesure
-- **Seuils « bon »** : LCP 2,5 s ou moins, INP 200 ms ou moins, CLS 0,1 ou moins, au 75e centile des chargements, mobile séparé de l'ordinateur (VÉRIFIÉ, web.dev « Web Vitals », mis à jour le 31/10/2024, lu le 28/11/2026 ; revérifier le 2027-05-28).
-- **Avant lancement (labo), jugé en relatif** : Lighthouse mobile sur l'aperçu de NOTRE copie et sur une copie de base du même thème (sans nos sections ni applis), le même jour, 3 mesures chacune, médiane ; LCP, CLS, et TBT à la place de l'INP (le labo ne mesure pas d'interaction réelle) ; étiqueter « labo ». Règle : pas plus de 10 % de recul contre la base (HYPOTHÈSE de méthode : marge choisie pour dépasser l'écart habituel entre deux mesures labo ; à recaler sur l'écart réel des 3 mesures de la base). Raison : un LCP labo sous 2,5 s est rarement atteint sur une fiche Shopify avec galerie et applis en mobile bridé (ESTIMÉ, pratique) ; un seuil absolu se perdrait toujours sans rien apprendre, alors que le recul contre la base montre ce que NOUS avons ajouté. Une boutique sous mot de passe peut bloquer PageSpeed Insights (HYPOTHÈSE) : Lighthouse dans le navigateur.
-- **Après le trafic (terrain)** : rapport de performance web de Shopify (LCP, CLS, INP de vrais visiteurs) ; étiqueter « terrain ». Seul le terrain juge contre les seuils web.dev ; le labo sert à comparer deux versions.
-- **Part du mobile** : à lire dans les sessions par appareil de Shopify ; les chiffres annoncés par les formations (de 80 à 99 %) se contredisent (ESTIMÉ, contradiction notée).
-- Repère annoncé « PageSpeed mobile au-dessus de 70 » (ESTIMÉ, formation) : les seuils web.dev priment.
+## 4. Speed: thresholds and measurement
+- **"Good" thresholds**: LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile of loads, mobile separate from desktop (VÉRIFIÉ, web.dev "Web Vitals", updated on 31/10/2024, read on 28/11/2026; re-check on 2027-05-28).
+- **Before launch (lab), judged relatively**: mobile Lighthouse on the preview of OUR copy and on a base copy of the same theme (without our sections or apps), the same day, 3 measurements each, median; LCP, CLS, and TBT instead of INP (the lab measures no real interaction); label "labo". Rule: no more than 10% regression against the base (method HYPOTHÈSE: margin chosen to exceed the usual gap between two lab measurements; to recalibrate on the real gap of the base's 3 measurements). Reason: a lab LCP under 2.5 s is rarely reached on a Shopify listing with gallery and apps on throttled mobile (ESTIMÉ, practice); an absolute threshold would always be missed and teach nothing, whereas regression against the base shows what WE added. A password-protected store may block PageSpeed Insights (HYPOTHÈSE): Lighthouse in the browser.
+- **After traffic (field)**: Shopify web performance report (LCP, CLS, INP of real visitors); label "terrain". Only the field judges against web.dev thresholds; the lab serves to compare two versions.
+- **Mobile share**: read in Shopify's sessions by device; figures announced by courses (80 to 99%) contradict each other (ESTIMÉ, contradiction noted).
+- Announced benchmark "mobile PageSpeed above 70" (ESTIMÉ, course): web.dev thresholds take precedence.
 
-## 5. Les gestes qui pèsent le plus (HYPOTHÈSE de pratique, mesurer un par un)
-1. Image 1 légère et chargée tout de suite ; les images suivantes en chargement différé (lazy).
-2. Pas de vidéo lourde en image 1 sans image de couverture.
-3. GIF animés remplacés par une vidéo courte ou compressés (souvent le poids caché, même converti en WebP animé par Shopify).
-4. Chaque appli inutilisée retirée, son code compris.
-5. Une seule appli par besoin.
-6. Pas de carrousel automatique en héros.
-7. Une ou deux polices, peu de graisses.
-8. Pas de fenêtre à l'arrivée.
-9. Suivi publicitaire par les intégrations officielles (appli Meta officielle pour le pixel et l'API de conversions ; détail : ecom-ads).
-10. Essai final sur un téléphone d'entrée de gamme en 4G : l'ordinateur ment sur la vitesse ressentie.
+## 5. The actions that weigh most (practice HYPOTHÈSE, measure one by one)
+1. Image 1 light and loaded right away; following images lazy-loaded.
+2. No heavy video as image 1 without a cover image.
+3. Animated GIFs replaced by a short video or compressed (often the hidden weight, even when converted to animated WebP by Shopify).
+4. Every unused app removed, its code included.
+5. A single app per need.
+6. No automatic carousel as hero.
+7. One or two fonts, few weights.
+8. No popup on arrival.
+9. Ad tracking through official integrations (official Meta app for pixel and Conversions API; detail: ecom-ads).
+10. Final test on an entry-level phone on 4G: the desktop lies about perceived speed.
 
-## 6. Diagnostic de lenteur (si X alors Y)
-- LCP labo plus de 10 % au-dessus de la base (ou LCP terrain au-dessus de 2,5 s) : regarder d'abord l'image 1 (poids servi, chargement différé à tort), puis les scripts d'applis chargés avant elle.
-- CLS au-dessus de 0,1 (terrain) ou en hausse contre la base (labo) : un bloc d'appli qui s'insère après coup (avis, lots, bandeau), une image sans dimensions, une police qui change la taille du texte.
-- INP terrain au-dessus de 200 ms : scripts lourds au clic (sélecteur de variantes, cartes de lots en appli) ; tester la recette native.
-- Mobile très en dessous de l'ordinateur en conversion : vitesse et ergonomie mobile avant le texte (`diagnostic.md` §1).
+## 6. Slowness diagnosis (if X then Y)
+- Lab LCP more than 10% above the base (or field LCP above 2.5 s): look first at image 1 (served weight, wrongly lazy-loaded), then app scripts loaded before it.
+- CLS above 0.1 (field) or rising against the base (lab): an app block inserting after the fact (reviews, packs, banner), an image without dimensions, a font that changes text size.
+- Field INP above 200 ms: heavy scripts on click (variant selector, pack cards from an app); test the native recipe.
+- Mobile far below desktop in conversion: speed and mobile ergonomics before text (`diagnostic.md` §1).

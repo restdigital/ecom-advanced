@@ -1,48 +1,48 @@
-# Trouver un angle neuf et voir qu'un angle s'use
+# Finding a new angle and spotting that an angle is wearing out
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger ce fichier quand le marché est au stade 3 ou plus, quand les angles du leader se ressemblent tous, ou quand une pub s'use (section 14 de l'étude).
-Principe : l'IA et les outils d'espionnage recombinent ce qui est public ; ce que tout le monde peut voir, le leader l'a déjà exploité. Un angle neuf vient de données que les concurrents ne lisent pas.
+Version: 0.17.0 (history: CHANGELOG.md). Load this file when the market is at stage 3 or higher, when the leader's angles all look alike, or when an ad wears out (section 14 of the study).
+Principle: AI and spy tools recombine what is public; whatever everyone can see, the leader has already exploited. A new angle comes from data that competitors do not read.
 
-## 1. Douze manœuvres, rangées par ce qu'elles changent (en essayer au moins une de chaque groupe avant d'en répéter une)
-**Lire autrement les données**
-- **M1. Lire les commentaires des pubs virales concurrentes, pas leurs pubs.** Question : qui commente et que personne ne cible ? (exemple fictif : des aides-soignants qui commentent une pub de chaussettes de sport, un public que personne n'adresse).
-- **M5. Le gap du leader devient l'offre.** Le défaut répété dans les avis 2-3 étoiles du n°1 est un avantage tout trouvé, une fois corrigé et mesuré ; produit générique identique : seulement après changement de fournisseur ou de modèle (`collecte.md` § 1), sinon c'est aussi notre défaut.
-- **M6. Le mécanisme du problème.** Expliquer pourquoi les solutions essayées ont échoué avant de montrer la sienne : neuf tant que personne ne l'explique.
-**Changer de personne**
-- **M2. Changer de porteur de l'émotion.** Parler au spectateur, à celui qui offre, au binôme, plutôt qu'à l'utilisateur.
-- **M4. Changer de point de vue émotionnel.** Si tout le marché parle à l'ideal self, essayer l'ought self ou l'actual self.
-- **M9. Le sous-avatar oublié.** Le leader travaille 3 ou 4 avatars ; un 5e reste gros et libre (ESTIMÉ, annoncé par une formation). Le trouver par le comptage.
-- **M10. Le public de substitution.** Des gens ont déjà le geste ou le rituel, avec un produit qui les dessert (café Ryze vendu à un sous-public inattendu, post X d'un e-commerçant du 09/10/2026, VÉRIFIÉ sur le post).
-**Changer de travail ou de case**
-- **M3. Changer de travail (JTBD).** Le même produit est embauché pour d'autres travaux à d'autres moments (cas du milkshake, Christensen Institute, VÉRIFIÉ) : chaque occasion est un marché moins saturé que la catégorie.
-- **M11. Même produit, autre passion.** La vidéo qui marche dans une niche se rejoue dans une autre tribu (vidéo TikTok d'un créateur du 17/11/2026, vue le 28/11/2026 ; il montre une pub d'accessoire de ski déjà reprise pour une niche « ouvriers » : le format circule et s'use, HYPOTHÈSE sur la vitesse).
-- **M12. Redéfinir la catégorie, puis l'identité.** Sortir de la case où la comparaison se fait ; au stade 5 seulement, vendre l'appartenance (coûteux, pas un premier test). Variante après coup : quand une boutique large voit un type de produit sortir du lot dans ses avis et ses ventes, se resserrer autour de lui (sous-niche) peut monter la conversion (HYPOTHÈSE d'un praticien) ; l'étude apporte le comptage, la décision de marque revient à ecom-marque.
-**Changer la forme**
-- **M7. L'effet neuf honnête.** Une vraie nouveauté (matière, modèle, coupe) nommée « nouvelle ». Interdit : renommer sans rien changer.
-- **M8. Emprunter un format à un concurrent indirect.** Un très bon annonceur hors catégorie sur la même CIBLE : reprendre la structure, jamais les mots ni les images.
-Les numéros M1 à M12 servent de repère dans la section 14 ; ils ne disent pas un ordre.
-En dernier recours : l'offre structurée par la valeur (bonus, garantie) et une urgence vraie racontée (fin de série réelle). Jamais de faux minuteur.
+## 1. Twelve manoeuvres, grouped by what they change (try at least one from each group before repeating one)
+**Read the data differently**
+- **M1. Read the comments on competitors' viral ads, not their ads.** Question: who is commenting that nobody targets? (fictional example: care assistants commenting on a sports sock ad, an audience nobody addresses).
+- **M5. The leader's gap becomes the offer.** The flaw repeated in the 2-3 star reviews of no. 1 is a ready-made advantage, once fixed and measured; identical generic product: only after changing supplier or model (`collecte.md` § 1), otherwise it is our flaw too.
+- **M6. The mechanism of the problem.** Explain why the solutions already tried failed before showing yours: new as long as nobody explains it.
+**Change the person**
+- **M2. Change who carries the emotion.** Speak to the onlooker, the giver, the partner, rather than the user.
+- **M4. Change the emotional point of view.** If the whole market speaks to the ideal self, try the ought self or the actual self.
+- **M9. The forgotten sub-avatar.** The leader works 3 or 4 avatars; a 5th remains large and free (ESTIMÉ, claimed by a training course). Find it through counting.
+- **M10. The substitute audience.** Some people already have the gesture or ritual, with a product that serves them badly (Ryze coffee sold to an unexpected sub-audience, X post by an e-commerce seller dated 09/10/2026, VÉRIFIÉ on the post).
+**Change the job or the box**
+- **M3. Change the job (JTBD).** The same product is hired for other jobs at other moments (the milkshake case, Christensen Institute, VÉRIFIÉ): each occasion is a market less saturated than the category.
+- **M11. Same product, another passion.** A video that works in one niche is replayed in another tribe (TikTok video by a creator dated 17/11/2026, seen on 28/11/2026; it shows a ski accessory ad already reused for a "construction workers" niche: the format circulates and wears out, HYPOTHÈSE about the speed).
+- **M12. Redefine the category, then the identity.** Get out of the box where the comparison happens; only at stage 5, sell belonging (costly, not a first test). After-the-fact variant: when a broad store sees one product type stand out in its reviews and sales, narrowing around it (sub-niche) can raise conversion (HYPOTHÈSE of a practitioner); the study provides the count, the brand decision belongs to ecom-marque.
+**Change the form**
+- **M7. The honest new effect.** A real novelty (material, model, cut) named "new". Forbidden: renaming without changing anything.
+- **M8. Borrow a format from an indirect competitor.** A very good advertiser outside the category on the same TARGET: reuse the structure, never the words or images.
+The numbers M1 to M12 serve as references in section 14; they do not indicate an order.
+As a last resort: the offer structured by value (bonus, guarantee) and a true urgency told as a story (a real end of line). Never a fake countdown timer.
 
-## 2. Le visage ou le style que la niche n'utilise pas
-Avant de proposer un angle, relever ce que font TOUS les concurrents (même visage, même âge, même décor, même format) et proposer l'inverse. Exemple documenté : un grand-parent à l'écran casse le motif d'un fil rempli de 25 ans (guide d'un e-commerçant sur X du 23/10/2026, lu le 28/11/2026 ; chiffres = ESTIMÉ (annoncé par l'auteur), efficacité HYPOTHÈSE). Un personnage joué n'est jamais présenté comme un vrai client.
+## 2. The face or style the niche does not use
+Before proposing an angle, note what ALL competitors do (same face, same age, same setting, same format) and propose the opposite. Documented example: a grandparent on screen breaks the pattern of a feed full of 25-year-olds (guide by an e-commerce seller on X dated 23/10/2026, read on 28/11/2026; figures = ESTIMÉ (claimed by the author), effectiveness HYPOTHÈSE). An acted character is never presented as a real customer.
 
-## 3. Voir qu'un angle ou un hook s'use (seuils chiffrés : ecom-ads)
-| Signe | Où le voir | Statut |
+## 3. Spotting that an angle or a hook is wearing out (numeric thresholds: ecom-ads)
+| Sign | Where to see it | Status |
 |---|---|---|
-| Le même hook ou format chez 3 concurrents ou plus, à la même date | Bibliothèque publicitaire Meta | ESTIMÉ |
-| Copies quasi mot pour mot entre concurrents | Bibliothèque Meta, boutiques | ESTIMÉ |
-| Commentaires « encore cette pub », « déjà vu », « même chose qu'ailleurs » | Sous les pubs | ESTIMÉ |
-| Les mêmes formules de surenchère partout (garanti, vu à la télé, temps limité, dernière chance) | Pubs et pages de la niche | ESTIMÉ ; signe de stade (`conscience-sophistication.md` § 2), jamais repris |
-| Même pub qui perd en taux de clic et en rétention des premières secondes à budget égal | Gestionnaire de pubs (mesures dans ecom-ads) | ESTIMÉ |
-| Étiquettes « Creative limited » puis « Creative fatigue » | Colonne Diffusion de Meta | ESTIMÉ (blogs 2025-2026, non nommés ni rouverts) |
-| Un angle que le concurrent a coupé après l'avoir poussé | Bibliothèque Meta dans le temps | ESTIMÉ (repère de formation) ; prudence : coupé peut-être pour une autre raison |
-Depuis Andromeda (Meta, 2025), la créa fait le ciblage : « différent » veut dire autre angle, autre personne, autre format ; un autre titre ne compte pas (VÉRIFIÉ (source secondaire : deux analyses d'opérateurs, 2025 et 2026, lues le 28/11/2026)). Une étude doit donc livrer des angles VRAIMENT distincts, pas des variantes de phrase.
+| The same hook or format at 3 or more competitors, on the same date | Meta Ad Library | ESTIMÉ |
+| Near word-for-word copies between competitors | Meta Library, stores | ESTIMÉ |
+| Comments « encore cette pub », « déjà vu », « même chose qu'ailleurs » | Under the ads | ESTIMÉ |
+| The same one-upmanship phrases everywhere (garanti, vu à la télé, temps limité, dernière chance) | Ads and pages in the niche | ESTIMÉ; stage sign (`conscience-sophistication.md` § 2), never reused |
+| Same ad losing click-through rate and first-seconds retention at equal budget | Ads manager (measurements in ecom-ads) | ESTIMÉ |
+| Labels "Creative limited" then "Creative fatigue" | Meta Delivery column | ESTIMÉ (2025-2026 blogs, neither named nor reopened) |
+| An angle the competitor cut after having pushed it | Meta Library over time | ESTIMÉ (training course benchmark); caution: it may have been cut for another reason |
+Since Andromeda (Meta, 2025), the creative does the targeting: "different" means another angle, another person, another format; another headline does not count (VÉRIFIÉ (secondary source: two operator analyses, 2025 and 2026, read on 28/11/2026)). A study must therefore deliver TRULY distinct angles, not sentence variants.
 
-## 4. Où taper ensuite
-Garder le désir et suivre l'ordre unique de l'échelle d'innovation d'ecom-ads (`ecom-ads/references/usure-innovation.md`, section 4), une seule chose à la fois pour apprendre. Le point de vue émotionnel (actual, ideal, ought) se change au niveau « personne » de l'échelle.
+## 4. Where to hit next
+Keep the desire and follow the single order of the ecom-ads innovation ladder (`ecom-ads/references/usure-innovation.md`, section 4), one thing at a time in order to learn. The emotional point of view (actual, ideal, ought) is changed at the "person" level of the ladder.
 
-## Ce que l'étude rend (section 14)
+## What the study returns (section 14)
 `3 manœuvres appliquées (laquelle, ce qu'elle donne, preuve n/N ou À TESTER) · angles déjà pris par le leader (date, où) · ce que toute la niche fait pareil (visage, décor, format) · signes d'usure relevés (date)`
 
 
-Sources (URL, date, statut) : `SOURCES.md` à la racine du skill.
+Sources (URL, date, status): `SOURCES.md` at the root of the skill.

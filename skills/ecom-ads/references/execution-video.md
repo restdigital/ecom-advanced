@@ -1,52 +1,61 @@
-# Exécution vidéo : lisible, sous licence, contrôlée (0.16.0, 2026-11-28)
+# Video execution: legible, licensed, checked (0.16.0, 2026-11-28)
 
-Ce qui transforme un bon hook en première image qui arrête le pouce sur un téléphone. Sources : retours d'experts simulés (28/11/2026), plateformes.md (pages officielles lues le 28/11/2026), exemples-pubs.md. Pour le montage lui-même : un monteur ou un outil de montage.
+> Contents — Read through this list, then read the relevant range (offset/limit). Lines · heading.
+> - 16-17 · 1. Pre-test by 15 simulated viewers (before any…
+> - 19-25 · 2. Make the creative legible
+> - 27-31 · 3. Sound and rights, from organic to ad
+> - 33-41 · 4. Where the images come from
+> - 43-44 · 5. Loop (video under 12 s)
+> - 46-53 · 6. Technical gate for the finished video (before any upload)
+> - 55-63 · 7. Visual direction brief to the editor
 
-## 1. Pré-test par 15 spectateurs simulés (avant tout tournage)
-Sur chaque storyboard et chaque hook : 15 spectateurs simulés de profils différents de la cible répondent « je m'arrête ou je défile ? pourquoi ? qu'ai-je compris à 3 s ? ». Résultat en n/15 (« s'arrête » et « a compris le produit »), étiqueté ESTIMÉ (simulation, pas une mesure). Il juge la CLARTÉ et la CONFORMITÉ (lisible sans le son, objet du produit compris avant 3 s, aucune promesse ni attribut interdit) et sert à corriger ; jamais à prédire une gagnante, que seul le marché désigne (arbitrage du 2026-11-28 entre ce pré-test et l'avis d'une formation qui le juge inutile). Sans outil de sous-agent dans la session : écrire « n/15 = N/A (pas de sous-agent) », ne pas simuler les 15 avis soi-même, et faire relire hooks et storyboards par un autre agent (relecteur indépendant ou pair) avant tournage.
+What turns a good hook into a first image that stops the thumb on a phone. Sources: simulated expert feedback (28/11/2026), plateformes.md (official pages read on 28/11/2026), exemples-pubs.md. For the editing itself: a video editor or an editing tool.
 
-## 2. Rendre la créa lisible
-- Zones sûres : Reels, rien dans les 35 % du bas (VÉRIFIÉ developers.facebook.com, 28/11/2026). TikTok : il n'existe pas UNE valeur en pixels ; la zone sûre dépend de la longueur de la légende et des modules interactifs, plus la légende est longue plus la zone est petite, et la zone du fil est plus stricte que celle de l'ouverture TopView (VÉRIFIÉ ads.tiktok.com, « TopView ad specifications », mise à jour d'octobre 2026, lue le 28/11/2026) ; TikTok fournit des gabarits téléchargeables par format : poser le gabarit du format choisi sur le montage. Repère de départ en 1080 x 1920 : rien d'important dans les 240 px du haut, les 660 px du bas et 120 px de chaque côté (ESTIMÉ (annoncé par socialync.io, 28/11/2026, bande de droite mesurée par eux)). Légende de pub courte (environ 100 caractères au plus, même page TikTok) pour garder la zone la plus grande.
-- Texte du hook : 8 mots au plus (règle commune des 3 skills e-commerce), 3 à 6 visés pour une lecture d'un coup d'œil ; au-delà de 6 mots, texte tenu au moins 2 s (ESTIMÉ ; la lecture silencieuse moyenne est d'environ 4 mots par seconde, méta-analyse Brysbaert 2019, de mémoire, à vérifier). Les 8 vidéos produit du 28/11 tenaient une phrase de 3 à 7 mots toute la vidéo (VÉRIFIÉ).
-- Style du texte : police native de la plateforme ou contour ou fond, contraste fort, jamais de petit texte gris.
-- Première image : jamais noire, jamais un fondu, jamais un logo ; cadrage serré au départ.
-- Test de la vignette : l'image 0 réduite à la taille d'un pouce montre encore le produit (pour un produit imprimé : le motif).
-- Export : 1080 x 1920, 30 images par seconde, H.264 et AAC (ESTIMÉ, usage courant), sonie mesurée (LUFS) et notée dans la fiche, cible du monteur.
+## 1. Pre-test by 15 simulated viewers (before any shooting)
+On every storyboard and every hook: 15 simulated viewers with different profiles within the target audience answer "do I stop or keep scrolling? why? what did I understand at 3 s?". Result as n/15 ("stops" and "understood the product"), labelled ESTIMÉ (a simulation, not a measurement). It judges CLARITY and COMPLIANCE (legible without sound, product's object understood before 3 s, no forbidden promise or attribute) and is used to correct; never to predict a winner, which only the market designates (ruling of 2026-11-28 between this pre-test and the opinion of a training course that considers it useless). With no sub-agent tool in the session: write "n/15 = N/A (no sub-agent)", do not simulate the 15 opinions yourself, and have another agent (independent reviewer or peer) proofread hooks and storyboards before shooting.
 
-## 3. Son et droits, de l'organique à la pub
-- Toute vidéo organique qui pourra être poussée en pub (Spark Ads, reel réutilisé) se monte DÈS LE DÉPART avec un son de la bibliothèque commerciale de la plateforme, ou une musique libre de droits dont la licence est écrite dans la fiche. Meta refuse la musique protégée dans un reel réutilisé en pub (VÉRIFIÉ developers.facebook.com, 28/11/2026). TikTok : une entreprise ne peut pas utiliser la bibliothèque musicale générale pour un usage commercial ; la bibliothèque commerciale (environ 1 million de titres, gratuite) couvre l'organique de la marque, les pubs et le contenu de marque, sur TikTok (VÉRIFIÉ ads.tiktok.com, « Commercial Music Library », maj juillet 2025, lu le 28/11/2026 ; revérifier le 2027-05-28 ; usage hors TikTok : lire les conditions avant). 
-- Voix off IA : jamais la voix clonée d'une personne réelle sans accord écrit ; sur TikTok, une voix clonée ou une personne montrée faisant ce qu'elle n'a pas fait = contenu fortement modifié, à étiqueter (VÉRIFIÉ ads.tiktok.com, « Misleading and false content », maj nov. 2026, lu par la recherche du chantier le 28/11/2026).
-- Un son tendance protégé (hook n° 38) est réservé aux vidéos qu'on ne poussera jamais.
-- Bruitage du hook (impact, souffle) calé sur l'image 0 ou la révélation ; musique sous la voix quand il y a une voix ; montée de la musique sur la révélation (6 sur 8 des vidéos produit du 28/11, ESTIMÉ).
+## 2. Make the creative legible
+- Safe zones: Reels, nothing in the bottom 35% (VÉRIFIÉ developers.facebook.com, 28/11/2026). TikTok: there is no SINGLE pixel value; the safe zone depends on caption length and interactive modules, the longer the caption the smaller the zone, and the feed zone is stricter than that of the TopView opening (VÉRIFIÉ ads.tiktok.com, "TopView ad specifications", updated October 2026, read on 28/11/2026); TikTok provides downloadable templates per format: lay the template of the chosen format over the edit. Starting benchmark at 1080 x 1920: nothing important in the top 240 px, the bottom 660 px and 120 px on each side (ESTIMÉ (announced by socialync.io, 28/11/2026, right-hand band measured by them)). Short ad caption (about 100 characters at most, same TikTok page) to keep the largest zone.
+- Hook text: 8 words at most (rule shared by the 3 e-commerce skills), 3 to 6 targeted for reading at a glance; beyond 6 words, text held at least 2 s (ESTIMÉ; average silent reading is about 4 words per second, Brysbaert 2019 meta-analysis, from memory, to be verified). The 8 product videos of 28/11 held one sentence of 3 to 7 words for the whole video (VÉRIFIÉ).
+- Text style: the platform's native font, or an outline or background, strong contrast, never small grey text.
+- First image: never black, never a fade, never a logo; tight framing at the start.
+- Thumbnail test: image 0 shrunk to thumb size still shows the product (for a printed product: the pattern).
+- Export: 1080 x 1920, 30 frames per second, H.264 and AAC (ESTIMÉ, common practice), loudness measured (LUFS) and noted in the record, the editor's target.
 
-## 4. D'où viennent les images
-| Source | Permis si | Jamais |
+## 3. Sound and rights, from organic to ad
+- Any organic video that may be pushed as an ad (Spark Ads, reused reel) is edited FROM THE START with a sound from the platform's commercial library, or royalty-free music whose licence is written in the record. Meta rejects protected music in a reel reused as an ad (VÉRIFIÉ developers.facebook.com, 28/11/2026). TikTok: a business may not use the general music library for commercial use; the commercial library (about 1 million tracks, free) covers the brand's organic posts, ads and branded content, on TikTok (VÉRIFIÉ ads.tiktok.com, "Commercial Music Library", updated July 2025, read on 28/11/2026; re-verify on 2027-05-28; use outside TikTok: read the terms first). 
+- AI voice-over: never the cloned voice of a real person without written consent; on TikTok, a cloned voice or a person shown doing what they did not do = significantly altered content, to be labelled (VÉRIFIÉ ads.tiktok.com, "Misleading and false content", updated Nov. 2026, read by the project research on 28/11/2026).
+- A protected trending sound (hook no. 38) is reserved for videos that will never be pushed.
+- Hook sound effect (impact, whoosh) timed to image 0 or to the reveal; music under the voice when there is a voice; music rises on the reveal (6 out of 8 of the product videos of 28/11, ESTIMÉ).
+
+## 4. Where the images come from
+| Source | Allowed if | Never |
 |---|---|---|
-| Vidéo ou photo du fournisseur | licence écrite d'usage commercial | retirer un filigrane ; sans licence |
-| Plans tournés par nous | avec le produit réel reçu | un autre produit présenté comme le nôtre |
-| UGC, créateur | contrat écrit (droits d'usage en pub, durée, exclusivité) et mention commerciale (conformite-pub.md) | texte de marque lu comme spontané |
-| IA | étiquetée (règlement IA, article 50, applicable depuis le 02/08/2026 : conformite-pub.md), jamais à la place du produit livré | produit IA déformé ; personne réaliste générée non signalée |
-Remonter la vidéo d'un tiers est interdit : droit d'auteur et droit à l'image ; et sur Instagram, depuis le 30/04/2026, un compte qui republie surtout le contenu d'autres perd les recommandations aux non-abonnés, même avec filigrane, recadrage ou crédit (VÉRIFIÉ (source secondaire : tubefilter.com et techcrunch.com, 30/04/2026, lus le 28/11/2026)) ; TikTok interdit la manipulation et le contenu repris en masse (ESTIMÉ, règles de communauté en extraits).
-**B-roll récupéré : refusé.** Une formation conseille de « sourcer » des plans sur les réseaux et de les remonter ; on refuse (`expert-ecom/references/pratiques-refusees.md` §3). Plans d'illustration permis : tournés avec le produit, banque sous licence notée dans la fiche, animation générée et étiquetée, UGC sous contrat.
+| Supplier video or photo | written licence for commercial use | removing a watermark; without a licence |
+| Footage shot by us | with the actual product received | another product presented as ours |
+| UGC, creator | written contract (usage rights in ads, duration, exclusivity) and commercial disclosure (conformite-pub.md) | brand copy read as spontaneous |
+| AI | labelled (AI Act, article 50, applicable since 02/08/2026: conformite-pub.md), never in place of the product delivered | distorted AI product; unflagged realistic generated person |
+Re-editing a third party's video is forbidden: copyright and image rights; and on Instagram, since 30/04/2026, an account that mostly reposts other people's content loses recommendations to non-followers, even with a watermark, cropping or credit (VÉRIFIÉ (secondary source: tubefilter.com and techcrunch.com, 30/04/2026, read on 28/11/2026)); TikTok forbids manipulation and mass reposted content (ESTIMÉ, community guidelines in excerpts).
+**Scavenged B-roll: refused.** A training course advises "sourcing" shots on social networks and re-editing them; we refuse (`expert-ecom/references/pratiques-refusees.md` §3). Permitted illustration shots: shot with the product, licensed stock noted in the record, generated and labelled animation, UGC under contract.
 
-## 5. Boucle (vidéo de moins de 12 s)
-La dernière image se raccorde à la première pour que la vidéo soit revue et partagée. Repère : la vidéo 3 (boucle de 8,9 s) a le plus fort taux de partage des 10 exemples, 1,71 % (VÉRIFIÉ sur 1 cas, exemples-pubs.md) ; règle générale : HYPOTHÈSE.
+## 5. Loop (video under 12 s)
+The last image connects back to the first so the video is rewatched and shared. Benchmark: video 3 (8.9 s loop) has the highest share rate of the 10 examples, 1.71% (VÉRIFIÉ on 1 case, exemples-pubs.md); general rule: HYPOTHÈSE.
 
-## 6. Porte technique de la vidéo finie (avant tout dépôt)
-1. Passage dans un outil d'analyse de vidéo (par exemple le skill optionnel analyse-video-complete, si installé ; images, son, calage, texte à l'écran) et dans un contrôle esthétique séparé (par exemple le skill optionnel oeil-humain, si installé) (contrôle esthétique d'une vidéo avant publication : trop retouché, effets en trop, lisibilité). Un skill absent de la session : le dire en première ligne et faire relire les images clés par le relecteur indépendant à la place.
-2. Capture de l'interface réelle de la plateforme posée sur 3 images clés : aucun texte masqué.
-3. Relecture sans le son : tout se comprend.
-4. Sonie mesurée (LUFS) et notée.
-5. Première image vérifiée (§2) ; objet du produit à l'image avant 3 s, ou EXCEPTION avec le produit au plus tard à 8 s (porte 2 du SKILL), seconde notée.
-6. Orthographe du texte incrusté ; produit réel ; étiquette IA si contenu généré.
-7. Chaque prix et chaque offre de la vidéo comparés ligne par ligne à la page en ligne (ou au dernier OFFRE.md validé, avec sa date), capture à l'appui.
+## 6. Technical gate for the finished video (before any upload)
+1. Run through a video analysis tool (for example the optional skill analyse-video-complete, if installed; images, sound, timing, on-screen text) and through a separate aesthetic check (for example the optional skill oeil-humain, if installed) (aesthetic check of a video before publication: over-retouched, excess effects, legibility). A skill missing from the session: say so on the first line and have the independent reviewer proofread the key images instead.
+2. Capture of the platform's real interface laid over 3 key images: no text hidden.
+3. Review without sound: everything is understood.
+4. Loudness measured (LUFS) and noted.
+5. First image checked (§2); product's object on screen before 3 s, or EXCEPTION with the product at 8 s at the latest (gate 2 of the SKILL), second noted.
+6. Spelling of the burned-in text; real product; AI label if generated content.
+7. Every price and every offer in the video compared line by line with the live page (or with the last validated OFFRE.md, with its date), with a screenshot as evidence.
 
-## 7. Brief de direction visuelle au monteur
-Un bon script mal illustré ne vend pas. Avant de passer le script au monteur ou à l'agent de montage :
-1. Relire ce qui a déjà marché (SUIVI-PUBS.md), 5 verbatims de l'étude et l'objection n°1.
-2. Écrire le plan avant le texte : ouverture, situation, bascule, preuve, offre, appel.
-3. Pour chaque ligne du script, la colonne « ce qu'on voit » dit l'image exacte au moment où la voix ou le texte dit le mot qui compte pour le client. Exemple fictif Lisière : quand le texte dit « sans réveiller l'autre », plan serré sur la page éclairée, le dormeur net dans le noir à côté.
-4. Une seule chose à regarder par plan ; plan de plus de 2 s sans information nouvelle : coupé.
-5. Seconde de l'objet du produit (avant 3 s, ou EXCEPTION avec la seconde écrite) et seconde de la relance principale.
-6. Son : commercial ou sous licence, noté ; bruitage calé sur l'image 0 ou la révélation.
-7. Ce qui est interdit dans ce montage (liste de conformite-pub.md qui s'applique à ce concept).
+## 7. Visual direction brief to the editor
+A good script poorly illustrated does not sell. Before handing the script to the video editor or editing agent:
+1. Reread what has already worked (SUIVI-PUBS.md), 5 verbatims from the study and objection no. 1.
+2. Write the plan before the text: opening, situation, turning point, proof, offer, call.
+3. For each script line, the "what we see" column states the exact image at the moment the voice or text says the word that matters to the customer. Fictional Lisière example: when the text says "sans réveiller l'autre", close shot on the lit page, the sleeper sharp in the dark beside it.
+4. Only one thing to look at per shot; a shot longer than 2 s with no new information: cut.
+5. Second of the product's object (before 3 s, or EXCEPTION with the second written) and second of the main re-hook.
+6. Sound: commercial or licensed, noted; sound effect timed to image 0 or the reveal.
+7. What is forbidden in this edit (the list from conformite-pub.md that applies to this concept).

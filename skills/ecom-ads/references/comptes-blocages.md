@@ -1,39 +1,39 @@
-# Comptes pub, Business Manager, blocages (0.16.0, 2026-11-28)
+# Ad accounts, Business Manager, blocks (0.16.0, 2026-11-28)
 
-À charger quand on parle de compte pub, de Business Manager, de pub refusée, de compte bloqué ou désactivé. Toute création de compte, tout moyen de paiement, toute demande d'examen est un geste du propriétaire (interdit de l'agent). Pages d'aide Meta sur les comptes : non ouvertes le 28/11/2026 ; les points ci-dessous sont des bonnes pratiques (HYPOTHÈSE) ou des repères (ESTIMÉ). Revérifier le 2027-05-28.
+Load when the topic is an ad account, Business Manager, a rejected ad, or a blocked or disabled account. Any account creation, any payment method, any review request is an owner action (forbidden for the agent). Meta help pages on accounts: not opened on 28/11/2026; the points below are good practices (HYPOTHÈSE) or benchmarks (ESTIMÉ). Re-check on 2027-05-28.
 
-## 1. Monter le compte proprement (avant la première pub)
-1. Un seul Business Manager, au nom réel de l'entreprise (raison sociale et SIRET lus dans `administratif/` du projet, jamais supposés).
-2. Administrateur : le profil personnel réel et ancien du propriétaire, un seul profil, complet, utilisé sans VPN (incohérences de lieu citées comme cause de blocage : ESTIMÉ, guide d'opérateur). Double authentification par une application d'authentification plutôt que par SMS ; pour basculer, AJOUTER l'application d'abord, retirer le SMS ensuite (dans l'autre ordre, on peut se fermer l'accès) ; codes de secours générés et rangés hors du téléphone (ESTIMÉ, guide et aides tierces concordantes, 28/11/2026 ; page d'aide Meta non ouverte).
-3. Un deuxième administrateur de confiance, personne réelle qui accepte, pour ne jamais perdre l'accès ; le guide en conseille deux en plus de soi (3 au total), chacun avec sa double authentification. Profil admin bloqué : ouvrir le ticket au support depuis un autre admin. Choisir les admins et les ajouter = gestes du propriétaire.
-4. Domaine de la boutique vérifié dans le Business Manager ; informations de l'entreprise complètes (raison sociale, adresse, site, téléphone) ; vérification de l'entreprise faite quand Meta la demande.
-5. Moyen de paiement au nom de l'entreprise, approvisionné : les échecs de paiement répétés sont cités comme cause de blocage (ESTIMÉ, blogs et forums). Le guide veut plusieurs moyens de paiement en service (3 ou 4) et une banque en ligne en principal (ESTIMÉ, avis d'auteur) : repère d'opérateur seulement ; choisir une banque, ajouter une carte ou un compte de paiement = gestes du propriétaire (interdit de l'agent), jamais de l'agent.
-6. **Fuseau horaire et devise décidés AVANT la création du compte pub** : fuseau = celui du pays de vente, devise = celle de la banque qui paie. Ils ne se changent pas ensuite ; la seule sortie est un nouveau compte pub dans le même Business Manager (ESTIMÉ (guide d'opérateur et blogs tiers concordants, résultats de recherche du 28/11/2026 ; aucune page Meta trouvée qui le dise) ; à vérifier dans les réglages au moment de créer). Le pays vient de la dernière décision de marché écrite dans DECISIONS.md ; tant qu'elle manque, ce choix attend : le dire dans le plan.
-7. Montée en dépense progressive : un compte neuf a une limite quotidienne qui monte seule avec la dépense (ESTIMÉ, annoncé par un praticien). L'écrire dans le calendrier du plan.
-8. Page Facebook et compte Instagram de la marque reliés, page remplie (description, photo, bannière, lien du site) avec quelques vraies publications de la marque (3 à 4 selon le guide) avant la première pub ; les « chauffer » par une campagne n'est pas nécessaire (ESTIMÉ, annoncé par un praticien). La campagne d'« échauffement » à photo mignonne et demande de like du guide est refusée (appât à l'engagement, `expert-ecom/references/pratiques-refusees.md` §4).
-9. Avis de la page Facebook : les couper « pour éviter les mauvaises notes » est permis mais refusé comme réflexe ; on répond aux avis (HYPOTHÈSE : couper retire de la confiance plus qu'il ne protège). Décision du propriétaire.
-10. Voyage à l'étranger de l'admin : un guide conseille de prévenir avant de se connecter d'un autre pays (HYPOTHÈSE, aucune source Meta).
+## 1. Set up the account properly (before the first ad)
+1. A single Business Manager, under the real name of the business (company name and SIRET read in the project's `administratif/`, never assumed).
+2. Administrator: the owner's real, long-standing personal profile, one profile only, complete, used without VPN (location inconsistencies are cited as a cause of blocking: ESTIMÉ, operator guide). Two-factor authentication through an authenticator app rather than SMS; to switch, ADD the app first, remove SMS afterwards (in the other order, you can lock yourself out); backup codes generated and stored away from the phone (ESTIMÉ, guide and third-party help pages agree, 28/11/2026; Meta help page not opened).
+3. A second trusted administrator, a real person who agrees, so that access is never lost; the guide advises two besides yourself (3 in total), each with their own two-factor authentication. Admin profile blocked: open the support ticket from another admin. Choosing the admins and adding them = owner actions.
+4. Store domain verified in Business Manager; business information complete (company name, address, website, phone); business verification done when Meta asks for it.
+5. Payment method in the business's name, funded: repeated payment failures are cited as a cause of blocking (ESTIMÉ, blogs and forums). The guide wants several payment methods in service (3 or 4) and an online bank as the main one (ESTIMÉ, author's opinion): operator benchmark only; choosing a bank, adding a card or a payment account = owner actions (forbidden for the agent), never the agent's.
+6. **Time zone and currency decided BEFORE creating the ad account**: time zone = that of the country of sale, currency = that of the bank that pays. They cannot be changed afterwards; the only way out is a new ad account in the same Business Manager (ESTIMÉ (operator guide and third-party blogs agree, search results of 28/11/2026; no Meta page found that says so); to check in the settings at creation time). The country comes from the last market decision written in DECISIONS.md; as long as it is missing, this choice waits: say so in the plan.
+7. Gradual spend ramp-up: a new account has a daily limit that rises on its own with spend (ESTIMÉ, stated by a practitioner). Write it into the plan's calendar.
+8. Brand Facebook page and Instagram account linked, page filled in (description, photo, banner, website link) with a few real brand posts (3 to 4 according to the guide) before the first ad; "warming them up" with a campaign is not necessary (ESTIMÉ, stated by a practitioner). The guide's "warm-up" campaign with a cute photo and a request for likes is refused (engagement bait, `expert-ecom/references/pratiques-refusees.md` §4).
+9. Facebook page reviews: turning them off "to avoid bad ratings" is allowed but refused as a reflex; you answer the reviews (HYPOTHÈSE: turning them off removes more trust than it protects). Owner's decision.
+10. Admin travelling abroad: one guide advises giving notice before logging in from another country (HYPOTHÈSE, no Meta source).
 
-## 2. Pub refusée, compte restreint : l'ordre des gestes
-1. Lire le motif exact dans « Qualité du compte » et le noter dans `erreurs.md` du projet.
-2. Couper ce qui brûle (la pub ou la campagne concernée), jamais tout le site.
-3. Trouver la cause dans la pub ET la page d'arrivée (promesse, santé, attribut personnel, avant/après, musique, délai faux) : `conformite-pub.md`.
-4. Corriger à la source ; republier une version corrigée, jamais la même pub ni le même post ID.
-5. Demander un examen (geste du propriétaire) seulement si la pub était conforme ; délai de recours : à lire sur la notification (sources contradictoires, INCONNU).
-6. Compte pub désactivé : garder la boutique, les e-mails clients et le fournisseur ; recours officiel ; jamais un nouveau compte pour contourner.
-Plan de crise (règle d'opérateur) : prestataire de paiement bloqué = réduire la pub et garder les autres moyens de paiement ; trésorerie à sec = couper toute la pub tout de suite.
+## 2. Rejected ad, restricted account: order of actions
+1. Read the exact reason in "Account Quality" and note it in the project's `erreurs.md`.
+2. Switch off what is burning (the ad or campaign concerned), never the whole site.
+3. Find the cause in the ad AND the landing page (promise, health, personal attribute, before/after, music, false delivery time): `conformite-pub.md`.
+4. Fix at the source; republish a corrected version, never the same ad or the same post ID.
+5. Request a review (owner action) only if the ad was compliant; appeal deadline: read it on the notification (contradictory sources, INCONNU).
+6. Ad account disabled: keep the store, the customer emails and the supplier; official appeal; never a new account to get around it.
+Crisis plan (operator rule): payment provider blocked = reduce ads and keep the other payment methods; cash run dry = cut all ads immediately.
 
-## 3. Ce qu'on refuse (liste unique : `expert-ecom/references/pratiques-refusees.md` §4)
-- Payer un « insider » pour faire valider une pub ou éviter un bannissement : contraire aux conditions de Meta, et c'est une dépense (interdit de l'agent).
-- Acheter des comptes, faire tourner des comptes au nom de proches, monter un « setup invincible » de plusieurs Business Manager de secours : identité empruntée, perte de tout recours.
-- Nouveau compte, nouvelle société ou nouveau prestataire de paiement après un blocage.
-- Republier à l'identique une pub refusée ; reformuler la même promesse pour passer le contrôle.
-- Proxys, serveur distant, navigateur « anti-détection » pour tenir plusieurs identités (« set-up invincible ») : contournement des contrôles d'intégrité.
-- **Compte pub loué à une agence** : option légitime de CAPACITÉ seulement (compte personnel plafonné ou bloqué alors qu'il est conforme), jamais pour diffuser des pubs que le compte personnel se voit refuser (santé, avant / après) : contourner une politique reste une violation, quel que soit le compte. Frais et contrat : accord du propriétaire (argent, interdit de l'agent).
-Écrire « refusé : <ligne de pratiques-refusees.md> » et la version honnête.
+## 3. What we refuse (single list: `expert-ecom/references/pratiques-refusees.md` §4)
+- Paying an "insider" to get an ad approved or to avoid a ban: against Meta's terms, and it is an expense (forbidden for the agent).
+- Buying accounts, running accounts in relatives' names, building an "invincible setup" of several backup Business Managers: borrowed identity, loss of all recourse.
+- New account, new company or new payment provider after a block.
+- Republishing a rejected ad unchanged; rewording the same promise to get past review.
+- Proxies, remote server, "anti-detect" browser to hold several identities ("invincible set-up"): circumvention of integrity checks.
+- **Ad account rented from an agency**: a legitimate option for CAPACITY only (personal account capped or blocked although compliant), never to run ads that the personal account has had rejected (health, before / after): getting around a policy remains a violation, whatever the account. Fees and contract: owner's agreement (money, forbidden for the agent).
+Write "refused: <line from pratiques-refusees.md>" and the honest version.
 
-## 4. Ce qui protège vraiment le chiffre d'affaires
-- Les e-mails et SMS clients consentis (ecom-retention) : c'est le chiffre qui survit à un compte bloqué.
-- Une deuxième source de trafic propre (organique de la marque, Google Merchant Center : ecom-google), pas un deuxième compte pub.
-- Une pub et une page qui disent la même chose (produit, prix, délai = pire délai constaté).
-- Des allégations simples : le gros risque de refus vient des éléments médicaux (blouse blanche, « recommandé par les médecins »), pas d'un produit de fête (ESTIMÉ, annoncé par un praticien).
+## 4. What really protects revenue
+- Consented customer emails and SMS (ecom-retention): that is the revenue that survives a blocked account.
+- A second owned traffic source (brand organic, Google Merchant Center: ecom-google), not a second ad account.
+- An ad and a page that say the same thing (product, price, delivery time = worst observed time).
+- Simple claims: the big rejection risk comes from medical elements (white coat, "recommended by doctors"), not from a party product (ESTIMÉ, stated by a practitioner).

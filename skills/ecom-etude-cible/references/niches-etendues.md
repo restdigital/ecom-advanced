@@ -1,26 +1,26 @@
-# Études de cible dans les niches non couvertes par `exemples-par-type.md`
+# Audience studies in niches not covered by `exemples-par-type.md`
 
-Version 0.18.0, 2026-11-28. Complète les 8 types (beauté, maison, animaux, mode, gadget, produit cher, consommable, cadeau). Désirs, peurs et preuves ci-dessous sont des HYPOTHÈSES d'opérateur : ils disent QUOI chercher dans les avis, jamais ce que le client dit ; seul le comptage n/N fait foi. Pays : `sources-avis-par-pays.md`.
+Version 0.18.0, 2026-11-28. Complements the 8 types (beauty, home, pets, fashion, gadget, expensive product, consumable, gift). Desires, fears and proofs below are operator HYPOTHÈSES: they say WHAT to look for in reviews, never what the customer says; only the n/N count is authoritative. Countries: `sources-avis-par-pays.md`.
 
-| Niche | Désir typique | Peur ou objection typique | Preuve qui rassure | Premier angle à compter | Où chercher en plus |
+| Niche | Typical desire | Typical fear or objection | Reassuring proof | First angle to count | Where to search additionally |
 |---|---|---|---|---|---|
-| Santé et bien-être non médical | soulagement, retrouver un geste simple | « encore une promesse », effet placebo, danger | usage réel d'une personne comme eux, durée d'essai, garantie | scène de la gêne au quotidien | forums de patients et groupes (données personnelles à retirer) |
-| Compléments et nutrition | énergie, silhouette, routine | ingrédients, goût, effets secondaires, abonnement caché | composition lisible, tests tiers, mode d'emploi | scène du rituel quotidien | avis sur plateformes de santé, Reddit |
-| Bijoux et montres | cadeau, soi-même, occasion | qualité, matière qui noircit, taille, retour | gros plans, matière écrite, garantie, avis avec photos portées | scène du cadeau reçu | avis avec photos, groupes de collectionneurs |
-| Cuisine | gagner du temps, réussir une recette | durée de vie, nettoyage, sécurité alimentaire | recette filmée, nettoyage montré, matière | scène de la préparation ratée avant | blogs de cuisine, vidéos de recettes |
-| Bébé et enfant | sécurité, tranquillité du parent | sécurité, petites pièces, matière, normes | normes affichées, avis de parents avec photos | scène du parent fatigué ; sécurité | groupes de parents (confidentialité) |
-| Sport et outdoor | performance, plaisir, progression | « ça tient dehors ? », taille, confort | essai en conditions réelles, avis de pratiquants | scène de l'inconfort pendant l'effort | forums de la discipline |
-| Auto et moto | entretien, personnalisation, sécurité | compatibilité, qualité, montage difficile | compatibilité par modèle, vidéo de montage | scène du problème sur le véhicule | forums de modèle, vidéos de montage |
-| Électronique, maison connectée | gain de temps, nouveauté | durée de vie, compatibilité, données personnelles | tests, garantie, norme du pays | scène du problème de tous les jours | sites de tests et forums techniques |
-| Jardin | un beau jardin sans effort | résistance à l'extérieur, saison | avant/après réel, durée | scène de l'entretien pénible | forums de jardinage |
-| Produit cher (plus de 300 €) | une décision durable | peur de se tromper, retour, service | garantie longue, avis vidéo, comparaison honnête, paiement fractionné | peur d'abord, désir ensuite | forums de comparaison, avis détaillés |
-| Abonnements et consommables | une habitude sans friction | engagement, prix qui monte, résiliation | résiliation en un clic affichée, mode d'emploi | scène de rachat | avis de réachat, résiliations |
-| Produits digitaux | un résultat précis | « arnaque », contenu déjà gratuit | extraits, preuves vérifiables, remboursement | scène du problème que le produit résout | forums de la compétence |
-| Cadeaux personnalisés | émotion de celui qui reçoit | délai, erreur d'orthographe, qualité du rendu | aperçu, délai affiché et daté, emballage | scène de l'ouverture | avis avec photos du cadeau |
-| Mode et accessoires | se sentir bien, utilité | taille, retour, qualité | photos portées sur plusieurs morphologies, guide des tailles | scène de gêne ou de taille | avis avec photos, retours par taille |
+| Non-medical health and wellbeing | relief, getting back a simple action | "yet another promise", placebo effect, danger | real use by a person like them, trial duration, guarantee | scene of the daily discomfort | patient forums and groups (personal data to remove) |
+| Supplements and nutrition | energy, figure, routine | ingredients, taste, side effects, hidden subscription | readable composition, third-party tests, instructions | scene of the daily ritual | reviews on health platforms, Reddit |
+| Jewellery and watches | gift, self-treat, occasion | quality, material that tarnishes, size, returns | close-ups, material written, guarantee, reviews with worn photos | scene of receiving the gift | reviews with photos, collector groups |
+| Kitchen | save time, succeed at a recipe | lifespan, cleaning, food safety | recipe filmed, cleaning shown, material | scene of the failed preparation before | cooking blogs, recipe videos |
+| Baby and child | safety, parent's peace of mind | safety, small parts, material, standards | standards displayed, parent reviews with photos | scene of the tired parent; safety | parent groups (confidentiality) |
+| Sport and outdoor | performance, pleasure, progress | "does it hold up outside?", size, comfort | test in real conditions, reviews from practitioners | scene of discomfort during effort | discipline forums |
+| Car and motorbike | maintenance, personalisation, safety | compatibility, quality, difficult fitting | compatibility by model, fitting video | scene of the problem on the vehicle | model forums, fitting videos |
+| Electronics, smart home | time saved, novelty | lifespan, compatibility, personal data | tests, guarantee, country standard | scene of the everyday problem | test sites and technical forums |
+| Garden | a beautiful garden without effort | outdoor resistance, season | real before/after, duration | scene of the tedious upkeep | gardening forums |
+| Expensive product (over €300) | a lasting decision | fear of getting it wrong, returns, service | long guarantee, video reviews, honest comparison, instalment payment | fear first, desire after | comparison forums, detailed reviews |
+| Subscriptions and consumables | a frictionless habit | commitment, rising price, cancellation | one-click cancellation displayed, instructions | repurchase scene | repurchase reviews, cancellations |
+| Digital products | a precise result | "scam", content already free | excerpts, verifiable proofs, refund | scene of the problem the product solves | skill forums |
+| Personalised gifts | emotion of the recipient | delay, spelling error, rendering quality | preview, displayed and dated delivery time, packaging | unboxing scene | reviews with photos of the gift |
+| Fashion and accessories | feeling good, usefulness | size, returns, quality | worn photos on several body types, size guide | scene of embarrassment or size | reviews with photos, returns by size |
 
-Règles de niche, valables pour tout pays :
-1. Une niche réglementée (santé, compléments, bébé, cosmétique) : la viabilité légale s'ouvre dans la section 6 de l'étude AVANT l'angle, pays par pays.
-2. La peur dominante change d'un pays à l'autre : douane et TVA hors UE ; confiance dans une boutique inconnue en Europe du Nord ; paiement à la livraison dans le Golfe ; une peur d'un pays ne se transpose pas sans comptage.
-3. Une niche à forte part d'achat cadeau a deux cibles (l'acheteur et celui qui reçoit) : deux avatars, comptés séparément.
-4. Les marques de référence d'une niche sont différentes dans chaque pays : relever celles du pays étudié (INCONNU tant que non lues).
+Niche rules, valid for any country:
+1. A regulated niche (health, supplements, baby, cosmetics): legal viability opens in section 6 of the study BEFORE the angle, country by country.
+2. The dominant fear changes from one country to another: customs and VAT outside the EU; trust in an unknown store in Northern Europe; cash on delivery in the Gulf; a fear from one country is not transposed without counting.
+3. A niche with a high share of gift purchases has two targets (the buyer and the recipient): two avatars, counted separately.
+4. A niche's reference brands differ in each country: collect those of the country studied (INCONNU until read).

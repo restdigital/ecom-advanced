@@ -1,47 +1,47 @@
-# Photos et vidéos de la boutique : règles, spécifications, shot list
+# Store photos and videos, specifications and shot list
 
-À charger pour « quelles photos faire », « shot list », « brief de tournage », avant toute galerie, et dès que l'échantillon arrive. Version 0.16.0, 2026-11-28 (historique : `CHANGELOG.md`). Règle mère (arbitrage commun 12) : vraies photos d'abord. La shot list REMPLIE d'une boutique s'écrit dans son dossier `strategie/` (ex. `strategie/SHOT-LIST-AAAA-MM-JJ.md`), jamais dans ce skill ; un contre-exemple joué : un cas réel non publié ici.
+Load this for « quelles photos faire », « shot list » or « brief de tournage », before building any gallery and as soon as the sample arrives. Version 0.16.0, 2026-11-28 (history in `CHANGELOG.md`). The overriding rule (shared decision 12) is to prioritize real photos. Save a store's COMPLETED shot list in its `strategie/` folder (e.g. `strategie/SHOT-LIST-AAAA-MM-JJ.md`), never in this skill. For a worked counterexample, the real case is unpublished here.
 
-## 1. Règles de décision (avant de tourner)
-1. **L'image 1 résout le problème principal du visiteur** : le produit seul s'il sait déjà ce que c'est ; la scène, le mécanisme ou la démonstration s'il doit comprendre ; pour un produit à effet visuel ou dont on achète la réaction des autres (drôle, déguisement, cadeau à effet), la photo ou la vidéo RÉELLE du produit porté, condition de publication (grille, blocage 13). Type par type : `types-produits.md`.
-2. **Une image à l'échelle et une image portée ou en usage sur toute fiche** (repères Baymard : `types-produits.md` §1).
-3. **Une image = une idée**, au plus 6 mots écrits dessus, lisibles à 390 px.
-4. **Même fond, même lumière** sur toute la galerie ; une image d'un autre style se refait, elle ne se « rattrape » pas au filtre.
-5. **Toute image du produit est comparée à l'échantillon** avant publication ; sans échantillon, elle reste en brouillon. Une image plus belle que le produit livré fabrique des retours.
-6. **Ce qui n'est pas filmé n'est pas promis** : chaleur, anti-buée, tenue, temps d'utilisation ne s'écrivent que mesurés sur l'échantillon.
+## 1. Decisions before the shoot
+1. **Image 1 must address the visitor's main concern**. Show the product alone if visitors already know what it is. Show the context, mechanism or a demonstration if they need an explanation. When buyers want visual impact or other people's reactions (novelty items, costumes, surprise gifts), an ACTUAL photo or video of someone wearing the product is a publication requirement (scorecard, blocker 13). See `types-produits.md` for each product type.
+2. **Every product page must show scale and include a shot of someone wearing or using the item** (Baymard guidance in `types-produits.md` §1).
+3. **One idea per image**. Use at most 6 words of overlay text, legible at 390 px.
+4. **Keep the background and lighting consistent** throughout the gallery. Reshoot an image that looks out of place. A filter cannot fix it.
+5. **Compare every product image with the sample** before publication. Keep images in draft until the sample arrives. Images that look better than the delivered product drive returns.
+6. **Promise only what you can show on film**. Make claims about warmth, fog resistance, how well the product stays in place or how long it lasts only after measuring them on the sample.
 
-## 2. Droits, visages, IA (bloquant)
-- Visuels tournés par nous, ou du fournisseur avec son autorisation écrite d'usage commercial (vignettes de variantes comprises). Sans autorisation : `[VISUEL À PRODUIRE]` dans le rendu, jamais l'image. Aucune photo ni vidéo d'une autre boutique, d'un concurrent, de TikTok ou d'une base d'espionnage (contrefaçon et droit à l'image ; `expert-ecom/references/pratiques-refusees.md`).
-- Tout visage identifiable = accord écrit gardé dans le dossier de la boutique, pour la boutique ET pour la pub payante si elle le reprend. Enfant : accord écrit des deux parents si possible, d'au moins un sinon (HYPOTHÈSE juridique prudente, à faire valider).
-- Créateur payé : droits d'usage négociés et écrits (supports, durée, territoire, pub payante oui ou non) ; « usage illimité » sans durée = à faire valider (HYPOTHÈSE juridique). Brief et prix des créateurs : ecom-ads.
-- Brouillon, maquette, mise en situation : utiliser les vraies photos et visuels du produit qui existent déjà dans le dossier media de la boutique ; un bloc gris seulement si aucune image n'existe ; un test de visiteurs sur une page sans photo ne mesure pas la page.
-- **Images générées par IA** : le propriétaire les fait ou les commande (DECISIONS.md) ; le skill ne lance aucun générateur. Permises pour le décor, l'ambiance et le schéma du mécanisme. Jamais à la place de la démonstration, de la mesure, d'une variante à choisir, ni d'une personne présentée comme cliente. Une scène de personnes qui portent le produit est une démonstration : générée, elle ne va jamais en image 1 ni dans la buybox, même en brouillon montré à des visiteurs ; plus bas, étiquette « Illustration » discrète dans un coin. Sans photo réelle portée, image 1 = la meilleure photo réelle ou autorisée du produit lui-même. Transparence sur les contenus générés : obligations de l'article 50 du règlement européen sur l'IA, en vigueur depuis le 02/08/2026 (ESTIMÉ, `legal-fr.md`).
-- **Des visuels et des textes à nous servent aussi de défense** : contre une boutique copie de la nôtre, la demande de retrait (formulaire DMCA de Shopify, hébergeur, registraire) décrit point par point ce qui est copié ; elle n'a de force que si nos photos et nos textes sont originaux, sinon elle se retourne (ESTIMÉ, procédé annoncé par une formation). Veille et dossier de signalement : ecom-marque ; envoi = le propriétaire. Télécharger les images d'un concurrent en levant leur protection : refusé (analyser, oui ; réutiliser, non).
-- Droits du produit lui-même (motif, visage imprimé, marque d'un tiers) : `legal-fr.md`, ligne « Droits du produit vendu » ; doute = NON PUBLIABLE.
+## 2. Rights, faces and AI (blocking issues)
+- Use assets we shot ourselves or supplier assets with written permission for commercial use, including variant thumbnails. Without permission, put `[VISUEL À PRODUIRE]` in the deliverable and omit the image. Never use photos or videos from another store, a competitor, TikTok or an ad intelligence database (infringement and droit à l'image, the right to control use of one's likeness, `expert-ecom/references/pratiques-refusees.md`).
+- For each identifiable face, keep written consent in the store folder covering the store AND paid advertising if the face appears in ads. For a child, obtain written consent from both parents if possible, otherwise at least one (conservative legal HYPOTHÈSE requiring validation).
+- For paid creators, negotiate usage rights in writing (media, duration, territory and whether paid ads are covered). Flag « usage illimité » without a time period for validation (legal HYPOTHÈSE). See ecom-ads for creator briefs and pricing.
+- In drafts, mockups and staged examples, use existing real product photos and assets from the store's media folder. Use a gray placeholder only when there are no images. Testing a page without photos on visitors cannot tell you how the finished page performs.
+- **AI-generated images**. The owner creates or commissions them (DECISIONS.md). This skill never runs a generator. Allow generated settings, atmosphere and diagrams explaining the mechanism. Never substitute generated images for demonstrations, measurements, selectable variants or people presented as customers. A scene showing people wearing the product counts as a demonstration. If generated, never use it as image 1 or in the buy box, even in a draft shown to visitors. Lower down the page, label it « Illustration » discreetly in a corner. Without a real photo of someone wearing the product, use the best real or authorized photo of the product itself as image 1. For transparency about generated content, see article 50 of the règlement européen sur l'IA (EU AI Act), in force since 02/08/2026 (ESTIMÉ, `legal-fr.md`).
+- **Original assets and copy also protect us**. If another store copies ours, a takedown request (Shopify DMCA form, hosting provider or registrar) must identify each copied element. The request carries weight only if our photos and copy are original. Otherwise it can backfire (ESTIMÉ, process described in training). Assign monitoring and evidence preparation to ecom-marque. The owner submits the request. Never bypass protections to download competitors' images. Analysis is permitted, reuse is prohibited.
+- For rights to the product itself (design, printed face, third-party trademark), see the « Droits du produit vendu » row in `legal-fr.md`. If in doubt, mark NON PUBLIABLE.
 
-## 3. Spécifications techniques
-- **Fichier envoyé à Shopify** : carré 2048 x 2048 px recommandé, 5000 x 5000 px (25 mégapixels) au plus, moins de 20 Mo (VÉRIFIÉ, help.shopify.com « Product media types », lu le 28/11/2026 ; revérifier le 2027-05-28). La version SERVIE au mobile se mesure sous 200 Ko (HYPOTHÈSE de méthode : repère de poids pour l'image 1, à confirmer par le LCP mesuré) (outils du navigateur, onglet réseau, sur l'aperçu) ; Shopify sert un format compressé lui-même, on n'envoie pas un fichier déjà dégradé.
-- Galerie : 6 à 8 images carrées (SKILL.md §3) ; ratio des médias forcé en carré dans le thème (`mise-en-oeuvre-shopify.md` §5). Un gabarit de formation donne 800 x 800 px (ESTIMÉ) : trop petit pour le zoom, on garde les 2048 x 2048 recommandés par Shopify (VÉRIFIÉ ci-dessus), le poids servi se règle par la mesure, pas par la taille envoyée.
-- Pubs et réseaux : vertical plein écran et format du fil, tailles exactes et zones masquées dans ecom-ads (`references/plateformes.md`). On tourne en vertical ET on garde une marge pour recadrer en carré.
-- Texte alternatif d'environ 125 caractères (ESTIMÉ, repère courant des guides d'accessibilité, aucune limite connue chez Shopify), avec le mot que le client tape, qui décrit ce qu'on voit (pas une liste de mots-clés).
-- Téléphone : mode photo standard, aucun filtre « beauté », objectif principal (l'ultra grand-angle déforme les visages), mise au point et exposition verrouillées.
-- Lumière : une fenêtre de jour à côté (jamais le soleil en direct sur l'objet) ou deux lampes diffuses ; une feuille de carton blanc en face renvoie la lumière (HYPOTHÈSE de matériel à 0 €).
-- Vidéo : 1080p ou 4K, 30 images/s, stabilisée, son d'ambiance enregistré ; sous-titres incrustés si quelqu'un parle ; vidéo de galerie compréhensible sans le son.
+## 3. Technical specifications
+- **File uploaded to Shopify**. Recommended square size is 2048 x 2048 px. Maximum dimensions are 5000 x 5000 px (25 megapixels), with file size under 20 MB (VÉRIFIÉ, help.shopify.com “Product media types”, read on 28/11/2026, recheck on 2027-05-28). Check that the version SERVED to mobile is under 200 KB using the browser's Network tab in preview (methodological HYPOTHÈSE for image 1, confirm against measured LCP). Shopify compresses the served image, so avoid uploading an already degraded file.
+- Gallery — 6 to 8 square images (SKILL.md §3). Force a square media ratio in the theme (`mise-en-oeuvre-shopify.md` §5). A training template suggests 800 x 800 px (ESTIMÉ), too small for zoom. Keep Shopify's recommended 2048 x 2048 (VÉRIFIÉ above). Optimize based on the measured download size rather than the upload dimensions.
+- For ads and social networks, capture full-screen vertical and feed formats. See ecom-ads (`references/plateformes.md`) for exact sizes and areas covered by overlays. Shoot vertically AND allow enough room for a square crop.
+- Use about 125 characters of alt text (ESTIMÉ, common accessibility guideline, no known Shopify limit). Describe what is visible using the term the customer searches for. Avoid keyword lists.
+- Phone — use standard photo mode, no beauty filter, the main lens (ultrawide lenses distort faces), and locked focus and exposure.
+- Lighting — use daylight from a side window (never direct sunlight on the item) or two diffused lamps. Place white cardboard opposite to reflect light (equipment HYPOTHÈSE at 0 €).
+- Video — shoot stabilized 1080p or 4K footage at 30 frames/s and record ambient sound. Burn in subtitles for speech. Gallery videos must make sense on mute.
 
-## 4. Shot list générique (à adapter avec `types-produits.md`, dans l'ordre de prise)
-Regroupée par poste de prise, pour tourner chaque poste d'une traite.
-- **Poste table (fond uni, même lumière)** : l'objet net de face, puis tourné d'un quart ; la matière en très gros plan ; le détail qui le distingue (impression, mécanisme) ; l'objet à côté d'un mètre ou d'un objet que tout le monde connaît ; chaque variante alignée sur le même fond ; chaque lot d'OFFRE.md posé ensemble ; le colis réel ouvert tel qu'il arrive (pas un montage) ; l'emballage cadeau si l'angle existe.
-- **Poste main et corps (accords écrits)** : l'objet tenu ; l'objet porté ou utilisé plein cadre ; deux gabarits différents si la taille compte ; l'avant/après vrai, même angle et même lumière, seulement si le produit transforme quelque chose.
-- **Poste terrain** : l'objet sur son lieu d'usage réel ; le groupe si l'angle est collectif ; le fondateur si le propriétaire l'accepte (page À propos).
-- **Vidéos** : une démonstration de 10 à 20 s qui se comprend son coupé (image 2 de la galerie) ; le geste filmé d'un seul plan, sans montage (c'est la preuve) ; un tour de l'objet de 5 s ; l'ouverture du colis réel ; la mesure au mètre en direct ; l'ancienne solution et la nôtre filmées avec le même cadre ; les réactions de vraies personnes pour un produit à effet ; trois débuts différents de 3 s pour tester les pubs (ecom-ads).
+## 4. General shot list (adapt using `types-produits.md`, in shooting order)
+Group shots by setup to finish each setup in one session.
+- **Tabletop (plain background, consistent light)**. Capture a sharp front view, then turn the item a quarter turn. Shoot an extreme close-up of the material, the distinguishing feature (print or mechanism), the item beside a tape measure or familiar object, each variant lined up against the same background, all items together for each OFFRE.md bundle, the real parcel opened exactly as received (no composite), and gift wrapping if relevant.
+- **Hands and body (written consent)**. Show the item held in a hand, a full-frame shot of it worn or used, two different body types if size matters, and a genuine before-and-after with identical angle and lighting only if the product changes something.
+- **On location**. Show the product where people actually use it, the group if the selling point involves a group, and the founder if the owner agrees (À propos page).
+- **Videos**. Shoot a 10 to 20 s demonstration that works on mute (gallery image 2), the action in one continuous unedited take as proof, a 5 s view around the product, the actual unboxing, a live measurement with a tape measure, the previous solution and ours framed identically, real reactions for products sold on their impact, and three different 3 s openings for ad tests (ecom-ads).
 
-## 5. Écrire la shot list d'une boutique (livrable dans `strategie/`)
-Une ligne par plan : `n° | plan (qui, où, geste) | usage (image n de la galerie, accueil, pub, bloc) | condition (échantillon, accord écrit, mesure, après test) | fait ou non`. On numérote dans l'ordre de PRISE (tout ce qui se fait au même endroit ensemble), pas dans l'ordre de la page. Chaque plan est relié au bloc de la page qu'il débloque ; un bloc sans son plan fait reste absent de la page (SKILL.md §2).
+## 5. Writing a store's shot list (save the deliverable in `strategie/`)
+Use one row per shot — `n° | plan (qui, où, geste) | usage (image n de la galerie, accueil, pub, bloc) | condition (échantillon, accord écrit, mesure, après test) | fait ou non`. Number shots in SHOOTING order, grouping everything at the same location regardless of page order. Link each shot to the page block it enables. Omit a block until its shot is complete (SKILL.md §2).
 
-## 6. Erreurs de débutant
-1. Photos du fournisseur sans autorisation écrite, ou retouchées au point de ne plus ressembler au produit.
-2. Pas d'image à l'échelle, pas d'image portée.
-3. Galerie aux fonds et lumières différents.
-4. Image IA de personnes en image 1.
-5. Vidéo qui ne se comprend qu'avec le son.
-6. Shot list écrite dans l'ordre de la page : le tournage prend deux fois plus de temps.
+## 6. Beginner mistakes
+1. Using supplier photos without written permission or editing them until they no longer resemble the product.
+2. Omitting the scale shot or the shot of someone wearing the product.
+3. Mixing backgrounds and lighting across the gallery.
+4. Showing AI-generated people in image 1.
+5. Requiring sound to understand a video.
+6. Scheduling shots in page order, doubling shooting time.

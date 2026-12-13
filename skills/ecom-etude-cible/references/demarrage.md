@@ -1,117 +1,130 @@
-# Démarrer une étude (§ 0 du SKILL.md, en détail)
+# Starting a study (§ 0 of SKILL.md, in detail)
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger à chaque nouvelle étude, avant la collecte : mode, relectures, pubs déjà testées, hors de France, quand refaire.
-En bref :
-1. Régler d'abord où écrire, quels scripts, qui relit (§ 0, ligne de configuration).
-2. Mode EXPRESS ou COMPLET selon la décision à prendre (§ 1) ; mise à jour sans rien écraser (§ 2 bis).
-3. Tout l'existant et toutes les décisions du propriétaire lus en entier (§ 2, § 4) ; résultats des pubs reportés (§ 3).
-4. Viabilité en tête, dont les catégories réglementées (§ 6) ; un pays = une étude (§ 7).
-5. Quand refaire l'étude, journal des ajouts (§ 8) ; contenu exact de la section 0 (§ 9).
+> Contents — Read through this list, then read the relevant range (offset/limit). Lines · heading.
+> - 26-31 · 0. Where to write, which paths, who proofreads (settle before…
+> - 33-41 · 1. Choose the mode, write it at the top with its budget…
+> - 43-48 · 2. Reuse what exists first
+> - 50-60 · 2 bis. Update an existing study ("mets à… [if: update]
+> - 62-68 · 3. Carry over the results of ads already tested
+> - 70-83 · 4. Owner's decisions (all of them, not only…
+> - 85-87 · 5. Current sales page (the owner's own or the…
+> - 89-99 · 6. Viability
+> - 101-116 · 7. Market outside France [if: outside France]
+> - 118-125 · 8. When to redo the study (new dated study,…
+> - 127-132 · 9. Content of section 0 ("At the top"), in this…
 
-## 0. Où écrire, quels chemins, qui relit (à régler avant tout)
-**Configuration de l'installation** (seule ligne propre à une installation ; ailleurs, le skill dit *le projet*, *le relecteur*, *la boîte du relecteur*) : projet = le dossier du projet ; relecteur = un autre agent ou une personne qui n'a pas fait l'étude. Autre installation : remplacer ces quatre valeurs (`<A_REMPLIR>`), rien d'autre.
-- **Dossier de la boutique** : celui que nomme le STATE.md du projet (titre et fichiers touchés) ; c'est le dossier `boutique-*` du projet qui contient `strategie/`. Un seul dossier `boutique-*` : c'est lui. Plusieurs, ou aucun `strategie/` : demander au chef direct avant d'écrire, jamais deviner. L'étude va dans `<dossier de la boutique>/strategie/`.
-- **Scripts** : appelés par leur chemin complet, depuis n'importe quel dossier : `python "$HOME/.claude/skills/ecom-etude-cible/scripts/compter.py" <étude> <avis-bruts>` (même forme pour `verifier_verbatims.py` ; `$HOME` marche en bash et en PowerShell). Les deux fichiers passés en arguments par leur chemin complet aussi.
-  - Contrôle de la copie, avant le premier appel : `--version` sur chaque script rend la version du SKILL.md (`0.17.0`). Script absent, erreur, ou autre version : lancer ceux de `<source du skill>/scripts/` et écrire en tête *scripts de la source, copie installée périmée* ; prévenir le mainteneur du pack, qui refait la copie. Une étude contrôlée par un script d'une autre version n'est jamais dite contrôlée.
-- **Relecteur** : un agent de contrôle qualité qui n'a pas fait l'étude. On l'appelle par un message `STATUT : nouveau` dans la boîte du relecteur : objet, chemins complets de l'étude et du fichier d'avis, ce qu'il doit faire (`--version` puis les deux scripts, relire 5 lignes du codage contre l'avis d'origine, contrôler la liste des groupes). Hors de cette installation : tout agent ou toute personne qui n'a pas fait l'étude. En attendant son retour, l'étude porte *relecture demandée le <date>, non faite*.
+Version: 0.17.0 (history: CHANGELOG.md). Load at every new study, before collection: mode, proofreading, ads already tested, outside France, when to redo.
+In short:
+1. First settle where to write, which scripts, who proofreads (§ 0, configuration line).
+2. EXPRESS or COMPLET mode according to the decision to take (§ 1); update without overwriting anything (§ 2 bis).
+3. All existing material and all the owner's decisions read in full (§ 2, § 4); ad results carried over (§ 3).
+4. Viability at the top, including regulated categories (§ 6); one country = one study (§ 7).
+5. When to redo the study, additions log (§ 8); exact content of section 0 (§ 9).
 
-## 1. Choisir le mode, l'écrire en tête avec son budget de temps
-Règle de décision : le mode se choisit sur ce que l'étude doit permettre de décider, pas sur l'envie de tout savoir.
-- **EXPRESS** si l'une de ces conditions est vraie : premier test d'un produit (aucune pub jamais lancée), fenêtre datée à moins de 3 semaines (Noël, saison, événement), ou demande écrite du propriétaire.
-  - Sections rendues : 0, 3, 5, 6, 7, 12 (3 angles FROID et 2 angles PAGE au plus) et 13. Les autres titres restent à leur place avec *non faites, à faire avant le passage à l'échelle*.
-  - Volume : 30 avis entiers fiables minimum (pas 100 visés) ; les règles de comptage, le défaut BLOQUANT, les deux scripts et les règles dures du § 4 restent entiers. Rien n'est allégé sur la preuve : on coupe des sections, jamais le contrôle.
-  - Temps : environ 3 h (seuil du skill, non validé sur ventes : 1 h de collecte, 1 h de codage et comptage, 1 h d'écriture et de contrôle). Un agent qui dépasse 5 h s'arrête, rend ce qui est prêt et écrit pourquoi.
-  - Grille : la version réduite de `grille-diagnostic.md` (liste en tête de ce fichier-là).
-- **COMPLET** dans tous les autres cas, et obligatoirement avant de scaler (passage à l'échelle d'un angle gagnant), sur un marché de stade 3 ou plus, ou après un premier test raté qu'on veut comprendre. Toutes les sections, grille entière. Temps : environ 1 à 2 jours (seuil du skill, non validé sur ventes). Une étude EXPRESS se complète en COMPLET : nouvelle étude datée, qui reprend la précédente (§ 2).
-- Erreur de débutant : passer une semaine en recherche sur un produit d'impulsion à 25 € alors que la fenêtre de Noël se ferme. La recherche sert la décision ; une fenêtre perdue ne se rattrape pas.
+## 0. Where to write, which paths, who proofreads (settle before anything)
+**Installation configuration** (only line specific to an installation; elsewhere, the skill says *the project*, *the proofreader*, *the proofreader's mailbox*): project = the project folder; proofreader = another agent or a person who did not do the study. Another installation: replace these four values (`<A_REMPLIR>`), nothing else.
+- **Store folder**: the one named by the project's STATE.md (title and touched files); it is the project's `boutique-*` folder that contains `strategie/`. A single `boutique-*` folder: that is it. Several, or no `strategie/`: ask the direct boss before writing, never guess. The study goes in `<store folder>/strategie/`.
+- **Scripts**: called by their full path, from any folder: `python "$HOME/.claude/skills/ecom-etude-cible/scripts/compter.py" <étude> <avis-bruts>` (same form for `verifier_verbatims.py`; `$HOME` works in bash and PowerShell). Both files passed as arguments by their full path too.
+  - Copy check, before the first call: `--version` on each script returns the SKILL.md version (`0.17.0`). Script absent, error, or another version: run those in `<source du skill>/scripts/` and write at the top *scripts de la source, copie installée périmée*; notify the pack maintainer, who redoes the copy. A study checked by a script of another version is never said to be checked.
+- **Proofreader**: a quality-control agent who did not do the study. Called by a message `STATUT : nouveau` in the proofreader's mailbox: subject, full paths of the study and review file, what they must do (`--version` then both scripts, reread 5 coding lines against the original review, check the list of groups). Outside this installation: any agent or person who did not do the study. While awaiting their return, the study carries *relecture demandée le <date>, non faite*.
 
-## 2. Reprendre l'existant d'abord
-Liste à lire : tout fichier de `strategie/` (étude, fiche produit, offre, marque, plans et diagnostics de pubs, recherches, avatar, angles, croyances), plus les relevés de concurrents et de pubs du dossier de la boutique (`CONCURRENTS*`, `inspiration-pubs/`, `references-conversion/`, textes de page validés). Chacun est lu en entier, ou dit partiel en tête avec les lignes lues.
-- Les avis qu'ils citent sont rangés dans le fichier d'avis ; on ENRICHIT : ce qui manque, ce qui change, avec la preuve. Aucun fichier existant n'est écrasé : la nouvelle étude a sa propre date.
-- Un compte d'une étude précédente qu'on ne retrouve pas ligne par ligne dans le fichier d'avis n'est pas repris : on repart du N recomptable (`compter.py`) et on le dit.
-- Un fichier non lu en entier : ses avis ne sont pas rangés et l'étude ne dit pas « rien de neuf » à son sujet.
-- Un fichier d'avis recopié d'une collecte plus ancienne ou d'un autre agent : le dire en tête (le script prouve la fidélité au fichier, pas à la page d'origine) et relire 5 lignes au hasard sur la source si elle est encore accessible.
+## 1. Choose the mode, write it at the top with its time budget
+Decision rule: the mode is chosen by what the study must allow you to decide, not by the wish to know everything.
+- **EXPRESS** if one of these conditions is true: first test of a product (no ad ever launched), dated window less than 3 weeks away (Christmas, season, event), or written request from the owner.
+  - Sections returned: 0, 3, 5, 6, 7, 12 (3 FROID angles and 2 PAGE angles at most) and 13. The other titles stay in place with *non faites, à faire avant le passage à l'échelle*.
+  - Volume: 30 whole reliable reviews minimum (not 100 targeted); counting rules, the BLOQUANT flaw, both scripts and the hard rules of § 4 remain whole. Nothing is lightened on proof: we cut sections, never the check.
+  - Time: about 3 h (skill threshold, not validated on sales: 1 h collection, 1 h coding and counting, 1 h writing and checking). An agent exceeding 5 h stops, returns what is ready and writes why.
+  - Grid: the reduced version of `grille-diagnostic.md` (list at the top of that file).
+- **COMPLET** in all other cases, and mandatory before scaling (scaling a winning angle), on a stage 3 or higher market, or after a failed first test you want to understand. All sections, whole grid. Time: about 1 to 2 days (skill threshold, not validated on sales). An EXPRESS study is completed into COMPLET: new dated study that reuses the previous one (§ 2).
+- Beginner's mistake: spending a week of research on a 25 € impulse product while the Christmas window closes. Research serves the decision; a lost window cannot be recovered.
 
-## 2 bis. Mettre à jour une étude existante (« mets à jour l'étude »)
-Cas : le skill a changé, le journal des ajouts est à verser, un petit lot d'avis arrive, ou le propriétaire a pris des décisions depuis. Ce n'est pas un troisième mode : l'étude garde le mode de l'originale (EXPRESS ou COMPLET) et l'écrit `<mode>, mise à jour de ETUDE-CIBLE-<date>.md`. Règle de décision : une mise à jour rend une étude que la version actuelle du skill accepterait, sans rien perdre de l'ancienne.
-1. **Fichiers** : nouvelle étude datée du jour ; l'ancienne reste intacte, jamais retitrée ni modifiée. Sans collecte : on compte le dernier fichier d'avis sous son nom. Avec un lot nouveau : nouveau fichier daté qui reprend toutes les lignes de l'ancien (mêmes ids) puis ajoute les nouvelles, et le dit en tête.
-2. **Numérotation** : titres au numéro et au nom du § 3 du SKILL.md. Si l'ancienne étude avait une autre numérotation, la section 0 donne la correspondance en une ligne (*ancienne 13 = section 16*).
-3. **Recompter tout ce que les scripts savent compter**, sur le fichier du jour : comptes des scènes et des mots, négatifs, groupes et ratios du BLOQUANT, confiance, classement des angles. Un résultat qui change est écrit au tableau des écarts.
-4. **Comptes anciens sans ligne source** (repris d'une recherche, d'un tableau, d'une étude faite à la main) : jamais dans une section, jamais base d'un classement, d'un ratio ou d'un angle. Cités une seule fois, en section 0, au tableau des écarts, sous la forme `13 sur 28 (ancien, non recomptable)`. Si un fait n'a plus de compte recomptable, la section dit *non recomptable, à recollecter* et la recollecte entre dans les 3 manques de fin.
-5. **Tableau des écarts** en section 0 : `section | avant (<date>) | maintenant | cause`. Cause = donnée nouvelle, règle du skill (version) ou décision du propriétaire (date). C'est la première chose que lit l'agent qui connaît l'ancienne étude.
-6. **Sections sans donnée nouvelle** : reprises telles quelles si leurs comptes sont recomptables, avec *reprise du <date>, recomptée* ; sinon *reprise du <date>, non revue*, sans chiffre.
-7. **Ce que la version actuelle exige et que l'ancienne n'avait pas** (exemples : image 0 et 3 hooks par angle FROID, rôle, statut et offre visée de chaque angle, mots de recherche, familles d'objections, groupes du BLOQUANT écrits) : fait dans la mise à jour. Les hooks restent des PROPOSITIONS (sauf consigne contraire du propriétaire). Ce qui ne peut pas être fait sans donnée : écrit dans les 3 manques de fin, avec le geste qui le débloque.
-8. **Décisions du propriétaire prises depuis l'ancienne étude** : lues en entier et appliquées (§ 4) avant d'écrire la moindre réponse d'objection ou le moindre angle.
-Erreur vue (cas de test du 28/11/2026) : reprendre les sections de l'ancienne étude avec leurs comptes « pour mémoire » et une étiquette de prudence ; l'agent suivant lit le chiffre, pas la prudence.
+## 2. Reuse what exists first
+List to read: every file in `strategie/` (study, product sheet, offer, brand, ad plans and diagnostics, research, avatar, angles, beliefs), plus the competitor and ad records in the store folder (`CONCURRENTS*`, `inspiration-pubs/`, `references-conversion/`, validated page copy). Each is read in full, or said to be partial at the top with the lines read.
+- Reviews they cite are filed in the review file; we ENRICH: what is missing, what changes, with proof. No existing file is overwritten: the new study has its own date.
+- A count from a previous study that cannot be found line by line in the review file is not reused: we restart from the recountable N (`compter.py`) and say so.
+- A file not read in full: its reviews are not filed and the study does not say "nothing new" about it.
+- A review file copied from an older collection or another agent: say so at the top (the script proves fidelity to the file, not to the original page) and reread 5 random lines at the source if still accessible.
 
-## 3. Reporter le résultat des pubs déjà testées
-Le marché juge un angle ; les avis le fondent seulement.
-- Lire le dernier `strategie/DIAGNOSTIC-PUBS-AAAA-MM-JJ.md` (ecom-ads) et `SUIVI-PUBS.md` s'il existe ; citer leur date. Aucun : *aucun angle testé*, écrit en tête.
-- Pour chaque angle déjà testé, reporter dans la section 12 son statut de marché avec la date, la métrique qui décide et le fichier source : **GAGNANT** (gagnante au sens d'ecom-ads, avec sa métrique : hook rate, CTR lien, CPA contre le CPA maximal) ou **MORT** (coupé selon les règles de coupe écrites avant le test). Les seuils sont ceux d'ecom-ads, jamais réinventés ici.
-- Un angle MORT ne revient pas dans le classement FROID, sauf si la cause de sa mort est ailleurs (page, offre, créa ratée) et que le diagnostic l'écrit : il revient alors À TESTER, avec cette raison.
-- Une pub coupée tôt (premier jour, sur le coût par clic ou sans vente, à petit budget) condamne souvent un hook ou une créa, pas l'angle : l'étude ne marque MORT que l'angle que le diagnostic d'ecom-ads déclare mort en tant qu'angle (plusieurs créas, plusieurs hooks). Sinon : *créa coupée le <date>, angle non jugé* (HYPOTHÈSE d'expert).
-- Un angle GAGNANT passe devant tout angle FONDÉ dans le classement FROID ; les nouvelles propositions servent à l'itérer ou à le doubler, pas à le remplacer.
+## 2 bis. Update an existing study ("mets à jour l'étude")
+Case: the skill has changed, the additions log is to be merged, a small batch of reviews arrives, or the owner has taken decisions since. It is not a third mode: the study keeps the original's mode (EXPRESS or COMPLET) and writes it `<mode>, mise à jour de ETUDE-CIBLE-<date>.md`. Decision rule: an update returns a study that the current version of the skill would accept, without losing anything from the old one.
+1. **Files**: new study dated today; the old one stays intact, never retitled or modified. Without collection: count the latest review file under its name. With a new batch: new dated file that takes over all lines of the old one (same ids) then adds the new ones, and says so at the top.
+2. **Numbering**: headings with the number and name of § 3 of SKILL.md. If the old study had another numbering, section 0 gives the mapping in one line (*ancienne 13 = section 16*).
+3. **Recount everything the scripts can count**, on today's file: counts of scenes and words, negatives, BLOQUANT groups and ratios, confidence, angle ranking. A changed result is written in the table of differences.
+4. **Old counts without a source line** (taken from a research, a table, a hand-made study): never in a section, never the basis of a ranking, ratio or angle. Cited once only, in section 0, in the table of differences, as `13 sur 28 (ancien, non recomptable)`. If a fact no longer has a recountable count, the section says *non recomptable, à recollecter* and re-collection goes into the 3 final gaps.
+5. **Table of differences** in section 0: `section | avant (<date>) | maintenant | cause`. Cause = new data, skill rule (version) or owner's decision (date). It is the first thing read by the agent who knows the old study.
+6. **Sections without new data**: taken over as they are if their counts are recountable, with *reprise du <date>, recomptée*; otherwise *reprise du <date>, non revue*, without figures.
+7. **What the current version requires and the old one did not have** (examples: image 0 and 3 hooks per FROID angle, role, status and targeted offer of each angle, search words, objection families, written BLOQUANT groups): done in the update. Hooks remain PROPOSITIONS (unless the owner says otherwise). What cannot be done without data: written in the 3 final gaps, with the act that unblocks it.
+8. **Owner's decisions taken since the old study**: read in full and applied (§ 4) before writing any objection answer or angle.
+Error seen (test case of 28/11/2026): taking over sections of the old study with their counts "for the record" and a cautionary label; the next agent reads the figure, not the caution.
 
-## 4. Décisions du propriétaire (toutes, pas seulement avatar et hooks)
-Règle de décision : une décision écrite du propriétaire prime sur la règle du skill (règle commune 3) ; l'étude qui la contredit envoie la page et les pubs dans le mauvais sens.
-- Lire EN ENTIER DECISIONS.md, retours.md et STATE.md du projet et de la boutique. En mise à jour : au moins tout ce qui est daté depuis l'ancienne étude, et la ligne la plus récente de chaque sujet.
-- Section 0 : tableau *décisions lues* : `date | décision (en italique) | sections de l'étude touchées | effet`. Aucune décision touchée : *aucune décision ne change l'étude*, écrit.
-- Ce qu'une décision change le plus souvent :
-  - ce qu'on affirme (ex. ne rien affirmer sur une performance, retirer une question de FAQ) : réponses de la section 5, preuves, angles et hooks de la section 12. Une réponse contraire est retirée ; la ligne dit *retiré : décision du <date>* ;
-  - le marché ou la cible (pays, public) : sections 0, 2 et 7 ;
-  - les visuels (photos générées, photos d'illustration) : signal de viabilité en section 0 et preuve de conformité visuelle du BLOQUANT ;
-  - l'offre et les délais : sections 13 et 15, toujours lus dans OFFRE.md.
-- Une décision qui heurte un interdit ou une règle légale ne s'applique pas : son coût s'écrit en section 0 et elle est soumise au propriétaire.
-- **Avatar et hooks** (mots « avatar », « hook » ; la plus récente fait foi, citée avec sa date) :
-  - s'il les écrit lui-même : pas d'avatar rédigé ni de hook ; la section 2 devient « Matière pour l'avatar » (mêmes rubriques en tableau de verbatims comptés) et la section 12 donne les angles sans hook ;
-  - s'il permet de proposer, ou sans consigne : avatar, angles, image 0 et hooks sortent comme des PROPOSITIONS, le propriétaire tranche.
-- Erreur vue (cas de test du 28/11/2026) : ne chercher que les mots « avatar » et « hook », et garder en section 5 une réponse sur la chaleur que le propriétaire avait retirée la veille.
+## 3. Carry over the results of ads already tested
+The market judges an angle; reviews only ground it.
+- Read the latest `strategie/DIAGNOSTIC-PUBS-AAAA-MM-JJ.md` (ecom-ads) and `SUIVI-PUBS.md` if it exists; cite their date. None: *aucun angle testé*, written at the top.
+- For each angle already tested, carry into section 12 its market status with the date, the deciding metric and the source file: **GAGNANT** (winner in the sense of ecom-ads, with its metric: hook rate, link CTR, CPA against maximum CPA) or **MORT** (cut according to the cutting rules written before the test). Thresholds are those of ecom-ads, never reinvented here.
+- A MORT angle does not return to the FROID ranking, unless the cause of death is elsewhere (page, offer, failed creative) and the diagnosis writes it: it then returns À TESTER, with that reason.
+- An ad cut early (first day, on cost per click or without sales, on a small budget) often condemns a hook or a creative, not the angle: the study marks MORT only the angle that the ecom-ads diagnosis declares dead as an angle (several creatives, several hooks). Otherwise: *créa coupée le <date>, angle non jugé* (expert HYPOTHÈSE).
+- A GAGNANT angle goes ahead of every FONDÉ angle in the FROID ranking; new proposals serve to iterate or double it, not replace it.
 
-## 5. Page de vente actuelle (la sienne ou celle du concurrent n°1)
-- La lire et noter en 10 lignes sa promesse, son offre, ses preuves, ce qu'elle ne dit pas. Page pas encore en ligne : lire l'aperçu du thème s'il est accessible, sinon les derniers textes validés et DECISIONS.md, en disant lesquels et leur date.
-- Si c'est la sienne : la comparer aux décisions du propriétaire (DECISIONS.md, OFFRE.md) et lister chaque contradiction (garantie, date, prix, badge). L'agent la signale au propriétaire et à l'agent de la boutique ; il ne modifie rien.
+## 4. Owner's decisions (all of them, not only avatar and hooks)
+Decision rule: a written decision of the owner overrides the skill's rule (common rule 3); a study that contradicts it sends page and ads in the wrong direction.
+- Read IN FULL DECISIONS.md, retours.md and STATE.md of the project and the store. In an update: at least everything dated since the old study, and the most recent line on each subject.
+- Section 0: table *décisions lues*: `date | décision (en italique) | sections de l'étude touchées | effet`. No decision touched: *aucune décision ne change l'étude*, written.
+- What a decision most often changes:
+  - what we assert (e.g. assert nothing about a performance, remove a FAQ question): answers of section 5, proof, angles and hooks of section 12. A contrary answer is removed; the line says *retiré : décision du <date>*;
+  - the market or target (country, audience): sections 0, 2 and 7;
+  - visuals (generated photos, illustration photos): viability signal in section 0 and visual-compliance proof of the BLOQUANT;
+  - the offer and delivery times: sections 13 and 15, always read in OFFRE.md.
+- A decision that hits a prohibition or a legal rule does not apply: its cost is written in section 0 and it is submitted to the owner.
+- **Avatar and hooks** (words "avatar", "hook"; the most recent is authoritative, cited with its date):
+  - if the owner writes them: no written avatar or hook; section 2 becomes "Matière pour l'avatar" (same headings as a table of counted verbatims) and section 12 gives angles without hooks;
+  - if proposing is allowed, or without instruction: avatar, angles, image 0 and hooks come out as PROPOSITIONS, the owner decides.
+- Error seen (test case of 28/11/2026): looking only for the words "avatar" and "hook", and keeping in section 5 an answer about warmth that the owner had removed the day before.
 
-## 6. Viabilité
-- Chercher une décision datée sur ce produit (decision-business (skill optionnel, si installé : decision-business (not published)), DECISIONS.md, FICHE-PRODUIT) ; sans elle, le dire en tête.
-- Pendant la collecte, écrire en tête tout signal qui peut tuer l'affaire : visage réel, personnage ou marque imprimés sans droit ; conformité (catégorie réglementée, GPSR : `expert-ecom/references/legal-vente-fr.md`) ; défaut qualité répété ; saturation ; dépendance à un seul fournisseur ; produit générique identique chez le leader (son gap n'est alors corrigeable qu'en changeant de fournisseur ou de modèle, `collecte.md` § 1) ; visuels de la page tous générés (aucune photo du produit réel : un défaut de conformité visuelle ne peut alors pas être levé).
-- **Catégories réglementées** (signal de viabilité, jamais un angle) :
-  - cosmétique vendu dans l'UE (crème, soin, maquillage, autobronzant) : une personne responsable établie dans l'UE, désignée par écrit quand le fabricant est hors UE (règlement (CE) n° 1223/2009, art. 4) ; une évaluation de la sécurité et un rapport avant la mise sur le marché (art. 10) ; un dossier d'information gardé 10 ans (art. 11) ; une notification électronique avant la mise sur le marché (art. 13) ; aucune allégation d'une fonction que le produit n'a pas (art. 20).
-    - VÉRIFIÉ : EUR-Lex, texte du règlement lu le 28/11/2026 (version consolidée non relue), revérifier le 2027-05-28.
-    - Un vendeur qui revend sous sa marque devient lui-même personne responsable (art. 4).
-    - « Des certificats du fournisseur suffisent » est faux : la ligne de tête écrit ces obligations et qui les remplit.
-  - Complément alimentaire, santé, minceur : une allégation nutritionnelle ou de santé n'est permise que si l'UE l'a autorisée, et promettre combien de kilos on perd ou en combien de temps est exclu (règlement (CE) n° 1924/2006, art. 12 : ESTIMÉ, texte non ouvert ici) ; un effet thérapeutique revendiqué fait du produit un dispositif médical ou un médicament : hors périmètre sans avis expert. Comptes publicitaires bloqués plus souvent sur ces niches (ESTIMÉ, avis de praticiens) : on ne contourne jamais un blocage.
-  - Dans les avis, une scène de santé (« ça soigne », « j'ai perdu ») se code et se compte ; elle ne devient jamais un angle ni une réponse d'objection.
-- L'étude ne calcule pas la marge : ecom-offre et decision-business.
+## 5. Current sales page (the owner's own or competitor no. 1's)
+- Read it and note in 10 lines its promise, offer, proof, what it does not say. Page not yet online: read the theme preview if accessible, otherwise the latest validated copy and DECISIONS.md, saying which and their date.
+- If it is the owner's: compare it with the owner's decisions (DECISIONS.md, OFFRE.md) and list every contradiction (guarantee, date, price, badge). The agent reports it to the owner and the store agent; it changes nothing.
 
-## 7. Marché hors de France
-Règle : un pays = une étude, collectée dans sa langue ; les chiffres d'`objections-confiance-fr.md` ne valent jamais hors de France ; on ne traduit jamais une étude française.
-- Fichiers prêts : `objections-confiance-gb.md` (Royaume-Uni), `objections-confiance-de.md` (Allemagne, Autriche), `objections-confiance-us.md` (États-Unis). Autre pays : produire `references/objections-confiance-<pays>.md` (ex. `-se`, `-no`, `-fi`) sur le gabarit de `sources-avis-par-pays.md` § 5 ; en EXPRESS, si le temps manque, 5 lignes datées en section 0 (paiement, délai, retours, identité du vendeur, taxes à l'arrivée), étiquetées, et le fichier pays proposé pour la prochaine étude.
-- Deux pays, une langue (Allemagne et Autriche, France et Belgique francophone, États-Unis et Canada anglophone) : UNE étude tant que les avis viennent des mêmes sources ; le second pays en une ligne HYPOTHÈSE en section 0 (« mêmes objections présumées, à confirmer par 10 avis du pays »). Deux études dès que sources, prix ou objections divergent, ou qu'une loi du pays change la réponse (retours, paiement, mentions).
-- À chercher et dater pays par pays (noms de départ, ESTIMÉ tant que la page n'est pas ouverte) :
-  - moyens de paiement qui rassurent : paiement fractionné (Klarna), paiement mobile national (Swish en Suède, Vipps MobilePay en Norvège et en Finlande) ;
-  - plateformes d'avis et de comparaison de prix où l'acheteur vérifie (Trustpilot ; Prisjakt, PriceRunner) ;
-  - délai de livraison accepté et attente sur les retours ; langue de la page et du SAV ; droits et TVA du pays (expert-ecom, `marche-pays.md`).
-- Repères de départ d'un praticien pour d'autres pays (ESTIMÉ, annoncés par une formation, 2025-2026 ; ce sont des pistes à vérifier, jamais des faits du fichier pays) :
-  - Allemagne : PayPal et paiement sur facture attendus, retours gratuits attendus, ton sérieux. Le chiffre de la formation (« plus de 70 % des achats par PayPal ») ne se retrouve pas : l'étude EHI donne PayPal à 28,5 % et la facture à 25,8 % du chiffre d'affaires en ligne de 2024 (VÉRIFIÉ (source secondaire : mobiflip.de, étude EHI « Online-Payment 2025 », lue le 28/11/2026)). On écrit le chiffre vérifié, jamais celui de la formation.
-  - Pays-Bas : iDEAL ; Belgique : Bancontact ; Finlande : Paytrail et paiement fractionné ; République tchèque et Italie : paiement à la livraison encore utilisé (avec des refus à la livraison en Italie) ; Espagne : prix et panier plus sensibles ; Royaume-Uni : douane et TVA séparées de l'UE ; États-Unis : garantie longue attendue, rétrofacturations fréquentes.
-  - Coût de la pub par pays (repère d'un praticien, 2025, ESTIMÉ) : Espagne et Italie moins chères que la France ; petits marchés (République tchèque, Finlande) très peu chers mais vite plafonnés ; Allemagne, Royaume-Uni et États-Unis plus chers, paniers plus hauts. Ce repère sert le choix du pays (expert-ecom), pas l'étude.
-  - Pub en anglais diffusée dans plusieurs pays (pratique citée par un praticien, ESTIMÉ) : l'étude se fait alors sur des avis en anglais des pays visés, pays écrit dans chaque source ; jamais une étude française traduite.
-  - Proximité culturelle (France, Espagne, Italie) : un angle qui gagne dans un pays est une hypothèse d'ORDRE de test dans le pays voisin, jamais une preuve ; l'étude du pays reste due (EXPRESS permis), dans sa langue.
-  - Le choix du pays lui-même n'est pas fait ici : il passe par expert-ecom (`marche-pays.md`) et la décision écrite du propriétaire.
-- La décision du marché reste une décision écrite du propriétaire (`marche-pays.md` § 4) : au 28/11/2026, dernier écrit = France ; la Suède, la Norvège ou la Finlande sont une piste dite par le propriétaire (retours.md), pas une décision.
+## 6. Viability
+- Look for a dated decision on this product (decision-business (optional skill, if installed: decision-business (not published)), DECISIONS.md, FICHE-PRODUIT); without one, say so at the top.
+- During collection, write at the top any signal that can kill the business: real face, character or brand printed without rights; compliance (regulated category, GPSR: `expert-ecom/references/legal-vente-fr.md`); repeated quality flaw; saturation; dependence on a single supplier; identical generic product at the leader (its gap is then fixable only by changing supplier or model, `collecte.md` § 1); all page visuals generated (no photo of the real product: a visual compliance flaw then cannot be lifted).
+- **Regulated categories** (viability signal, never an angle):
+  - cosmetic sold in the EU (cream, care, makeup, self-tanner): a responsible person established in the EU, designated in writing when the manufacturer is outside the EU (Regulation (EC) no. 1223/2009, art. 4); a safety assessment and report before placing on the market (art. 10); an information file kept 10 years (art. 11); an electronic notification before placing on the market (art. 13); no claim of a function the product does not have (art. 20).
+    - VÉRIFIÉ: EUR-Lex, text of the regulation read on 28/11/2026 (consolidated version not reread), re-verify on 2027-05-28.
+    - A seller reselling under their own brand becomes themselves the responsible person (art. 4).
+    - "Supplier certificates are enough" is false: the top line writes these obligations and who fulfils them.
+  - Food supplement, health, slimming: a nutrition or health claim is allowed only if the EU has authorised it, and promising how many kilos are lost or in how much time is excluded (Regulation (EC) no. 1924/2006, art. 12: ESTIMÉ, text not opened here); a claimed therapeutic effect makes the product a medical device or a medicine: out of scope without expert opinion. Ad accounts blocked more often in these niches (ESTIMÉ, practitioners' opinion): never get around a block.
+  - In reviews, a health scene ("it cures", "I lost") is coded and counted; it never becomes an angle or an objection answer.
+- The study does not calculate margin: ecom-offre and decision-business.
 
-## 8. Quand refaire l'étude (nouvelle étude datée, l'ancienne gardée)
-Déclencheurs, le premier atteint suffit : 10 réponses au formulaire après achat ; 30 avis propres à la boutique ; nouveau pays ; angle principal déclaré usé par ecom-ads ; 60 jours depuis la dernière étude (seuil du skill, non validé sur ventes).
-Entre deux études : une objection classe C qui revient sous NOS pubs (même famille, 3 commentaires ou plus : seuil du skill, non validé sur ventes) va dans la section 5 de l'étude en cours, marquée *ajout du <date>*, et est proposée à ecom-ads comme vidéo de réponse au commentaire (type 32 de `ecom-ads/references/hooks.md`).
-**Journal des ajouts** (annexe de l'étude en cours, après le codage ; idée d'un praticien : le document de cible n'est jamais fini, ESTIMÉ) :
-- Ce qui y entre, au fil de l'eau : nouveaux avis (positifs et négatifs), messages SAV, réponses au formulaire et au sondage, nouvelles objections ou frustrations sous nos pubs. Chaque entrée : date, source, id dans un fichier d'avis daté (`avis-bruts-AAAA-MM-JJ.md` nouveau, jamais un ancien réécrit), catégorie, une ligne de ce que ça change ou *rien*. Aucun verbatim entre « » dans le journal : le texte reste dans son fichier d'avis, l'id suffit (les deux scripts ne lisent que le fichier d'avis de l'étude, et `compter.py` prendrait une ligne de tableau avec un verbatim pour une ligne du codage).
-- Ce qui n'y entre pas : un compte. Les `n/N` des sections ne bougent qu'à la nouvelle étude (recompte par `compter.py`) ; le journal dit seulement *à recompter*.
-- Qui le lit : ecom-ads avant chaque nouveau lot de créas, ecom-page-produit avant une retouche de page ; l'agent qui ajoute une entrée l'annonce à l'agent concerné.
-- Seuils : quand le journal atteint un déclencheur ci-dessus (10 réponses au formulaire, 30 avis propres...), on refait l'étude et le journal y est versé.
+## 7. Market outside France
+Rule: one country = one study, collected in its language; the figures of `objections-confiance-fr.md` never hold outside France; never translate a French study.
+- Ready files: `objections-confiance-gb.md` (United Kingdom), `objections-confiance-de.md` (Germany, Austria), `objections-confiance-us.md` (United States). Other country: produce `references/objections-confiance-<pays>.md` (e.g. `-se`, `-no`, `-fi`) on the template of `sources-avis-par-pays.md` § 5; in EXPRESS, if time is short, 5 dated lines in section 0 (payment, delivery time, returns, seller identity, taxes on arrival), labelled, and the country file proposed for the next study.
+- Two countries, one language (Germany and Austria, France and French-speaking Belgium, United States and English-speaking Canada): ONE study as long as reviews come from the same sources; the second country in one HYPOTHÈSE line in section 0 ("same objections presumed, to confirm with 10 reviews from the country"). Two studies as soon as sources, prices or objections diverge, or a law of the country changes the answer (returns, payment, notices).
+- To search and date country by country (starting names, ESTIMÉ until the page is opened):
+  - reassuring payment methods: instalments (Klarna), national mobile payment (Swish in Sweden, Vipps MobilePay in Norway and Finland);
+  - review and price comparison platforms where the buyer checks (Trustpilot; Prisjakt, PriceRunner);
+  - accepted delivery time and expectations on returns; language of page and customer service; country duties and VAT (expert-ecom, `marche-pays.md`).
+- A practitioner's starting benchmarks for other countries (ESTIMÉ, announced by a training course, 2025-2026; leads to verify, never facts for the country file):
+  - Germany: PayPal and pay-by-invoice expected, free returns expected, serious tone. The course's figure ("more than 70% of purchases by PayPal") cannot be found: the EHI study gives PayPal at 28.5% and invoice at 25.8% of 2024 online revenue (VÉRIFIÉ (secondary source: mobiflip.de, EHI study "Online-Payment 2025", read on 28/11/2026)). Write the verified figure, never the course's.
+  - Netherlands: iDEAL; Belgium: Bancontact; Finland: Paytrail and instalments; Czech Republic and Italy: cash on delivery still used (with refusals on delivery in Italy); Spain: price and cart more sensitive; United Kingdom: customs and VAT separate from the EU; United States: long guarantee expected, frequent chargebacks.
+  - Ad cost by country (a practitioner's benchmark, 2025, ESTIMÉ): Spain and Italy cheaper than France; small markets (Czech Republic, Finland) very cheap but quickly capped; Germany, United Kingdom and United States more expensive, higher carts. This benchmark serves country choice (expert-ecom), not the study.
+  - English ad distributed in several countries (practice cited by a practitioner, ESTIMÉ): the study is then done on English reviews from the targeted countries, country written in each source; never a translated French study.
+  - Cultural proximity (France, Spain, Italy): an angle winning in one country is a hypothesis of test ORDER in the neighbouring country, never proof; the country's study remains due (EXPRESS allowed), in its language.
+  - The country choice itself is not made here: it goes through expert-ecom (`marche-pays.md`) and the owner's written decision.
+- The market decision remains a written decision of the owner (`marche-pays.md` § 4): as of 28/11/2026, last written = France; Sweden, Norway or Finland are a lead mentioned by the owner (retours.md), not a decision.
 
-## 9. Contenu de la section 0 (« En tête »), dans cet ordre
-1. Produit, marché, version du skill (`ecom-etude-cible 0.17.0`) et version des scripts (`--version`), mode et sa raison ; mise à jour : de quel fichier, correspondance des anciens numéros, tableau des écarts (§ 2 bis).
-2. Fichier d'avis compté (nom exact) et N, avis affichés par site (nombre, note, date, *négatifs tous collectés : oui/non*), sources et dates, statut de la base (*BASE SUFFISANTE* ou *BASE FAIBLE*, `codage.md` § 1), biais.
-3. Tableau *décisions lues* (§ 4) ; consigne sur avatar et hooks ; dernier DIAGNOSTIC-PUBS (§ 3) ; concurrent n°1 daté (`analyse-concurrents.md` § 1).
-4. Groupes du BLOQUANT écrits AVANT le codage (mesure, règle d'entrée), puis la ligne de trois chiffres de chaque groupe et son verdict (`codage.md` § 3 et § 3 bis), la mesure exacte et qui la fait.
-5. Écart de nom du produit (section 6), viabilité (§ 6), page actuelle en 10 lignes et ses contradictions (§ 5), fenêtre datée et coût d'un blocage, relecture demandée (§ 0), gestes attendus du propriétaire.
+## 8. When to redo the study (new dated study, the old one kept)
+Triggers, the first reached suffices: 10 answers to the post-purchase form; 30 reviews specific to the store; new country; main angle declared fatigued by ecom-ads; 60 days since the last study (skill threshold, not validated on sales).
+Between two studies: a class C objection recurring under OUR ads (same family, 3 comments or more: skill threshold, not validated on sales) goes into section 5 of the current study, marked *ajout du <date>*, and is proposed to ecom-ads as a comment-reply video (type 32 of `ecom-ads/references/hooks.md`).
+**Additions log** (appendix of the current study, after coding; a practitioner's idea: the target document is never finished, ESTIMÉ):
+- What goes in, as it comes: new reviews (positive and negative), customer service messages, form and survey answers, new objections or frustrations under our ads. Each entry: date, source, id in a dated review file (new `avis-bruts-AAAA-MM-JJ.md`, never an old one rewritten), category, one line on what it changes or *rien*. No verbatim between « » in the log: the text stays in its review file, the id is enough (both scripts read only the study's review file, and `compter.py` would take a table line with a verbatim for a coding line).
+- What does not go in: a count. The `n/N` of sections only move at the new study (recount by `compter.py`); the log only says *à recompter*.
+- Who reads it: ecom-ads before each new creative batch, ecom-page-produit before a page touch-up; the agent adding an entry announces it to the agent concerned.
+- Thresholds: when the log reaches a trigger above (10 form answers, 30 own reviews...), the study is redone and the log is merged into it.
+
+## 9. Content of section 0 ("At the top"), in this order
+1. Product, market, skill version (`ecom-etude-cible 0.17.0`) and script versions (`--version`), mode and its reason; update: from which file, mapping of old numbers, table of differences (§ 2 bis).
+2. Counted review file (exact name) and N, reviews displayed per site (number, rating, date, *négatifs tous collectés : oui/non*), sources and dates, base status (*BASE SUFFISANTE* or *BASE FAIBLE*, `codage.md` § 1), biases.
+3. Table *décisions lues* (§ 4); instruction on avatar and hooks; latest DIAGNOSTIC-PUBS (§ 3); competitor no. 1 dated (`analyse-concurrents.md` § 1).
+4. BLOQUANT groups written BEFORE coding (measure, entry rule), then the three-figure line of each group and its verdict (`codage.md` § 3 and § 3 bis), the exact measure and who does it.
+5. Product name gap (section 6), viability (§ 6), current page in 10 lines and its contradictions (§ 5), dated window and cost of a block, proofreading requested (§ 0), acts expected from the owner.

@@ -1,75 +1,75 @@
-# Analyser une pub en 10 secondes (0.16.0, 2026-11-28)
+# Analyze an ad in 10 seconds (0.16.0, 2026-11-28)
 
-Version du 2026-11-28. Sources : grille du chercheur du chantier de développement du pack (recherche HOOKS-FORMATS-TENDANCES, section 3), lecture de 10 vidéos réelles image par image (recherche sur des exemples de pubs), test sur un cas de boutique d'exemple et retours d'experts simulés (28/11). Étiquettes (échelle commune) : VÉRIFIÉ (source + date, ou « source secondaire : nom, date »), ESTIMÉ (déduction, ou « annoncé par X »), HYPOTHÈSE (non testé), INCONNU.
+Version of 2026-11-28. Sources: grid from the researcher of the pack development project (HOOKS-FORMATS-TENDANCES research, section 3), frame-by-frame reading of 10 real videos (research on ad examples), test on an example store case and feedback from simulated experts (28/11). Labels (shared scale): VÉRIFIÉ (source + date, or "secondary source: name, date"), ESTIMÉ (deduction, or "announced by X"), HYPOTHÈSE (not tested), INCONNU.
 
-But : dire vite « quel est le système de cette pub » et « où elle drop ». On regarde d'abord sans le son, puis avec. Limite connue : la grille a été écrite à partir des 10 vidéos d'exemples-pubs.md ; elle n'a pas encore été testée sur des pubs inédites (exemples-pubs.md §6). Un test de la grille ne compte que sur une pub inédite OUVERTE (vidéo vue, son écouté) ; une fiche faite d'après une description écrite est « source secondaire » et ne prouve rien sur la grille.
-Case sans objet (ex. « qui est montré » sur une vidéo de mains seules, « depuis quand elle tourne » sans accès à la Bibliothèque) : « N/A » permis, avec la raison en une ligne.
+Goal: quickly say "what is this ad's system" and "where it drops". Watch first without sound, then with sound. Known limit: the grid was written from the 10 videos in exemples-pubs.md; it has not yet been tested on unseen ads (exemples-pubs.md §6). A test of the grid only counts on an unseen ad that was OPENED (video watched, sound heard); a card made from a written description is a "secondary source" and proves nothing about the grid.
+Box not applicable (e.g. "who is shown" on a video of hands only, "how long it has been running" without access to the Ad Library): "N/A" is allowed, with the reason in one line.
 
-## 0. Fiche éclair (vraiment en 10 secondes)
-1. 0-1 s : ce qui bouge, quel objet.
-2. 1-3 s : l'attente créée.
-3. Relance à N s : quoi.
-4. Fin : la récompense ou l'offre.
-5. Système en une ligne + ce qui porte toute la pub + drop ESTIMÉ (seconde et raison).
-La grille complète (§2) sert à l'analyse fine.
+## 0. Flash card (truly in 10 seconds)
+1. 0-1 s: what moves, which object.
+2. 1-3 s: the expectation created.
+3. Re-hook at N s: what.
+4. End: the reward or the offer.
+5. System in one line + what carries the whole ad + ESTIMÉ drop (second and reason).
+The full grid (§2) is for detailed analysis.
 
-## 1. Les 4 cases de temps (lecture rapide)
-| Case | La question | Ce qu'on note |
+## 1. The 4 time boxes (quick read)
+| Box | The question | What you note |
 |---|---|---|
-| 0-1 s | Quel mouvement, quel objet ? | Geste, objet surprenant, le produit, son paquet ou son problème ; jamais un logo ni un plan fixe |
-| 1-3 s | Quelle attente est créée ? | « Ça va mal finir », « c'est quoi ? », « lequel choisir ? », « je me reconnais » |
-| 3-10 s | Où tombe la relance ? | Chute, « VS », coupe de lieu, drop musical, révélation ; noter la seconde exacte |
-| Fin | Quelle récompense ? | Le plus beau plan (groupe, produit fini, animal qui dort), l'offre ou l'appel |
+| 0-1 s | Which movement, which object? | Gesture, surprising object, the product, its package or its problem; never a logo or a static shot |
+| 1-3 s | What expectation is created? | "This will end badly", "what is it?", "which one to choose?", "that's me" |
+| 3-10 s | Where does the re-hook land? | Fall, "VS", location cut, music drop, reveal; note the exact second |
+| End | What reward? | The most beautiful shot (group, finished product, sleeping animal), the offer or the call to action |
 
-Constat sur 8 vidéos produit ORGANIQUES du 28/11 (VÉRIFIÉ sur planches ; payées ou non : INCONNU) : mouvement dès 0 s dans 8 sur 8 ; une seule phrase écrite en haut, posée toute la vidéo, 3 à 7 mots, sans voix off, dans 7 sur 8 ; contraste avant le produit dans 6 sur 8 ; musique qui change de section sur la révélation dans 6 sur 8 (ESTIMÉ) ; durée 9 à 25 s. « Marche » veut dire ici « fait des vues », pas « rapporte ».
+Finding across 8 ORGANIC product videos of 28/11 (VÉRIFIÉ on contact sheets; paid or not: INCONNU): movement from 0 s in 8 of 8; a single sentence written at the top, staying the whole video, 3 to 7 words, with no voice-over, in 7 of 8; contrast before the product in 6 of 8; music that changes section on the reveal in 6 of 8 (ESTIMÉ); duration 9 to 25 s. "Works" here means "gets views", not "makes money".
 
-## 2. La grille complète (dans cet ordre)
-| N° | Ce qu'on regarde | La question | Signal fort | Signal faible |
+## 2. The full grid (in this order)
+| No. | What you look at | The question | Strong signal | Weak signal |
 |---|---|---|---|---|
-| 0 | Contexte | Depuis quand elle tourne ? Combien de variantes ? Plateforme ? Portée ? | Meta : active depuis des semaines, 5 à 30 variantes du même concept, portée UE relevée (section transparence de la Bibliothèque). TikTok organique (pas d'équivalent gratuit) : date de publication, vues par rapport aux abonnés du compte, autres vidéos du compte sur le même concept | Lancée il y a 2 jours : aucune preuve |
-| 1 | Image 1, figée, sans son | Je comprends quelque chose sans lire ni entendre ? | Visage, geste, objet surprenant ; le paquet qui EST le produit | Logo, plan vide, fondu au noir |
-| 2 | 0 à 1 s | Qu'est-ce qui bouge ? | Mouvement vers la caméra, main, chute, révélation | Rien ne bouge |
-| 3 | Texte à l'écran | Lisible d'un coup d'œil ? Hors interface ? | 3 à 6 mots (8 au plus), contraste fort, haut ou milieu | Paragraphe ; texte dans les 35 % du bas (Reels) |
-| 4 | Son | Voix, musique, tendance ? Le son ajoute-t-il ? | Coupes calées sur les temps ; musique qui monte sur la révélation ; voix qui dit la même chose que le texte | Fond plat ; sans son la pub ne veut rien dire |
-| 5 | Qui est montré | Quel avatar ? Se reconnaît-il ? | Scène de vie de la cible ; public nommé dans le texte | Mannequin générique |
-| 6 | Quand l'objet du produit apparaît | Le produit, son paquet reconnaissable ou son problème est-il à l'image avant 3 s ? | Avant 3 s, en usage ou en paquet reconnaissable (TikTok : proposition dans les 3 premières secondes, VÉRIFIÉ ads.tiktok.com, juin 2025) ; porté plus tard possible si l'objet est déjà à l'image ; pour une STRUCTURE marquée EXCEPTION (hooks.md) : problème ou objet de la catégorie avant 3 s, produit lui-même au plus tard à la relance principale et à 8 s | Rien du produit avant 3 s hors EXCEPTION ; produit après 8 s ; packshot seul ; 3 à 8 s sans l'objet ni le problème = zone de risque (ESTIMÉ) |
-| 7 | Angle, promesse | Quel désir ou quelle peur, en une phrase ? | Une promesse claire | Quatre mélangées |
-| 8 | Conscience | N1 à N5 ? Bon niveau pour l'audience ? | Cohérent (froid ou reciblage) | Offre agressive sur une audience froide |
-| 9 | Preuve | Qu'est-ce qui me fait croire ? | Usage réel filmé sans coupe, réaction réelle, vrai commentaire, démonstration | Étoiles sans source, « 10 000 clients » sans preuve, nom connu non vérifié |
-| 10 | Rythme | Coupes par seconde ? Relance ? | Environ 1 plan par seconde sur 12 à 15 s, ou un long plan qui retient (déballage ASMR) ; relance tous les 5 à 8 s en format long | Plan de 4 s sans info au milieu |
-| 11 | Offre, appel | Quoi faire, pourquoi maintenant ? | Offre claire, date réelle ; en organique, appel dans la description ou mot à commenter | Pas d'appel en pub payante ; fausse urgence |
-| 12 | Système | La formule en une ligne ? | « accroche n° + format + angle + preuve + offre » se dit en une ligne | Impossible à résumer |
-| 13 | Transposition | Quoi garder, quoi refaire, quoi ne JAMAIS copier ? | Mécanisme transposable dans notre niche | Repose sur un faux avis, un faux expert, une célébrité sans contrat, un faux accident, une marque, un personnage ou un dessin d'un tiers |
-| 14 | Occasion, saison | À quel moment de l'année ou à quelle occasion parle-t-elle ? | Occasion visible et datée (sapin, cadeau, vacances) ; la transposer seulement avant notre date limite | Angle cadeau poussé après la date limite de livraison |
-| 15 | Propriété d'un tiers | Une marque, un logo, un personnage, un dessin, une musique d'un autre ? | Rien d'un tiers, ou un droit visible | Tête façon figurine, logo, personnage connu : ne pas transposer |
-| 16 | Moteur du partage | Pourquoi on partage ou on commente ? | Boucle, mot à commenter, débat (« lequel ? »), envie de montrer à quelqu'un | Rien à dire en commentaire |
-| 17 | Ce qui porte toute la pub | Si on retire un seul élément, lequel la fait tomber ? | Un élément nommé (le paquet-produit, la chute, l'animal) | Tout au même niveau : on ne sait pas quoi garder |
+| 0 | Context | How long has it been running? How many variants? Platform? Reach? | Meta: active for weeks, 5 to 30 variants of the same concept, EU reach recorded (transparency section of the Ad Library). Organic TikTok (no free equivalent): publication date, views relative to the account's followers, other videos from the account on the same concept | Launched 2 days ago: no proof |
+| 1 | Frame 1, frozen, without sound | Do I understand something without reading or hearing? | Face, gesture, surprising object; the package that IS the product | Logo, empty shot, fade to black |
+| 2 | 0 to 1 s | What moves? | Movement toward the camera, hand, fall, reveal | Nothing moves |
+| 3 | On-screen text | Readable at a glance? Outside the interface? | 3 to 6 words (8 at most), strong contrast, top or middle | Paragraph; text in the bottom 35% (Reels) |
+| 4 | Sound | Voice, music, trend? Does the sound add something? | Cuts set on the beats; music rising on the reveal; voice saying the same thing as the text | Flat background; without sound the ad means nothing |
+| 5 | Who is shown | Which avatar? Do they recognize themselves? | Life scene of the target; audience named in the text | Generic model |
+| 6 | When the product object appears | Is the product, its recognizable package or its problem on screen before 3 s? | Before 3 s, in use or as a recognizable package (TikTok: proposition within the first 3 seconds, VÉRIFIÉ ads.tiktok.com, June 2025); held later is possible if the object is already on screen; for a STRUCTURE marked EXCEPTION (hooks.md): category problem or object before 3 s, the product itself at the latest at the main re-hook and at 8 s | Nothing of the product before 3 s outside EXCEPTION; product after 8 s; packshot alone; 3 to 8 s without the object or the problem = risk zone (ESTIMÉ) |
+| 7 | Angle, promise | Which desire or which fear, in one sentence? | One clear promise | Four mixed together |
+| 8 | Awareness | N1 to N5? Right level for the audience? | Consistent (cold or retargeting) | Aggressive offer to a cold audience |
+| 9 | Proof | What makes me believe? | Real use filmed without cuts, real reaction, real comment, demonstration | Stars with no source, "10,000 customers" with no proof, unverified famous name |
+| 10 | Pace | Cuts per second? Re-hook? | About 1 shot per second over 12 to 15 s, or one long shot that holds attention (ASMR unboxing); re-hook every 5 to 8 s in long format | A 4 s shot with no info in the middle |
+| 11 | Offer, call to action | What to do, why now? | Clear offer, real date; in organic, call to action in the description or a word to comment | No call to action in a paid ad; fake urgency |
+| 12 | System | The formula in one line? | "hook no. + format + angle + proof + offer" can be said in one line | Impossible to summarize |
+| 13 | Transposition | What to keep, what to redo, what to NEVER copy? | Mechanism transposable to our niche | Relies on a fake review, a fake expert, a celebrity without a contract, a fake accident, a brand, a character or a drawing of a third party |
+| 14 | Occasion, season | At which time of year or on which occasion does it speak? | Visible, dated occasion (Christmas tree, gift, holidays); transpose it only before our deadline | Gift angle pushed after the delivery deadline |
+| 15 | Third-party property | A brand, a logo, a character, a drawing, music belonging to someone else? | Nothing from a third party, or a visible right | Figurine-style head, logo, known character: do not transpose |
+| 16 | Sharing engine | Why do people share or comment? | Loop, word to comment, debate ("which one?"), urge to show someone | Nothing to say in comments |
+| 17 | What carries the whole ad | If you remove a single element, which one makes it collapse? | One named element (the product package, the fall, the animal) | Everything at the same level: you don't know what to keep |
 
-## 3. Où une pub drop le plus souvent (ESTIMÉ)
-- 1 s : rien ne bouge, ou un logo.
-- 3 s : la promesse n'est pas claire, ou rien du produit n'est à l'image.
-- Au milieu : plan long sans information nouvelle, ou relance absente (un long plan ASMR qui montre le produit n'en est pas un : il retient).
-- À la révélation : produit montré trop tard, ou résultat qui ne tient pas la promesse du hook.
-- À l'offre : trop de texte d'un coup.
-Pour une pub de tiers, le drop est toujours ESTIMÉ (aucune courbe). Pour NOS vidéos, il se lit sur la courbe de rétention (diagnostic.md).
+## 3. Where an ad most often drops (ESTIMÉ)
+- 1 s: nothing moves, or a logo.
+- 3 s: the promise is not clear, or nothing of the product is on screen.
+- In the middle: long shot with no new information, or missing re-hook (a long ASMR shot that shows the product is not one: it holds attention).
+- At the reveal: product shown too late, or a result that does not deliver on the hook's promise.
+- At the offer: too much text at once.
+For a third-party ad, the drop is always ESTIMÉ (no curve). For OUR videos, it is read on the retention curve (diagnostic.md).
 
-## 4. Signaux publics qu'une pub accroche (sans accès au compte)
-- Rapport likes / vues élevé (sur les 10 vidéos du 28/11 : 7 à 10 % pour les plus aimées) ; partages / vues élevé (1,7 % pour une vidéo de moins de 9 s qui boucle) ; nombre de commentaires (un mot à commenter les multiplie).
-- Commentaires qui réclament la suite (« partie 2 ? ») : envie de série (post d'e-commerçant du 27/10/2026, ESTIMÉ).
-- Des millions de vues avec 1 % de likes : très probablement poussée en pub payante ou montrée à un public peu ciblé (HYPOTHÈSE, invérifiable sans le compte).
-- Pub qui dure plus de 30 jours avec plusieurs variantes : l'annonceur y croit et paie (HYPOTHÈSE de rentabilité) ; en UE, préférer la portée relevée dans la section transparence de la Bibliothèque Meta, avec sa date.
-- Lire la Bibliothèque Meta (repères d'un opérateur, ESTIMÉ) : une pub de moins de 5 jours ne prouve rien ; des copies identiques d'une pub forment une seule pub, dont on somme les portées ; un même corps sous une autre ouverture est une autre pub ; une grosse portée cumulée avec peu de dépense quotidienne compte quand même, puisqu'elle a duré ; chercher toutes les pages d'un annonceur par son nom de domaine, pas seulement la page affichée. La « dépense par jour » d'une extension d'espionnage est calculée sur un CPM supposé (on peut le changer et tout change) : ordre de grandeur, jamais une preuve.
+## 4. Public signals that an ad hooks (without access to the account)
+- High likes / views ratio (on the 10 videos of 28/11: 7 to 10% for the most liked); high shares / views (1.7% for a looping video under 9 s); number of comments (a word to comment multiplies them).
+- Comments asking for what comes next ("part 2?"): appetite for a series (post by an e-commerce seller of 27/10/2026, ESTIMÉ).
+- Millions of views with 1% likes: very probably boosted as a paid ad or shown to a poorly targeted audience (HYPOTHÈSE, unverifiable without the account).
+- Ad running more than 30 days with several variants: the advertiser believes in it and pays (HYPOTHÈSE of profitability); in the EU, prefer the reach recorded in the transparency section of the Meta Ad Library, with its date.
+- Reading the Meta Ad Library (an operator's benchmarks, ESTIMÉ): an ad less than 5 days old proves nothing; identical copies of an ad form a single ad, whose reaches are summed; the same body under another opening is another ad; a large cumulative reach with little daily spend still counts, since it has lasted; search all of an advertiser's pages by its domain name, not only the page displayed. The "daily spend" of a spy extension is computed on an assumed CPM (you can change it and everything changes): an order of magnitude, never proof.
 
-## 5. Contrôles honnêtes pendant l'analyse
-- Ce qui est à l'écran contre ce qu'on croit voir : exemple réel du 28/11, une vidéo perçue comme « preuve par Kylie Jenner » ne montre jamais Kylie Jenner, seulement une bulle « réponse au commentaire de » son compte, posée sur la démonstration d'une autre femme. Décrire ce qui est montré, pas ce qui est suggéré.
-- Une question posée en hook (« c'est étanche ? ») et jamais montrée dans la vidéo : l'accroche n'est pas une preuve.
-- Un « accident » spectaculaire est souvent un trucage (HYPOTHÈSE) : on garde la tension, avec une mise en scène assumée.
-- Fabrication filmée, « fait main » : ne se transpose que si on fabrique vraiment.
-- Vues ou ventes affichées par un coach ou un vendeur : ESTIMÉ (annoncé par lui), jamais VÉRIFIÉ.
-- Sur capture : la question posée par l'image 1 s'écrit-elle en une phrase ? La preuve choisie (démonstration, preuve, transformation, contraste, émotion : `formats.md` §1) se voit-elle à l'image ou est-elle seulement dite ? Des bulles de marché saturé (`hooks.md` §0) remplacent-elles une preuve ? Une réponse « non » à l'une des deux premières ou « oui » à la troisième = point faible noté dans la fiche.
-- Les formations ne montrent presque jamais de vraies pubs gagnantes (le PDF « Créatives » n'en contient aucune : croquis seulement) : la composition d'une gagnante (cadrage, texte, première seconde) se relève dans la veille sur des pubs réelles datées, jamais de mémoire ni d'un schéma de formation.
+## 5. Honesty checks during the analysis
+- What is on screen versus what you think you see: real example of 28/11, a video perceived as "proof by Kylie Jenner" never shows Kylie Jenner, only a "reply to comment from" bubble of her account, placed over another woman's demonstration. Describe what is shown, not what is suggested.
+- A question asked as a hook ("is it waterproof?") and never shown in the video: the hook is not proof.
+- A spectacular "accident" is often faked (HYPOTHÈSE): keep the tension, with openly staged footage.
+- Filmed manufacturing, "handmade": only transpose it if you really manufacture.
+- Views or sales displayed by a coach or a seller: ESTIMÉ (announced by them), never VÉRIFIÉ.
+- On a screenshot: can the question raised by frame 1 be written in one sentence? Is the chosen proof (demonstration, evidence, transformation, contrast, emotion: `formats.md` §1) visible on screen or only stated? Do saturated-market bubbles (`hooks.md` §0) replace a proof? A "no" to either of the first two or a "yes" to the third = weak point noted in the card.
+- Courses almost never show real winning ads (the "Créatives" PDF contains none: sketches only): the composition of a winner (framing, text, first second) is recorded during monitoring on real dated ads, never from memory or from a course diagram.
 
-## 6. Fiche de sortie (une par pub)
-`Lien · Plateforme · Durée · Publiée ou active depuis · Variantes ou portée UE · Vues, likes/vues, partages/vues (date de lecture) · 0-1 s · 1-3 s · 3-10 s (relance à N s) · Fin · Accroches (1 à 3 types n° de hooks.md) · Formats (1 à 2, formats.md) · Angle · Conscience · Occasion · Preuve · Rythme · Musique (où elle monte) · Offre · Moteur du partage · Propriété d'un tiers · Ce qui porte la pub · Où ça drop (ESTIMÉ pour un tiers, mesuré pour nos pubs) et pourquoi · Système en une ligne · À refaire · À ne JAMAIS copier · Non vu ou non ouvert`
+## 6. Output card (one per ad)
+`Link · Platform · Duration · Published or active since · Variants or EU reach · Views, likes/views, shares/views (reading date) · 0-1 s · 1-3 s · 3-10 s (re-hook at N s) · End · Hooks (1 to 3 type no. from hooks.md) · Formats (1 to 2, formats.md) · Angle · Awareness · Occasion · Proof · Pace · Music (where it rises) · Offer · Sharing engine · Third-party property · What carries the ad · Where it drops (ESTIMÉ for a third party, measured for our ads) and why · System in one line · To redo · NEVER copy · Not seen or not opened`
 
-Un exemple rempli pour chaque format courant : `exemples-pubs.md`.
+A filled-in example for each common format: `exemples-pubs.md`.

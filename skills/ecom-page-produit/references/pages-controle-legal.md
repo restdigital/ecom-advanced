@@ -1,51 +1,51 @@
-# Pages de la boutique, critères, légal du marché, contrôle (détail des §3 bis, §4, §5, §6)
+# Store pages, criteria, market legal, checks (detail of §3 bis, §4, §5, §6)
 
-Lu depuis SKILL.md §3 bis, §4, §5 et §6, avant de relire une page de la boutique, de charger le légal d'un marché ou de noter une page.
+Read from SKILL.md §3 bis, §4, §5 and §6, before reviewing a store page, loading a market's legal rules or scoring a page.
 
-## §8 Frontières
-- Offre, prix, lots, garantie, livraison, après paiement : ecom-offre. E-mails, SMS, demande d'avis, SAV, litiges : ecom-retention. Nom, ton : ecom-marque. Étude : ecom-etude-cible. Produit : ecom-recherche-produit.
-- Pubs et budget de test : ecom-ads. Flux : ecom-google. Légal de la vente : `expert-ecom/references/legal-vente-fr.md`. Textes longs : skill optionnel copywriting-kit, si installé. Mise en ligne : publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check). Lancer : decision-business (skill optionnel, si installé : decision-business (not published)).
-- **Mise en page et style visuel : design-horizon (skill optionnel, si installé : https://github.com/horizonchapter/design-horizon)**, après les textes et le budget du premier écran ; ce skill garde l'ordre des blocs, les textes, les hauteurs et la grille. Jamais : installer, payer, publier.
+## §8 Boundaries
+- Offer, price, bundles, guarantee, delivery, post-purchase: ecom-offre. E-mails, SMS, review requests, after-sales, disputes: ecom-retention. Name, tone: ecom-marque. Study: ecom-etude-cible. Product: ecom-recherche-produit.
+- Ads and test budget: ecom-ads. Feed: ecom-google. Legal of the sale: `expert-ecom/references/legal-vente-fr.md`. Long texts: optional skill copywriting-kit, if installed. Going live: publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check). Launch: decision-business (optional skill, if installed: decision-business (not published)).
+- **Layout and visual style: design-horizon (optional skill, if installed: https://github.com/horizonchapter/design-horizon)**, after the texts and the first screen budget; this skill keeps the block order, the texts, the heights and the grid. Never: install, pay, publish.
 
-## §3 bis Pages de la boutique
-- Modèle décidé d'abord (produit vedette ou niche), montage dans l'ordre de son §2 ; aucune pub vers l'accueil ; mentions avec « EI », CGV, retours, livraison, confidentialité, rétractation en deux étapes.
-- Pages existantes relues texte en main (son §4 et `references/legal-fr.md`), jamais « OK » sans relecture ; pages absentes toutes rédigées ; encadré D211-2 recopié depuis la source officielle.
-- Applis et vitesse : `references/applis-vitesse.md` (natif d'abord, une appli = un gain mesuré, achat = le propriétaire) ; compte de paiement et litiges : `references/confiance-et-paiement.md` §9.
+## §3 bis Store pages
+- Model decided first (star product or niche), built in the order of its §2; no ad to the home page; legal notice with "EI", terms of sale, returns, delivery, privacy, two-step withdrawal.
+- Existing pages reread with text in hand (their §4 and `references/legal-fr.md`), never "OK" without rereading; missing pages all written; D211-2 box copied from the official source.
+- Apps and speed: `references/applis-vitesse.md` (native first, one app = one measured gain, purchase = the owner); payment account and disputes: `references/confiance-et-paiement.md` §9.
 
-## §4 Critères mesurables
-- Premier écran aux niveaux du §1, en px, à 390 x 664 et dans le navigateur intégré, deux lots ; environ 80 mots au plus (ESTIMÉ) ; 16 px, prix et conditions 14 px, étiquettes 13 px ; AA ; bouton 48 px.
-- Test des 3 secondes humain (quoi, combien pour UN, retour, ce qu'on reçoit, quand) : 3 personnes hors projet, 2 sur 3 justes ; tests simulés hors note tant qu'ils ne sont pas calibrés.
-- Contradictions : lieu, délai, coût, retour, unité, nombres d'avis et de clients lus côte à côte sur la fiche ET les pages de la boutique ; une action principale par écran.
-- Vitesse : labo, pas plus de 10 % de recul contre la copie de base du thème (HYPOTHÈSE de méthode) ; seuils web.dev sur le terrain seulement.
+## §4 Measurable criteria
+- First screen at the levels of §1, in px, at 390 x 664 and in the in-app browser, two batches; about 80 words at most (ESTIMÉ); 16 px, price and conditions 14 px, labels 13 px; AA; 48 px button.
+- Human 3-second test (what, how much for ONE, return, what you receive, when): 3 people outside the project, 2 of 3 right; simulated tests excluded from the score until calibrated.
+- Contradictions: place, delay, cost, return, unit, numbers of reviews and customers read side by side on the product page AND the store pages; one primary action per screen.
+- Speed: lab, no more than 10% regression against the base theme copy (method HYPOTHÈSE); web.dev thresholds on field data only.
 
-## §5 Légal du marché et interdits
-- Charger le légal du marché LU dans le projet : France `references/legal-fr.md` ; autre pays : `references/marches.md` et `expert-ecom/references/legal-vente-fr.md` §8, mots à risque `expert-ecom/references/copy/mots-en-us.md`, `mots-en-gb.md` ou `mots-autres-langues.md` ; avant un prix barré, un avis, une garantie, un délai, une urgence, un paiement fractionné, une mention légale, un jeu, une personne connue, une allégation, un comparatif.
-- Jamais : faux avis, avis importés ou triés, faux stock, faux chrono, minuteur de panier, « X personnes regardent », chiffre de clients sans preuve, célébrité sans contrat.
-- Jamais : faux médecin, faux auteur, faux média, fausse date de mise à jour, faux logo de presse, promesse de santé ou de minceur, avant/après truqué, comparaison avec un autre usage.
-- Jamais : rareté mise en scène, prix barré jamais pratiqué, option payante cochée, délai non validé, étapes du colis masquées, « aucun frais de douane » sans preuve, image générée qui trompe.
-- Jamais : « garantie » pour le seul droit légal (France : L.121-4 10°, VÉRIFIÉ ; ailleurs : garantie écrite avec ses conditions, Magnuson-Moss aux États-Unis, garanties légales non excluables au Royaume-Uni, en Australie et en Nouvelle-Zélande), texte par défaut du thème. Raisons : `expert-ecom/references/pratiques-refusees.md` ; blocages : tête de `references/grille-100.md`.
+## §5 Market legal and bans
+- Load the legal rules of the market READ in the project: France `references/legal-fr.md`; other country: `references/marches.md` and `expert-ecom/references/legal-vente-fr.md` §8, risky words `expert-ecom/references/copy/mots-en-us.md`, `mots-en-gb.md` or `mots-autres-langues.md`; before a struck-through price, a review, a guarantee, a delay, an urgency, a split payment, a legal notice, a game, a known person, a claim, a comparison.
+- Never: fake reviews, imported or filtered reviews, fake stock, fake countdown, cart timer, "X people are viewing", customer figure without proof, celebrity without a contract.
+- Never: fake doctor, fake author, fake media, fake update date, fake press logo, health or slimming promise, rigged before/after, comparison with another use.
+- Never: staged scarcity, struck-through price never charged, ticked paid option, unvalidated delay, hidden parcel steps, "no customs fees" without proof, misleading generated image.
+- Never: "garantie" (warranty) for the legal right alone (France: L.121-4 10°, VÉRIFIÉ; elsewhere: written warranty with its conditions, Magnuson-Moss in the United States, non-excludable statutory guarantees in the United Kingdom, Australia and New Zealand), theme default text. Reasons: `expert-ecom/references/pratiques-refusees.md`; blockers: head of `references/grille-100.md`.
 
-## §6 Contrôle
-- Maquette HTML : points perdus et `[À COMPLÉTER]`, jamais de note ; aperçu : note en % des points applicables, sous 85 % « lancement test » au mieux ; sans capture : plafond seulement (`references/grille-100.md`).
-- Captures avant et après (390 x 664, navigateur intégré, page entière, 1440 px) lues comme des images ; puis essai du propriétaire sur téléphone depuis l'aperçu de la pub (`references/premier-ecran.md`).
-- Dès environ 100 visites réelles, les enregistrements de session priment sur tout test simulé (`references/diagnostic.md` §1 et §4). État au 28/11/2026 : méthode rejouée sur maquettes et une mesure réelle de premier écran ; seuils non calibrés, chaque écart du premier usage est signalé au skill.
-- Tests A/B classés (image 1, titre, carte présélectionnée, puis n°4), jugés au profit par visiteur, volume calculé avant ; natif seulement dès le forfait Grow (`references/diagnostic.md` §5).
+## §6 Checks
+- HTML mockup: points lost and `[À COMPLÉTER]`, never a score; preview: score in % of applicable points, under 85% "test launch" at best; without a capture: ceiling only (`references/grille-100.md`).
+- Before and after captures (390 x 664, in-app browser, full page, 1440 px) read as images; then owner's try on a phone from the ad preview (`references/premier-ecran.md`).
+- From about 100 real visits, session recordings take precedence over any simulated test (`references/diagnostic.md` §1 and §4). State as of 28/11/2026: method replayed on mockups and one real first screen measurement; thresholds not calibrated, each gap in the first use is reported to the skill.
+- Ranked A/B tests (image 1, title, preselected card, then no. 4), judged on profit per visitor, volume computed beforehand; native only from the Grow plan (`references/diagnostic.md` §5).
 
-## §7 Quelle demande, quels fichiers (ancienne table)
-Socle de toute demande qui écrit ou note une page : `legal-fr.md` et la tête de `grille-100.md` (13 blocages). Puis 3 fichiers au plus ; une section citée se lit seule, en plus.
-| Demande | En plus du socle |
+## §7 Which request, which files (old table)
+Base of any request that writes or scores a page: `legal-fr.md` and the head of `grille-100.md` (13 blockers). Then 3 files at most; a cited section is read alone, in addition.
+| Request | In addition to the base |
 |---|---|
-| Fiche neuve ou refaite ; textes, description | `premier-ecran.md`, `offres-lots.md`, `types-produits.md` (`peu-de-texte.md` pour les textes) |
-| Mesurer ou monter le premier écran | `premier-ecran.md`, `mise-en-oeuvre-shopify.md` |
-| Page qui ne vend pas, audit | `diagnostic.md`, `grille-100.md` entière, `premier-ecran.md` |
-| Pages de la boutique, légales, CGV ; PRÉPARATION | `structure-boutique.md`, `confiance-et-paiement.md`, `arbitrage-et-preparation.md` |
-| Réassurance, avis, panier, paiement, cadeau ; lots, Noël | `confiance-et-paiement.md`, `offres-lots.md`, `mise-en-oeuvre-shopify.md` |
-| Landing page, page éducative, listicle, advertorial, collection | `pages-dediees.md`, `peu-de-texte.md`, `exemples-pages.md` |
-| Thème, applis, lenteur ; photos, shot list, nouveau type | `applis-vitesse.md` ou `shot-list.md`, `types-produits.md`, `exemples-pages.md` |
-Tous dans `references/`. Contre-exemples (ce qui ne convertit pas et pourquoi ; jamais un modèle ni une source ; ouverts seulement pour la boutique d'exemple elle-même ou un diagnostic, jamais pour écrire la page d'un autre produit).
+| New or redone product page; texts, description | `premier-ecran.md`, `offres-lots.md`, `types-produits.md` (`peu-de-texte.md` for texts) |
+| Measuring or building the first screen | `premier-ecran.md`, `mise-en-oeuvre-shopify.md` |
+| Page that does not sell, audit | `diagnostic.md`, the whole `grille-100.md`, `premier-ecran.md` |
+| Store, legal pages, terms of sale; PRÉPARATION | `structure-boutique.md`, `confiance-et-paiement.md`, `arbitrage-et-preparation.md` |
+| Reassurance, reviews, cart, payment, gift; bundles, Christmas | `confiance-et-paiement.md`, `offres-lots.md`, `mise-en-oeuvre-shopify.md` |
+| Landing page, educational page, listicle, advertorial, collection | `pages-dediees.md`, `peu-de-texte.md`, `exemples-pages.md` |
+| Theme, apps, slowness; photos, shot list, new type | `applis-vitesse.md` or `shot-list.md`, `types-produits.md`, `exemples-pages.md` |
+All in `references/`. Counter-examples (what does not convert and why; never a model or a source; opened only for the example store itself or a diagnostic, never to write another product's page).
 
-## Sortie
-- PRÉPARATION : format court d'abord (`references/arbitrage-et-preparation.md` §2 bis), le détail en annexes. Sinon, en tête : niveau visé et conditions restantes, fichiers lus et leurs dates, écarts datés.
-- Puis : texte de chaque bloc prêt à coller ; 3 promesses et 3 titres ; ligne de présélection d'OFFRE.md §3 ; shot list (dans `strategie/`) ; plan des pages ; positions du premier écran en px.
-- Puis : note sur 100 avec points perdus et N/A ; contrôle des pages ; tests faits et non faits ; `[À COMPLÉTER]` restants ; tests A/B planifiés avec leur volume.
-- Fin : gestes du propriétaire dans l'ordre, chacun avec son coût (échantillon, médiateur, REP, responsable UE, domaine, paiements, appli, commande test).
+## Output
+- PRÉPARATION: short format first (`references/arbitrage-et-preparation.md` §2 bis), detail in appendices. Otherwise, at the top: targeted level and remaining conditions, files read and their dates, dated gaps.
+- Then: text of each block ready to paste; 3 promises and 3 titles; preselection line of OFFRE.md §3; shot list (in `strategie/`); page plan; first screen positions in px.
+- Then: score out of 100 with points lost and N/A; page check; tests done and not done; remaining `[À COMPLÉTER]`; A/B tests planned with their volume.
+- End: owner's actions in order, each with its cost (sample, mediator, EPR, EU responsible person, domain, payments, app, test order).

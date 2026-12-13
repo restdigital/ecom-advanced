@@ -1,34 +1,34 @@
-# Refusé, sortie, références et contrôle (détail des §5, §7, §8, §10)
+# Rejected, output, references and checks (detail of §5, §7, §8, §10)
 
-Lu depuis SKILL.md §5, §7, §8 et §10, avant de rendre MARQUE.md ou de chercher la bonne référence.
+Read from SKILL.md §5, §7, §8 and §10, before delivering MARQUE.md or looking for the right reference.
 
-## §5 Refusé, et pourquoi (liste complète)
-® avant l'enregistrement ; badge, label ou logo « certifié » non obtenu (à la place : paiements actifs, garantie de OFFRE.md) ; modèle Canva ou logo d'IA déposé en figuratif ; logo d'un tiers sans cession écrite ; nom, police ou couleur calqués sur une marque connue ; origine ou adresse sans réalité ; faux fondateur, histoire ou presse ; domaine « pour l'anonymat » ; abonnés, J'aime ou commentaires achetés, pub « appât à J'aime » ; avis de page masqués par réflexe ; retrait demandé sur un contenu qui n'est pas à soi ; bloc « boutique officielle » sans clone daté ; nom du projet tapé dehors sans accord. Cette liste fait foi pour la marque tant qu'elle n'est pas reportée dans la liste commune d'expert-ecom (README §1) ; le reste (nombre de clients ou d'avis non prouvé, suivi qui masque l'origine du colis, option pré-cochée) y est déjà : `expert-ecom/references/pratiques-refusees.md`.
+## §5 Rejected, and why (complete list)
+® before registration; badge, label or "certifié" logo not obtained (instead: active payments, guarantee from OFFRE.md); Canva template or AI logo filed as figurative; third-party logo without written assignment; name, font or color copied from a known brand; origin or address without reality; fake founder, story or press; domain "for anonymity"; bought followers, likes or comments, "like bait" ad; page reviews hidden by reflex; takedown requested on content that is not one's own; "official store" block without a dated clone; project name typed outside without approval. This list is authoritative for the brand as long as it has not been carried into the common list of expert-ecom (README §1); the rest (unproven number of customers or reviews, tracking that hides the parcel's origin, pre-ticked option) is already there: `expert-ecom/references/pratiques-refusees.md`.
 
-## Vocabulaire
-Vocabulaire : `expert-ecom/references/glossaire.md` §7 (descripteur bancaire) et §8 (marque verbale ou figurative, classe de Nice, antériorité) ; wordmark = logo fait du seul nom écrit ; TSDR = dossier d'une marque à l'USPTO. Un terme nouveau pour le propriétaire est suivi de sa définition courte.
+## Vocabulary
+Vocabulary: `expert-ecom/references/glossaire.md` §7 (bank descriptor) and §8 (word or figurative trademark, Nice class, prior rights); wordmark = logo made of the written name only; TSDR = file of a trademark at the USPTO. A term new to the owner is followed by its short definition.
 
-## §7 Sortie (sections de MARQUE.md)
-Ligne **Verdict**, puis : 0 En tête (date, mode et sections touchées, fichiers lus, décisions citées, plafond, canal, accords) · 1 Modèle et palier (mesures de la marque dès le palier 2) · 2 Nom de marque et du produit (intention, variantes, oreille, Fournisseur) · 3 Vérification (5 étapes datées, domaine et échéance, veille) · 4 Dépôt (office, classes, coût, aide et sa date limite, quand, accord, échéances) · 5 Logo (déclinaisons, test 32 px daté, droits) · 6 Couleurs et polices · 7 Ton · 8 Descripteur entre guillemets, expéditeurs · 9 Emballage · 10 Identité légale du pays d'immatriculation (EI, Ltd, GmbH, LLC : mentions de `expert-ecom/references/identite-par-pays.md`), responsable produit du marché (UE : opérateur GPSR ; Royaume-Uni : importateur et, pour un cosmétique, personne responsable et SCPN) · 11 Pack (fichier, taille, étiquette, état, par qui ; pseudos réservés, identité côté pub) · 12 Test des 6 écrans · 13 À trancher par le propriétaire.
+## §7 Output (sections of MARQUE.md)
+Line **Verdict**, then: 0 En tête (date, mode and sections touched, files read, decisions cited, ceiling, channel, approvals) · 1 Modèle et palier (brand measurements from tier 2) · 2 Nom de marque et du produit (intention, variants, ear, Supplier) · 3 Vérification (5 dated steps, domain and expiry, monitoring) · 4 Dépôt (office, classes, cost, aid and its deadline, when, approval, due dates) · 5 Logo (variations, dated 32 px test, rights) · 6 Couleurs et polices · 7 Ton · 8 Descripteur in quotes, senders · 9 Emballage · 10 Identité légale of the registration country (EI, Ltd, GmbH, LLC: legal notices of `expert-ecom/references/identite-par-pays.md`), market product responsible person (EU: GPSR operator; United Kingdom: importer and, for a cosmetic, responsible person and SCPN) · 11 Pack (file, size, label, status, by whom; reserved handles, identity on the ad side) · 12 Test des 6 écrans · 13 À trancher par le propriétaire.
 
-## §8 Références et script (liste commentée)
-- `references/modele-de-boutique.md` : générique ou marque, paliers, niche brandée, sous-nicher, budget de « vraie marque », valeur de revente.
-- `references/nom-pas-a-pas.md` : méthode de nom en 9 étapes, 8 procédés, grille sur 20, disponibilité par région, fiche de candidat.
-- `references/pack-profil-tailles.md` : bon de commande des fichiers (tailles par plateforme, noms, brief, réception) ; `--pack <marque>` du script.
-- `references/identites-par-niche.md` : 12 cartes d'identité fictives (nom, logo, couleurs mesurées, polices, ton) et ce que chacune évite.
-- `references/nom-de-marque.md` : trouver et filtrer un nom, variantes, test des 5 personnes.
-- `references/verification-depot.md` : disponibilité, protocole des proches, offices, classes, coûts et aides, ® et ™, domaine, clones, squatteurs, mise en demeure.
-- `references/logo-couleurs.md` : logo, favicon, déclinaisons, droits d'un logo commandé, couleurs, polices.
-- `references/ton-de-marque.md` : ton, tu ou vous, phrases témoins, réponse publique à une plainte.
-- `references/pack-lancement.md` : profils, réseaux, Shopify, descripteur, expéditeurs, colis, emballage, EI, GPSR, test des 6 écrans.
-- `references/marque-us.md` : vendre ou déposer aux US, marque américaine proche.
-- `references/marches.md` : dépôt par région (INPI, EUIPO, UKIPO, USPTO, CIPO, IP Australia, IGE, Golfe, Amérique latine), nom par langue, ton, étiquetage, statut du titulaire. `references/niches.md` : 16 niches (classe, nom, allégations, étiquette).
-- `references/types-de-produit.md` : variantes de marque par type de produit, boutiques à étudier, diagnostic « pourquoi ça ne convertit pas », contre-exemple.
-- Script : `ecom-marque/scripts/controle_marque.py` depuis la racine du dépôt (`~/.claude/skills/ecom-marque/scripts/` une fois installé) : `--nom`, `--descripteur [--suffixe]`, `--contraste`, `--plafond` (lignes datées, triées, « fait foi »), `--logo <png> [--zone x0,y0,x1,y1] [--sortie dossier]`, `--fichier [--exemple]`, `--pack <marque>` ; `--test` affiche OK.
+## §8 References and script (annotated list)
+- `references/modele-de-boutique.md`: generic or brand, tiers, branded niche, sub-niching, "real brand" budget, resale value.
+- `references/nom-pas-a-pas.md`: 9-step naming method, 8 processes, grid out of 20, availability by region, candidate record.
+- `references/pack-profil-tailles.md`: file order form (sizes per platform, names, brief, acceptance); `--pack <marque>` of the script.
+- `references/identites-par-niche.md`: 12 fictional identity cards (name, logo, measured colors, fonts, tone) and what each avoids.
+- `references/nom-de-marque.md`: finding and filtering a name, variants, 5-person test.
+- `references/verification-depot.md`: availability, close-names protocol, offices, classes, costs and aid, ® and ™, domain, clones, squatters, cease-and-desist.
+- `references/logo-couleurs.md`: logo, favicon, variations, rights of a commissioned logo, colors, fonts.
+- `references/ton-de-marque.md`: tone, tu or vous, sample sentences, public reply to a complaint.
+- `references/pack-lancement.md`: profiles, social networks, Shopify, descriptor, senders, parcel, packaging, EI, GPSR, 6-screen test.
+- `references/marque-us.md`: selling or filing in the US, close American brand.
+- `references/marches.md`: filing by region (INPI, EUIPO, UKIPO, USPTO, CIPO, IP Australia, IGE, Gulf, Latin America), name by language, tone, labelling, holder's status. `references/niches.md`: 16 niches (class, name, claims, label).
+- `references/types-de-produit.md`: brand variants by product type, stores to study, diagnostic "why it does not convert", counter-example.
+- Script: `ecom-marque/scripts/controle_marque.py` from the repository root (`~/.claude/skills/ecom-marque/scripts/` once installed): `--nom`, `--descripteur [--suffixe]`, `--contraste`, `--plafond` (dated, sorted lines, "fait foi" (authoritative)), `--logo <png> [--zone x0,y0,x1,y1] [--sortie dossier]`, `--fichier [--exemple]`, `--pack <marque>`; `--test` prints OK.
 
-## §10 Contrôle avant de rendre
-- Verdict en tête ; accords demandés ; décisions citées avec leur date ; aucun fait local laissé INCONNU ; aucun fait de référence présenté comme vu ; aucun « tient pour la France » sans l'UE vue ; aucun verrou posé sur « la première pub » seule.
-- Chaque coût, délai et règle étiqueté et daté.
-- `--fichier <MARQUE.md>` sans erreur : verdict, sections, `<A_REMPLIR`, ®, EI, descripteur, plafond du §0 cité ou INCONNU, test 32 px daté en §5, sections non touchées « non traité » en mode C.
-- Date limite d'aide et opérateur responsable UE dits en §13 s'ils sont ouverts.
-- Relu comme un débutant (qui fait quoi, où) et comme un ancien (conflit, relevé, paiement, GPSR, coût d'un changement de nom, domaine squatté, preuves d'usage).
+## §10 Check before delivering
+- Verdict at the top; approvals requested; decisions cited with their date; no local fact left INCONNU; no reference fact presented as seen; no "holds for France" without the EU looked at; no lock placed on "the first ad" alone.
+- Each cost, deadline and rule labelled and dated.
+- `--fichier <MARQUE.md>` without error: verdict, sections, `<A_REMPLIR`, ®, EI, descriptor, §0 ceiling cited or INCONNU, dated 32 px test in §5, untouched sections "non traité" in mode C.
+- Aid deadline and EU responsible operator stated in §13 if they are open.
+- Reread as a beginner (who does what, where) and as a veteran (conflict, statement, payment, GPSR, cost of a name change, squatted domain, proof of use).

@@ -1,45 +1,45 @@
-# Parcours en étapes : 30 minutes, 2 heures, 1 jour
+# Step-by-step routes: 30 minutes, 2 hours, 1 day
 
-Version 0.20.0 (2026-11-29). Charger en premier, avant tout autre fichier. Un débutant sait quoi faire d'abord en une minute : choisir sa ligne ci-dessous, suivre les étapes dans l'ordre, ne pas sauter. Durées = seuil du skill, non validé sur ventes (un agent lent ou une source fermée les double).
-Règle de choix : produit jamais étudié et aucun avis en main = 30 min d'abord, puis la suite. Argent sur la table (budget pub, stock) ou stade 3 et plus = 1 jour. Le mode écrit en tête de l'étude est EXPRESS (30 min et 2 h) ou COMPLET (1 jour) ; le détail des sections est dans le SKILL.md § 3.
+Version 0.20.0 (2026-11-29). Load first, before any other file. A beginner knows what to do first within one minute: choose your line below, follow the steps in order, do not skip. Durations = skill threshold, not validated on sales (a slow agent or a closed source doubles them).
+Choice rule: product never studied and no review in hand = 30 min first, then the rest. Money on the table (ad budget, stock) or stage 3 and above = 1 day. The mode written at the top of the study is EXPRESS (30 min and 2 h) or COMPLET (1 day); section details are in SKILL.md § 3.
 
-## A. 30 minutes : étude express sur 30 avis (verdict « on creuse ou pas »)
-1. (3 min) Écrire `Terminé = ...` (SKILL.md § 0). Lire le produit, le prix, le marché dans les fichiers de la boutique ; absent : poser la question au propriétaire et écrire l'hypothèse.
-2. (15 min) Collecter 30 avis entiers dans UNE langue et UN marché : 20 sur la page du produit ou du concurrent n°1 (tri par note croissante), 10 sur un forum ou Reddit (`collecte-par-marche.md`). Au moins 10 négatifs. Une ligne par avis, texte copié tel quel (`gabarits.md` § 1).
-3. (7 min) Écrire les groupes du BLOQUANT (4 lignes : nom, mesure, règle d'entrée), PUIS coder une ligne par idée (`gabarits.md` § 2).
-4. (3 min) Lancer `compter.py` et `verifier_verbatims.py`, corriger jusqu'à 0 écart.
-5. (2 min) Rendre le gabarit court (`gabarits.md` § 6) : verdict, les 3 scènes les plus comptées, le BLOQUANT éventuel, ce qui manque.
-Sortie 30 min : statut *BASE SUFFISANTE* (30 avis fiables) ou *BASE FAIBLE*, tout compte en HYPOTHÈSE si faible. Aucun angle n'est classé GAGNANT ; on propose seulement « à tester ».
+## A. 30 minutes: express study on 30 reviews (verdict "dig further or not")
+1. (3 min) Write `Terminé = ...` (SKILL.md § 0). Read product, price, market in the store's files; absent: ask the owner and write the hypothesis.
+2. (15 min) Collect 30 whole reviews in ONE language and ONE market: 20 on the page of the product or competitor no. 1 (sorted by ascending rating), 10 on a forum or Reddit (`collecte-par-marche.md`). At least 10 negative. One line per review, text copied as is (`gabarits.md` § 1).
+3. (7 min) Write the BLOQUANT groups (4 lines: name, measure, entry rule), THEN code one line per idea (`gabarits.md` § 2).
+4. (3 min) Run `compter.py` and `verifier_verbatims.py`, correct until 0 discrepancy.
+5. (2 min) Return the short template (`gabarits.md` § 6): verdict, the 3 most counted scenes, any BLOQUANT, what is missing.
+30 min output: status *BASE SUFFISANTE* (30 reliable reviews) or *BASE FAIBLE*, every count as HYPOTHÈSE if weak. No angle is ranked GAGNANT; only "to test" is proposed.
 
-## B. 2 heures : EXPRESS complet (sections 0, 3, 5, 6, 7, 12, 13)
-1. Étapes 1 à 4 de A, avec 60 avis dont 20 négatifs, dont 10 de la classe C (commentaires sous pubs) et 5 questions d'acheteurs si le site les affiche.
-2. Section 5 : une ligne par objection de famille 1 à 7, avec sa preuve à produire (`objections-confiance-fr.md` pour la France, `sources-avis-par-pays.md` § 3 ailleurs).
-3. Section 6 : dix verbatims, le nom du produit tel que le client le dit, les mots de recherche (`collecte.md` § 5).
-4. Section 7 : conscience de la pub froide et de l'arrivée sur la page, `n/N` ou INCONNU (`conscience-sophistication.md`).
-5. Section 12 : un angle FROID et un angle PAGE au minimum, image 0 et 3 hooks de familles différentes pour le FROID, en propositions.
-6. Contrôles à 0, grille réduite (`grille-diagnostic.md`), relecture demandée.
+## B. 2 hours: full EXPRESS (sections 0, 3, 5, 6, 7, 12, 13)
+1. Steps 1 to 4 of A, with 60 reviews including 20 negative, including 10 of class C (comments under ads) and 5 buyer questions if the site shows them.
+2. Section 5: one line per objection of families 1 to 7, with the proof to produce (`objections-confiance-fr.md` for France, `sources-avis-par-pays.md` § 3 elsewhere).
+3. Section 6: ten verbatims, the product name as the customer says it, the search words (`collecte.md` § 5).
+4. Section 7: awareness of cold ad and of page arrival, `n/N` or INCONNU (`conscience-sophistication.md`).
+5. Section 12: at least one FROID angle and one PAGE angle, image 0 and 3 hooks of different families for FROID, as proposals.
+6. Checks at 0, reduced grid (`grille-diagnostic.md`), proofreading requested.
 
-## C. 1 jour : COMPLET (16 sections)
-1. Étapes de B avec 100 avis visés, un tiers de négatifs, 3 sources distinctes au moins (marché + forum + commentaires), formulaire et sondage prêts (`collecte.md` § 2 à § 3 bis).
-2. Concurrents : fiche du n°1, relevé daté, prix du marché (`analyse-concurrents.md`).
-3. Sections 1, 2, 4, 8 à 11 : `methode-expert.md`, une section après l'autre, chacune avec sa preuve ou N/A.
-4. Section 14 (angle neuf) si le marché sature (`angle-neuf-usure.md`), section 16 (intuitions du propriétaire).
-5. Contrôles, grille complète, relecture par un autre agent (relecteur indépendant).
+## C. 1 day: COMPLET (16 sections)
+1. Steps of B with 100 targeted reviews, one third negative, at least 3 distinct sources (marketplace + forum + comments), form and survey ready (`collecte.md` § 2 to § 3 bis).
+2. Competitors: sheet of no. 1, dated record, market price (`analyse-concurrents.md`).
+3. Sections 1, 2, 4, 8 to 11: `methode-expert.md`, one section after another, each with its proof or N/A.
+4. Section 14 (new angle) if the market is saturating (`angle-neuf-usure.md`), section 16 (owner's intuitions).
+5. Checks, full grid, proofreading by another agent (independent reviewer).
 
-## D. Mise à jour d'une étude (30 min à 2 h)
-Pas de nouvelle collecte : `demarrage.md` § 2 bis. Nouvelle collecte : nouveau fichier d'avis daté, ancienne étude intacte, mode d'origine gardé.
+## D. Updating a study (30 min to 2 h)
+No new collection: `demarrage.md` § 2 bis. New collection: new dated review file, old study untouched, original mode kept.
 
-## E. Les 6 pannes qui coûtent le plus de temps (vues en jouant un cas américain)
-- Citer un bout de verbatim sans id dans la section 0 : `verifier_verbatims.py` le rend FAUX. Écrire en *italique* tout ce qui n'est pas un verbatim complet avec id.
-- Écrire un verdict de groupe de mémoire : recopier mot pour mot la sortie de `compter.py`, qualificatifs compris (*fragile*, *minoritaire*, *non mesurable*).
-- Compter un mot que le client ne dit pas : le script rend 0/N, le mot devient « mot de vendeur, à éviter » (`codage.md` § 5).
-- Ranger un avis 4 ou 5 étoiles qui se plaint dans les négatifs : la note connue décide (`codage.md` § 2) ; la plainte reste codée dans le groupe, comptée dans « tous avis ».
-- Fixer les groupes après avoir vu les ratios : interdit. Écrire les groupes AVANT la première ligne de codage.
-- Mélanger deux marchés ou deux langues dans un fichier : un fichier d'avis par marché et par langue.
+## E. The 6 breakdowns that cost the most time (seen while playing through an American case)
+- Quoting a piece of verbatim without id in section 0: `verifier_verbatims.py` returns it FAUX. Write in *italics* everything that is not a full verbatim with id.
+- Writing a group verdict from memory: copy `compter.py` output word for word, qualifiers included (*fragile*, *minoritaire*, *non mesurable*).
+- Counting a word the customer does not say: the script returns 0/N, the word becomes "seller's word, to avoid" (`codage.md` § 5).
+- Filing a complaining 4 or 5 star review among the negatives: the known rating decides (`codage.md` § 2); the complaint stays coded in the group, counted in "all reviews".
+- Setting the groups after seeing the ratios: forbidden. Write the groups BEFORE the first coding line.
+- Mixing two markets or two languages in one file: one review file per market and per language.
 
-## F. Pourquoi une étude déjà faite ne marche pas (diagnostic d'ancien, 5 questions)
-1. Les avis venaient-ils d'un seul site ou des seuls acheteurs du concurrent ? (biais, `collecte.md` § 1 bis)
-2. Le BLOQUANT a-t-il été mesuré sur l'échantillon, ou seulement lu dans les avis ?
-3. L'angle était-il une réassurance envoyée en pub froide ? (`angles.md`, rôle PAGE)
-4. Le marché était-il au stade 3 ou 4 avec une promesse de stade 1 ? (`conscience-sophistication.md`)
-5. L'étude a-t-elle plus de 60 jours ou précède-t-elle un changement du produit, du prix ou du concurrent n°1 ? (`demarrage.md` § 8)
+## F. Why an already-made study does not work (veteran's diagnosis, 5 questions)
+1. Did the reviews come from a single site or only from the competitor's buyers? (bias, `collecte.md` § 1 bis)
+2. Was the BLOQUANT measured on the sample, or only read in reviews?
+3. Was the angle a reassurance sent as a cold ad? (`angles.md`, PAGE role)
+4. Was the market at stage 3 or 4 with a stage 1 promise? (`conscience-sophistication.md`)
+5. Is the study more than 60 days old or does it predate a change of product, price or competitor no. 1? (`demarrage.md` § 8)

@@ -1,46 +1,46 @@
-# Six verdicts écrits, sur six marchés et six niches
+# Six written verdicts, on six markets and six niches
 
-Version 0.6.0, rédigé le 2026-11-29. À charger pour apprendre le FORMAT d'un verdict (phrase de 25 mots au plus, raison chiffrée, ce qui change le verdict, piège de lecture) ou pour caler un cas limite. Cas FICTIFS : toutes les entrées chiffrées sont HYPOTHÈSE ; les sorties sont celles de `scripts/porte2.py` rejoué le 2026-11-29. Un exemple montre un GENRE de décision, jamais un modèle à recopier ni des chiffres à réutiliser : le produit du jour se calcule avec ses propres devis.
+Version 0.6.0, written on 2026-11-29. Load to learn the FORMAT of a verdict (sentence of 25 words at most, quantified reason, what would change the verdict, reading trap) or to calibrate an edge case. FICTITIOUS cases: all figure inputs are HYPOTHÈSE; outputs are those of `scripts/porte2.py` replayed on 2026-11-29. An example shows a KIND of decision, never a model to copy nor figures to reuse: the day's product is computed with its own quotes.
 
-## 1. États-Unis, accessoire d'animal à 29 puis 49 USD (société de type LLC, pub payante)
-- **Verdict** : À TESTER, test d'apprentissage au palier de 2 gamelles ; le palier d'une gamelle est refusé au plafond du propriétaire.
-- **Raison chiffrée** : ROAS d'équilibre 1,91 (2 gamelles) et 2,10 (1 gamelle) contre plafond 2,00 ; CM2 25,66 et 13,78 USD ; porte 1 non mesurée.
-- **Ce qui changerait le verdict** : un devis DDP écrit avec les droits réels (droits saisis à 30 % de la valeur, HYPOTHÈSE), 3 annonceurs actifs à deux captures de 14 jours d'écart (`veille-gratuite-pas-a-pas.md` §3).
-- **Piège de lecture** : alerte « CPA central au-dessus du prix » : la pub froide ne vend pas la gamelle seule ; le lot sert de véhicule. Ne pas écrire VALIDÉ sur la seule marge.
+## 1. United States, pet accessory at 29 then 49 USD (LLC-type company, paid ads)
+- **Verdict**: À TESTER, learning test at the 2-bowl tier; the 1-bowl tier is refused at the owner's cap.
+- **Quantified reason**: break-even ROAS 1.91 (2 bowls) and 2.10 (1 bowl) against cap 2.00; CM2 25.66 and 13.78 USD; gate 1 not measured.
+- **What would change the verdict**: a written DDP quote with the real duties (duties entered at 30% of value, HYPOTHÈSE), 3 active advertisers on two captures 14 days apart (`veille-gratuite-pas-a-pas.md` §3).
+- **Reading trap**: alert "central CPA above price": cold ads do not sell the bowl alone; the pack is the vehicle. Do not write VALIDÉ on margin alone.
 
-## 2. Allemagne, chaussettes en laine, fournisseur au Portugal (société assujettie, pub payante)
-- **Verdict** : REFUSÉ en pub payante aux prix testés ; À TESTER sous condition en organique, au lot de 3 paires à 59 EUR.
-- **Raison chiffrée** : ROAS d'équilibre 3,87 (59 EUR), 2,64 (79 EUR) et 3,34 (99 EUR) contre plafond 2,20 et défaut 2,50 ; en organique, CM2 15,23 EUR et 6,3 ventes par semaine pour payer 8 heures.
-- **Ce qui changerait le verdict** : un prix de marché à 79 EUR ou plus confirmé chez 3 annonceurs vendant le MÊME produit, ou un coût d'achat de 4 EUR par paire au lot de 79 EUR (ROAS d'équilibre 1,95, recalculé ; devis écrit).
-- **Piège de lecture** : une marge brute confortable (7,5 EUR d'achat contre 24,90 EUR de prix) cache la TVA de vente à 19 %, le port, le paiement et 8 % de retours : lire la colonne de décision, pas la marge du devis.
+## 2. Germany, wool socks, supplier in Portugal (VAT-registered company, paid ads)
+- **Verdict**: REFUSÉ in paid ads at the tested prices; À TESTER under condition in organic, at the pack of 3 pairs at 59 EUR.
+- **Quantified reason**: break-even ROAS 3.87 (59 EUR), 2.64 (79 EUR) and 3.34 (99 EUR) against cap 2.20 and default 2.50; in organic, CM2 15.23 EUR and 6.3 sales per week to pay 8 hours.
+- **What would change the verdict**: a market price at 79 EUR or more confirmed at 3 advertisers selling the SAME product, or a purchase cost of 4 EUR per pair on the 79 EUR pack (break-even ROAS 1.95, recomputed; written quote).
+- **Reading trap**: a comfortable gross margin (7.5 EUR purchase against 24.90 EUR price) hides the 19% sales VAT, shipping, payment and 8% returns: read the decision column, not the quote margin.
 
-## 3. Australie, tapis de yoga en liège à 62 AUD (société assujettie, pub payante)
-- **Verdict** : REFUSÉ par le plafond seul ; les portes 3 à 5 se notent, la décision de relever le plafond revient au propriétaire.
-- **Raison chiffrée** : ROAS d'équilibre 2,10 contre plafond 2,00 (VERTE au plus 1,80) ; sous le plafond par défaut de 2,50 ; CM2 29,52 AUD.
-- **Ce qui changerait le verdict** : plafond écrit relevé à 2,2 ou plus, ou un devis qui fait descendre le ROAS d'équilibre sous 1,80 ; saison inversée à lire avant (`saisonnalite.md` §4).
-- **Piège de lecture** : « au bord » n'est pas « bon » : une variation de port de 1 AUD retourne la décision (`SKILL.md` §3, zone entre 0,9 et 1 fois le plafond).
+## 3. Australia, cork yoga mat at 62 AUD (VAT-registered company, paid ads)
+- **Verdict**: REFUSÉ on the cap alone; gates 3 to 5 are scored, the decision to raise the cap belongs to the owner.
+- **Quantified reason**: break-even ROAS 2.10 against cap 2.00 (VERTE at most 1.80); under the default cap of 2.50; CM2 29.52 AUD.
+- **What would change the verdict**: written cap raised to 2.2 or more, or a quote that brings break-even ROAS below 1.80; inverted season to read before (`saisonnalite.md` §4).
+- **Reading trap**: "borderline" is not "good": a shipping variation of 1 AUD flips the decision (`SKILL.md` §3, zone between 0.9 and 1 times the cap).
 
-## 4. Canada, lot de 3 organiseurs de câbles à 39 CAD (organique seul, taxe en sus)
-- **Verdict** : À TESTER en organique, 8 heures par semaine pendant 4 semaines, UNE question : « une vidéo vendeuse fait-elle 6 ventes par semaine ? ».
-- **Raison chiffrée** : CM2 21,71 CAD soit 56 % du prix ; 5,5 ventes par semaine paient les heures ; ROAS d'équilibre 1,80 si la pub payante venait ensuite.
-- **Ce qui changerait le verdict** : 30 ventes par semaine ou plus (la porte 2 organique devient ROUGE : on passe au payant) ; défaut BLOQUANT à l'échantillon ; plainte de délai chez 3 acheteurs.
-- **Piège de lecture** : le mode organique juge les portes 2, 3 et 5 en organique ; passer en payant = NOUVELLE fiche, valeur perçue rejugée (`SKILL.md` §4).
+## 4. Canada, pack of 3 cable organisers at 39 CAD (organic only, tax extra)
+- **Verdict**: À TESTER in organic, 8 hours per week for 4 weeks, ONE question: "does a selling video make 6 sales per week?".
+- **Quantified reason**: CM2 21.71 CAD i.e. 56% of price; 5.5 sales per week pay the hours; break-even ROAS 1.80 if paid ads came later.
+- **What would change the verdict**: 30 sales per week or more (organic gate 2 becomes ROUGE: move to paid); BLOQUANT defect on the sample; delivery complaint from 3 buyers.
+- **Reading trap**: organic mode judges gates 2, 3 and 5 in organic; moving to paid = NEW sheet, perceived value re-judged (`SKILL.md` §4).
 
-## 5. Royaume-Uni, crème éclaircissante pour la peau (pub payante)
-- **Verdict** : REFUSÉ, red flag éliminatoire non neutralisable : cosmétique à actif interdit ou restreint, aucune personne responsable désignée.
-- **Raison chiffrée** : aucun calcul : `scripts/porte2.py` n'est pas lancé (geste 1 du SKILL, on s'arrête au red flag).
-- **Ce qui changerait le verdict** : une formule sans actif restreint, une personne responsable du produit établie dans le pays, un rapport de sécurité et la notification du produit avant la vente (`expert-ecom/references/reglementation-par-type.md`).
-- **Piège de lecture** : des pubs actives de dizaines d'annonceurs ne prouvent rien ici : la demande est réelle, le droit est le problème.
+## 5. United Kingdom, skin lightening cream (paid ads)
+- **Verdict**: REFUSÉ, non-neutralisable eliminatory red flag: cosmetic with banned or restricted active, no responsible person designated.
+- **Quantified reason**: no calculation: `scripts/porte2.py` is not run (SKILL step 1, stop at the red flag).
+- **What would change the verdict**: a formula without restricted active, a product responsible person established in the country, a safety report and product notification before sale (`expert-ecom/references/reglementation-par-type.md`).
+- **Reading trap**: active ads from dozens of advertisers prove nothing here: demand is real, law is the problem.
 
-## 6. Royaume-Uni, bougie cadeau de Noël, saisie le 29 novembre (pire délai mesuré 15 jours ouvrés, livraison avant le 22 décembre, HYPOTHÈSE)
-- **Verdict** : À TESTER en organique, fenêtre de Noël perdue pour la pub payante ; le vrai test vise la fête suivante.
-- **Raison chiffrée** : date limite de commande client le 1er décembre 2026 (calcul à rebours), 2 jours après la date de la fiche ; aucun échantillon reçu.
-- **Ce qui changerait le verdict** : un entrepôt du pays avec stock livrable en 5 jours ouvrés (devis écrit), ou un autre produit dont la date limite est tenable.
-- **Piège de lecture** : une saison commencée ne se rattrape pas par une dépense en pub ; la fiche écrit la fenêtre perdue en tête et le plan hors saison (`saisonnalite.md` §4).
+## 6. United Kingdom, Christmas gift candle, assessed on 29 November (worst measured time 15 business days, delivery before 22 December, HYPOTHÈSE)
+- **Verdict**: À TESTER in organic, Christmas window lost for paid ads; the real test targets the next holiday.
+- **Quantified reason**: customer order cut-off 1 December 2026 (backward calculation), 2 days after the sheet date; no sample received.
+- **What would change the verdict**: a warehouse in the country with stock deliverable in 5 business days (written quote), or another product whose cut-off is tenable.
+- **Reading trap**: a season already started is not caught up by ad spend; the sheet writes the lost window at the top and the off-season plan (`saisonnalite.md` §4).
 
-## 7. Ce que les six cas montrent
-1. Le verdict suit le plus fort de trois freins (calcul, légal, calendrier), jamais la moyenne des trois.
-2. Un refus qui ne tient qu'au plafond du propriétaire se dit comme tel : la décision de le relever appartient au propriétaire.
-3. Une marge brute ne décide jamais : la colonne de décision de la porte 2 le fait.
-4. Le pays ne change pas les règles de décision, il change les sources, les taxes et la saison.
-5. Trois cas sur six (2, 3 et 5) s'arrêtent avant tout achat d'échantillon : c'est le but du filtre financier en premier.
+## 7. What the six cases show
+1. The verdict follows the strongest of three brakes (calculation, legal, calendar), never the average of the three.
+2. A refusal resting only on the owner's cap is said as such: the decision to raise it belongs to the owner.
+3. A gross margin never decides: the gate 2 decision column does.
+4. The country does not change the decision rules, it changes the sources, taxes and season.
+5. Three cases out of six (2, 3 and 5) stop before any sample purchase: that is the point of the financial filter first.

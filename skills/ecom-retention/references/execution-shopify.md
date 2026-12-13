@@ -1,46 +1,46 @@
-# Exécution sur Shopify : quel outil natif, quel déclencheur, quel repli
+# Execution on Shopify: which native tool, which trigger, which fallback
 
-À charger au moment de rendre les flows prêts à monter (geste 4 et 5 du SKILL), et dès que le propriétaire demande « je le règle où ? ». Rédigé le 2026-11-28 (0.1.0), complété le même jour (0.1.1, recherche H ; 0.4.0 : A1d, retours libre-service, Flow anti-fraude, page de suivi à la marque). Tout ce tableau est ESTIMÉ tant que la ligne n'a pas été lue dans l'admin de la boutique (pages d'aide et fils de la communauté Shopify vus le 28/11/2026 ; revérifier le 2027-05-28 ou au premier montage). L'agent écrit les textes et la ligne « Le propriétaire fait : <chemin> » ; le propriétaire monte, active, installe.
+Load when making the flows ready to set up (actions 4 and 5 of the SKILL), and as soon as the owner asks "where do I set it?". Written on 2026-11-28 (0.1.0), completed the same day (0.1.1, research H; 0.4.0: A1d, self-serve returns, anti-fraud Flow, branded tracking page). This whole table is ESTIMÉ until the row has been read in the store's admin (Shopify community help pages and threads seen on 28/11/2026; re-verify on 2027-05-28 or at the first setup). The agent writes the texts and the line « Le propriétaire fait : <chemin> »; the owner sets up, activates, installs.
 
-## 1. Le piège du statut « livré » en expédition directe
-- Le déclencheur Shopify Flow « Fulfillment event created » réagit aux mises à jour de suivi (prise en charge, en transit, livré) des expéditions gérées par un service tiers ; une expédition saisie à la main ne le lance pas, Shopify oriente alors vers « Order fulfilled » (VÉRIFIÉ, help.shopify.com « Fulfillment event created », ouverte le 28/11/2026 ; revérifier le 2027-05-28).
-- Le statut « livré » ne remonte que pour les transporteurs qui le transmettent (ESTIMÉ, aide Judge.me et fils de la communauté Shopify, 28/11/2026). Colis venu de Chine avec un numéro relayé par un transporteur local : souvent absent ou en retard (HYPOTHÈSE d'opérateur).
-- L'automatisation marketing de Shopify Messaging part par défaut de « commande expédiée » ; « commande livrée » n'apparaît pas pour certains marchands (ESTIMÉ, fil de la communauté Shopify ; liste officielle des déclencheurs non trouvée, INCONNU).
-- **Règle** : avant de monter A4 ou A5, le propriétaire regarde 3 commandes réelles. Si au moins 2 sur 3 affichent « Livré » dans la chronologie de la commande, on déclenche à la livraison ; sinon, repli : déclencheur expédition, délai = pire délai affiché sur la page (en heures, jours ouvrables convertis) + le délai du flow. Le repli est écrit dans le JSON (`_repli`).
+## 1. The "delivered" status trap in direct shipping
+- The Shopify Flow trigger "Fulfillment event created" reacts to tracking updates (picked up, in transit, delivered) of shipments handled by a third-party service; a shipment entered by hand does not fire it, and Shopify then points to "Order fulfilled" (VÉRIFIÉ, help.shopify.com "Fulfillment event created", opened on 28/11/2026; re-verify on 2027-05-28).
+- The "delivered" status only comes back for carriers that transmit it (ESTIMÉ, Judge.me help and Shopify community threads, 28/11/2026). Parcel from China with a number relayed by a local carrier: often missing or late (operator HYPOTHÈSE).
+- Shopify Messaging marketing automation starts by default from "order shipped"; "order delivered" does not appear for some merchants (ESTIMÉ, Shopify community thread; official list of triggers not found, INCONNU).
+- **Rule**: before setting up A4 or A5, the owner looks at 3 real orders. If at least 2 out of 3 show "Delivered" in the order timeline, trigger on delivery; otherwise, fallback: shipping trigger, delay = worst delivery time displayed on the page (in hours, business days converted) + the flow's delay. The fallback is written in the JSON (`_repli`).
 
-## 2. Tableau flow, outil, déclencheur, repli
-| Flow | Outil natif (gratuit au volume de départ) | Déclencheur | Repli |
+## 2. Table of flow, tool, trigger, fallback
+| Flow | Native tool (free at starting volume) | Trigger | Fallback |
 |---|---|---|---|
-| A1 confirmation | Notifications client (Paramètres > Notifications) | commande payée | aucun : modèle natif réécrit |
-| A1b expédition | Notifications client, « confirmation d'expédition » | numéro de suivi saisi | jamais de délai fixe après le paiement : sans suivi, pas d'e-mail |
-| A1d remboursement effectué | Notifications client, modèle de remboursement (nom à lire dans Paramètres > Notifications) | remboursement fait | modèle prêt envoyé par le propriétaire le jour du remboursement |
-| Retours libre-service | Comptes clients Shopify : le client demande un retour ou une annulation depuis sa commande, la boutique accepte ou refuse, ajoute un échange, des instructions et une étiquette ; règles d'éligibilité, de délai et de frais de retour réglables (VÉRIFIÉ, help.shopify.com « Self-serve returns », lue le 28/11/2026 ; chemin d'activation et comptes clients requis : à lire dans l'admin) | demande du client | fonction de rétractation du site (ecom-page-produit) ; le délai réglé n'est jamais plus court que le délai légal |
-| Commande à risque élevé | Shopify Flow : commande créée, condition « risque élevé » de l'analyse de fraude, mettre l'expédition en attente et ajouter l'étiquette « à revoir » (Shopify dit que Flow peut automatiser le traitement des commandes à risque, VÉRIFIÉ, aide « Fraud analysis » ; modèle exact ESTIMÉ) | commande payée | revue manuelle de chaque commande signalée avant transmission au fournisseur ; jamais d'annulation automatique |
-| A2 toujours en route | Shopify Flow : expédition, attendre 7 jours, condition « non livré », envoyer l'e-mail | expédition | Flow ne sait pas envoyer ce texte au client : liste des commandes expédiées depuis 7 jours tirée chaque lundi et jeudi, e-mail préparé par l'agent, envoyé par le propriétaire |
-| A3 paiement abandonné | Shopify Messaging, automatisation « paiement abandonné » | paiement commencé, non fini, case marketing cochée | aucun |
-| A4 après achat, A5 avis | Shopify Messaging (A4) ; appli d'avis au plan gratuit (A5) | livraison | expédition + pire délai affiché (§1) |
-| A6 bienvenue (ex-B1) | Shopify Messaging, automatisation « bienvenue » | inscription à la liste par une case libre | aucun |
-| B2 panier abandonné | Shopify Messaging, automatisation « panier abandonné » | ajout au panier d'un contact identifié qui a accepté les cookies | aucun : visiteur anonyme ou cookies refusés = pas de relance |
-| B3 cross-sell | Shopify Messaging, automatisation après premier achat | commande payée (délai = livraison estimée + 10 jours) | aucun |
-| B4 formulaire après achat | question sur la page de remerciement (ecom-page-produit l'écrit), ou Shopify Forms | commande payée | e-mail A4 qui pose les trois questions (dont « pour qui »), réponse lue par le propriétaire et reportée dans le métachamp client `pour_qui` |
-| Pop-up d'inscription | Shopify Forms, case marketing libre | visite | aucun |
-| C1 à C4 | Shopify Messaging, campagne ou segment | segment du jour | export du segment, envoi en campagne |
-Chaque ligne : ESTIMÉ (noms des automatisations et des écrans à lire dans Marketing > Automatisations et dans l'appli Shopify Flow ; l'interface change).
+| A1 confirmation | Customer notifications (Settings > Notifications) | order paid | none: native template rewritten |
+| A1b shipping | Customer notifications, "shipping confirmation" | tracking number entered | never a fixed delay after payment: without tracking, no e-mail |
+| A1d refund issued | Customer notifications, refund template (name to read in Settings > Notifications) | refund made | ready template sent by the owner on the day of the refund |
+| Self-serve returns | Shopify customer accounts: the customer requests a return or cancellation from their order, the store accepts or refuses, adds an exchange, instructions and a label; eligibility, deadline and return fee rules are adjustable (VÉRIFIÉ, help.shopify.com "Self-serve returns", read on 28/11/2026; activation path and required customer accounts: to read in the admin) | customer request | site withdrawal function (ecom-page-produit); the deadline set is never shorter than the legal deadline |
+| High-risk order | Shopify Flow: order created, condition "high risk" of the fraud analysis, put the fulfilment on hold and add the tag « à revoir » (Shopify says Flow can automate the handling of risky orders, VÉRIFIÉ, "Fraud analysis" help; exact template ESTIMÉ) | order paid | manual review of each flagged order before sending it to the supplier; never automatic cancellation |
+| A2 still on its way | Shopify Flow: shipping, wait 7 days, condition "not delivered", send the e-mail | shipping | Flow cannot send this text to the customer: list of orders shipped 7 days ago pulled every Monday and Thursday, e-mail prepared by the agent, sent by the owner |
+| A3 abandoned checkout | Shopify Messaging, "abandoned checkout" automation | checkout started, not finished, marketing box ticked | none |
+| A4 post-purchase, A5 review | Shopify Messaging (A4); review app on the free plan (A5) | delivery | shipping + worst displayed delivery time (§1) |
+| A6 welcome (formerly B1) | Shopify Messaging, "welcome" automation | list sign-up through an unticked box | none |
+| B2 abandoned cart | Shopify Messaging, "abandoned cart" automation | add to cart by an identified contact who accepted cookies | none: anonymous visitor or cookies refused = no follow-up |
+| B3 cross-sell | Shopify Messaging, automation after first purchase | order paid (delay = estimated delivery + 10 days) | none |
+| B4 post-purchase form | question on the thank-you page (ecom-page-produit writes it), or Shopify Forms | order paid | A4 e-mail that asks the three questions (including "for whom"), answer read by the owner and recorded in the customer metafield `pour_qui` |
+| Sign-up pop-up | Shopify Forms, unticked marketing box | visit | none |
+| C1 to C4 | Shopify Messaging, campaign or segment | segment of the day | export of the segment, sent as a campaign |
+Each row: ESTIMÉ (names of the automations and screens to read in Marketing > Automations and in the Shopify Flow app; the interface changes).
 
-## 2 bis. Page de suivi à la marque et délais réels
-- Une appli de suivi donne une page de suivi au nom de la boutique et un tableau du temps de préparation et de transit par commande, qui montre si l'agent ou le fournisseur expédie assez vite (ESTIMÉ, vidéo de formation sur les applis Shopify lue le 28/11/2026). Utile dès la phase A si le plan gratuit suffit ; installation et conditions = accord du propriétaire.
-- **Refusé** : le mode qui masque les étapes ou l'origine du colis « pour éviter les plaintes » (pratique conseillée par la même source). Les délais annoncés doivent être réels et l'origine n'est pas cachée à un client qui la demande (qualification exacte en omission trompeuse : HYPOTHÈSE juridique) ; un suivi à la marque qui montre les vraies étapes est accepté.
-- **Mesure** : chaque lundi, médiane et pire délai (90e centile) de deux durées, paiement vers premier scan et premier scan vers livraison, sur les commandes livrées de la semaine (`mesure-suivi.md` §4). Le pire délai mesuré, pas celui du fournisseur, fixe le délai de A2, le repli de A4 et A5, et la date limite de commande des campagnes de fête.
+## 2 bis. Branded tracking page and real delivery times
+- A tracking app gives a tracking page under the store's name and a table of preparation and transit time per order, which shows whether the agent or supplier ships fast enough (ESTIMÉ, training video on Shopify apps read on 28/11/2026). Useful from phase A if the free plan is enough; installation and terms = owner approval.
+- **Refused**: the mode that hides the steps or origin of the parcel "to avoid complaints" (practice advised by the same source). Announced delivery times must be real and the origin is not hidden from a customer who asks for it (exact qualification as misleading omission: legal HYPOTHÈSE); branded tracking that shows the real steps is accepted.
+- **Measurement**: every Monday, median and worst time (90th percentile) of two durations, payment to first scan and first scan to delivery, on the orders delivered that week (`mesure-suivi.md` §4). The worst measured time, not the supplier's, sets the delay of A2, the fallback of A4 and A5, and the order cut-off date of holiday campaigns.
 
-## 3. Avis : une appli est nécessaire
-- L'appli gratuite Shopify Product Reviews a été retirée (dépubliée en 2023, widgets coupés en 2024 ; ESTIMÉ, fils de la communauté Shopify et documentation d'éditeurs, dates qui divergent, 28/11/2026).
-- Choix par défaut : une appli d'avis à plan gratuit, Judge.me ou équivalent (plan gratuit annoncé sans limite d'avis ni de commandes, ESTIMÉ, annoncé par l'éditeur et un comparatif tiers, 28/11/2026). Avant l'installation : lire la page de prix et les conditions du jour, vérifier qu'elle permet la même demande à tous les acheteurs et la publication des avis négatifs (`ecom-page-produit/references/legal-fr.md`). Installer une appli et accepter ses conditions = geste du propriétaire, avec son accord écrit.
-- Critère de choix en plus : l'appli sait-elle transmettre les avis produit à Google (étoiles dans Shopping) ? Le playbook Merchant Center lu le 28/11/2026 annonce un cas où les étoiles font passer le taux de clic de 2 à 5 % (ESTIMÉ, un seul cas annoncé, invérifiable). Le flux et les étoiles relèvent d'ecom-google ; ici on note seulement la compatibilité, lue sur la fiche de l'appli.
-- Refusé : appli qui filtre les avis par note avant publication, ou qui renvoie les contents vers la plateforme publique et les autres vers un formulaire privé (procédé d'une appli vantée par le guide d'opérateur lu le 28/11/2026), import d'avis d'un autre vendeur (`expert-ecom/references/pratiques-refusees.md` §1).
+## 3. Reviews: an app is necessary
+- The free Shopify Product Reviews app was withdrawn (delisted in 2023, widgets cut in 2024; ESTIMÉ, Shopify community threads and publisher documentation, diverging dates, 28/11/2026).
+- Default choice: a review app with a free plan, Judge.me or equivalent (free plan announced without limit on reviews or orders, ESTIMÉ, claimed by the publisher and a third-party comparison, 28/11/2026). Before installing: read the pricing page and the terms of the day, check that it allows the same request to all buyers and the publication of negative reviews (`ecom-page-produit/references/legal-fr.md`). Installing an app and accepting its terms = owner's action, with their written approval.
+- Extra selection criterion: can the app pass product reviews on to Google (stars in Shopping)? The Merchant Center playbook read on 28/11/2026 announces a case where stars raise the click-through rate from 2 to 5% (ESTIMÉ, a single claimed case, unverifiable). The feed and stars belong to ecom-google; here only the compatibility is noted, read on the app's listing.
+- Refused: an app that filters reviews by rating before publication, or that sends happy customers to the public platform and others to a private form (process of an app praised by the operator guide read on 28/11/2026), import of another seller's reviews (`expert-ecom/references/pratiques-refusees.md` §1).
 
-## 4. Erreurs de montage fréquentes
-- E-mail d'expédition programmé « 48 h après le paiement » : il annonce un colis qui n'est pas parti, et le client vérifie un suivi vide.
-- Délai compté deux fois (déclencheur « livraison + 5 jours » et attente de 5 jours dans l'outil) : le script le signale (`_plus_`, `_jour_` dans le nom).
-- Deux outils qui relancent le même panier pendant une migration (`outils-retention.md` §3).
-- PayPal activé sans le message de service client ni le suivi transmis (`sav-retours-litiges.md` §6) : deux réglages à poser le jour de l'activation, pas après le premier litige.
-- Flow activé sans envoi d'essai : chaque flow est testé une fois sur une adresse du propriétaire (lien, prix, désinscription) avant l'activation.
+## 4. Frequent setup mistakes
+- Shipping e-mail scheduled "48 h after payment": it announces a parcel that has not left, and the customer checks empty tracking.
+- Delay counted twice (trigger "delivery + 5 days" and a 5-day wait in the tool): the script flags it (`_plus_`, `_jour_` in the name).
+- Two tools that follow up the same cart during a migration (`outils-retention.md` §3).
+- PayPal activated without the customer service message or the tracking sent (`sav-retours-litiges.md` §6): two settings to put in place on the day of activation, not after the first dispute.
+- Flow activated without a test send: each flow is tested once on an address of the owner (link, price, unsubscribe) before activation.

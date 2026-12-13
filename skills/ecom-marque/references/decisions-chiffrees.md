@@ -1,20 +1,20 @@
-# Décisions chiffrées (détail du §3)
+# Quantitative decision rules (details for §3)
 
-Lu depuis SKILL.md §3, avant de chiffrer ou de trancher un nom, un conflit, un dépôt, un logo, des couleurs, un descripteur, un emballage ou une veille.
+Read this from SKILL.md §3 before estimating costs or deciding on a name, conflict, filing, logo, colors, descriptor, packaging or monitoring plan.
 
-## §3 Décisions chiffrées
-## 3. Décisions chiffrées (si X alors Y ; détail dans la référence)
-- Nom : 4 à 8 lettres, 1 à 3 syllabes, une orthographe à l'oreille, ni accent, chiffre ou tiret (HYPOTHÈSE de praticien) ; éliminatoires : `nom-de-marque.md` §2 ; nom de parc, collectivité ou indication géographique jamais en marque, car leur titulaire peut s'opposer au dépôt (L.712-4 CPI, VÉRIFIÉ, `nom-de-marque.md` §1).
-- Conflit : antérieure identique ou proche pour des produits similaires, dans chaque région vendue (par défaut le pays du projet, puis UE, Royaume-Uni, États-Unis... selon `references/marches.md` §2 ; un dépôt UE ne vaut pas hors UE) = écarté ; renommée proche = avis d'un conseil (`verification-depot.md` §1). .com exploité dans la niche = écarté ; parqué = on change de nom.
-- Dépôt : au palier 1 (10 commandes et CM3 positive sur 14 jours, HYPOTHÈSE, README §3) ; avant, si un actif est créé au nom ou un contenu décolle. INPI 190 € + 40 € par classe (VÉRIFIÉ, inpi.fr, 28/11/2026) ; UE, renouvellement : `verification-depot.md` §4. Au-dessus du plafond : accord du propriétaire, avis contradictoire avant (un seul cap à la fois).
-- SME Fund : dépôt plausible sous 12 mois ET appel fermant sous 30 jours = ligne en §13 ; bon (environ 1 mois, ESTIMÉ) demandé quand le dépôt peut partir.
-- Après un dépôt : dépôt proche contesté dans les 2 mois (INPI 400 €, VÉRIFIÉ) ; preuves d'usage par produit, sinon déchéance à 5 ans (L.714-5 CPI, VÉRIFIÉ) ; opposition reçue : rien répondre seul (`verification-depot.md` §4 bis).
-- Logo : tout logo présent se teste (`--logo`, planche ouverte, résultat daté en §5) ; « pas d'export » n'excuse rien. Tache à 32 px = favicon en initiale ; sous 3:1 sur un fond = version négative. Logo d'un tiers = cession écrite avant usage ou dépôt (`logo-couleurs.md` §4).
-- HEX : thème = VÉRIFIÉ ; `--logo` sur un export = ESTIMÉ ; à l'œil = INCONNU.
-- Couleurs : 2 de marque + 2 neutres ; texte sous 4,5:1 refusé ; une seule couleur d'action, sur les boutons d'achat ; bouton sous 3:1 refusé (`logo-couleurs.md` §5).
-- Descripteur : 5 à 19 caractères latins, jamais 22, aligné sur le domaine (`pack-lancement.md` §2).
-- Expéditeur e-mail : nom de marque, adresse sur un domaine authentifié (SPF, DKIM, DMARC) ; SMS : 11 caractères (`pack-lancement.md` §1).
-- Emballage : CPA maximal sans emballage sous le CPA plausible = alerte, aucune décision ; un élément ne fait jamais passer le CPA maximal sous le plausible ; paliers 0 et 1 : garde-fou 2 % du panier (HYPOTHÈSE) ; dès le palier 2 : coût ≤ réachat mesuré × marge de réachat × hausse attendue (`pack-lancement.md` §4).
-- Mesure de la marque dès le palier 2 (MARQUE.md §1, mensuelle) : recherches du nom, trafic direct, réachat à 90 jours ; palier 3 si 2 des 3 montent 3 mois de suite (HYPOTHÈSE, `modele-de-boutique.md` §3 bis).
-- Veille : mensuelle aux paliers 0 et 1 dès le premier trafic public ; hebdomadaire au palier 2 ou si un contenu décolle.
-- Ton : tu ou vous de l'acheteur (étude, section 6) ; sans preuve, celui du contenu diffusé, HYPOTHÈSE.
+## §3 Quantitative decision rules
+## 3. Quantitative decision rules (if X, then Y, with details in the cited reference)
+- Name — Aim for 4 to 8 letters, 1 to 3 syllables and one obvious spelling when heard. Avoid accents, numbers and hyphens (practitioner's HYPOTHÈSE). See `nom-de-marque.md` §2 for disqualifying criteria. Never use the name of a park, collectivité (local authority) or indication géographique (geographical indication) as a trademark. The rights holder may oppose registration (L.712-4 CPI, Code de la propriété intellectuelle or French Intellectual Property Code, VÉRIFIÉ, `nom-de-marque.md` §1).
+- Conflict — Reject the name if an identical or similar earlier mark covers similar goods in any region of sale. Start with the project's home country, then the EU, UK, US and other markets as specified in `references/marches.md` §2. An EU filing has no effect outside the EU. For similarity to a renowned mark, consult a professional (`verification-depot.md` §1). Reject a name if its .com operates in the niche. Choose another name if the domain is parked.
+- Filing — File at tier 1 (10 orders and positive CM3 over 14 days, HYPOTHÈSE, README §3), or earlier if an asset is created under the name or content takes off. INPI (French industrial property office) fees are 190 € + 40 € per class (VÉRIFIÉ, inpi.fr, 28/11/2026). For EU filings and renewals see `verification-depot.md` §4. Above the spending cap, obtain owner approval after seeking a dissenting opinion (one priority at a time).
+- SME Fund — If filing within 12 months is plausible AND the call closes within 30 days, add an entry in §13. Request the voucher (about 1 month, ESTIMÉ) when the application is ready to file.
+- After filing — Oppose a similar application within 2 months (INPI 400 €, VÉRIFIÉ). Keep evidence of use for each product or risk déchéance (revocation for non-use) after 5 years (L.714-5 CPI, VÉRIFIÉ). Never respond to an opposition alone (`verification-depot.md` §4 bis).
+- Logo — Test every existing logo (run `--logo`, open the contact sheet and date the result in §5). A missing export is no excuse. If the logo blurs into a blob at 32 px, use an initial for the favicon. If contrast falls below 3:1 against a background, use the reversed version. For third-party logos, obtain a cession écrite (written assignment of rights) before use or filing (`logo-couleurs.md` §4).
+- HEX — Values from the theme are VÉRIFIÉ, values from running `--logo` on an export are ESTIMÉ, and visual guesses are INCONNU.
+- Colors — Use 2 brand colors + 2 neutrals. Reject text below 4,5:1 contrast. Reserve a single action color for purchase buttons. Reject buttons below 3:1 (`logo-couleurs.md` §5).
+- Descriptor — Use 5 to 19 Latin characters, never 22. Match the domain (`pack-lancement.md` §2).
+- Email sender — Use the brand name and an address on an authenticated domain (SPF, DKIM, DMARC). For SMS, use 11 characters (`pack-lancement.md` §1).
+- Packaging — If maximum CPA without packaging is below plausible CPA, flag the problem and defer the decision. Never let a packaging element push maximum CPA below plausible CPA. At tiers 0 and 1, use a guardrail of 2 % of order value (HYPOTHÈSE). From tier 2 onward, cost ≤ measured repeat purchase rate × repeat purchase margin × expected uplift (`pack-lancement.md` §4).
+- Measure brand performance monthly from tier 2 (MARQUE.md §1). Track brand name searches, direct traffic and repeat purchases at 90 days. Move to tier 3 if 2 of the 3 increase for 3 consecutive months (HYPOTHÈSE, `modele-de-boutique.md` §3 bis).
+- Monitoring — Check monthly at tiers 0 and 1 from the first public traffic. Check weekly at tier 2 or if content takes off.
+- Tone — Use the buyer's preferred tu or vous (study, section 6). Without evidence, follow published content and mark HYPOTHÈSE.

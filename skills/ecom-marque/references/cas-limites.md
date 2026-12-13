@@ -1,20 +1,20 @@
-# Cas limites et posture pour tout produit (détail des §1 et §4)
+# Edge cases and guidance for all products (details for §1 and §4)
 
-Lu depuis SKILL.md §1 et §4, avant de traiter un cas limite (nom déjà en ligne, organique, mise en demeure, clone, refus) ou une marque pour un type de produit.
+Read this from SKILL.md §1 and §4 before handling an edge case (name already live, organic launch, mise en demeure or formal notice, clone, refusal) or developing a brand for a particular product type.
 
-## §1 Valable pour tout produit
-**Valable pour tout produit** : les règles de ce skill valent pour toute boutique ; ce qui change selon le type (beauté, maison, animaux, mode, gadget, produit à plus de 100 €, consommable, cadeau saisonnier) est dans `references/types-de-produit.md`, avec les boutiques réelles à étudier (genre seulement). Une règle qui ne vaut pas pour le produit du jour est dite « non applicable : <pourquoi> », jamais appliquée par habitude. **Regard d'ancien** : une marque qui ne convertit pas se diagnostique dans l'ordre produit et offre, confiance au premier écran, distinctivité, preuve, cohérence entre canaux (`types-de-produit.md` §2) ; le skill dit « la marque n'est pas le problème » quand c'est vrai, au lieu de valider ce qui existe. Un cas réel qui ne convertit pas n'est jamais un modèle : il sert de contre-exemple (`types-de-produit.md` §3).
+## §1 Applicable to all products
+**Applicable to all products** — The rules in this skill apply to every store. See `references/types-de-produit.md` for differences by type (beauty, home, pets, fashion, gadgets, products over 100 €, consumables, seasonal gifts) and real stores to study for style only. If a rule does not fit the current product, write « non applicable : <pourquoi> ». Never apply it out of habit. **Experienced practitioner's assessment** — When a brand fails to convert, check the product and offer first, then trust on the first screen, distinctiveness, evidence and cross-channel consistency (`types-de-produit.md` §2). Say « la marque n'est pas le problème » when that is true. Avoid automatically endorsing the existing setup. Treat a real case that failed to convert as a counterexample and never as a template (`types-de-produit.md` §3).
 
-## §4 Cas limites
-## 4. Cas limites
-- **Nom déjà en ligne non vérifié** : vérifier après coup ; renommer seulement sur conflit sérieux, coût chiffré ; décider avant le premier trafic public, quand ce coût est au plus bas.
-- **Lancement organique** : décision sur le nom, comptes remplis, test des 6 écrans et première veille avant la première vidéo ; le pseudo du compte est un actif au nom ; les vues organiques comptent pour « décoller ».
-- **Un contenu décolle** (vidéo, pub ou organique, au-delà de 100 000 vues, ou pub passée en scaling selon ecom-ads ; HYPOTHÈSE) : dépôt INPI proposé dans la semaine, accord du propriétaire (`verification-depot.md` §8).
-- **Domaine voisin pris après le lancement** : Syreli (.fr, 250 € HT) ou UDRP (.com, 1 500 $, marque requise en pratique) préparés, le propriétaire décide (`verification-depot.md` §6).
-- **Libre à l'INPI et dans l'UE, pris aux US** : tient pour la France ; conseil avant les US. Libre à l'INPI seulement : rien n'est conclu.
-- **Nom qui évoque une marque connue** (mascotte, jeu de mots) : intention citée en §2, elle aggrave le risque.
-- **Mise en demeure** : rien répondre, changer ni admettre ; capturer, dater, chiffrer ; le propriétaire répond (`verification-depot.md` §8).
-- **Marque sur le produit** : fabricant au sens du GPSR. **Produit expédié d'un pays tiers** : opérateur responsable UE nommé par produit, sinon INCONNU en §13 avant l'ouverture. **Cosmétique** sans personne responsable, rapport de sécurité et CPNP : pas sous la marque (`pack-lancement.md` §5).
-- **Nom proche d'un concurrent de la niche** : conflit, même sans dépôt adverse.
-- **Site clone** : dossier point par point, seulement ce qui est à soi ; le propriétaire signe (`verification-depot.md` §7).
-- **Refus du propriétaire** : coût écrit une fois, puis sa décision s'applique.
+## §4 Edge cases
+## 4. Edge cases
+- **Unchecked name already in use online** — Run the checks retroactively. Rename only if a serious conflict exists and quantify the cost. Decide before the first public traffic, when the cost is lowest.
+- **Organic launch** — Choose the name, complete the account profiles, test all 6 screens and perform the initial monitoring check before the first video. The account handle is an asset tied to the name. Organic views count toward the threshold for taking off.
+- **Content takes off** (a video, paid ad or organic post exceeds 100 000 views, or an ad enters the scaling phase under ecom-ads, HYPOTHÈSE) — Propose a dépôt INPI (trademark filing with the French industrial property office) within the week, subject to owner approval (`verification-depot.md` §8).
+- **Someone registers a similar domain after launch** — Prepare a Syreli case (.fr, 250 € HT excluding tax) or UDRP case (.com, 1 500 $, a trademark is required in practice). The owner decides (`verification-depot.md` §6).
+- **Available at the INPI and in the EU, taken in the US** — The name remains viable for France. Seek advice before entering the US. Availability at the INPI alone is inconclusive.
+- **Name evokes a well-known brand** (mascot, wordplay) — Record the intent in §2. It increases the risk.
+- **Mise en demeure (formal notice)** — Do not reply, change anything or admit anything. Capture the evidence, date it and quantify the exposure. The owner responds (`verification-depot.md` §8).
+- **Brand on the product** — This entails fabricant (manufacturer) status under the GPSR. **Product shipped from a third country** — Name the opérateur responsable UE (responsible EU economic operator) for each product, or mark INCONNU in §13 before opening. **Cosmetics** — Do not sell under the brand without a personne responsable (responsible person), rapport de sécurité (safety report) and CPNP notification (`pack-lancement.md` §5).
+- **Name resembles a niche competitor's** — Treat it as a conflict even if the competitor has never filed a trademark application.
+- **Clone site** — Document each point individually. Include only material you own. The owner signs (`verification-depot.md` §7).
+- **Owner declines** — Record the cost once, then follow the owner's decision.

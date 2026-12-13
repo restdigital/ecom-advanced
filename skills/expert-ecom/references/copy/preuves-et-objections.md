@@ -1,43 +1,43 @@
-# Preuves, objections, garantie
+# Evidence, objections and guarantees
 
-Lu par la page (FAQ, réassurance, bloc garantie), les pubs (preuve à l'image), les e-mails (relances qui répondent à une objection) et l'étude de cible (classement des objections). Rédigé le 2026-11-28.
+Use for pages (FAQs, reassurance, guarantee blocks), ads (visual proof), emails (follow-ups addressing an objection) and audience research (ranking objections). Written 2026-11-28.
 
-## 1. Hiérarchie des preuves (de la plus forte à la plus faible ; ordre d'expert, HYPOTHÈSE non mesurée)
-1. Démonstration filmée en continu du produit réel, sans coupe au moment clé.
-2. Vidéos de vrais clients.
-3. Mesure faite par nous et montrée (mètre ruban, minuteur, thermomètre).
-4. Avis écrits vérifiés, avec la vraie moyenne et la répartition.
-5. Volume de ventes réel, seulement s'il est prouvable.
-6. Presse réelle (logo seulement si l'article existe).
-7. Affirmation du vendeur.
-Règles : la preuve porte sur la promesse du titre (une belle note ne prouve pas que la bouteille garde le froid jusqu'au soir) ; un 4,3 vrai bat un 4,9 suspect ; les avis négatifs restent et reçoivent une réponse ; boutique neuve sans avis : la preuve n°1 ou n°3, jamais une note inventée. Les règles d'affichage des avis (date, contrôle, classement) sont à relire sur Légifrance avant d'afficher des avis (ESTIMÉ, décret 2017-1436).
+## 1. Evidence ranked strongest to weakest (expert judgment, unmeasured HYPOTHÈSE)
+1. Continuous filmed demonstration of the actual product, with no cut at the critical moment.
+2. Videos from real customers.
+3. A measurement we took and show on camera (tape measure, timer, thermometer).
+4. Verified written reviews showing the actual average and distribution.
+5. Actual sales volume only when substantiated.
+6. Genuine press coverage (use the logo only if the article exists).
+7. Seller's assertion.
+Match the evidence to the headline promise. A high rating cannot prove a bottle keeps drinks cold until evening. A genuine 4,3 beats a suspicious 4,9. Keep negative reviews visible and answer them. A new store without reviews should use evidence no. 1 or no. 3. Never invent a rating. Before displaying reviews, recheck the rules for dates, verification and sorting on Légifrance (ESTIMÉ, décret 2017-1436 on review disclosures).
 
-## 2. Les 7 familles d'objections (à croiser avec le comptage n/N de l'étude)
-1. **Ça marche pour moi ?** taille, usage, compatibilité, chaleur.
-2. **C'est crédible ?** déjà essayé autre chose, promesse trop belle.
+## 2. The 7 objection categories (cross-check against n/N counts in the study)
+1. **Ça marche pour moi ?** Size, use, compatibility, warmth.
+2. **C'est crédible ?** Previous attempts, promises that sound too good.
 3. **C'est le moment ?** « plus tard », « après les fêtes ».
 4. **C'est le bon prix ?** « moins cher ailleurs ».
-5. **C'est le bon vendeur ?** site inconnu, délai, retours, frais cachés.
-6. **Qu'en pensent les autres ?** avis, photo portée, peur du ridicule.
-7. **Et si ça rate ?** retour, remboursement, garantie.
-La n°1 comptée va au bouton ; la n°5 se traite par des faits datés (livraison, retours, identité), pas par des badges.
+5. **C'est le bon vendeur ?** Unfamiliar site, delivery times, returns, hidden fees.
+6. **Qu'en pensent les autres ?** Reviews, photos showing the product worn, fear of ridicule.
+7. **Et si ça rate ?** Returns, refunds, guarantees.
+Address the objection ranked no. 1 by frequency near the button. Answer category no. 5 with dated facts (delivery, returns, identity). Badges are insufficient.
 
-## 3. Répondre en trois temps (FAQ, e-mail, réponse SAV)
-1. Reprendre la question dans les mots exacts du client (verbatim compté), pas en langue de marque.
-2. Répondre par un fait (mesure, date, règle écrite), puis montrer la preuve (photo, vidéo, CGV).
-3. Une ligne sur ce que ça change pour lui.
+## 3. Answer in three steps (FAQ, email, customer support)
+1. Repeat the customer's exact question from the counted quotes without rewriting it in the brand voice.
+2. Answer with a fact (measurement, date, written rule), then show evidence (photo, video, CGV or terms of sale).
+3. Explain in one line what this changes for the customer.
 
-## 4. Où placer chaque réponse
-- Sous le bouton : l'objection n°1 et la raison d'acheter aujourd'hui (vraie).
-- FAQ de vente : si elle ne répond qu'à des questions de logistique, elle n'a pas encore trouvé les objections ; on relit les avis à 1, 2 et 3 étoiles des concurrents et les tickets SAV, et on garde les questions qui retiennent l'achat. Paiement et transport restent en page d'aide, avec un lien.
-- Comparatif : contre SES tentatives, jamais contre une marque nommée.
-- Juste après le prix : la garantie (c'est la dernière objection).
-- Bloc « pas pour toi si » : désamorce le doute et filtre les clients qui coûteront en SAV.
-- Décrire la gêne plus précisément que le client lui-même fait de la boutique une autorité.
+## 4. Where each answer belongs
+- Under the button, address objection no. 1 and give a genuine reason to buy today.
+- A sales FAQ that covers only logistics misses the actual objections. Reread competitors' 1-, 2- and 3-star reviews and customer support tickets. Keep questions that hold up purchases. Link to the help page for payment and shipping.
+- Compare against the customer's OWN previous attempts. Never name a competing brand.
+- Place the guarantee immediately after the price to address the last objection.
+- Use a « pas pour toi si » block to defuse doubts and screen out customers likely to incur high support costs.
+- Describe the inconvenience more precisely than the customer can to establish the store's authority.
 
-## 5. Garantie et renversement du risque (France)
-- Courte et chiffrée bat un paragraphe (« 30 jours pour changer d'avis » si les CGV le disent).
-- « Satisfait ou remboursé » seulement si la promesse est plus large que le droit de rétractation (durée, conditions), écrite dans les CGV, et tenue (aucun avoir imposé, aucun remboursement partiel).
-- Jamais appeler « garantie » la rétractation de 14 jours ou la conformité de 2 ans : ce sont des obligations, présentées comme telles.
-- « Remboursé et vous gardez le produit » : seulement si ecom-offre a chiffré le coût des abus.
-- Nouvelles sources d'objections : la question « qu'est-ce qui a failli t'empêcher d'acheter ? » dans le formulaire après achat, et les tickets SAV des deux premières semaines lus par le propriétaire.
+## 5. Guarantees and risk reversal (France)
+- Prefer a short, quantified statement (« 30 jours pour changer d'avis » if the CGV provide for it).
+- Use « Satisfait ou remboursé » only if the promise exceeds the droit de rétractation (statutory withdrawal right) in duration or terms, appears in the CGV and is honored without forced credit notes or partial refunds.
+- Never market the 14-day rétractation (withdrawal) or 2-year conformité (conformity protection) as a « garantie ». Present them as legal obligations.
+- Use « Remboursé et vous gardez le produit » only after ecom-offre has calculated the cost of abuse.
+- Find new objections by asking « qu'est-ce qui a failli t'empêcher d'acheter ? » in the post-purchase form and having the owner read support tickets from the first two weeks.

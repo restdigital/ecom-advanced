@@ -1,48 +1,48 @@
-# Collecter les avis, marché par marché et langue par langue
+# Collecting reviews, market by market and language by language
 
-Version 0.20.0 (2026-11-29). Complète `collecte.md` (ordre de valeur des sources, légal) et `sources-avis-par-pays.md` (liste des sources de 16 marchés). Ici : GESTES concrets pour lire et copier, sans outil payant. Tout geste d'interface ci-dessous est ESTIMÉ (habitude d'opérateur, pages non rouvertes ce jour) : ouvrir la source, constater, et écrire la date dans l'en-tête du fichier d'avis. Source fermée ou derrière connexion : *inaccessible (raison)*, geste du propriétaire. Légal : `collecte.md` § 1 ter ; lecture à la main, pas de moissonnage.
+Version 0.20.0 (2026-11-29). Complements `collecte.md` (order of source value, legal) and `sources-avis-par-pays.md` (list of sources for 16 markets). Here: concrete STEPS to read and copy, with no paid tool. Every interface step below is ESTIMÉ (operator habit, pages not reopened that day): open the source, observe, and write the date in the header of the review file. Source closed or behind a login: *inaccessible (reason)*, a step for the owner. Legal: `collecte.md` § 1 ter; manual reading, no scraping.
 
-## 1. Règles de toute collecte
-- Un fichier d'avis par marché ET par langue (`avis-bruts-AAAA-MM-JJ-<pays>.md`). Verbatim jamais traduit ; la traduction va à côté, étiquetée.
-- Quotas visés en EXPRESS : 30 avis entiers, dont 10 négatifs ; en COMPLET : 100, un tiers de négatifs, 3 sources distinctes au moins. Moins de 10 négatifs : collecte élargie avant tout verdict.
-- Le produit étudié a peu d'avis : lire les 3 concurrents directs (même usage, même prix à 30 % près), et l'écrire en tête (*produits voisins*).
-- Noter pour chaque site le nombre d'avis affichés, la note moyenne, la date, et si tous les négatifs ont été lus.
+## 1. Rules for any collection
+- One review file per market AND per language (`avis-bruts-AAAA-MM-JJ-<pays>.md`). Verbatim never translated; the translation goes next to it, labelled.
+- Target quotas in EXPRESS: 30 full reviews, 10 of them negative; in COMPLET: 100, one third negative, at least 3 distinct sources. Fewer than 10 negatives: widen the collection before any verdict.
+- The studied product has few reviews: read the 3 direct competitors (same use, same price within 30 %), and write it at the top (*neighbouring products*).
+- For each site note the number of reviews displayed, the average rating, the date, and whether all negatives were read.
 
-## 2. Places de marché
-| Source | Geste (ESTIMÉ) | Piège |
+## 2. Marketplaces
+| Source | Step (ESTIMÉ) | Trap |
 |---|---|---|
-| Amazon.com (anglais US) | page produit, lien des avis, filtrer 1 à 3 étoiles, puis lire « les plus récents » ; refaire avec « achat vérifié » | produits regroupés par variantes : les avis d'une autre variante comptent comme avis du produit voisin ; avis offerts : `douteux (produit offert)` |
-| Amazon.co.uk (anglais britannique) | même geste ; vocabulaire britannique (boot, trainers, hoover) à noter dans le champ lexical | l'avis peut venir d'un autre pays de la famille Amazon : noter le site affiché |
-| Amazon.de (allemand) | même geste ; lire les avis dans la langue ; un avis traduit automatiquement est `douteux (traduction automatique)` | garder « Rezension » non traduit dans le texte copié |
-| Walmart, Target, Etsy, Otto, Allegro, Mercado Libre | filtre par note ; même quota | avis syndiqués (le même texte sur plusieurs sites) : un seul compté |
-Les marchés dans d'autres langues : même geste, lecteur de la langue obligatoire (`sources-avis-par-pays.md` § 2) ; sinon *inaccessible (langue)*.
+| Amazon.com (US English) | product page, reviews link, filter 1 to 3 stars, then read "most recent"; repeat with "verified purchase" | products grouped by variants: reviews of another variant count as neighbouring-product reviews; free-product reviews: `douteux (produit offert)` |
+| Amazon.co.uk (British English) | same step; note British vocabulary (boot, trainers, hoover) in the lexical field | the review may come from another country in the Amazon family: note the site displayed |
+| Amazon.de (German) | same step; read reviews in the language; an automatically translated review is `douteux (traduction automatique)` | keep "Rezension" untranslated in the copied text |
+| Walmart, Target, Etsy, Otto, Allegro, Mercado Libre | filter by rating; same quota | syndicated reviews (same text on several sites): count only one |
+Markets in other languages: same step, a reader of the language is mandatory (`sources-avis-par-pays.md` § 2); otherwise *inaccessible (language)*.
 
-## 3. Avis de boutique et de marque
-- Trustpilot : page de la marque, filtrer 1 à 3 étoiles, lire aussi les réponses de la marque (le délai de réponse est un fait pour le groupe livraison et service). Une marque jeune a peu d'avis : le dire.
-- Pages d'avis d'une boutique sur son propre site : `douteux (avis affiché par la marque)`, jamais seul.
+## 3. Shop and brand reviews
+- Trustpilot: the brand's page, filter 1 to 3 stars, also read the brand's replies (reply time is a fact for the delivery and service group). A young brand has few reviews: say so.
+- Review pages on a shop's own site: `douteux (avis affiché par la marque)`, never on their own.
 
 ## 4. Discussions
-- Reddit : recherche `<produit> review`, `<produit> worth it`, `<catégorie> regret` ; lire les fils entiers, copier le commentaire entier d'un auteur. Un conseil sur la catégorie sans le produit = `général`. Sous-forum cité dans la source.
-- Forums de niche (parents, auto, jardin, cuisine, sport) : même règle ; un forum = un site pour la confiance.
-- Questions et réponses d'acheteurs sur la place de marché : classe A, note INCONNUE.
+- Reddit: search `<produit> review`, `<produit> worth it`, `<catégorie> regret`; read whole threads, copy one author's whole comment. Advice about the category without the product = `général`. Subforum cited in the source.
+- Niche forums (parents, car, garden, kitchen, sport): same rule; one forum = one site for trust.
+- Buyer questions and answers on the marketplace: class A, rating INCONNUE.
 
-## 5. Vidéo courte et réseaux
-- TikTok et Instagram : commentaires sous les pubs concurrentes = classe C, comptés à part. Copier le texte, l'id de la pub, le nombre de j'aime ; ne jamais copier de nom. Questions du type « does it fit... » sont des niveaux 4 de conscience (`conscience-sophistication.md`).
-- YouTube : commentaires sous un test ou un déballage, classe C.
+## 5. Short video and social networks
+- TikTok and Instagram: comments under competitor ads = class C, counted separately. Copy the text, the ad id, the number of likes; never copy a name. Questions such as "does it fit..." are level 4 awareness (`conscience-sophistication.md`).
+- YouTube: comments under a test or an unboxing, class C.
 
-## 6. Avis d'applications et de logiciels (produit numérique ou accessoire connecté)
-- App Store et Google Play : filtrer 1 à 3 étoiles, tri « plus récents » ; noter la version de l'appli (un avis d'une version ancienne = `douteux (ancienne version)`).
-- Outils en ligne et abonnements : les plaintes de facturation et d'annulation sont le groupe `livraison et service` ; elles ne passent jamais en angle.
+## 6. App and software reviews (digital product or connected accessory)
+- App Store and Google Play: filter 1 to 3 stars, sort "most recent"; note the app version (a review of an old version = `douteux (ancienne version)`).
+- Online tools and subscriptions: billing and cancellation complaints are the `livraison et service` group; they never become an angle.
 
-## 7. Par langue : quoi chercher dans les mots
-| Marché | Mots de plainte à chercher (ESTIMÉ) | Remarque |
+## 7. By language: what to look for in the words
+| Market | Complaint words to look for (ESTIMÉ) | Note |
 |---|---|---|
-| États-Unis | `broke`, `returned`, `waste of money`, `smells`, `doesn't fit`, `slides` | vocabulaire de la peur : `scam`, `fake reviews` |
-| Royaume-Uni | `rubbish`, `fell apart`, `sent back`, `not as described` | `Royal Mail`, `Evri` : plaintes de livraison |
-| Allemagne | `Mangel`, `zurückgeschickt`, `riecht`, `Qualität` | exigence de facture, retours gratuits |
-| France | `déçu`, `renvoyé`, `arnaque`, `fuite` | voir `objections-confiance-fr.md` |
-Liste de départ, jamais une liste de preuves : seul le texte des avis lus compte.
+| United States | `broke`, `returned`, `waste of money`, `smells`, `doesn't fit`, `slides` | fear vocabulary: `scam`, `fake reviews` |
+| United Kingdom | `rubbish`, `fell apart`, `sent back`, `not as described` | `Royal Mail`, `Evri`: delivery complaints |
+| Germany | `Mangel`, `zurückgeschickt`, `riecht`, `Qualität` | demand for an invoice, free returns |
+| France | `déçu`, `renvoyé`, `arnaque`, `fuite` | see `objections-confiance-fr.md` |
+A starting list, never a list of evidence: only the text of the reviews read counts.
 
-## 8. Contrôle avant de coder
-- 30 avis entiers ? 10 négatifs ? 2 sites au moins ? Une langue ? Date de collecte dans l'en-tête ? Classes déclarées ? Aucun nom ni e-mail ?
-- Non : élargir la collecte (autre site, autre concurrent) avant de coder, sinon *BASE FAIBLE* écrit en tête.
+## 8. Check before coding
+- 30 full reviews? 10 negatives? At least 2 sites? One language? Collection date in the header? Classes declared? No name or e-mail?
+- No: widen the collection (another site, another competitor) before coding, otherwise write *BASE FAIBLE* at the top.

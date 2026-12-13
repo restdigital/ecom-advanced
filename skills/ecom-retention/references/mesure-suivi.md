@@ -1,63 +1,63 @@
-# Mesure, planchers de volume, tests d'objet et suivi
+# Measurement, volume floors, subject tests and tracking
 
-À charger pour le geste 8 du SKILL (mesure de la semaine), pour « ça marche, mes relances ? », avant de lancer un test d'objet, et chaque fois qu'un taux semble alarmant sur une petite boutique. Rédigé le 2026-11-28 (0.1.0), complété le même jour (0.1.1, recherches H et I).
+Load for step 8 of SKILL (weekly measurement), for "are my follow-ups working?", before launching a subject test, and whenever a rate looks alarming on a small store. Written on 2026-11-28 (0.1.0), completed the same day (0.1.1, researches H and I).
 
-## 1. Repères pour juger si un flow marche (jamais des cibles)
-| Repère | Valeur | Étiquette |
+## 1. Benchmarks to judge whether a flow works (never targets)
+| Benchmark | Value | Label |
 |---|---|---|
-| Paniers abandonnés, tous sites | 70 % environ (moyenne de 50 études, 2006 à 2025) | ESTIMÉ (annoncé par Baymard, page vue en résultat de recherche le 28/11/2026, tous pays) |
-| Paiements abandonnés qui ont coché la case marketing | à lire dans Shopify après 30 jours d'ouverture | INCONNU |
-| Destinataires d'un flow d'abandon qui commandent | 3 % environ | ESTIMÉ (annoncé par Klaviyo, rapport 2024, marché US) |
-| Revenu par destinataire (RPR) du panier abandonné | 3 $ environ | ESTIMÉ (annoncé par Klaviyo, rapport 2025, marché US) |
-| Chiffre d'affaires apporté par les e-mails, en part du total | 15 à 30 % ; 26 % sur 6 mois sur une boutique de 2,1 M€ | ESTIMÉ (annoncé par une formation, puis par le guide d'opérateur lu le 28/11/2026, sans preuve) ; produit d'hiver peu racheté : bas de la fourchette (HYPOTHÈSE) |
-| Messages SAV reçus, en part des commandes | sous 5 % ; signal d'alarme au-dessus de 10 % | ESTIMÉ (annoncé par le guide PDF, grille de validation, vu en image le 28/11/2026) ; jugé à partir de 30 commandes livrées dans le mois |
-Règle : une boutique neuve mesure ses 30 premiers jours, puis compare à elle-même mois après mois. Un repère sert à repérer une panne, pas à fixer un objectif.
+| Abandoned carts, all sites | about 70% (average of 50 studies, 2006 to 2025) | ESTIMÉ (announced by Baymard, page seen in a search result on 28/11/2026, all countries) |
+| Abandoned checkouts that ticked the marketing box | to read in Shopify after 30 days of opening | INCONNU |
+| Recipients of an abandonment flow who order | about 3% | ESTIMÉ (announced by Klaviyo, 2024 report, US market) |
+| Revenue per recipient (RPR) of the abandoned cart | about $3 | ESTIMÉ (announced by Klaviyo, 2025 report, US market) |
+| Revenue brought by e-mails, share of total | 15 to 30%; 26% over 6 months on a store of 2.1 M€ | ESTIMÉ (announced by a course, then by the operator guide read on 28/11/2026, without proof); winter product rarely repurchased: bottom of the range (HYPOTHÈSE) |
+| After-sales messages received, share of orders | under 5%; alarm signal above 10% | ESTIMÉ (announced by the PDF guide, validation grid, seen as an image on 28/11/2026); judged from 30 orders delivered in the month |
+Rule: a new store measures its first 30 days, then compares itself month after month. A benchmark serves to spot a breakdown, not to set a goal.
 
-**Panne à chercher** (HYPOTHÈSE, calcul : à 3 % de conversion, zéro commande sur 100 destinataires arrive moins de 5 fois sur 100) :
-- Flow d'abandon à 0 commande après 100 destinataires, ou à 0 clic après 50 : panne probable avant tout jugement de texte. Ordre de recherche : (1) le lien rouvre-t-il le bon panier sur téléphone ? (2) le déclencheur part-il (envoi d'essai, journal de l'automatisation) ? (3) l'e-mail arrive-t-il en boîte de réception (`delivrabilite.md` §6) ? (4) seulement ensuite, l'objet et l'objection traitée.
+**Breakdown to look for** (HYPOTHÈSE, calculation: at 3% conversion, zero orders out of 100 recipients happens less than 5 times in 100):
+- Abandonment flow with 0 orders after 100 recipients, or 0 clicks after 50: probable breakdown before any judgment of the text. Search order: (1) does the link reopen the right cart on phone? (2) does the trigger fire (test send, automation log)? (3) does the e-mail reach the inbox (`delivrabilite.md` §6)? (4) only then, the subject and the objection handled.
 
-## 1 bis. Attribution : revenu attribué n'est pas revenu gagné
-- Le RPR et le « CA e-mail » affichés par l'outil sont du revenu **attribué** : toute commande passée dans une fenêtre après un clic (ou une ouverture) compte pour l'e-mail. Fenêtre et modèle de Shopify Messaging et de Klaviyo : INCONNU au 28/11/2026, à lire dans les réglages de l'outil le jour du premier suivi et à écrire en tête de la section 7 (« fenêtre : N jours après clic / ouverture »). Une fenêtre qui compte les ouvertures gonfle le chiffre (ouvertures faussées, `legal-email-sms.md` §3) : régler au clic quand l'outil le permet.
-- La même commande est souvent comptée aussi par Meta (et par Google) : **jamais additionner le CA e-mail et le CA pub**. Le total vrai est celui de Shopify (rapport des ventes) ; les parts par canal se disent « attribuées par l'outil X, fenêtre Y ».
-- **Incrémental** : avant d'écrire « le flow rapporte X € », en phase C et au-dessus des planchers du §2, garder un groupe témoin (10 % des entrants du flow tirés au hasard, aucun envoi, HYPOTHÈSE d'opérateur), sur au moins 4 semaines ; revenu incrémental = revenu par entrant du groupe qui reçoit - revenu par entrant du témoin. Fonction de groupe témoin dans l'outil : INCONNU ; à défaut, une fenêtre d'arrêt du flow comparée à la même période, dite « indicatif ». Le témoin ne s'applique jamais aux transactionnels (A1, A1b, A1c, A2).
-- Avant ce test, le rendu écrit « revenu attribué » et jamais « revenu généré ».
+## 1 bis. Attribution: attributed revenue is not earned revenue
+- The RPR and "e-mail revenue" shown by the tool are **attributed** revenue: any order placed within a window after a click (or an open) counts for the e-mail. Window and model of Shopify Messaging and Klaviyo: INCONNU as of 28/11/2026, to read in the tool's settings the day of the first tracking and write at the top of section 7 ("window: N days after click / open"). A window counting opens inflates the figure (skewed opens, `legal-email-sms.md` §3): set to click when the tool allows.
+- The same order is often also counted by Meta (and Google): **never add e-mail revenue and ad revenue**. The true total is Shopify's (sales report); channel shares are said "attributed by tool X, window Y".
+- **Incremental**: before writing "the flow brings X €", in phase C and above the floors of §2, keep a control group (10% of flow entrants drawn at random, no send, operator HYPOTHÈSE), over at least 4 weeks; incremental revenue = revenue per entrant of the group that receives minus revenue per entrant of the control. Control group function in the tool: INCONNU; failing that, a window of flow shutdown compared to the same period, called "indicative". The control never applies to transactional messages (A1, A1b, A1c, A2).
+- Before this test, the output writes "attributed revenue" and never "generated revenue".
 
-## 2. Planchers de volume (aucune décision sur du bruit)
-Une seule contestation sur 20 transactions fait 5 %, une seule plainte sur 200 envois fait 0,5 % : ces taux ne veulent rien dire. Planchers (HYPOTHÈSE d'opérateur, revus à la première revue du skill), appliqués par `scripts/retention.py taux`, qui rend « VOLUME INSUFFISANT » à la place de ROUGE ou ALERTE :
-| Indicateur | Sous le plancher, on juge... | Plancher pour juger en taux |
+## 2. Volume floors (no decision on noise)
+A single dispute out of 20 transactions makes 5%, a single complaint out of 200 sends makes 0.5%: these rates mean nothing. Floors (operator HYPOTHÈSE, reviewed at the skill's first review), applied by `scripts/retention.py taux`, which returns "VOLUME INSUFFISANT" instead of ROUGE or ALERTE:
+| Indicator | Under the floor, judge... | Floor to judge as a rate |
 |---|---|---|
-| Contestations bancaires | une par une : cause, échanges SAV, suivi, descripteur | 3 contestations ET 100 transactions par carte sur la période ; en dessous de l'un des deux, une par une, quel que soit le taux |
-| Plaintes (spam) | en nombre par envoi : 1 = lire la cause, 2 = ALERTE, 3 = arrêt des campagnes | 1 000 envois |
-| Désinscriptions | en nombre par envoi : 3 = ALERTE, 6 = arrêt | 1 000 envois |
-| Rebonds durs | en nombre par envoi : 10 = ALERTE, 20 = arrêt | 1 000 envois |
-| Retours | commande par commande (cause notée) | 30 commandes livrées dans le mois |
-| Test d'objet | pas de test (§3) | 1 000 destinataires par variante |
-Sous le plancher, chaque événement reste écrit dans le suivi avec sa cause : c'est ce qui fera voir une série avant le taux.
+| Bank disputes | one by one: cause, after-sales exchanges, tracking, descriptor | 3 disputes AND 100 card transactions in the period; under either, one by one, whatever the rate |
+| Complaints (spam) | in number per send: 1 = read the cause, 2 = ALERTE, 3 = stop campaigns | 1,000 sends |
+| Unsubscribes | in number per send: 3 = ALERTE, 6 = stop | 1,000 sends |
+| Hard bounces | in number per send: 10 = ALERTE, 20 = stop | 1,000 sends |
+| Returns | order by order (cause noted) | 30 orders delivered in the month |
+| Subject test | no test (§3) | 1,000 recipients per variant |
+Under the floor, each event is still written in the tracking with its cause: that is what will reveal a series before the rate.
 
-## 3. Test d'objet : protocole
-1. **Seulement sur une campagne** d'au moins 1 000 destinataires par variante (HYPOTHÈSE). Une seule variable (l'objet), le même aperçu, la même heure d'envoi, répartition au hasard faite par l'outil.
-2. **Lecture** : au clic d'abord, puis à la commande. À 6 % de clics, 1 000 par variante ne départagent qu'un écart d'environ 3 points ; pour 2 points il faut environ 2 500 par variante (ESTIMÉ, calcul de taille d'échantillon, seuil de 95 %, puissance de 80 %). Écart plus petit que ce qui se lit : on garde l'objet le plus clair et on note « non départagé ». À la commande, c'est pire : à 3 % de destinataires qui commandent, 1 000 par variante ne voient qu'un écart d'environ 2,2 points (70 % relatif) et 10 000 par variante environ 0,7 point (23 %). Calcul fait le 28/11/2026, formule n ≈ 16 p(1-p) / d², même seuil et même puissance. Règle : avant tout test, écrire l'écart que le volume attendu permet de voir ; s'il dépasse l'écart espéré, le test est déclaré « indicatif » et ne décide rien.
-3. **Dans un flow, ou sous ce volume** : pas de test. On garde l'objet le plus clair ; on le change seulement si, après 4 semaines, les clics du flow sont nettement sous ceux des autres flows de la boutique. Que Shopify Messaging sache tester un objet dans un flow : INCONNU au 28/11/2026.
-4. Les deux objets restent livrés pour chaque e-mail, le second marqué « à tester quand le volume le permet ».
-Erreur de débutant : déclarer un « gagnant » sur 100 envois. Le hasard seul crée des écarts de plusieurs points à ce volume.
+## 3. Subject test: protocol
+1. **Only on a campaign** of at least 1,000 recipients per variant (HYPOTHÈSE). A single variable (the subject), same preview, same send time, random split done by the tool.
+2. **Reading**: on clicks first, then on orders. At 6% clicks, 1,000 per variant only separate a gap of about 3 points; for 2 points about 2,500 per variant are needed (ESTIMÉ, sample size calculation, 95% threshold, 80% power). Gap smaller than what can be read: keep the clearest subject and note "not separated". On orders it is worse: at 3% of recipients ordering, 1,000 per variant only see a gap of about 2.2 points (70% relative) and 10,000 per variant about 0.7 point (23%). Calculation done on 28/11/2026, formula n ≈ 16 p(1-p) / d², same threshold and same power. Rule: before any test, write the gap the expected volume allows you to see; if it exceeds the hoped gap, the test is declared "indicative" and decides nothing.
+3. **In a flow, or under this volume**: no test. Keep the clearest subject; change it only if, after 4 weeks, the flow's clicks are clearly under those of the store's other flows. Whether Shopify Messaging can test a subject in a flow: INCONNU as of 28/11/2026.
+4. Both subjects are still delivered for each e-mail, the second marked "to test when volume allows".
+Beginner's mistake: declaring a "winner" on 100 sends. Chance alone creates gaps of several points at this volume.
 
-## 4. Suivi chaque semaine (section 7 du dernier RETENTION-*.md)
-Le suivi vit dans la section « 7. Suivi » du `strategie/RETENTION-AAAA-MM-JJ.md` le plus récent ; `strategie/SUIVI-PUBS.md` appartient à ecom-ads et n'est pas réécrit (contrat de lecture). Une ligne par flow et par semaine, chaque lundi :
+## 4. Weekly tracking (section 7 of the last RETENTION-*.md)
+Tracking lives in section "7. Suivi" of the most recent `strategie/RETENTION-AAAA-MM-JJ.md`; `strategie/SUIVI-PUBS.md` belongs to ecom-ads and is not rewritten (read contract). One line per flow per week, every Monday:
 `flow | semaine (AAAA-Sxx) | destinataires | clics | commandes | CA attribué € | RPR attribué € | désinscriptions | plaintes | rebonds durs | état (script) | geste décidé`
-Puis une ligne par semaine pour les délais réels (`execution-shopify.md` §2 bis) : `semaine | commandes livrées | paiement vers premier scan (médiane, pire) | premier scan vers livraison (médiane, pire) | écart au délai affiché`. Un pire délai mesuré au-dessus du délai affiché deux semaines de suite = délai de la page et d'OFFRE.md à corriger (ecom-offre, ecom-page-produit) avant toute nouvelle hausse de budget pub (HYPOTHÈSE d'opérateur).
-En tête de la section : outil, fenêtre d'attribution lue (§1 bis), date de lecture.
-Puis une ligne par mois pour le SAV : messages reçus et leur part des commandes (§1), contestations du mois et de la cohorte (§5 de `sav-retours-litiges.md`), litiges PayPal, retours, avis de 1 à 3 étoiles et leur cause, causes notées.
-**Pub qui monte d'un palier = SAV qui monte** : ecom-ads monte le budget par paliers (repère d'auteur lu le 28/11/2026 : 50, 100, 150, 200 €/jour puis plus, ESTIMÉ ; plafond du propriétaire en premier). Avant chaque palier, l'agent relit la dernière ligne SAV et délais : messages SAV au-dessus de 10 % des commandes, pire délai au-dessus du délai affiché, ou contestations au-dessus de l'alerte (au-dessus des planchers) = « palier déconseillé » écrit dans le RETENTION, avec la cause ; la décision reste au propriétaire et à ecom-ads (HYPOTHÈSE d'opérateur).
+Then one line per week for real delays (`execution-shopify.md` §2 bis): `semaine | commandes livrées | paiement vers premier scan (médiane, pire) | premier scan vers livraison (médiane, pire) | écart au délai affiché`. A worst measured delay above the displayed delay two weeks in a row = delay on the page and in OFFRE.md to correct (ecom-offre, ecom-page-produit) before any new ad budget increase (operator HYPOTHÈSE).
+At the top of the section: tool, attribution window read (§1 bis), reading date.
+Then one line per month for after-sales: messages received and their share of orders (§1), disputes of the month and of the cohort (§5 of `sav-retours-litiges.md`), PayPal disputes, returns, 1 to 3 star reviews and their cause, noted causes.
+**Ad moving up a step = after-sales going up**: ecom-ads raises the budget by steps (author benchmark read on 28/11/2026: 50, 100, 150, 200 €/day then more, ESTIMÉ; owner's ceiling first). Before each step, the agent rereads the last after-sales and delays line: after-sales messages above 10% of orders, worst delay above the displayed delay, or disputes above the alert (above the floors) = "palier déconseillé" (step not advised) written in the RETENTION, with the cause; the decision remains the owner's and ecom-ads' (operator HYPOTHÈSE).
 
-## 5. Calibrage : chaque seuil HYPOTHÈSE a son remplaçant
-Aucun seuil de ce skill n'est encore mesuré sur une vente (0.x, règle commune 8). À la revue obligatoire après la première saison, chaque ligne ci-dessous est remplacée par la valeur lue, ou gardée avec la raison écrite :
-| Seuil (HYPOTHÈSE) | Où | Remplacé par |
+## 5. Calibration: each HYPOTHÈSE threshold has its replacement
+No threshold of this skill is yet measured on a sale (0.x, common rule 8). At the mandatory review after the first season, each line below is replaced by the value read, or kept with the reason written:
+| Threshold (HYPOTHÈSE) | Where | Replaced by |
 |---|---|---|
-| Phase B à 10 commandes | SKILL §3.2 | nombre de commandes à partir duquel les flows d'abandon ont eu au moins 100 destinataires |
-| Campagnes dès 200 contacts, B5 dès 500 abonnés | SKILL §4, `campagnes-segments.md` §1 | clics et commandes des premières campagnes rapportés au temps passé |
-| Planchers : 3 contestations et 100 transactions, 1 000 envois, 30 commandes livrées | §2 | inchangés tant que le volume ne les dépasse pas ; revus avec un professionnel du paiement au premier dépassement |
-| Alerte contestations 0,5 %, gel à 1 % | `sav-retours-litiges.md` §5 | taux de cohorte de la saison et message éventuel du prestataire |
-| 30 VIP, 300 clients pour la fidélité, 100 clients et 6 mois pour monter le CPA sur la LTV | `flows-email.md` C3, `ltv-fidelite.md` §1 et §4 | cohorte réelle à 6 et 12 mois |
-| SMS dès 100 commandes, 1 % de commandes récupérées | `sms.md` §3 | taux de paiement abandonné mesuré et prix du SMS du jour |
-| Délais de relance (1 h, 25 h, 60 h ; avis à J+5) | `flows-email.md` §3 | clics et commandes par e-mail du flow, au-dessus des planchers |
-| Réponse SAV sous 24 h, client qui écrit à sa banque après 48 h | SKILL §1.8 | délai réel entre le premier message et les contestations reçues | Un nouveau RETENTION daté reprend le suivi de l'ancien en tête de sa section 7, sans le recopier en entier : il cite la date du fichier précédent.
+| Phase B at 10 orders | SKILL §3.2 | number of orders from which abandonment flows had at least 100 recipients |
+| Campaigns from 200 contacts, B5 from 500 subscribers | SKILL §4, `campagnes-segments.md` §1 | clicks and orders of the first campaigns related to time spent |
+| Floors: 3 disputes and 100 transactions, 1,000 sends, 30 delivered orders | §2 | unchanged as long as volume does not exceed them; reviewed with a payment professional at the first exceedance |
+| Dispute alert 0.5%, freeze at 1% | `sav-retours-litiges.md` §5 | season's cohort rate and any provider message |
+| 30 VIP, 300 customers for loyalty, 100 customers and 6 months to raise CPA on LTV | `flows-email.md` C3, `ltv-fidelite.md` §1 and §4 | real cohort at 6 and 12 months |
+| SMS from 100 orders, 1% of orders recovered | `sms.md` §3 | measured abandoned payment rate and SMS price of the day |
+| Follow-up delays (1 h, 25 h, 60 h; review at D+5) | `flows-email.md` §3 | clicks and orders per e-mail of the flow, above the floors |
+| After-sales answer within 24 h, customer writing to their bank after 48 h | SKILL §1.8 | real delay between the first message and the disputes received | A new dated RETENTION takes up the old one's tracking at the top of its section 7, without copying it entirely: it cites the date of the previous file.

@@ -1,72 +1,72 @@
-Version 0.7.0, 2026-11-29. La méthode de nom EXÉCUTABLE : 9 étapes dans l'ordre, chacune avec son geste, sa porte de sortie et le fichier où on l'écrit, puis la table de disponibilité par région. Elle complète (sans la répéter) `nom-de-marque.md` (critères et pièges) et `verification-depot.md` (protocole des proches, outils, coûts). Les durées sont des HYPOTHÈSES d'opérateur. Noms d'exemple : FICTIFS, non vérifiés. À charger pour « trouve un nom de marque », « ce nom est libre ? », et au geste 2 à 4 du SKILL.
+Version 0.7.0, 2026-11-29. The EXECUTABLE naming method: 9 steps in order, each with its action, its exit gate and the file where it is written, then the availability table by region. It complements (without repeating) `nom-de-marque.md` (criteria and traps) and `verification-depot.md` (protocol for near matches, tools, costs). Durations are operator HYPOTHÈSES. Example names: FICTIONAL, not verified. Load for « trouve un nom de marque », « ce nom est libre ? », and at steps 2 to 4 of the SKILL.
 
-## 1. Les 9 étapes
-| # | Geste | Porte de sortie | Écrit dans | Durée |
+## 1. The 9 steps
+| # | Action | Exit gate | Written in | Duration |
 |---|---|---|---|---|
-| 1 | Poser le brief : produit (mot du client), cible et ton (étude de cible sections 2 et 6, `ton-de-marque.md`), marchés vendus ET prévus dans 2 ans, langues, canal de lancement | brief de 5 lignes ; marché absent = question au propriétaire, jamais « France » | MARQUE.md §0 | 15 min |
-| 2 | Fixer les mots-sources : 5 à 10 mots d'usage, de geste, d'émotion, de son (jamais le mot qui décrit la catégorie, il est banni) | liste datée | brouillon de MARQUE.md §2 | 15 min |
-| 3 | Produire 40 à 60 candidats avec les 8 procédés du §2 | au moins 40, sinon on continue (`nom-de-marque.md` §4) | idem | 40 min |
-| 4 | Filtre éclair : `python scripts/controle_marque.py --nom <liste>` (critères 1 à 3), puis critères 4 à 8 à la main (`nom-de-marque.md` §2) | 5 à 8 survivants, chaque chute avec sa raison en une ligne | idem | 20 min |
-| 5 | Noter les survivants avec la grille du §3 | les 3 à 5 meilleurs notes | idem | 10 min |
-| 6 | Test de disponibilité par région (§4), du plus tueur au moins tueur : marques, usage réel, domaine, réseaux. Une recherche qui envoie le nom du projet dehors = accord du propriétaire d'abord (interdit de l'agent) | par candidat : « libre », « réserve » (avis d'un conseil) ou « écarté », chaque étape datée | MARQUE.md §3 | 1 à 2 h |
-| 7 | Test des 5 personnes (`nom-de-marque.md` §5) : le propriétaire le fait, l'agent prépare la feuille | 4 sur 5 écrivent juste, aucun mot gênant cité 2 fois | MARQUE.md §2 | 30 min |
-| 8 | Réserver le jour du choix : pseudos, .com et extension du marché (accord par dépense, geste du propriétaire) | « à réserver, accord demandé le <date> » ou réservé | MARQUE.md §11 | 15 min |
-| 9 | Décider : le retenu + 2 réserves, la raison de chaque chute, le coût d'un changement de nom si le nom est déjà en ligne | verdict en une phrase en tête de MARQUE.md | MARQUE.md verdict | 10 min |
-Total ~3 h 30 pour un nom neuf. Le piège d'ancien : s'attacher avant l'étape 6. Un nom n'existe pas avant ses 5 étapes de vérification.
+| 1 | Set the brief: product (customer's word), target and tone (target study sections 2 and 6, `ton-de-marque.md`), markets sold AND planned within 2 years, languages, launch channel | 5-line brief; missing market = ask the owner, never "France" | MARQUE.md §0 | 15 min |
+| 2 | Fix the source words: 5 to 10 words of use, gesture, emotion, sound (never the word that describes the category, it is banned) | dated list | draft of MARQUE.md §2 | 15 min |
+| 3 | Produce 40 to 60 candidates with the 8 processes of §2 | at least 40, otherwise continue (`nom-de-marque.md` §4) | same | 40 min |
+| 4 | Flash filter: `python scripts/controle_marque.py --nom <liste>` (criteria 1 to 3), then criteria 4 to 8 by hand (`nom-de-marque.md` §2) | 5 to 8 survivors, each drop with its reason in one line | same | 20 min |
+| 5 | Score the survivors with the grid of §3 | the 3 to 5 best scores | same | 10 min |
+| 6 | Availability test by region (§4), from most to least deadly: trademarks, real use, domain, social networks. A search that sends the project name outside = owner's agreement first (forbidden to the agent) | per candidate: "free", "reserve" (advice of counsel) or "rejected", each step dated | MARQUE.md §3 | 1 to 2 h |
+| 7 | 5-person test (`nom-de-marque.md` §5): the owner runs it, the agent prepares the sheet | 4 out of 5 spell it right, no awkward word cited twice | MARQUE.md §2 | 30 min |
+| 8 | Reserve on the day of the choice: handles, .com and market extension (agreement per expense, owner's action) | « à réserver, accord demandé le <date> » or reserved | MARQUE.md §11 | 15 min |
+| 9 | Decide: the chosen one + 2 reserves, the reason for each drop, the cost of a name change if the name is already live | one-sentence verdict at the top of MARQUE.md | MARQUE.md verdict | 10 min |
+Total ~3 h 30 for a new name. The veteran's trap: getting attached before step 6. A name does not exist before its 5 verification stages.
 
-## 2. Les 8 procédés de création (avec un exemple FICTIF chacun)
-1. **Coller deux racines** : « pli » + « ixo » donne « Plixo » (gourde pliable). Piège : le résultat évoque le produit de trop près si les deux racines sont descriptives.
-2. **Couper un mot** : « lumière » devient « Lumo ». Piège : la coupe peut donner un mot vulgaire dans une autre langue.
-3. **Changer une lettre** : « brume » en « bruma ». Piège : une lettre de différence d'une marque connue = confusion probable, pas une protection (`nom-de-marque.md` §6).
-4. **Emprunter un mot court d'une langue voisine** : « verda » (vert). Piège : un sens gênant pour un natif ; faire relire (`marches.md` §3).
-5. **Onomatopée ou son d'usage** : « Mouno » pour un animal. Piège : un son qui s'écrit de deux façons.
-6. **Verbe tronqué d'un geste** : « Offri » pour offrir. Piège : trop proche d'un mot descriptif (non déposable).
-7. **Nom propre inventé** (prénom plausible) : « Alba », « Tavea ». Piège : fréquent, donc souvent déjà déposé ; vérification plus longue.
-8. **Mot arbitraire** (vrai mot sans lien avec le produit) : « Atlas » pour des bougies. Piège : demande plus de pub pour créer le lien (`nom-de-marque.md` §3).
-Mélanger au moins 4 procédés ; une liste faite d'un seul procédé donne des noms qui se ressemblent et tombent ensemble au même conflit.
+## 2. The 8 creation processes (with a FICTIONAL example each)
+1. **Glue two roots**: "pli" + "ixo" gives "Plixo" (foldable bottle). Trap: the result evokes the product too closely if both roots are descriptive.
+2. **Cut a word**: "lumière" becomes "Lumo". Trap: the cut can give a vulgar word in another language.
+3. **Change a letter**: "brume" into "bruma". Trap: one letter's difference from a known brand = probable confusion, not protection (`nom-de-marque.md` §6).
+4. **Borrow a short word from a neighbouring language**: "verda" (green). Trap: an awkward meaning for a native speaker; have it reread (`marches.md` §3).
+5. **Onomatopoeia or sound of use**: "Mouno" for an animal. Trap: a sound that can be spelled two ways.
+6. **Truncated verb of a gesture**: "Offri" for offrir. Trap: too close to a descriptive word (cannot be registered).
+7. **Invented proper name** (plausible first name): "Alba", "Tavea". Trap: common, therefore often already registered; longer verification.
+8. **Arbitrary word** (real word unrelated to the product): "Atlas" for candles. Trap: needs more advertising to create the link (`nom-de-marque.md` §3).
+Mix at least 4 processes; a list made with a single process gives names that resemble each other and all fall together to the same conflict.
 
-## 3. Grille de notation (0, 1 ou 2 par ligne, 20 points ; élimination d'abord, notes ensuite)
-| Critère | 2 | 1 | 0 |
+## 3. Scoring grid (0, 1 or 2 per row, 20 points; elimination first, scores after)
+| Criterion | 2 | 1 | 0 |
 |---|---|---|---|
-| Oreille : une seule façon de l'écrire | 5 personnes sur 5 | 4 sur 5 | 3 ou moins |
-| Longueur et syllabes | 4 à 8 lettres, 1 à 3 syllabes | 9 lettres ou 4 syllabes | davantage |
-| Sens dans les langues du marché | neutre ou positif partout | un doute à faire relire | sens gênant (éliminatoire) |
-| Distinctivité (`nom-de-marque.md` §3) | inventé ou arbitraire | évocateur | descriptif (éliminatoire) |
-| Gamme (2e et 3e produit) | couvre la niche entière | une réserve | enferme un produit |
-| Domaine et pseudos | .com et pseudo libres | une variante libre | aucun libre (éliminatoire si .com exploité dans la niche) |
-| Distance d'une marque connue de la catégorie | aucune ressemblance | ressemblance lointaine | proche (éliminatoire) |
-| Prononciation en vidéo | claire | une hésitation | confuse |
-| Logo possible à 32 px | wordmark court lisible | long mais lisible | illisible |
-| Accord avec le ton de MARQUE.md §7 | évident | neutre | contradictoire |
-Garder les 3 à 5 meilleurs ; deux candidats à moins de 2 points d'écart : le test des 5 personnes tranche. Une note n'est jamais une vérification : un 20 sur 20 peut tomber à l'étape 6.
+| Ear: only one way to spell it | 5 people out of 5 | 4 out of 5 | 3 or fewer |
+| Length and syllables | 4 to 8 letters, 1 to 3 syllables | 9 letters or 4 syllables | more |
+| Meaning in the market's languages | neutral or positive everywhere | one doubt to have reread | awkward meaning (eliminatory) |
+| Distinctiveness (`nom-de-marque.md` §3) | invented or arbitrary | suggestive | descriptive (eliminatory) |
+| Range (2nd and 3rd product) | covers the whole niche | one reservation | locks into one product |
+| Domain and handles | .com and handle free | a variant free | none free (eliminatory if .com is used in the niche) |
+| Distance from a known brand in the category | no resemblance | distant resemblance | close (eliminatory) |
+| Pronunciation on video | clear | one hesitation | confused |
+| Logo possible at 32 px | short readable wordmark | long but readable | unreadable |
+| Fit with the tone of MARQUE.md §7 | obvious | neutral | contradictory |
+Keep the 3 to 5 best; two candidates less than 2 points apart: the 5-person test decides. A score is never a verification: a 20 out of 20 can fall at step 6.
 
-## 4. Disponibilité par région (le test de l'étape 6)
-Ordre de lecture : les registres des marchés où la boutique vend maintenant, puis ceux des 2 ans. Pour chaque ligne : la requête du protocole des proches (`verification-depot.md` §1 bis : identique, racine avec joker, 3 phonétiques, traduction), la capture datée, le numéro et le titulaire des marques retenues lus sur le registre officiel, jamais sur un miroir.
-| Région | Où chercher | Particularité du test | Élimine | Après accord ? |
+## 4. Availability by region (the test of step 6)
+Reading order: the registries of the markets where the shop sells now, then those of the 2 years. For each row: the near-match query protocol (`verification-depot.md` §1 bis: identical, root with wildcard, 3 phonetic variants, translation), the dated screenshot, the number and owner of the marks kept, read on the official registry, never on a mirror.
+| Region | Where to search | Particularity of the test | Eliminates | After agreement? |
 |---|---|---|---|---|
-| France | base de l'INPI, annuaire des entreprises | premier déposé ; l'INPI ne contrôle pas les antériorités au dépôt | marque identique ou proche pour des produits similaires ; société ou enseigne antérieure | oui si le nom est celui du projet |
-| Union européenne | eSearch plus de l'EUIPO, TMview ; TMclass pour la classe | une marque de l'UE vaut dans tous les États ; une opposition dans un seul pays suffit à la bloquer | idem, et marque nationale d'un pays voisin | oui |
-| Royaume-Uni | recherche de marques de l'office britannique (UKIPO) ; Companies House pour les sociétés | séparé de l'UE depuis le Brexit | marque britannique proche ; société du même nom | oui |
-| États-Unis | Trademark Search et TSDR (USPTO) ; registre d'État de la LLC | aucune marque n'est « libre » parce que non déposée : des droits naissent de l'usage ; recherche aussi sur Amazon, Etsy, Google | marque proche en vigueur ou en cours ; usage réel sans dépôt ; conseil américain obligatoire pour un déposant étranger (`marque-us.md`) | oui |
-| Canada | base des marques du CIPO ; registre provincial des noms | français ET anglais à relire | marque proche ; sens en français québécois | oui |
-| Australie, Nouvelle-Zélande | recherche de marques d'IP Australia, base d'IPONZ | premier déposé | idem | oui |
-| Suisse | registre de l'IGE | hors UE : un dépôt UE ne couvre pas | idem | oui |
-| Golfe, Amérique latine, Asie | offices nationaux ; base mondiale de l'OMPI (Global Brand Database) pour un premier tri | translittération (arabe, chinois) : le sens et la sonorité à faire relire par un natif ; la Chine dépose avant le propriétaire (piratage de marque, `marches.md` §2) | INCONNU pour la plupart : dire « non couvert », ne jamais conclure | oui |
-| Partout | domaine (.com + extension du marché) via un registraire, ICANN Lookup ; pseudos TikTok, Instagram, Facebook, YouTube, Pinterest, un par un à la main | un outil de pseudos n'est pas une vérification de marque | .com exploité dans la niche ; pseudo pris sur le réseau principal du lancement | non pour la consultation, oui pour la réservation |
-Règle de rédaction : chaque ligne du tableau devient une ligne datée de MARQUE.md §3 (outil, requête, date, résultat, qui). « Pas fait » reste « pas fait ». « Libre » est un mot interdit sans les étapes datées (« aucune marque proche trouvée par requête X du <date> » est le seul énoncé permis).
+| France | INPI database, company directory | first to file; INPI does not check prior rights at filing | identical or close mark for similar products; earlier company or trading name | yes if the name is the project's |
+| European Union | EUIPO eSearch plus, TMview; TMclass for the class | an EU mark is valid in all states; an opposition in a single country is enough to block it | same, and national mark of a neighbouring country | yes |
+| United Kingdom | British office trademark search (UKIPO); Companies House for companies | separate from the EU since Brexit | close British mark; company with the same name | yes |
+| United States | Trademark Search and TSDR (USPTO); state registry of the LLC | no mark is "free" just because it is unregistered: rights arise from use; also search Amazon, Etsy, Google | close mark in force or pending; real use without filing; US counsel mandatory for a foreign applicant (`marque-us.md`) | yes |
+| Canada | CIPO trademark database; provincial name registry | reread French AND English | close mark; meaning in Quebec French | yes |
+| Australia, New Zealand | IP Australia trademark search, IPONZ database | first to file | same | yes |
+| Switzerland | IGE registry | outside the EU: an EU filing does not cover it | same | yes |
+| Gulf, Latin America, Asia | national offices; WIPO global database (Global Brand Database) for a first sort | transliteration (Arabic, Chinese): meaning and sound to be reread by a native speaker; in China others file before the owner (trademark squatting, `marches.md` §2) | INCONNU for most: say "not covered", never conclude | yes |
+| Everywhere | domain (.com + market extension) via a registrar, ICANN Lookup; TikTok, Instagram, Facebook, YouTube, Pinterest handles, one by one by hand | a handle tool is not a trademark check | .com used in the niche; handle taken on the launch's main network | no for consultation, yes for reservation |
+Writing rule: each row of the table becomes a dated row of MARQUE.md §3 (tool, query, date, result, who). « Pas fait » stays « pas fait ». "Free" is a forbidden word without the dated steps (« aucune marque proche trouvée par requête X du <date> » is the only statement allowed).
 
-## 5. Fiche de candidat (à remplir pour chaque nom gardé)
-| Champ | Contenu |
+## 5. Candidate sheet (to fill for each name kept)
+| Field | Content |
 |---|---|
-| Nom, procédé, mot du produit devant | |
-| Critères 1 à 8 (script + main) | |
-| Note sur 20 (§3) | |
-| Marques proches par région (numéro, titulaire, classe, date de lecture) | |
-| Usage réel (Google, Amazon, Etsy, TikTok Shop) | |
-| Domaine et pseudos : état au <date> | |
-| Test des 5 personnes : date, résultat, mots associés | |
-| Coût d'un changement de nom si déjà en ligne (domaine, pseudos, descripteur, pixel) | |
-| Verdict : retenu, réserve vérifiée, écarté + raison | |
+| Name, process, product word in front | |
+| Criteria 1 to 8 (script + hand) | |
+| Score out of 20 (§3) | |
+| Close marks by region (number, owner, class, reading date) | |
+| Real use (Google, Amazon, Etsy, TikTok Shop) | |
+| Domain and handles: status on <date> | |
+| 5-person test: date, result, associated words | |
+| Cost of a name change if already live (domain, handles, descriptor, pixel) | |
+| Verdict: kept, verified reserve, rejected + reason | |
 
-## 6. Cas d'école (FICTIF, 5 lignes)
-Boutique de gamelles anti-glouton pour chiens, vente US et UK. Mots-sources : manger, lent, grain, patte, tour. 52 candidats par 6 procédés. Filtre éclair : « Mouno » passe, « GamelleLente » tombe (descriptif, 12 lettres), « Tour-Pat » tombe (tiret), « Pawz » passe le script mais tombe à la main (orthographe d'oreille, deux façons). 5 survivants notés ; 3 vérifiés aux États-Unis (Trademark Search puis TSDR, accord demandé), au Royaume-Uni (recherche UKIPO) et sur .com ; 1 écarté par une marque proche en classe 31. Retenu : le mieux noté qui passe les 3 régions et le test des 5 personnes ; les deux autres restent en réserve vérifiée.
+## 6. Textbook case (FICTIONAL, 5 lines)
+Shop of slow-feeder bowls for dogs, US and UK sales. Source words: manger, lent, grain, patte, tour. 52 candidates via 6 processes. Flash filter: "Mouno" passes, "GamelleLente" falls (descriptive, 12 letters), "Tour-Pat" falls (hyphen), "Pawz" passes the script but falls by hand (ear spelling, two ways). 5 survivors scored; 3 verified in the United States (Trademark Search then TSDR, agreement requested), the United Kingdom (UKIPO search) and on .com; 1 rejected for a close mark in class 31. Chosen: the best-scored one that passes the 3 regions and the 5-person test; the other two remain as verified reserves.

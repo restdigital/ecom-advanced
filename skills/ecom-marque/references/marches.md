@@ -1,67 +1,67 @@
-Version 0.6.0, 2026-11-28. À charger dès que la marque se vend, ou se vendra, hors du pays où le dépôt est pensé : `verification-depot.md` (INPI, EUIPO) et `marque-us.md` existent, ce fichier les complète par les autres régions et par la langue, le ton, la loi d'étiquetage et le statut du titulaire. Marché, langue, devise, statut, fournisseur : lus dans le projet, jamais « France » par défaut ; rien d'écrit : poser la question ou présenter les options (§1). Atlas général : `expert-ecom/references/marches-monde.md` (autre agent ; absent : le dire). Étiquettes : VÉRIFIÉ seulement pour une page ouverte ce jour ; les montants et délais d'offices ci-dessous sont ESTIMÉ (connaissance d'opérateur, à rouvrir sur le site de l'office avant tout dépôt). L'agent ne dépose rien, ne paie rien : il prépare la liste et le dossier, le propriétaire fait le geste.
+Version 0.6.0, 2026-11-28. Load as soon as the brand sells, or will sell, outside the country the registration is planned for: `verification-depot.md` (INPI, EUIPO) and `marque-us.md` exist, this file completes them with other regions and with language, tone, labelling law and the holder's status. Market, language, currency, status, supplier: read in the project, never "France" by default; nothing written: ask the question or present the options (§1). General atlas: `expert-ecom/references/marches-monde.md` (another agent; absent: say so). Labels: VÉRIFIÉ only for a page opened that day; office fees and delays below are ESTIMÉ (operator knowledge, to reopen on the office's site before any filing). The agent files nothing, pays nothing: it prepares the list and the file, the owner performs the act.
 
-# La marque selon le marché
+# The brand by market
 
-## 1. Question d'entrée
-« Dans quels pays la marque vend-elle, et lesquels viendront dans deux ans ? » : une marque déposée seulement dans un pays n'existe pas ailleurs ; le premier déposant l'emporte dans la plupart des systèmes (« premier déposé » : Chine, UE, Royaume-Uni...) alors qu'aux États-Unis c'est l'usage qui fonde le droit, avec le dépôt qui le prouve. Options à présenter : un pays maintenant (coût minimal) ; le pays de vente + l'UE ou les États-Unis quand 3 mois de ventes existent ; un dépôt international par le système de Madrid (OMPI) à partir d'un premier dépôt national, pour désigner plusieurs pays (taxe de base + taxe par pays désigné : ESTIMÉ). Priorité : où se fait la vente et où se trouve le fournisseur (§5).
+## 1. Entry question
+"In which countries does the brand sell, and which will come within two years?": a brand registered only in one country does not exist elsewhere; the first filer wins in most systems ("first to file": China, EU, United Kingdom...) whereas in the United States use founds the right, with the filing that proves it. Options to present: one country now (minimal cost); the sales country + the EU or the United States when 3 months of sales exist; an international filing through the Madrid system (WIPO) from a first national filing, to designate several countries (base fee + fee per designated country: ESTIMÉ). Priority: where the sale happens and where the supplier is (§5).
 
-## 2. Où et comment déposer (régions, ESTIMÉ, montants lus dans des résultats de recherche du 2026-11-28, pages des offices non rouvertes ; chaque ligne à rouvrir sur le site de l'office avant le geste, revérifier le 2027-05-28)
-| Région | Office | Principe | Ordre de grandeur d'un dépôt (ESTIMÉ) | Particularités |
+## 2. Where and how to file (regions, ESTIMÉ, amounts read in search results of 2026-11-28, office pages not reopened; each line to reopen on the office's site before the act, re-verify on 2027-05-28)
+| Region | Office | Principle | Order of magnitude of a filing (ESTIMÉ) | Particularities |
 |---|---|---|---|---|
-| France | INPI | premier déposé ; classes de Nice | 190 € pour une classe, en ligne | opposition par un tiers ; voir `verification-depot.md` (opposition 400 € + 150 €, 2 mois : déjà lu) |
-| Union européenne | EUIPO | marque de l'UE valable dans tous les États membres, une opposition dans un seul pays peut la bloquer | 850 € pour une classe, +50 € la 2e, +150 € les suivantes | opposition de 3 mois après publication (voir `verification-depot.md` §4) |
-| Royaume-Uni | UKIPO | marque britannique séparée depuis le Brexit | environ 170 £ pour une classe | la marque de l'UE ne couvre pas le Royaume-Uni |
-| États-Unis | USPTO | droit d'usage, dépôt en usage réel ou en intention d'usage ; examinateur qui refuse pour risque de confusion | environ 350 $ par classe | un déposant résidant hors des États-Unis doit être représenté par un avocat américain (règle USPTO depuis 2019 : ESTIMÉ) ; détails `marque-us.md` |
-| Canada | CIPO | depuis 2019, usage non exigé avant le dépôt | environ 450 CAD pour une classe | français et anglais pour la description |
-| Australie | IP Australia | premier déposé | environ 250 à 400 AUD par classe | |
-| Nouvelle-Zélande | IPONZ | idem | environ 150 à 250 NZD par classe | |
-| Suisse | IGE | premier déposé | environ 550 CHF jusqu'à trois classes | hors UE : un dépôt UE ne couvre pas |
-| Golfe | offices nationaux (Émirats, Arabie saoudite...) | dépôts séparés par pays ; langue arabe pour la version locale | INCONNU | arabe (translittération) à vérifier avec un conseil local |
-| Amérique latine | offices nationaux (Brésil INPI, Mexique IMPI) | premier déposé, délais longs | INCONNU | portugais ou espagnol local |
-| Chine (fournisseur) | CNIPA | premier déposé ; des tiers déposent les marques occidentales avant leurs propriétaires | INCONNU | si le fournisseur est en Chine, un dépôt chinois bloque le piratage de marque : à décider avec le propriétaire |
-Classes de Nice utiles en boutique : 3 cosmétiques, 5 compléments et produits d'hygiène, 9 appareils électroniques, 12 véhicules et pièces, 14 bijoux, 18 maroquinerie et articles pour animaux, 20 mobilier, 21 ustensiles de cuisine, 24 textiles maison, 25 vêtements, 28 jouets et articles de sport, 35 vente au détail en ligne (classe qui couvre le service de boutique). Une marque de boutique multiproduit : classe 35 + les classes des produits dominants ; un dépôt en une classe ne protège pas les autres.
+| France | INPI | first to file; Nice classes | 190 € for one class, online | opposition by a third party; see `verification-depot.md` (opposition 400 € + 150 €, 2 months: already read) |
+| European Union | EUIPO | EU trademark valid in all member states, an opposition in a single country can block it | 850 € for one class, +50 € the 2nd, +150 € the following ones | 3-month opposition after publication (see `verification-depot.md` §4) |
+| United Kingdom | UKIPO | separate British trademark since Brexit | about 170 £ for one class | the EU trademark does not cover the United Kingdom |
+| United States | USPTO | use-based right, filing in actual use or intent to use; examiner who refuses for likelihood of confusion | about 350 $ per class | a filer residing outside the United States must be represented by a US attorney (USPTO rule since 2019: ESTIMÉ); details `marque-us.md` |
+| Canada | CIPO | since 2019, use not required before filing | about 450 CAD for one class | French and English for the description |
+| Australia | IP Australia | first to file | about 250 to 400 AUD per class | |
+| New Zealand | IPONZ | same | about 150 to 250 NZD per class | |
+| Switzerland | IGE | first to file | about 550 CHF up to three classes | outside EU: an EU filing does not cover |
+| Gulf | national offices (Emirates, Saudi Arabia...) | separate filings per country; Arabic language for the local version | INCONNU | Arabic (transliteration) to check with a local counsel |
+| Latin America | national offices (Brazil INPI, Mexico IMPI) | first to file, long delays | INCONNU | local Portuguese or Spanish |
+| China (supplier) | CNIPA | first to file; third parties file Western brands before their owners | INCONNU | if the supplier is in China, a Chinese filing blocks brand piracy: to decide with the owner |
+Useful Nice classes for a store: 3 cosmetics, 5 supplements and hygiene products, 9 electronic devices, 12 vehicles and parts, 14 jewellery, 18 leather goods and pet articles, 20 furniture, 21 kitchen utensils, 24 household textiles, 25 clothing, 28 toys and sports articles, 35 online retail (class covering the store service). A multi-product store brand: class 35 + classes of the dominant products; a single-class filing does not protect the others.
 
-## 3. Nom : ce que la langue et le marché changent
-- Double test de langue (cas limite des marchés de langues différentes, Royaume-Uni et Allemagne par exemple) : le nom se lit (1) dans la langue de CHAQUE marché visé, (2) dans la langue du fournisseur ou de l'usine qui l'imprime (faute de saisie, sens local) ; `scripts/controle_marque.py --nom` signale les pièges connus de `references/pieges-sens.csv` (EN, DE, FR, ES, IT), jamais une preuve d'absence : un natif relit. Exemple fictif : « Ordnix » sonne rangé en anglais, mais « nix » veut dire « rien » en allemand familier.
-- Nom vérifié dans chaque langue du marché : sens, sonorité et connotation en allemand, espagnol, portugais, italien, néerlandais, polonais, arabe (translittération), anglais américain et britannique ; un nom inoffensif en français peut signifier autre chose ailleurs (INCONNU : le skill ne connaît pas toutes les langues, il liste les langues à faire relire par un natif).
-- Nom prononçable dans toutes les langues du marché (voyelles simples, pas d'accent ni de lettre propre à une langue) : règle de `nom-de-marque.md` §2, renforcée dès qu'on vise l'international.
-- Domaine : extension du marché (.com pour les États-Unis et le Canada, .co.uk, .de, .fr, .es, .it, .nl, .com.au, .ch) ; acheter l'extension d'un marché avant d'y vendre ; prix et disponibilité à lire chez le registrar (jamais acheté par l'agent).
-- Noms de comptes sociaux : même identifiant partout ; vérifier la disponibilité par plateforme.
-- Nom de société : en France (INPI et greffe), aux États-Unis (registre de l'État ; un nom de commerce se déclare séparément), au Royaume-Uni (Companies House) : un nom de société disponible ne vaut pas marque disponible.
+## 3. Name: what language and market change
+- Double language test (borderline case of markets with different languages, United Kingdom and Germany for example): the name is read (1) in the language of EACH targeted market, (2) in the language of the supplier or factory that prints it (typing error, local meaning); `scripts/controle_marque.py --nom` flags the known traps of `references/pieges-sens.csv` (EN, DE, FR, ES, IT), never proof of absence: a native proofreads. Fictional example: "Ordnix" sounds tidy in English, but "nix" means "nothing" in colloquial German.
+- Name checked in each market language: meaning, sound and connotation in German, Spanish, Portuguese, Italian, Dutch, Polish, Arabic (transliteration), American and British English; a name harmless in French can mean something else elsewhere (INCONNU: the skill does not know all languages, it lists the languages to have proofread by a native).
+- Name pronounceable in all market languages (simple vowels, no accent or letter specific to one language): rule of `nom-de-marque.md` §2, strengthened as soon as international is targeted.
+- Domain: market extension (.com for the United States and Canada, .co.uk, .de, .fr, .es, .it, .nl, .com.au, .ch); buy a market's extension before selling there; price and availability to read at the registrar (never bought by the agent).
+- Social account names: same handle everywhere; check availability per platform.
+- Company name: in France (INPI and registry), in the United States (state register; a trade name is declared separately), in the United Kingdom (Companies House): an available company name does not mean an available trademark.
 
-## 4. Ton, couleurs et images selon le marché (`ton-de-marque.md` et `logo-couleurs.md` font la règle générale)
-| Marché | Ton de marque | Couleurs et images |
+## 4. Tone, colours and images by market (`ton-de-marque.md` and `logo-couleurs.md` set the general rule)
+| Market | Brand tone | Colours and images |
 |---|---|---|
-| États-Unis | enthousiaste, direct, bénéfice et preuve en avant ; l'humour passe, l'ironie est risquée | les contrastes forts ; diversité des visages |
-| Royaume-Uni | pince-sans-rire, sobre, modeste ; l'emphase américaine paraît fausse | |
-| Allemagne, Autriche, Suisse alémanique | précis, factuel, qualité et certifications ; vouvoiement | sobriété, couleurs peu criardes |
-| France | élégant, un peu littéraire, clarté (voir `ton-de-marque.md`) | |
-| Espagne, Italie | chaleureux, expressif, esthétique et convivialité | |
-| Pays-Bas, Belgique | direct, simple, sans fioriture | |
-| Pays nordiques | minimaliste, durable, honnête ; aucune allégation écologique sans preuve (greenwashing surveillé) | palettes calmes, nature |
-| Pologne et Europe centrale | direct, pratique, rapport qualité-prix, confiance (avis, retours simples) ; polonais natif, jamais un anglais seul (ESTIMÉ, savoir d'opérateur) | photos concrètes du produit en usage ; prix en PLN ou devise locale |
-| Australie, Nouvelle-Zélande | décontracté, familier | extérieur, lumière |
-| Golfe | respect des normes culturelles, famille, générosité, bilingue arabe et anglais (écriture de droite à gauche : le logo doit avoir une version arabe ou rester lisible en miroir de mise en page) | éviter les images jugées indécentes ; vert apprécié ; périodes religieuses sensibles |
-| Brésil, Amérique latine | chaleureux, proche, expressif ; langue locale | couleurs vives |
-Couleurs : un symbole peut changer de sens selon la culture (blanc et deuil dans plusieurs pays d'Asie, vert dans les pays musulmans, rouge en Chine) : vérifier si on vise ces marchés (HYPOTHÈSE d'opérateur, à faire valider par un natif).
+| United States | enthusiastic, direct, benefit and proof up front; humour passes, irony is risky | strong contrasts; diversity of faces |
+| United Kingdom | deadpan, sober, modest; American emphasis seems fake | |
+| Germany, Austria, German-speaking Switzerland | precise, factual, quality and certifications; formal address | sobriety, not garish colours |
+| France | elegant, slightly literary, clarity (see `ton-de-marque.md`) | |
+| Spain, Italy | warm, expressive, aesthetics and conviviality | |
+| Netherlands, Belgium | direct, simple, no frills | |
+| Nordic countries | minimalist, durable, honest; no ecological claim without proof (greenwashing monitored) | calm palettes, nature |
+| Poland and Central Europe | direct, practical, value for money, trust (reviews, easy returns); native Polish, never English only (ESTIMÉ, operator knowledge) | concrete photos of the product in use; prices in PLN or local currency |
+| Australia, New Zealand | relaxed, familiar | outdoors, light |
+| Gulf | respect for cultural norms, family, generosity, Arabic and English bilingual (right-to-left writing: the logo must have an Arabic version or stay legible in mirrored layout) | avoid images deemed indecent; green appreciated; sensitive religious periods |
+| Brazil, Latin America | warm, close, expressive; local language | bright colours |
+Colours: a symbol can change meaning by culture (white and mourning in several Asian countries, green in Muslim countries, red in China): check if targeting these markets (operator HYPOTHÈSE, to be validated by a native).
 
-## 5. Étiquetage, nom du fabricant et allégations par zone (ce que la marque porte sur le produit)
-| Zone | Ce qu'on doit y lire | Remarque |
+## 5. Labelling, manufacturer's name and claims by zone (what the brand carries on the product)
+| Zone | What must be readable on it | Note |
 |---|---|---|
-| UE | nom et adresse du fabricant ou de l'importateur, et de la personne responsable dans l'UE (règlement général sur la sécurité des produits, depuis le 13 décembre 2024 : ESTIMÉ), numéro de lot, langue du pays sur la notice ; composition textile, marquage CE ; mention « fabriqué en... » facultative sauf pour les produits qui l'imposent | une marque blanche vendue sous un nom propre rend la boutique « fabricant » aux yeux de la loi sauf mandat écrit du fabricant (`types-de-produit.md`) |
-| Royaume-Uni | personne responsable au Royaume-Uni ; UKCA ou CE selon la famille | marché séparé de l'UE |
-| États-Unis | pays d'origine sur le produit ; « Made in USA » : critère FTC strict (« all or virtually all ») ; allégations de santé ou de bio réglementées (FDA, USDA, FTC) ; garantie écrite = Magnuson-Moss ; étiquette de cosmétique en anglais avec liste d'ingrédients | une revendication fausse de « Made in USA » ou de « bio » est un risque d'action de la FTC |
-| Canada | étiquette bilingue (anglais et français) pour les produits préemballés | |
-| Australie, Nouvelle-Zélande | pays d'origine : règles de l'« Australian Made » (ESTIMÉ) | |
-| Golfe | étiquette en arabe pour certaines catégories, certificats de conformité (SASO, ESMA...) | INCONNU pour le détail |
-| Amérique latine | étiquette en langue locale, certificats d'importation | INCONNU |
-Revendications de marque (« premium », « écologique », « naturel », « sans... », « cliniquement prouvé ») : preuve en dossier avant l'usage, valable dans chaque pays où la phrase est vue (une promesse permise dans un pays peut être interdite dans un autre).
+| EU | name and address of the manufacturer or importer, and of the responsible person in the EU (General Product Safety Regulation, since 13 December 2024: ESTIMÉ), batch number, country language on the instructions; textile composition, CE marking; "made in..." optional except for products that require it | a white label sold under one's own name makes the store the "manufacturer" in the eyes of the law unless the manufacturer's written mandate (`types-de-produit.md`) |
+| United Kingdom | responsible person in the United Kingdom; UKCA or CE depending on family | market separate from the EU |
+| United States | country of origin on the product; "Made in USA": strict FTC criterion ("all or virtually all"); health or organic claims regulated (FDA, USDA, FTC); written warranty = Magnuson-Moss; cosmetic label in English with ingredient list | a false "Made in USA" or "organic" claim is a risk of FTC action |
+| Canada | bilingual label (English and French) for prepackaged products | |
+| Australia, New Zealand | country of origin: "Australian Made" rules (ESTIMÉ) | |
+| Gulf | Arabic label for certain categories, conformity certificates (SASO, ESMA...) | INCONNU for detail |
+| Latin America | local-language label, import certificates | INCONNU |
+Brand claims ("premium", "ecological", "natural", "without...", "clinically proven"): proof on file before use, valid in every country where the sentence is seen (a promise allowed in one country may be forbidden in another).
 
-## 6. Statut du titulaire de la marque
-Le titulaire du dépôt est la personne ou la société qui contrôle la marque : un dépôt au nom d'un particulier est possible mais bloque un transfert à une société future ; un dépôt au nom d'une société future (LLC, Ltd, SASU...) demande que la société existe d'abord (décision du propriétaire, argent et formalités : jamais exécuté par l'agent). Statut à écrire dans MARQUE.md §10 : micro-entreprise ou société en France ; société à l'étranger (LLC américaine, Ltd britannique : coûts et avantages dans ecom-offre `marches.md` §7). Un changement de titulaire ou de statut après dépôt : cession enregistrée à l'office (coût et délai INCONNUS ici). L'agent écrit la comparaison, jamais la décision.
+## 6. Status of the trademark holder
+The holder of the filing is the person or company controlling the brand: a filing in an individual's name is possible but blocks a transfer to a future company; a filing in a future company's name (LLC, Ltd, SASU...) requires the company to exist first (owner's decision, money and formalities: never executed by the agent). Status to write in MARQUE.md §10: micro-enterprise or company in France; company abroad (US LLC, British Ltd: costs and advantages in ecom-offre `marches.md` §7). A change of holder or status after filing: assignment recorded at the office (cost and delay INCONNUS here). The agent writes the comparison, never the decision.
 
-## 7. Plateformes et protection de la marque
-Programmes de protection de marque des plateformes (Amazon, Meta, TikTok, Shopify : ESTIMÉ) exigent une marque enregistrée ou en cours ; en leur absence, la boutique n'a pas de moyen simple de faire retirer une copie. Un faux site qui reprend la marque : procédure de retrait auprès de l'hébergeur et du registrar (UDRP pour un domaine : 1 500 $ pour une personne, déjà lu dans `verification-depot.md` §6). Surveillance des dépôts proches : opposition dans le délai de chaque office.
+## 7. Platforms and brand protection
+Platform brand protection programmes (Amazon, Meta, TikTok, Shopify: ESTIMÉ) require a registered or pending trademark; without one, the store has no simple way to have a copy removed. A fake site taking over the brand: removal procedure with the host and registrar (UDRP for a domain: 1,500 $ for one person, already read in `verification-depot.md` §6). Watching for similar filings: opposition within each office's deadline.
 
-## 8. Règles datées et INCONNU
-Montants des offices, exigences d'avocat américain, classes : ESTIMÉ, lus le 2026-11-28, à revérifier le 2027-03-01 sur chaque office avant dépôt ; règle générale sur la sécurité des produits UE : ESTIMÉ. INCONNU : coûts des offices du Golfe et d'Amérique latine, délais d'examen par pays, risques de translittération en arabe, règle chinoise actuelle de dépôt de bonne foi. Un dépôt à l'étranger : l'agent écrit la fiche (classes, pays, coûts connus, conseil à demander) et le propriétaire décide ; décision-business avant toute dépense.
+## 8. Dated rules and INCONNU
+Office fees, US attorney requirements, classes: ESTIMÉ, read on 2026-11-28, to re-verify on 2027-03-01 on each office before filing; EU general product safety rule: ESTIMÉ. INCONNU: Gulf and Latin American office costs, examination delays by country, transliteration risks in Arabic, China's current good-faith filing rule. A filing abroad: the agent writes the sheet (classes, countries, known costs, advice to seek) and the owner decides; business decision before any expense.

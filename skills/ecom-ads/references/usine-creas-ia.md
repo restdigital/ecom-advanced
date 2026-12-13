@@ -1,52 +1,52 @@
-# Usine à créas avec l'IA : produire vite sans mentir sur le produit (0.16.0, 2026-11-28)
+# AI creative factory: produce fast without lying about the product (0.16.0, 2026-11-28)
 
-À charger pour « usine à créas IA », « génère-moi 10 statiques », « fais des visuels de pub avec l'IA », « vidéo IA ». Principe d'opérateur : l'IA ne devient bonne qu'avec des références réelles, des règles écrites et des corrections accumulées dans le même dossier de boutique ; le gain vient du journal des corrections, pas d'un prompt. Toute dépense d'outil ou de crédits API = accord du propriétaire pour CET achat (interdit de l'agent). Principes repris d'une formation (voir SOURCES.md), réécrits en règles ; ni sa chaîne d'étapes ni ses gabarits ne sont repris.
+Load for « usine à créas IA », « génère-moi 10 statiques », « fais des visuels de pub avec l'IA », « vidéo IA ». Operator principle: AI only gets good with real references, written rules and corrections accumulated in the same shop folder; the gain comes from the corrections log, not from a prompt. Any tool or API-credit spend = owner's agreement for THIS purchase (forbidden to the agent). Principles taken from a training course (see SOURCES.md), rewritten as rules; neither its chain of steps nor its templates are reused.
 
-## 1. Pourquoi c'est rentable pour un petit compte
-Au palier Micro de Motion, le quart des comptes qui produit le plus lance 4,8 créas par semaine contre 2,8 en moyenne (VÉRIFIÉ, Motion Creative Benchmarks 2026, lu le 28/11/2026 ; association, pas une cause prouvée). À budget égal, la différence se fait sur la capacité de production. Les statiques « texte seul » et « produit + texte » sont en tête des types de visuels de la même étude (VÉRIFIÉ, runneth.com, lu le 28/11/2026) : ce sont aussi les plus faciles à produire.
+## 1. Why it pays off for a small account
+At Motion's Micro tier, the quarter of accounts that produces the most launches 4.8 creatives per week versus 2.8 on average (VÉRIFIÉ, Motion Creative Benchmarks 2026, read 28/11/2026; association, not a proven cause). At equal budget, the difference comes from production capacity. "Text only" and "product + text" statics top the visual types in the same study (VÉRIFIÉ, runneth.com, read 28/11/2026): they are also the easiest to produce.
 
-## 2. Règle n°1 : le produit réel d'abord
-- Produit en main : photographier le VRAI produit sous tous les angles (porté, matière, paquet, à l'échelle) ; l'IA ne touche que le décor, la lumière et la mise en scène.
-- Produit pas encore reçu (mode préparation) : visuels de travail seulement, marqués « visuel de travail, non publiable » dans leur nom de fichier ; aucune pub lancée avec un produit généré (ecom-ads, mode préparation).
-- Si l'IA change la forme, la couleur, le motif imprimé, le logo ou les coutures, alors l'image ment sur le produit livré : elle part à la corbeille, jamais en pub.
+## 2. Rule no. 1: the real product first
+- Product in hand: photograph the REAL product from every angle (worn, material, package, to scale); AI only touches the setting, the light and the staging.
+- Product not yet received (preparation mode): working visuals only, marked « visuel de travail, non publiable » in their file name; no ad launched with a generated product (ecom-ads, preparation mode).
+- If AI changes the shape, colour, printed pattern, logo or stitching, then the image lies about the delivered product: it goes to the bin, never into an ad.
 
-## 3. Règles de l'usine (un dossier `media/ia/` par boutique)
-Pas de recette à suivre pas à pas : des règles « si... alors » qui protègent trois choses, la vérité du produit, la lisibilité du test et la mémoire de l'usine.
+## 3. Factory rules (one `media/ia/` folder per shop)
+No recipe to follow step by step: "if... then" rules that protect three things, the truth of the product, the readability of the test and the memory of the factory.
 
-**Vérité du produit**
-- Si une matière, une technologie, une certification ou une protection n'est pas visible sur le produit réel ni écrite par le fournisseur, alors elle n'entre ni dans une image ni dans un texte. On l'écrit une fois dans une page « ce qui est vrai / ce qui est inconnu / ce que l'IA ne touche jamais » rangée dans le dossier, et chaque génération la relit.
-- Si aucune image nette du produit réel détouré n'a été validée par le propriétaire, alors rien n'est généré pour la pub : toutes les images repartent de cette image de référence, jamais d'une génération précédente (la dérive s'accumule).
-- Si MARQUE.md manque, alors on le dit (ecom-marque le produit) et on n'invente pas de charte. Sinon, la charte de la boutique porte aussi sa liste de ce qu'on refuse de voir (exemple fictif Lisière : chambre de catalogue trop parfaite, mains déformées, livres de marques réelles, faux luxe).
+**Truth of the product**
+- If a material, technology, certification or protection is not visible on the real product nor written by the supplier, then it goes into neither an image nor a text. Write it once in a page "what is true / what is unknown / what AI never touches" kept in the folder, and every generation rereads it.
+- If no clean image of the real cut-out product has been approved by the owner, then nothing is generated for the ad: all images start again from that reference image, never from a previous generation (drift accumulates).
+- If MARQUE.md is missing, then say so (ecom-marque produces it) and do not invent a style guide. Otherwise, the shop's style guide also carries its list of what we refuse to see (fictional example Lisière: too-perfect catalogue bedroom, deformed hands, books of real brands, fake luxury).
 
-**Lisibilité du test**
-- Si deux créas du lot ne diffèrent que par le décor ou le titre, alors Meta les traite presque comme une seule (ESTIMÉ, consensus d'agences sur Andromeda) : avant de générer, chaque créa du lot s'écrit en une ligne (rôle TOFU, MOFU ou BOFU, angle de l'étude, ouverture, preuve, offre d'OFFRE.md) et deux lignes diffèrent sur au moins 4 des 6 axes (angle, ouverture, personne, décor, format, preuve).
-- Si un champ de la demande de génération est vide (rôle, angle, texte de 8 mots au plus, place du produit, preuve, ratio, interdits), alors on ne génère pas : un champ vide laisse l'outil inventer.
-- Si un format manque (1:1, 4:5, 9:16), alors on recompose l'image pour ce format, on ne la recadre pas ; le texte reste dans la zone sûre (`execution-video.md` §2).
-- Si un lot suivant part des résultats, alors chaque nouvelle créa nomme sa créa source, ce qui est gardé, la seule variable changée et l'hypothèse qui peut perdre.
+**Readability of the test**
+- If two creatives in the batch differ only by setting or title, then Meta treats them almost as one (ESTIMÉ, agency consensus on Andromeda): before generating, write each creative of the batch in one line (TOFU, MOFU or BOFU role, angle from the study, opening, proof, offer from OFFRE.md) and two lines must differ on at least 4 of the 6 axes (angle, opening, person, setting, format, proof).
+- If a field of the generation request is empty (role, angle, text of 8 words at most, product placement, proof, ratio, forbidden items), then do not generate: an empty field lets the tool invent.
+- If a format is missing (1:1, 4:5, 9:16), then recompose the image for that format, do not crop it; the text stays in the safe zone (`execution-video.md` §2).
+- If a following batch starts from results, then each new creative names its source creative, what is kept, the single variable changed and the hypothesis that can lose.
 
-**Mémoire de l'usine**
-- Si une image est ratée, alors on écrit pourquoi avant de relancer, on dit ce qui est validé et on ne change qu'une chose.
-- Chaque correction qui a marché devient une règle numérotée de la charte, avec sa date : c'est l'actif réutilisable, même en changeant d'outil. Le nom de fichier porte la version de la charte (`AAAAMMJJ_produit_angle_hookNN_format_vN_charte-vK`).
-- Si la créa passe le contrôle du §5, alors seulement elle sort du dossier de travail.
+**Memory of the factory**
+- If an image fails, then write why before relaunching, say what is approved and change only one thing.
+- Every correction that worked becomes a numbered rule of the style guide, with its date: that is the reusable asset, even when changing tools. The file name carries the style guide version (`AAAAMMJJ_produit_angle_hookNN_format_vN_charte-vK`).
+- Only if the creative passes the §5 check does it leave the working folder.
 
-## 4. Vidéo IA
-- L'IA vidéo sert aux petites retouches, aux plans d'illustration animés (mécanisme, dessin animé) et aux assemblages ; elle ne remplace pas une scène de vie avec le produit livré.
-- Des références (images, vidéos) donnent plus de réalisme qu'un prompt seul. ESTIMÉ (annoncé par un praticien, live du 02/10/2026).
-- Les noms d'outils cités par les formations sont des rôles, pas des recommandations d'achat ; prix INCONNU ; tout abonnement ou crédit = accord du propriétaire. Préférer le paiement à l'usage tant qu'on ne sait pas combien on génère.
-- Voix : jamais cloner la voix d'une personne réelle sans accord écrit. Musique générée : vérifier que l'offre de l'outil permet l'usage commercial ; jamais imiter un artiste réel.
-- Refusé : récupérer des plans sur les réseaux pour les « remixer ». À la place : plans tournés avec le produit, banques sous licence notée, animation générée et étiquetée, UGC sous contrat.
+## 4. AI video
+- AI video serves small retouches, animated illustration shots (mechanism, cartoon) and assemblies; it does not replace a life scene with the delivered product.
+- References (images, videos) give more realism than a prompt alone. ESTIMÉ (announced by a practitioner, live of 02/10/2026).
+- Tool names cited by courses are roles, not purchase recommendations; price INCONNU; any subscription or credit = owner's agreement. Prefer pay-as-you-go while you do not know how much you generate.
+- Voice: never clone a real person's voice without written agreement. Generated music: check that the tool's plan allows commercial use; never imitate a real artist.
+- Refused: pulling shots off social networks to "remix" them. Instead: shots filmed with the product, banks under a noted licence, generated and labelled animation, UGC under contract.
 
-## 5. Contrôle d'une créa générée (un « non » = on refait)
-1. Produit identique au réel (forme, couleurs, motif, proportions), comparé à l'image maîtresse.
-2. Chaque lettre relue : l'IA déforme encore les mots, les logos et les mains (HYPOTHÈSE de prudence).
-3. Texte lisible sur téléphone, 8 mots au plus.
-4. Prix et offre identiques à OFFRE.md (section citée, date).
-5. Aucune preuve qu'on n'a pas (avis, chiffre, presse, client).
-6. Personne ou scène réaliste générée : étiquette IA (`conformite-pub.md`), jamais présentée comme un client ou une photo de client.
-7. Charte et liste noire respectées ; planche d'aperçu jamais publiée (10 fichiers séparés).
+## 5. Check of a generated creative (one "no" = redo)
+1. Product identical to the real one (shape, colours, pattern, proportions), compared with the master image.
+2. Every letter reread: AI still deforms words, logos and hands (cautious HYPOTHÈSE).
+3. Text readable on a phone, 8 words at most.
+4. Price and offer identical to OFFRE.md (section cited, date).
+5. No proof we do not have (review, figure, press, customer).
+6. Realistic person or scene generated: AI label (`conformite-pub.md`), never presented as a customer or a customer photo.
+7. Style guide and blacklist respected; preview sheet never published (10 separate files).
 
-## 6. Scripts en série avec l'IA
-- L'IA écrit à partir de l'étude (verbatims, coupable, mécanisme, objections), de la charte, de la page de vérité et de la conformité ; protocole d'écriture : `expert-ecom/references/copy/protocole-ia.md`.
-- Si on demande du texte final d'emblée, alors on obtient 10 variantes du même script : on demande d'abord une grille de concepts (rôle, angle, ouverture déclinée en tonalité directe, curieuse, contre-intuitive ou identitaire, preuve à l'image), relue par un autre agent (doublons de fond, promesses interdites, preuves inexistantes), puis un script par concept retenu au format du SKILL §7.
-- Si toutes les structures viennent d'un seul annonceur, alors on le calque : croiser au moins 3 sources (même problème, même niche, autre niche).
-- L'IA ne prédit pas la gagnante : le pré-test des 15 spectateurs simulés juge la clarté et la conformité (lisible sans le son, objet visible avant 3 s), le marché juge la performance.
+## 6. Scripts in series with AI
+- AI writes from the study (verbatims, culprit, mechanism, objections), the style guide, the truth page and compliance; writing protocol: `expert-ecom/references/copy/protocole-ia.md`.
+- If you ask for final text straight away, then you get 10 variants of the same script: first ask for a concept grid (role, angle, opening declined in a direct, curious, counter-intuitive or identity tone, proof on screen), reread by another agent (duplicates in substance, forbidden promises, non-existent proofs), then one script per concept kept in the format of SKILL §7.
+- If all structures come from a single advertiser, then you are copying them: cross at least 3 sources (same problem, same niche, another niche).
+- AI does not predict the winner: the pre-test with 15 simulated viewers judges clarity and compliance (readable without sound, object visible before 3 s), the market judges performance.

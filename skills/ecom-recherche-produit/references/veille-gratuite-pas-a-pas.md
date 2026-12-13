@@ -1,44 +1,44 @@
-# Veille gratuite pas à pas, marché par marché
+# Free step-by-step monitoring, market by market
 
-Version 0.6.0, rédigé le 2026-11-29. À charger pour la porte 1 dès qu'un pays est visé et qu'aucun outil payant n'est autorisé. Complète `veille-produit.md` (lecture d'une annonce, d'une boutique, tableur) : ici, l'ORDRE des gestes, ce que chaque pays rend visible, et la preuve minimale par pays. Marché lu dans les fichiers de LA boutique, jamais supposé. Ce qui est dit des pays est ESTIMÉ (guides tiers et savoir d'opérateur, 2026-11-29, pages officielles non rouvertes) sauf mention VÉRIFIÉ : se rouvrir avant une décision, revérifier le 2027-05-29.
+Version 0.6.0, written on 2026-11-29. Load for gate 1 as soon as a country is targeted and no paid tool is authorised. Complements `veille-produit.md` (reading an ad, a shop, spreadsheet): here, the ORDER of steps, what each country makes visible, and the minimum evidence per country. Market read in the files of THE shop, never assumed. What is said about countries is ESTIMÉ (third-party guides and operator knowledge, 2026-11-29, official pages not reopened) unless marked VÉRIFIÉ: reopen before a decision, reverify on 2027-05-29.
 
-## 1. Les 8 gestes (90 minutes par candidat, dans cet ordre, chaque geste peut arrêter les suivants)
-1. **Mots du client (10 min)** : 3 façons de nommer le produit dans la langue du pays (pas la traduction du nom d'usine), tirées des titres de la place de marché locale et des avis. Écrire les 3 mots ; toute la suite s'en sert.
-2. **Place de marché du pays (15 min)** : classement des meilleures ventes de la catégorie, nombre d'avis, prix à payer, 5 avis de 2 et 3 étoiles lus (défauts qui reviennent). Prix pas dans la fourchette du prix visé ou produit absent du classement : noter, continuer. Produit présent dans 10 annonces qui répètent la même promesse : saturation.
-3. **Courbe de recherche (10 min)** : Google Trends réglé sur le pays et la langue, 5 ans, les 3 mots du geste 1 comparés entre eux. Pic de décembre chaque année : produit saisonnier, passer par `saisonnalite.md` avant tout.
-4. **Bibliothèque Meta (20 min)** : `veille-produit.md` §2 ; filtrer par pays visé ; chercher par domaine ; compter les annonceurs distincts.
-5. **Bibliothèque Google (10 min)** : Ads Transparency Center, domaine de chaque annonceur du geste 4, région du pays (`veille-produit.md` §4). Un annonceur absent de Google n'est pas un mauvais signe : il vend peut-être uniquement par la vidéo.
-6. **TikTok (15 min)** : Commercial Content Library si le pays est dans l'Espace économique européen, en Suisse ou au Royaume-Uni (VÉRIFIÉ ailleurs dans ce skill, `veille-produit.md` §4) ; ailleurs, Creative Center et boutiques TikTok Shop du pays si elles existent. Rien de lisible : écrire « TikTok non lu, pays hors bibliothèque ».
-7. **Deux captures espacées (5 min le jour 0, 5 min le jour 14)** : voir §3, obligatoire hors UE et Royaume-Uni.
-8. **Une ligne de tableur par candidat** : `exemples/veille-produit-modele.csv`, avec pays, date, nombre d'annonceurs, date de la plus ancienne pub active, prix du marché, état de la porte 1.
-Arrêt anticipé : après le geste 2, aucun produit comparable en vente dans le pays ET aucune recherche au geste 3 = « marché vide » ou « pas de désir » ; on ne conclut pas encore (`niches-pieges.md` §2, piège 2) : on cherche un signe de désir ailleurs (même produit dans un pays voisin de même langue) avant d'écrire REFUSÉ.
+## 1. The 8 steps (90 minutes per candidate, in this order, each step can stop the following ones)
+1. **Customer's words (10 min)**: 3 ways of naming the product in the country's language (not the translation of the factory name), taken from titles on the local marketplace and from reviews. Write the 3 words; everything after uses them.
+2. **Country marketplace (15 min)**: best-seller ranking of the category, number of reviews, price to pay, 5 reviews of 2 and 3 stars read (recurring defects). Price outside the range of the targeted price or product absent from the ranking: note it, continue. Product present in 10 listings repeating the same promise: saturation.
+3. **Search curve (10 min)**: Google Trends set to the country and language, 5 years, the 3 words from step 1 compared with each other. December peak every year: seasonal product, go through `saisonnalite.md` before anything.
+4. **Meta library (20 min)**: `veille-produit.md` §2; filter by targeted country; search by domain; count distinct advertisers.
+5. **Google library (10 min)**: Ads Transparency Center, domain of each advertiser from step 4, region of the country (`veille-produit.md` §4). An advertiser absent from Google is not a bad sign: they may sell only through video.
+6. **TikTok (15 min)**: Commercial Content Library if the country is in the European Economic Area, Switzerland or the United Kingdom (VÉRIFIÉ elsewhere in this skill, `veille-produit.md` §4); elsewhere, Creative Center and the country's TikTok Shop stores if they exist. Nothing readable: write "TikTok not read, country outside the library".
+7. **Two spaced screenshots (5 min on day 0, 5 min on day 14)**: see §3, mandatory outside the EU and the United Kingdom.
+8. **One spreadsheet row per candidate**: `exemples/veille-produit-modele.csv`, with country, date, number of advertisers, date of the oldest active ad, market price, status of gate 1.
+Early stop: after step 2, no comparable product on sale in the country AND no search at step 3 = "empty market" or "no desire"; do not conclude yet (`niches-pieges.md` §2, trap 2): look for a sign of desire elsewhere (same product in a neighbouring country with the same language) before writing REFUSÉ.
 
-## 2. Ce que chaque marché rend visible, et la preuve minimale de la porte 1
-| Marché | Pubs Meta lisibles | Autres bibliothèques | Places de marché à lire (savoir d'opérateur) | Preuve minimale (HYPOTHÈSE d'opérateur) |
+## 2. What each market makes visible, and the minimum evidence for gate 1
+| Market | Readable Meta ads | Other libraries | Marketplaces to read (operator knowledge) | Minimum evidence (operator HYPOTHÈSE) |
 |---|---|---|---|---|
-| Union européenne | actives ET terminées, un an après la dernière diffusion, avec portée, âge, sexe, lieu et payeur (ESTIMÉ) | TikTok Commercial Content Library, Google Ads Transparency | Amazon du pays, Cdiscount (France), Otto et Zalando (Allemagne), bol (Pays-Bas, Belgique), Allegro (Pologne), Etsy pour le personnalisé | porte 1 de `validation-5-portes.md` §1 telle quelle |
-| Royaume-Uni | idem UE (ESTIMÉ : guides tiers) | TikTok Commercial Content Library, Google | Amazon UK, eBay, Etsy, OnBuy, Argos pour les prix | idem UE |
-| États-Unis | seulement les pubs ACTIVES ; aucune pub terminée, aucun payeur (ESTIMÉ) | Google Ads Transparency ; TikTok Creative Center et TikTok Shop US | Amazon US (Best Sellers, Movers & Shakers), Walmart, Target, Etsy, eBay | 3 annonceurs actifs avec deux captures (§3) ET une courbe stable ou montante ET le produit dans une place de marché avec plus de 100 avis |
-| Canada | pubs actives seulement (ESTIMÉ) | Google Ads Transparency | Amazon.ca, Walmart.ca, Canadian Tire, Etsy ; deux langues : relire en français pour le Québec | idem États-Unis, dans la langue de la page visée |
-| Australie, Nouvelle-Zélande | pubs actives seulement (ESTIMÉ) | Google Ads Transparency | Amazon AU, Kogan, eBay AU, The Iconic (mode), Trade Me (Nouvelle-Zélande) | idem États-Unis, saison inversée (`saisonnalite.md` §4) |
-| Golfe (Émirats, Arabie saoudite) | pubs actives seulement, souvent en arabe ET en anglais | Google Ads Transparency ; TikTok selon le pays | Noon, Amazon (AE, SA), Namshi (mode), Carrefour en ligne | idem États-Unis, plus : paiement à la livraison possible chez les annonceurs (taux de refus à la marge) |
-| Amérique latine (Brésil, Mexique, Chili, Colombie) | pubs actives seulement | Google Ads Transparency ; TikTok Shop selon le pays | Mercado Libre (premier indicateur), Amazon BR et MX, Shopee selon le pays, Americanas | idem États-Unis, plus : délai et douane du pays (`recherche-par-marche.md` §4) |
-Deux colonnes de plus se lisent dans l'aide de chaque outil avant usage : la liste des pays couverts change sans préavis. Une case « ESTIMÉ » devient VÉRIFIÉ seulement quand la page d'aide de l'outil a été ouverte et que le fait y est ; un guide d'agence ne suffit pas pour une décision d'argent.
+| European Union | active AND ended, one year after last delivery, with reach, age, gender, location and payer (ESTIMÉ) | TikTok Commercial Content Library, Google Ads Transparency | the country's Amazon, Cdiscount (France), Otto and Zalando (Germany), bol (Netherlands, Belgium), Allegro (Poland), Etsy for personalised items | gate 1 of `validation-5-portes.md` §1 as is |
+| United Kingdom | same as EU (ESTIMÉ: third-party guides) | TikTok Commercial Content Library, Google | Amazon UK, eBay, Etsy, OnBuy, Argos for prices | same as EU |
+| United States | ACTIVE ads only; no ended ad, no payer (ESTIMÉ) | Google Ads Transparency; TikTok Creative Center and TikTok Shop US | Amazon US (Best Sellers, Movers & Shakers), Walmart, Target, Etsy, eBay | 3 active advertisers with two screenshots (§3) AND a stable or rising curve AND the product on a marketplace with more than 100 reviews |
+| Canada | active ads only (ESTIMÉ) | Google Ads Transparency | Amazon.ca, Walmart.ca, Canadian Tire, Etsy; two languages: reread in French for Quebec | same as United States, in the language of the targeted page |
+| Australia, New Zealand | active ads only (ESTIMÉ) | Google Ads Transparency | Amazon AU, Kogan, eBay AU, The Iconic (fashion), Trade Me (New Zealand) | same as United States, reversed season (`saisonnalite.md` §4) |
+| Gulf (Emirates, Saudi Arabia) | active ads only, often in Arabic AND English | Google Ads Transparency; TikTok depending on the country | Noon, Amazon (AE, SA), Namshi (fashion), Carrefour online | same as United States, plus: cash on delivery possible among advertisers (refusal rate on the margin) |
+| Latin America (Brazil, Mexico, Chile, Colombia) | active ads only | Google Ads Transparency; TikTok Shop depending on the country | Mercado Libre (first indicator), Amazon BR and MX, Shopee depending on the country, Americanas | same as United States, plus: the country's lead time and customs (`recherche-par-marche.md` §4) |
+Two more columns are read in each tool's help before use: the list of covered countries changes without notice. An "ESTIMÉ" cell becomes VÉRIFIÉ only when the tool's help page has been opened and the fact is there; an agency guide is not enough for a money decision.
 
-## 3. Hors UE et Royaume-Uni : remplacer l'historique manquant
-Une pub terminée n'est pas visible : on ne sait ni combien l'annonceur en coupe, ni ce qui a vécu 3 semaines. On construit l'historique soi-même :
-1. Jour 0 : pour chaque annonceur retenu, capture de la liste de ses pubs actives avec la date « active depuis » de chacune et le nombre de variantes ; noter le jour et l'heure.
-2. Jour 14 (au moins) : même capture. Une pub encore là et déjà vue au jour 0 a vécu au moins 14 jours ; une pub disparue a été coupée ; une pub nouvelle est une créa relancée.
-3. Lecture : au moins 2 annonceurs avec une pub vivante au jour 14 ET au moins une créa nouvelle chez l'un d'eux = les deux fenêtres de `veille-produit.md` §2 bis sont remplies sans outil payant. Aucune pub vivante : la porte 1 reste ORANGE, jamais VERTE, tant que le jour 14 n'est pas passé.
-4. Le jour 14 se planifie en tête de fiche (« reprise de la veille le <date> ») ; l'agent ne lance pas de tâche planifiée lui-même.
-Cas pressé (saison courte) : un seul passage + 2 annonceurs avec « active depuis » de plus de 30 jours (date lue sur la pub) donne ORANGE, pas VERTE, et la fiche écrit le coût d'attendre (jour 14) en jours de saison perdus.
+## 3. Outside the EU and the United Kingdom: replacing the missing history
+An ended ad is not visible: you know neither how many the advertiser cuts, nor what lived 3 weeks. You build the history yourself:
+1. Day 0: for each advertiser kept, screenshot the list of their active ads with the "active since" date of each and the number of variants; note the day and time.
+2. Day 14 (at least): same screenshot. An ad still there and already seen on day 0 has lived at least 14 days; a vanished ad was cut; a new ad is a relaunched creative.
+3. Reading: at least 2 advertisers with an ad still alive on day 14 AND at least one new creative at one of them = the two windows of `veille-produit.md` §2 bis are filled without a paid tool. No ad alive: gate 1 stays ORANGE, never VERTE, until day 14 has passed.
+4. Day 14 is scheduled at the top of the sheet (« reprise de la veille le <date> »); the agent does not launch a scheduled task itself.
+Urgent case (short season): a single pass + 2 advertisers with "active since" over 30 days (date read on the ad) gives ORANGE, not VERTE, and the sheet writes the cost of waiting (day 14) in lost season days.
 
-## 4. Pièges de lecture propres au pays
-- Un produit à succès aux États-Unis dont aucun annonceur n'existe encore au Royaume-Uni ou en Allemagne n'est pas « libre » : cherche la raison (règle de produit, taxe, prise électrique, langue) avant de crier à l'opportunité. Raison trouvée en 10 minutes dans `recherche-par-marche.md` §3 : porte légale ROUGE ; sinon ORANGE « fenêtre ouverte, raison inconnue ».
-- Pays avec deux langues (Canada, Belgique, Suisse) : un annonceur local peut passer par une page par langue ; compter UN annonceur, deux pages.
-- Annonceur qui cible plusieurs pays avec une seule pub : sa pub compte pour le pays visé seulement si le pays figure dans sa portée lisible (UE, Royaume-Uni) ou si le prix et la devise de sa page sont ceux du pays (hors UE).
-- Prix lu en devise du pays, taxe comprise ou non selon le pays (États-Unis, Canada : hors taxe de vente ; UE, Royaume-Uni, Australie : taxe comprise) : on ramène tous les prix du tableau à la même base avant de comparer.
-- Fêtes locales : un pic de recherche peut être une fête du pays (Thanksgiving, Singles Day, Ramadan, rentrée) ; le même produit vendu hors de la fête n'a pas cette courbe.
+## 4. Country-specific reading traps
+- A product successful in the United States with no advertiser yet in the United Kingdom or Germany is not "free": look for the reason (product rule, tax, electrical plug, language) before shouting opportunity. Reason found in 10 minutes in `recherche-par-marche.md` §3: legal gate ROUGE; otherwise ORANGE "window open, reason unknown".
+- Country with two languages (Canada, Belgium, Switzerland): a local advertiser may use one page per language; count ONE advertiser, two pages.
+- Advertiser targeting several countries with a single ad: the ad counts for the targeted country only if the country appears in its readable reach (EU, United Kingdom) or if the price and currency of its page are the country's (outside the EU).
+- Price read in the country's currency, tax included or not depending on the country (United States, Canada: excluding sales tax; EU, United Kingdom, Australia: tax included): bring all prices in the table to the same basis before comparing.
+- Local holidays: a search peak may be a national event (Thanksgiving, Singles Day, Ramadan, back to school); the same product sold outside the holiday does not have that curve.
 
-## 5. Quand s'arrêter
-Après 90 minutes sans 3 annonceurs, sans prix du marché et sans courbe, la fiche écrit « porte 1 non mesurée : <ce qui manque> » et passe à un autre candidat (mode a) ; elle ne prolonge pas la veille. Ce qui a été lu va dans le tableur avec sa date : la veille de la semaine suivante repart d'une ligne, pas de zéro.
+## 5. When to stop
+After 90 minutes without 3 advertisers, without a market price and without a curve, the sheet writes « porte 1 non mesurée : <ce qui manque> » and moves to another candidate (mode a); it does not prolong the monitoring. What was read goes into the spreadsheet with its date: next week's monitoring starts from a row, not from zero.

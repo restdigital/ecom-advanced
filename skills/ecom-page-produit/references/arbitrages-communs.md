@@ -1,10 +1,10 @@
-# Arbitrages communs recopiés (prix barré, présélection)
+# Shared decisions reproduced here (strikethrough prices and default selections)
 
-Lu depuis SKILL.md §9, avant d'afficher un prix barré ou une carte de lot présélectionnée.
+Read this from SKILL.md §9 before displaying a strikethrough price or preselecting a bundle card.
 
-## Arbitrages
-Arbitrages communs recopiés (mêmes mots que dans les autres skills) :
-- **Longueurs** : titre du produit sur la page = 8 mots au plus. Texte à l'écran d'une pub = 8 mots au plus. Phrase dite du hook = 8 à 10 mots.
-- **Prix barré** : règle unique, celle de `ecom-page-produit/references/legal-fr.md` (boutique neuve : aucun prix barré avant 30 jours de prix pratiqué ; sur un lot, préférer « X € de moins qu'à l'unité » ; décision du propriétaire respectée mais signalée à faire valider).
-- **Présélection** : présélection = la carte à la plus forte marge en euros par commande parmi les lots qu'un acheteur ordinaire peut vouloir (souvent celui du milieu ; jamais choisie au ROAS d'équilibre le plus bas), écrite avec le calcul, puis le test A/B n°3 tranche ; une décision écrite du propriétaire l'emporte (appliquée, écart de marge noté). Ici, le calcul est lu dans OFFRE.md §3.
-- **Défaut BLOQUANT** : deux ratios écrits côte à côte, sur les avis négatifs fiables et sur tous les avis négatifs ; BLOQUANT si l'un des deux dépasse 25 %.
+## Decisions
+These shared decisions use the same wording across skills.
+- **Length limits**. Use at most 8 words for the product title on the page and at most 8 words for on-screen ad copy. The spoken hook should be 8 to 10 words long.
+- **Strikethrough prices**. The sole rule is in `ecom-page-produit/references/legal-fr.md`. A new store must charge a price for 30 days before showing it crossed out. For bundles, prefer « X € de moins qu'à l'unité ». Honor the owner's decision and flag it for validation.
+- **Default selection**. Among bundles an ordinary buyer might want, preselect the card with the highest margin in euros per order (often the middle card). Never choose based on the lowest break-even ROAS. Document the choice and calculation, then let A/B test #3 decide. A written decision by the owner takes precedence. Apply it and record the margin difference. For this skill, take the calculation from OFFRE.md §3.
+- **BLOQUANT defect**. Write down both ratios side by side, one based on credible negative reviews and the other on all negative reviews. Mark the defect BLOQUANT if either ratio exceeds 25 %.

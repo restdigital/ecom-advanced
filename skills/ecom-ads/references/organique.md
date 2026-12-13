@@ -1,50 +1,50 @@
-# Organique de la boutique et TikTok Shop (0.16.0, 2026-11-28)
+# Shop organic content and TikTok Shop (0.16.0, 2026-11-28)
 
-À charger pour « organique TikTok de la boutique », « combien de posts par semaine », « quels comptes ouvrir », « TikTok Shop », et pour tout plan sous 300 € (l'organique y est le plan principal). Ne concerne que les comptes de la BOUTIQUE : les chaînes vidéo d'un atelier de montage ont leurs propres outils. Créer un compte, ouvrir TikTok Shop, publier : gestes du propriétaire, ou d'un outil de publication qu'il a autorisé (interdits de l'agent). Règles de plateforme lues le 28/11/2026, revérifier le 2027-05-28 (TikTok Shop : le 2027-02-28).
+Load for « organique TikTok de la boutique », « combien de posts par semaine », « quels comptes ouvrir », « TikTok Shop », and for any plan under 300 € (organic is the main plan there). Concerns only the SHOP's accounts: the video channels of an editing workshop have their own tools. Creating an account, opening TikTok Shop, publishing: steps for the owner, or for a publishing tool they have authorised (forbidden to the agent). Platform rules read on 28/11/2026, reverify on 2027-05-28 (TikTok Shop: on 2027-02-28).
 
-## 1. Pourquoi l'organique d'abord avec un petit budget
-- C'est le laboratoire gratuit des concepts : on publie, on lit à J+2, on ne paie que ce qui a déjà retenu (TikTok conseille de transformer en pub ce qui marche en organique, VÉRIFIÉ newsroom.tiktok.com, 14/01/2026).
-- Les vues se concentrent sur quelques posts : la vue médiane reste vers 500 quelle que soit la fréquence, mais le 90e centile passe d'environ 3 700 vues à 1 post par semaine à environ 14 400 à 11 posts et plus. VÉRIFIÉ (Buffer, 11,4 M de posts, publié le 08/10/2025, lu le 28/11/2026). Publier plus = plus de tickets pour un succès rare, pas une meilleure vidéo moyenne.
-- Règle : si le plan payant est en STOP ou sous 300 €, alors le plan organique de la semaine est écrit en premier dans PLAN-PUBS, avec ses dates.
+## 1. Why organic first with a small budget
+- It is the free lab for concepts: publish, read at D+2, pay only for what already retained viewers (TikTok advises turning what works organically into ads, VÉRIFIÉ newsroom.tiktok.com, 14/01/2026).
+- Views concentrate on a few posts: the median view stays around 500 whatever the frequency, but the 90th percentile goes from about 3 700 views at 1 post per week to about 14 400 at 11 posts or more. VÉRIFIÉ (Buffer, 11.4 M posts, published 08/10/2025, read 28/11/2026). Publishing more = more tickets for a rare hit, not a better average video.
+- Rule: if the paid plan is at STOP or under 300 €, then the week's organic plan is written first in PLAN-PUBS, with its dates.
 
-## 2. Fréquence
-- 2 à 5 posts par semaine donnent l'essentiel du gain moyen par post (jusqu'à +17 % contre 1 par semaine) ; 6 à 10 : jusqu'à +29 % ; 11 et plus : jusqu'à +34 %. VÉRIFIÉ (Buffer, même étude).
-- Règle de départ : 3 à 5 vidéos par semaine tenues 6 semaines, plutôt que des rafales ; monter à 1 par jour seulement si la qualité ne baisse pas. ESTIMÉ (synthèse d'opérateur).
-- Les conseils « 2 à 3 par jour » de blogs ne reposent sur aucune méthode publiée : ignorés.
+## 2. Frequency
+- 2 to 5 posts per week give most of the average gain per post (up to +17 % versus 1 per week); 6 to 10: up to +29 %; 11 and more: up to +34 %. VÉRIFIÉ (Buffer, same study).
+- Starting rule: 3 to 5 videos per week sustained for 6 weeks, rather than bursts; go to 1 per day only if quality does not drop. ESTIMÉ (operator synthesis).
+- The "2 to 3 per day" advice from blogs rests on no published method: ignored.
 
-## 3. Architecture de comptes (HYPOTHÈSE d'opérateur)
-- **Compte de marque** TikTok + Instagram, en compte professionnel : vitrine, preuve, reciblage, lien boutique.
-- **Compte personnage ou fondateur** (optionnel) : un visage humain, des coulisses vraies, transparent sur son lien avec la marque.
-- **Créateurs extérieurs** : leur portée, avec mention commerciale (`ugc-createurs.md`).
-- Plusieurs comptes sont permis s'ils ont des usages réellement distincts, chacun avec du contenu original et à visage découvert. Interdits : comptes qui republient la même vidéo en masse, manipulation de l'engagement, compte ouvert pour contourner la sanction d'un autre (ESTIMÉ, règles de communauté TikTok en extraits, à ouvrir avant le 2027-05-28).
-- **Instagram, règle d'originalité** : depuis le 30/04/2026, un compte dont la plupart des posts du mois sont des reprises du contenu d'autres (reels, photos, carrousels) perd les recommandations aux non-abonnés ; un filigrane, un léger recadrage ou un crédit ne suffisent pas. VÉRIFIÉ (source secondaire : tubefilter.com et techcrunch.com, 30/04/2026, lus le 28/11/2026). Règle : on publie NOS vidéos ; les mêmes vidéos en Reels sont permises, sans filigrane TikTok (le filigrane signale une reprise : HYPOTHÈSE courante).
+## 3. Account architecture (operator HYPOTHÈSE)
+- **Brand account** TikTok + Instagram, professional account: showcase, proof, retargeting, shop link.
+- **Character or founder account** (optional): a human face, real behind-the-scenes, transparent about its link with the brand.
+- **Outside creators**: their reach, with commercial disclosure (`ugc-createurs.md`).
+- Several accounts are allowed if they have truly distinct uses, each with original content and a real identity. Forbidden: accounts that repost the same video in bulk, engagement manipulation, an account opened to get around another's sanction (ESTIMÉ, TikTok community guidelines in excerpts, open before 2027-05-28).
+- **Instagram, originality rule**: since 30/04/2026, an account whose posts of the month are mostly reposts of others' content (reels, photos, carousels) loses recommendations to non-followers; a watermark, a slight crop or a credit are not enough. VÉRIFIÉ (secondary source: tubefilter.com and techcrunch.com, 30/04/2026, read 28/11/2026). Rule: publish OUR videos; the same videos as Reels are allowed, without the TikTok watermark (the watermark signals a repost: common HYPOTHÈSE).
 
-## 4. Sons
-- Compte professionnel TikTok : seule la bibliothèque musicale commerciale (environ 1 million de titres, gratuite pour les entreprises) est permise pour l'organique, les pubs et le contenu de marque ; la bibliothèque générale n'est pas pour un usage commercial. VÉRIFIÉ (ads.tiktok.com, « Commercial Music Library », maj juillet 2025, lu le 28/11/2026). Usage hors TikTok : non couvert par la page, lire les conditions avant.
-- Conséquence : toute vidéo de la boutique se monte avec un son commercial dès le départ, pour pouvoir être poussée (`execution-video.md` §3). Pas de son tendance protégé sur un compte de boutique.
+## 4. Sounds
+- TikTok professional account: only the commercial music library (about 1 million tracks, free for businesses) is allowed for organic, ads and branded content; the general library is not for commercial use. VÉRIFIÉ (ads.tiktok.com, "Commercial Music Library", updated July 2025, read 28/11/2026). Use outside TikTok: not covered by the page, read the terms first.
+- Consequence: every shop video is edited with a commercial sound from the start, so that it can be boosted (`execution-video.md` §3). No protected trending sound on a shop account.
 
-## 5. Formats organiques à mettre en premier (ESTIMÉ)
-- TikTok : POV et sketch court, réaction des amis, réponse vidéo à un vrai commentaire, avant/après réel, carrousel photo, coulisses vraies (emballage, essais, ratés), tendance adaptée avec un son commercial.
-- Instagram : les mêmes Reels originaux, trial reels pour tester un concept auprès de non-abonnés (ouverts aux comptes professionnels, ESTIMÉ, seuil d'abonnés INCONNU), carrousels, Stories pour l'offre et le reciblage.
-- Recherche TikTok : les mots que tape l'acheteur (liste « mots de recherche » de l'étude, section 6 : ecom-etude-cible) dans la légende, le texte à l'écran et la voix. Sans cette liste : la demander à ecom-etude-cible, ne pas inventer.
+## 5. Organic formats to put first (ESTIMÉ)
+- TikTok: POV and short skit, friends' reaction, video reply to a real comment, real before/after, photo carousel, real behind-the-scenes (packaging, tests, fails), trend adapted with a commercial sound.
+- Instagram: the same original Reels, trial reels to test a concept with non-followers (open to professional accounts, ESTIMÉ, follower threshold INCONNU), carousels, Stories for the offer and retargeting.
+- TikTok search: the words the buyer types (the study's "search words" list, section 6: ecom-etude-cible) in the caption, on-screen text and voice. Without that list: ask ecom-etude-cible for it, do not invent.
 
-## 6. Rythme hebdomadaire (proposition à adapter)
-- Lundi : 5 idées tirées des commentaires, de la veille (SKILL §3) et de l'étude ; tournage de 4 à 6 vidéos en une session avec le vrai produit.
-- Publication de 3 à 5 vidéos dans la semaine ; lecture à J+2 de chaque vidéo (`diagnostic.md`, diagnostic organique).
-- Une vidéo au-dessus du seuil de `diagnostic.md` devient candidate à la pub, déjà montée avec un son commercial ; la meilleure de chaque quinzaine est le premier concept payant.
-- Répondre aux vrais commentaires, en vidéo quand la question revient : contenu gratuit et preuve réelle.
-- Chaque vidéo est nommée comme une pub et suivie dans `strategie/SUIVI-PUBS.md` (onglet organique).
+## 6. Weekly rhythm (proposal to adapt)
+- Monday: 5 ideas drawn from comments, monitoring (SKILL §3) and the study; shoot 4 to 6 videos in one session with the real product.
+- Publish 3 to 5 videos during the week; read each video at D+2 (`diagnostic.md`, organic diagnosis).
+- A video above the threshold in `diagnostic.md` becomes an ad candidate, already edited with a commercial sound; the best of each fortnight is the first paid concept.
+- Reply to real comments, on video when the question recurs: free content and real proof.
+- Each video is named like an ad and tracked in `strategie/SUIVI-PUBS.md` (organic tab).
 
-## 7. Passage de l'organique à la pub
-1. Vidéo au-dessus du seuil organique, son commercial, droits des personnes filmées écrits.
-2. Proposée au propriétaire en Spark Ads (TikTok) ou pub partenaire / reel réutilisé (Meta, moins de 90 s, sans musique protégée ni filtres : VÉRIFIÉ developers.facebook.com, 28/11/2026).
-3. Poussée telle quelle d'abord, avant de produire une nouvelle version.
-4. Jugée avec les règles de `media-buying.md` §6, dans le plafond.
+## 7. From organic to ad
+1. Video above the organic threshold, commercial sound, rights of filmed people in writing.
+2. Proposed to the owner as Spark Ads (TikTok) or partnership ad / reused reel (Meta, under 90 s, no protected music or filters: VÉRIFIÉ developers.facebook.com, 28/11/2026).
+3. Boosted as is first, before producing a new version.
+4. Judged with the rules of `media-buying.md` §6, within the cap.
 
-## 8. TikTok Shop France (relevé du 28/11/2026, revérifier le 2027-02-28)
-- Ouvert en France depuis le 31/03/2025 ; acheteurs de 18 ans et plus. ESTIMÉ (presse, audition parlementaire en extrait).
-- Commission vendeur de 9 % depuis le 08/01/2026 (5 % avant), 7 % en électronique, taux réduit pour un nouveau vendeur pendant 60 jours sous conditions ; base de calcul (TTC, HT, port compris) contradictoire selon les sources. ESTIMÉ (ecommerce-nation.fr, edesk.com, guides tiers, résultats de recherche du 28/11/2026 ; page officielle non ouverte). Commission créateur affilié en plus : 5 à 20 %, fixée par la marque.
-- SIRET obligatoire (société ou entrepreneur individuel), vérification d'identité, relié à Shopify par l'appli officielle. ESTIMÉ (guides tiers).
-- Programme publicitaire payant au pourcentage des ventes lancé en janvier 2026 : ESTIMÉ (un blog) ; à lire dans le Seller Center avant tout usage.
-- **Pubs TikTok Shop = GMV Max** : depuis juillet 2025, GMV Max est le type de campagne par défaut et le seul pris en charge pour les pubs dont la destination est TikTok Shop ; les anciennes pubs Product, Video et LIVE Shopping ne se créent ni ne se dupliquent plus. VÉRIFIÉ (ads.tiktok.com, aide « About GMV Max migration for TikTok Shop Ads », lue le 28/11/2026 ; marchés non précisés par la page, France à vérifier dans le gestionnaire). Conséquence d'opérateur (HYPOTHÈSE) : la campagne choisit seule produits, placements et vidéos (vidéos d'affiliés autorisées comprises) sur un objectif de retour ; elle se juge comme Advantage+ ou PMax, au MER et au CM2 après les 9 % de commission et l'affiliation, jamais au ROI affiché ; elle ne démarre qu'avec des vidéos organiques qui ont déjà vendu.
-- Règles de décision : si la micro-entreprise n'est pas déclarée, alors pas de TikTok Shop. Si le produit n'est pas validé (première vente, délai réel mesuré, stock fiable), alors TikTok Shop reste une option écrite, pas un chantier. La commission (9 % + affiliation) entre dans le coût complet comme un frais de paiement de plus, recalculé par ecom-offre avant d'ouvrir.
+## 8. TikTok Shop France (recorded 28/11/2026, reverify on 2027-02-28)
+- Open in France since 31/03/2025; buyers aged 18 and over. ESTIMÉ (press, parliamentary hearing excerpt).
+- Seller commission of 9 % since 08/01/2026 (5 % before), 7 % in electronics, reduced rate for a new seller for 60 days under conditions; calculation base (incl. tax, excl. tax, incl. shipping) contradictory across sources. ESTIMÉ (ecommerce-nation.fr, edesk.com, third-party guides, search results of 28/11/2026; official page not opened). Affiliate creator commission on top: 5 to 20 %, set by the brand.
+- SIRET mandatory (company or sole trader), identity verification, linked to Shopify through the official app. ESTIMÉ (third-party guides).
+- Paid percentage-of-sales advertising programme launched in January 2026: ESTIMÉ (one blog); read it in Seller Center before any use.
+- **TikTok Shop ads = GMV Max**: since July 2025, GMV Max is the default campaign type and the only one supported for ads whose destination is TikTok Shop; the old Product, Video and LIVE Shopping ads can no longer be created or duplicated. VÉRIFIÉ (ads.tiktok.com, help "About GMV Max migration for TikTok Shop Ads", read 28/11/2026; markets not specified by the page, France to check in the ads manager). Operator consequence (HYPOTHÈSE): the campaign picks products, placements and videos on its own (authorised affiliate videos included) on a return target; judge it like Advantage+ or PMax, on MER and CM2 after the 9 % commission and affiliation, never on the displayed ROI; it only starts with organic videos that have already sold.
+- Decision rules: if the micro-entreprise is not registered, then no TikTok Shop. If the product is not validated (first sale, real lead time measured, reliable stock), then TikTok Shop remains a written option, not a project. The commission (9 % + affiliation) enters the full cost as one more payment fee, recomputed by ecom-offre before opening.

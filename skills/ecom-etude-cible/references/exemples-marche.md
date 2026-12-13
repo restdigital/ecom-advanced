@@ -1,48 +1,48 @@
-# Exemples réels lus comme un stratège : quel désir, quelle peur, quelle preuve
+# Real examples read like a strategist: which desire, which fear, which proof
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger ce fichier pour voir à quoi ressemble un angle, un désir ou une mise en confiance dans de vraies pubs et pages, et pour proposer des hooks par niveau de conscience. On décrit la STRUCTURE et le mécanisme, jamais le texte, le script ou l'image d'un tiers. Le découpage seconde par seconde des pubs et leur grille de lecture sont dans ecom-ads.
-Méthode des relevés : 10 vidéos TikTok envoyées par le propriétaire, téléchargées pour analyse et vues en entier le 28/11/2026 (métadonnées yt-dlp : VÉRIFIÉ ; payé ou non en pub : INCONNU) ; 9 posts X lus en texte et images le 28/11/2026 (vidéos des posts non regardées) ; 16 fiches produit, dont 7 lues à 390 x 844 px le 28/11/2026 et 9 reprises d'analyses du 27/11/2026.
+Version: 0.17.0 (history: CHANGELOG.md). Load this file to see what an angle, a desire or a trust-building move looks like in real ads and pages, and to propose hooks by awareness level. STRUCTURE and mechanism are described, never a third party's text, script or image. The second-by-second breakdown of ads and their reading grid are in ecom-ads.
+Reading method: 10 TikTok videos sent by the owner, downloaded for analysis and watched in full on 28/11/2026 (yt-dlp metadata: VÉRIFIÉ; paid as ads or not: INCONNU); 9 X posts read in text and images on 28/11/2026 (videos in the posts not watched); 16 product pages, of which 7 read at 390 x 844 px on 28/11/2026 and 9 taken from analyses of 27/11/2026.
 
-## 1. Pubs vidéo : ce que chacune vend vraiment
-| Pub (date de publication, vues au 28/11/2026) | Désir visé | Peur ou objection levée | Preuve | Leçon pour l'étude |
+## 1. Video ads: what each one really sells
+| Ad (publication date, views as of 28/11/2026) | Targeted desire | Fear or objection lifted | Proof | Lesson for the study |
 |---|---|---|---|---|
-| Doofus, accessoire de ski à visage imprimé, ironie du sceptique sur le produit (28/10/2026, 209,5 k) | Rire en groupe au séjour, saison | « Ce n'est qu'un gadget » (le sceptique) | Produit manipulé 8,5 s sans coupe, puis porté par un groupe | La phrase du sceptique devient le hook (angle 41) ; la scène de groupe porte le désir |
-| Lunoopets, lit mural pour chat, « le concept » raté puis « le résultat » (27/08/2026, 10,8 M) | Un chat heureux | « Ça va tenir au mur ? » | Le chat (impossible à forcer) adopte le produit | Le raté montré AVANT le produit lève l'objection de solidité sans la dire |
-| Cubforest, peluches (20/11/2026, 1,6 M ; partages 1,71 %, le plus haut) | Le mignon, offrir | aucune | Texture et taille montrées à la main, sac cadeau | Produit d'impulsion : l'émotion en 1 s suffit ; l'emballage cadeau dit « à offrir » |
-| Rimora, bouchons de valve LED, « l'idée » ratée / « Vs » / « le produit final » (23/11/2026, 2,2 M) | Une voiture qui se remarque | « C'est compliqué à poser ? » | Pose filmée en gros plan en 2 s | Même structure que Lunoopets 3 mois après : format qui circule ; la dernière ligne ouvre à un 2e public |
-| MagLuxe, faux cils, bulle de réponse à un compte de célébrité (03/10/2026, 7,6 M ; likes 1,3 %) | Être belle sans colle | « C'est waterproof ? » | Démonstration en très gros plan | La confiance arrive par l'autorité AVANT la démo. La vidéo ne montre pas la célébrité, l'authenticité du commentaire n'est PAS VÉRIFIÉE, et la question n'est pas prouvée à l'écran. Levier à n'utiliser qu'avec un vrai commentaire et le droit de l'utiliser |
-| Lashield, visière de douche pour extensions de cils (04/11/2026, 6,1 M) | Garder des cils qui coûtent cher | Abîmer ses extensions chaque jour | Avant, pendant, après sur la même personne | Le public est NOMMÉ dans le hook (« pour les... ») et le produit est montré DANS la scène du problème |
-| Knotsandsnuggles, peluche au crochet (30/10/2026, 4,9 M ; likes 10,4 %, le plus haut) | Le doux, l'offrir, le fait main | aucune | Le temps de fabrication visible | La valeur vient du travail réel ; rareté vraie et datée. « Fait main » interdit pour un produit qu'on n'a pas fait |
-| Airolume, défroisseur, 3 époques (12/10/2026, 26,9 M ; likes 1,2 %) | En finir avec une corvée | « Ça marche vraiment ? » | Plis qui disparaissent en continu | Comparer contre les VIEILLES méthodes que le client connaît (angle 14), pas contre une marque |
-Constantes (8 pubs produit sur 8, VÉRIFIÉ sur planches) : mouvement et produit ou problème visibles dès la 1re seconde ; le produit marche en vrai, à l'écran, sans être dit ; aucune offre dans la vidéo. 6 sur 8 : un contraste AVANT le produit (version ratée, vieille méthode, sceptique, problème vécu). 7 sur 8 : le public se reconnaît (nommé ou montré dans sa scène).
-Taux de likes bas pour beaucoup de vues (MagLuxe, Airolume) = profil d'une vidéo très poussée en pub ou montrée à un public peu ciblé (HYPOTHÈSE).
+| Doofus, ski accessory with printed face, the skeptic's irony about the product (28/10/2026, 209.5k) | Laughing as a group on the trip, season | "It's just a gadget" (the skeptic) | Product handled 8.5 s without cuts, then worn by a group | The skeptic's sentence becomes the hook (angle 41); the group scene carries the desire |
+| Lunoopets, wall bed for cats, "the concept" failed then "the result" (27/08/2026, 10.8M) | A happy cat | "Will it hold on the wall?" | The cat (impossible to force) adopts the product | The failure shown BEFORE the product lifts the sturdiness objection without saying it |
+| Cubforest, plush toys (20/11/2026, 1.6M; shares 1.71%, the highest) | The cute, giving as a gift | none | Texture and size shown by hand, gift bag | Impulse product: emotion in 1 s is enough; the gift packaging says "to give" |
+| Rimora, LED valve caps, "the idea" failed / "Vs" / "the final product" (23/11/2026, 2.2M) | A car that gets noticed | "Is it complicated to fit?" | Fitting filmed close-up in 2 s | Same structure as Lunoopets 3 months later: a circulating format; the last line opens to a 2nd audience |
+| MagLuxe, false lashes, reply bubble to a celebrity account (03/10/2026, 7.6M; likes 1.3%) | Being beautiful without glue | "Is it waterproof?" | Very close-up demonstration | Trust arrives through authority BEFORE the demo. The video does not show the celebrity, the comment's authenticity is NOT VERIFIED, and the question is not proven on screen. Lever to use only with a real comment and the right to use it |
+| Lashield, shower visor for eyelash extensions (04/11/2026, 6.1M) | Keeping lashes that cost a lot | Damaging extensions every day | Before, during, after on the same person | The audience is NAMED in the hook ("for the...") and the product is shown IN the problem scene |
+| Knotsandsnuggles, crochet plush (30/10/2026, 4.9M; likes 10.4%, the highest) | The soft, giving it, handmade | none | The visible making time | Value comes from real work; true, dated scarcity. "Handmade" banned for a product you did not make |
+| Airolume, garment steamer, 3 eras (12/10/2026, 26.9M; likes 1.2%) | Being done with a chore | "Does it really work?" | Wrinkles disappearing continuously | Compare against the OLD methods the customer knows (angle 14), not against a brand |
+Constants (8 product ads of 8, VÉRIFIÉ on contact sheets): movement and product or problem visible from the 1st second; the product really works, on screen, without being said; no offer in the video. 6 of 8: a contrast BEFORE the product (failed version, old method, skeptic, lived problem). 7 of 8: the audience recognizes itself (named or shown in its scene).
+Low like rate for many views (MagLuxe, Airolume) = profile of a video heavily boosted as an ad or shown to a poorly targeted audience (HYPOTHÈSE).
 
-## 2. Posts X d'e-commerçants : ce qu'ils apprennent à l'étude
-Chiffres des auteurs : affirmations de gens qui vendent souvent un tutoriel ou un outil, au mieux ESTIMÉ. 4 posts sur 9 sont des appâts à engagement (« commente X ») : ignorés, rien fait.
-- **Cible de substitution** (09/10/2026) : une marque de café parle à un sous-public qui a déjà le rituel avec un produit qui le dessert. Angle 38.
-- **Patron « déjà essayé, vraie raison, solution »** (16/10/2026) : éliminer ce que le client a essayé, révéler la cause, renvoyer au produit. Relie déjà essayé, coupable et mécanisme.
-- **Plus ça ressemble à une preuve d'un tiers, mieux ça vend** (classement des formats images, 10/10/2026, HYPOTHÈSE de l'auteur) : comparaison, vrai avis, vrai avant/après en haut ; badge creux et faux produit IA en bas. Pour l'étude : chaque objection doit avoir une preuve de tiers, pas une affirmation de marque.
-- **Le visage que la niche n'utilise pas** (23/10/2026) : grand-parent, dessin animé, mascotte ; table « type de produit vers variante » ; un personnage joué n'est jamais un faux client (règle FTC citée pour les États-Unis ; en France, faux avis = pratique trompeuse).
-- **Bénéfice transformé en blague visuelle sans dialogue** (21/10/2026) : l'exagération rend le bénéfice mémorable sans allégation chiffrée ; le texte et la page restent dans le prouvable.
-- **« Drama ads »** (27/10/2026 et 17/10/2026) : tendance annoncée par 2 comptes qui vendent un tutoriel : HYPOTHÈSE, à confirmer en bibliothèque publicitaire. Une histoire jouée n'est jamais présentée comme un vrai témoignage.
+## 2. X posts by e-commerce sellers: what they teach the study
+Authors' figures: claims by people who often sell a tutorial or a tool, at best ESTIMÉ. 4 posts out of 9 are engagement bait ("comment X"): ignored, nothing done.
+- **Substitute target** (09/10/2026): a coffee brand speaks to a sub-audience that already has the ritual with a product that does them a disservice. Angle 38.
+- **"Already tried, real reason, solution" pattern** (16/10/2026): eliminate what the customer tried, reveal the cause, point to the product. Links already tried, culprit and mechanism.
+- **The more it looks like third-party proof, the better it sells** (ranking of image formats, 10/10/2026, author's HYPOTHÈSE): comparison, real review, real before/after at the top; empty badge and fake AI product at the bottom. For the study: each objection must have third-party proof, not a brand claim.
+- **The face the niche does not use** (23/10/2026): grandparent, cartoon, mascot; table "product type to variant"; a played character is never a fake customer (FTC rule cited for the United States; in France, fake review = misleading practice).
+- **Benefit turned into a visual joke without dialogue** (21/10/2026): exaggeration makes the benefit memorable without a quantified claim; the text and the page stay within what is provable.
+- **"Drama ads"** (27/10/2026 and 17/10/2026): trend announced by 2 accounts that sell a tutorial: HYPOTHÈSE, to confirm in an ad library. An acted story is never presented as a real testimonial.
 
-## 3. Pages produit : ce qui met en confiance, ce qui fait arnaque
-| Page (lue le) | Ce qui rassure | Ce qui détruit la confiance |
+## 3. Product pages: what builds trust, what feels like a scam
+| Page (read on) | What reassures | What destroys trust |
 |---|---|---|
-| Loop (28/11/2026) | Bouton à 778 px sur 844 ; vraie note 4,2 sur 14 219 avis avec les 1 étoile visibles | aucun relevé |
-| Sohuma (28/11/2026) | Objection n°1 (la taille) traitée juste avant le bouton, échange gratuit | mention de stock limité, code qui expire, prix barré jamais pratiqué, deux seuils de livraison |
-| Snov (28/11/2026) | Urgence vraie : une date, la même partout, et ce qui se passe après ; garantie drôle qui ressemble à la marque | Nombre d'avis élevé pour une fiche récente (ESTIMÉ : nombre jugé douteux, non vérifié) |
-| LastObject (28/11/2026) | Un chiffre à la place d'un adjectif ; date de livraison réelle sous le bouton | 1 447 avis en haut, invitation à écrire le premier avis en bas |
-| Ka'Chava (28/11/2026) | Comparatif contre les 3 solutions que le client utilise déjà ; section pour les sceptiques | aucun relevé |
-| Typology (27/11/2026) | Aucune fausse urgence, vraie moyenne, frais affichés avant paiement | aucun relevé |
-| Blockhead (27/11/2026) | Écrit noir sur blanc qu'il n'a pas de faux avis, fiche technique avec tour de tête en cm | Port cher à l'unité, délai trop long pour Noël |
-| Maison Corval, Arcticore, Kiikio (27-28/11/2026) | (structure utile chez Corval) | Chiffres contradictoires, faux compteurs, prénoms suspects, promesse de chaleur non prouvée |
-Le détail mesuré des 16 pages est dans ecom-page-produit.
+| Loop (28/11/2026) | Button at 778 px of 844; real rating 4.2 over 14,219 reviews with the 1 stars visible | none noted |
+| Sohuma (28/11/2026) | Objection no. 1 (size) handled just before the button, free exchange | limited stock notice, expiring code, struck-through price never charged, two shipping thresholds |
+| Snov (28/11/2026) | Real urgency: one date, the same everywhere, and what happens after; funny guarantee that sounds like the brand | High number of reviews for a recent page (ESTIMÉ: number judged doubtful, not verified) |
+| LastObject (28/11/2026) | A figure instead of an adjective; real delivery date under the button | 1,447 reviews at the top, invitation to write the first review at the bottom |
+| Ka'Chava (28/11/2026) | Comparison against the 3 solutions the customer already uses; section for skeptics | none noted |
+| Typology (27/11/2026) | No fake urgency, real average, fees shown before payment | none noted |
+| Blockhead (27/11/2026) | Written plainly that it has no fake reviews, spec sheet with head circumference in cm | Expensive per-unit shipping, delay too long for Christmas |
+| Maison Corval, Arcticore, Kiikio (27-28/11/2026) | (useful structure at Corval) | Contradictory figures, fake counters, suspicious first names, unproven warmth promise |
+The measured detail of the 16 pages is in ecom-page-produit.
 
-## 4. Familles de hooks à proposer selon le niveau de conscience
-Liste complète (types numérotés, mécanisme, pièges) dans `ecom-ads/references/hooks.md` ; chaque hook proposé par l'étude cite son numéro de type et suit le format à 3 éléments d'ecom-ads (texte à l'écran, 1re phrase, 1er plan). L'étude propose 3 hooks par angle, de familles différentes, adaptés au niveau mesuré. Exemples écrits pour illustrer [cas de boutique d'exemple], jamais des verbatims.
-Type de hook par niveau de conscience et registre par stade : `expert-ecom/references/copy/titres-et-formules.md` § 2 et § 3 (moules et exemples inventés), sans copie ici. Familles A à D et numéros de type : `ecom-ads/references/hooks.md`.
-Données Meta (Motion/Runneth, 578 750 créas selon la page parent, nombre confirmé par le contrôle du 28/11/2026 ; du 1/09/2025 au 1/01/2026, période de fêtes incluse ; sous-page ci-dessous relue le 28/11/2026 : VÉRIFIÉ) : les accroches qui produisent le plus de gagnantes sont, dans l'ordre, nouveauté, annonce de solde, ancrage de prix, urgence ; taux de gagnantes de 6 à 11 % pour les mieux classées contre 4 à 8 % en moyenne. « Affirmation forte » (Bold Claim) n'est que 14e sur 25, sans chiffre par accroche sur la page (le « 7,19 % » des versions précédentes n'y figure pas : retiré). À relire hors saison.
+## 4. Hook families to propose according to awareness level
+Full list (numbered types, mechanism, traps) in `ecom-ads/references/hooks.md`; each hook proposed by the study cites its type number and follows ecom-ads' 3-element format (on-screen text, 1st sentence, 1st shot). The study proposes 3 hooks per angle, of different families, adapted to the measured level. Examples written for illustration [example store case], never verbatims.
+Hook type per awareness level and register per stage: `expert-ecom/references/copy/titres-et-formules.md` § 2 and § 3 (templates and invented examples), not copied here. Families A to D and type numbers: `ecom-ads/references/hooks.md`.
+Meta data (Motion/Runneth, 578,750 creatives according to the parent page, number confirmed by the check of 28/11/2026; from 1/09/2025 to 1/01/2026, holiday period included; subpage below reread on 28/11/2026: VÉRIFIÉ): the hooks that produce the most winners are, in order, novelty, sale announcement, price anchoring, urgency; winner rates of 6 to 11% for the best ranked against 4 to 8% on average. "Bold Claim" is only 14th of 25, with no per-hook figure on the page (the "7.19%" of previous versions does not appear there: removed). To reread off-season.
 
 
-Sources (URL, date, statut) : `SOURCES.md` à la racine du skill.
+Sources (URL, date, status): `SOURCES.md` at the root of the skill.

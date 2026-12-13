@@ -1,58 +1,58 @@
-# Google et Merchant Center selon le marché
+# Google and Merchant Center by market
 
-Version 0.6.0, rédigé le 2026-11-28. À charger dès que le plan touche un pays, une devise, une taxe ou plusieurs marchés. Profil de chaque marché (taxes, droit, paiements, statut d'entreprise) : `expert-ecom/references/marches-monde.md` (écrit par un autre agent : renvoi au nom, rien n'y est recopié). Ici : ce qui change POUR GOOGLE. Marché, devise, langue, statut : lus dans les fichiers de LA boutique ; absent = question au propriétaire ou options avec leurs conséquences, jamais un défaut.
+Version 0.6.0, written on 2026-11-28. Load as soon as the plan touches a country, currency, tax or several markets. Profile of each market (taxes, law, payments, business status): `expert-ecom/references/marches-monde.md` (written by another agent: referred to by name, nothing copied here). Here: what changes FOR GOOGLE. Market, currency, language, status: read in THE store's files; absent = question to the owner or options with their consequences, never a default.
 
-## 1. Pays, devises, langues (VÉRIFIÉ, support.google.com/merchants/answer/160637, ouverte le 28/11/2026)
-- Pays cibles de Shopping et des fiches gratuites (devise ; † = onglet Shopping) : Australie† AUD, Autriche† EUR, Belgique† EUR, Brésil† BRL, Canada† CAD, Chili† CLP, Colombie† COP, Danemark† DKK, Émirats† AED, Espagne† EUR, États-Unis† USD, Finlande† EUR, France† EUR (métropole seulement, pas les territoires d'outre-mer), Allemagne† EUR, Grèce† EUR, Hong Kong† HKD, Hongrie† HUF, Inde† INR, Indonésie† IDR, Irlande† EUR, Israël† ILS, Italie† EUR, Japon† JPY, Malaisie† MYR, Mexique† MXN, Norvège† NOK, Nouvelle-Zélande† NZD, Pays-Bas† EUR, Philippines† PHP, Pologne† PLN, Portugal† EUR, Royaume-Uni† GBP, Roumanie† RON, Arabie saoudite† SAR, Singapour† SGD, Slovaquie† EUR, Afrique du Sud† ZAR, Corée du Sud† KRW (numéro d'enregistrement d'entreprise exigé sur le compte), Suède† SEK, Suisse† CHF, Taïwan† TWD, Thaïlande† THB, Tchéquie† CZK, Turquie† TRY, Vietnam† VND ; sans onglet Shopping : Bahreïn, Koweït, Oman, Égypte, Jordanie, Nigeria, Kenya et d'autres.
-- Langues : arabe, portugais brésilien, chinois, tchèque, danois, néerlandais, anglais, finnois, français, allemand, hébreu, hindi, hongrois, indonésien, italien, japonais, coréen, grec, norvégien, polonais, portugais, roumain, russe, slovaque, espagnol, suédois, thaï, turc, ukrainien, vietnamien. Toute langue prise en charge peut cibler tout pays pris en charge.
-- La Russie ne peut pas être ciblée (pause Google, page lue le 28/11/2026). Un pays absent de la liste : « non pris en charge, INCONNU » ; ne pas promettre de diffusion.
+## 1. Countries, currencies, languages (VÉRIFIÉ, support.google.com/merchants/answer/160637, opened on 28/11/2026)
+- Target countries for Shopping and free listings (currency; † = Shopping tab): Australia† AUD, Austria† EUR, Belgium† EUR, Brazil† BRL, Canada† CAD, Chile† CLP, Colombia† COP, Denmark† DKK, Emirates† AED, Spain† EUR, United States† USD, Finland† EUR, France† EUR (mainland only, not overseas territories), Germany† EUR, Greece† EUR, Hong Kong† HKD, Hungary† HUF, India† INR, Indonesia† IDR, Ireland† EUR, Israel† ILS, Italy† EUR, Japan† JPY, Malaysia† MYR, Mexico† MXN, Norway† NOK, New Zealand† NZD, Netherlands† EUR, Philippines† PHP, Poland† PLN, Portugal† EUR, United Kingdom† GBP, Romania† RON, Saudi Arabia† SAR, Singapore† SGD, Slovakia† EUR, South Africa† ZAR, South Korea† KRW (business registration number required on the account), Sweden† SEK, Switzerland† CHF, Taiwan† TWD, Thailand† THB, Czechia† CZK, Turkey† TRY, Vietnam† VND; without Shopping tab: Bahrain, Kuwait, Oman, Egypt, Jordan, Nigeria, Kenya and others.
+- Languages: Arabic, Brazilian Portuguese, Chinese, Czech, Danish, Dutch, English, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Greek, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian, Vietnamese. Any supported language can target any supported country.
+- Russia cannot be targeted (Google pause, page read on 28/11/2026). A country absent from the list: "not supported, INCONNU"; do not promise delivery.
 
-## 2. Vendre dans plusieurs pays (le pas à pas est dans `flux-multi-pays.md` ; VÉRIFIÉ, support.google.com/merchants/answer/15404838, ouverte le 28/11/2026)
-1. Deux méthodes : (a) pays ajoutés dans Merchant Center (Informations sur l'entreprise > Pays, ou réglage « Pays » de chaque source de données) ; (b) attribut `shipping` par produit dans le flux (pays et coût) ; si le compte a déjà des services de livraison par pays, seul le code pays suffit.
-2. Pays qui partagent une langue : une seule source de données (anglais pour États-Unis, Royaume-Uni, Canada anglais, Australie...) ; une langue de plus = une source de données de plus (flux traduit).
-3. **Un service de livraison par pays**, dont la devise correspond à celle des offres (offres en USD : livraison en USD, pas en AUD).
-4. **Prix** : dans la devise du pays cible, ou conversion automatique si on ne peut pas ; une offre convertie signale un annonceur non local et doit suivre les règles du pays de la devise choisie. Le prix du flux = le prix de la page et du paiement.
-5. **Taxe** : seules les taxes de type TVA (VAT, IVA, TVA, MWST, GST) et la sales tax comptent ; suivre le mode d'affichage du pays (l'Allemagne affiche taxe comprise, le Canada hors taxe ; l'Australie affiche « +tax » quand elle n'est pas incluse). Taux d'un autre pays : le taux du pays d'origine ou celui du pays cible, pourvu que le prix égale celui du paiement sur le site.
-6. **Droits et douane** : séparés de la taxe ; dans l'attribut `shipping`, ou ajoutés au prix (dans ce cas l'offre ne vaut que pour ce pays) ; un droit payé par l'acheteur doit apparaître au paiement, pas forcément dans le flux.
-7. **Pages de destination** : elles ne changent ni de langue ni de devise selon la localisation du visiteur (un Shopify Markets mal réglé peut causer un refus : une URL par pays ou par langue). Chaque pays a ses règles Shopping : les lire avant de lister.
-8. **Campagnes** : une source de données ne crée aucune pub ; il faut une campagne Shopping ou Performance Max dont la localisation inclut chaque pays ajouté (pays exclu = produit invisible) ; `shoppingAdsExcludedCountries` exclut un pays d'un produit pour les pubs ; les fiches gratuites ne s'excluent pas.
+## 2. Selling in several countries (step by step in `flux-multi-pays.md`; VÉRIFIÉ, support.google.com/merchants/answer/15404838, opened on 28/11/2026)
+1. Two methods: (a) countries added in Merchant Center (Business information > Countries, or the "Countries" setting of each data source); (b) `shipping` attribute per product in the feed (country and cost); if the account already has shipping services per country, the country code alone is enough.
+2. Countries sharing a language: a single data source (English for United States, United Kingdom, English Canada, Australia...); one more language = one more data source (translated feed).
+3. **One shipping service per country**, whose currency matches that of the offers (offers in USD: shipping in USD, not AUD).
+4. **Price**: in the target country's currency, or automatic conversion if not possible; a converted offer signals a non-local advertiser and must follow the rules of the country of the chosen currency. Feed price = page and checkout price.
+5. **Tax**: only VAT-type taxes (VAT, IVA, TVA, MWST, GST) and sales tax count; follow the country's display mode (Germany displays tax included, Canada tax excluded; Australia displays "+tax" when not included). Another country's rate: the rate of the home country or target country, provided the price equals that of checkout on the site.
+6. **Duties and customs**: separate from tax; in the `shipping` attribute, or added to the price (in which case the offer only holds for that country); a duty paid by the buyer must appear at checkout, not necessarily in the feed.
+7. **Landing pages**: they change neither language nor currency according to the visitor's location (a badly set Shopify Markets can cause a rejection: one URL per country or language). Each country has its Shopping rules: read them before listing.
+8. **Campaigns**: a data source creates no ad; a Shopping or Performance Max campaign whose location includes each added country is needed (excluded country = invisible product); `shoppingAdsExcludedCountries` excludes a country from a product for ads; free listings cannot be excluded.
 
-## 3. Ce qui change pays par pays pour une boutique
-| Marché | Prix et taxe dans le flux | À prévoir côté Google |
+## 3. What changes country by country for a store
+| Market | Price and tax in the feed | To plan on the Google side |
 |---|---|---|
-| États-Unis | prix hors taxe de vente ; taxe réglée dans Merchant Center ou la plateforme (ESTIMÉ) | identifiants : UPC (GTIN-12) ; livraison par État ; politique de retour en ligne obligatoire pour les offres (ESTIMÉ, à vérifier dans l'aide) ; Prop 65 (avertissement sur la page) |
-| Canada | prix hors taxe ; taxes par province | anglais et français : deux sources de données si les deux langues ; livraison en CAD |
-| Royaume-Uni | prix TTC (TVA UK incluse) | surcharge Google de 2 % (§4) ; UKCA ; livraison GBP ; règle de rétractation propre |
-| Union européenne (zone euro) | prix TTC du pays cible ; TVA : taux du pays de livraison pour un vendeur sous guichet OSS | une source de données par langue ; surcharge Google : France, Italie, Espagne, Autriche (§4) ; GPSR ; mentions légales par pays |
-| Allemagne | prix TTC ; prix de base (par kilo, litre, mètre) exigé pour certaines catégories (ESTIMÉ) | pages légales complètes (mentions, rétractation) en allemand ; emballage et recyclage (registre) ; concurrence déloyale : titres prudents |
-| Suisse | prix TTC en CHF | livraison en CHF ; droits et TVA à l'import à la charge du destinataire (ESTIMÉ) |
-| Australie, Nouvelle-Zélande | prix GST comprise (affichage « +tax » sinon) | flux en AUD ou NZD ; livraison en devise ; produits thérapeutiques : refus fréquent |
-| Pays nordiques, Pologne, Pays-Bas, Belgique | prix TTC dans la devise (DKK, SEK, NOK, PLN : devises locales) | langue locale conseillée ; paiement local sur la page (BLIK, iDEAL, Bancontact) |
-| Golfe (Émirats, Arabie saoudite) | prix TTC, devise locale (AED, SAR) | arabe et anglais ; paiement à la livraison courant ; restrictions de produits ; Koweït, Bahreïn, Oman sans onglet Shopping |
-| Amérique latine (Brésil, Mexique, Chili, Colombie) | taxes complexes (Brésil) ; devise locale | portugais ou espagnol ; livraison transfrontalière lente, droits lourds ; paiement local |
-| Asie (Japon, Corée, Singapour, Hong Kong, Taïwan, Inde...) | devise locale | Corée : numéro d'enregistrement exigé ; japonais : flux entièrement en japonais |
-Tout ESTIMÉ de ce tableau se vérifie dans l'aide Merchant Center du pays avant d'être appliqué ; un point non vérifié est dit « à lire dans l'aide du pays ».
+| United States | price excluding sales tax; tax set in Merchant Center or the platform (ESTIMÉ) | identifiers: UPC (GTIN-12); shipping by state; online return policy mandatory for offers (ESTIMÉ, to verify in help); Prop 65 (warning on the page) |
+| Canada | price excluding tax; taxes by province | English and French: two data sources if both languages; shipping in CAD |
+| United Kingdom | price including tax (UK VAT included) | Google surcharge of 2% (§4); UKCA; shipping GBP; own withdrawal rule |
+| European Union (euro zone) | price including tax of the target country; VAT: delivery country rate for a seller under the OSS scheme | one data source per language; Google surcharge: France, Italy, Spain, Austria (§4); GPSR; legal notices by country |
+| Germany | price including tax; base price (per kilo, litre, metre) required for certain categories (ESTIMÉ) | full legal pages (notices, withdrawal) in German; packaging and recycling (register); unfair competition: cautious titles |
+| Switzerland | price including tax in CHF | shipping in CHF; import duties and VAT borne by the recipient (ESTIMÉ) |
+| Australia, New Zealand | price GST included ("+tax" display otherwise) | feed in AUD or NZD; shipping in currency; therapeutic products: frequent rejection |
+| Nordic countries, Poland, Netherlands, Belgium | price including tax in the currency (DKK, SEK, NOK, PLN: local currencies) | local language advised; local payment on the page (BLIK, iDEAL, Bancontact) |
+| Gulf (Emirates, Saudi Arabia) | price including tax, local currency (AED, SAR) | Arabic and English; cash on delivery common; product restrictions; Kuwait, Bahrain, Oman without Shopping tab |
+| Latin America (Brazil, Mexico, Chile, Colombia) | complex taxes (Brazil); local currency | Portuguese or Spanish; slow cross-border shipping, heavy duties; local payment |
+| Asia (Japan, Korea, Singapore, Hong Kong, Taiwan, India...) | local currency | Korea: registration number required; Japanese: feed entirely in Japanese |
+Every ESTIMÉ in this table is checked in the country's Merchant Center help before being applied; an unverified point is called "to read in the country's help".
 
-## 4. Surcharges de Google selon le pays (VÉRIFIÉ, support.google.com/google-ads/answer/9750227, ouverte le 28/11/2026)
-- France 2 % puis 3 % au 01/01/2027 ; Italie 2,5 % puis 3 % au 01/01/2027 ; Espagne 3 % ; Autriche 5 % ; Royaume-Uni 2 % ; Turquie 4,5 % puis 2,25 % au 01/01/2027 ; Canada : supprimée (depuis le 01/07/2025) ; Inde : supprimée (01/09/2024).
-- Facturées selon les impressions ou clics servis dans le pays, quel que soit le pays du vendeur ; ajoutées en fin de mois ; la TVA ou la taxe s'ajoute en plus ; non remboursées si l'impression correspond au ciblage ; pour l'éviter, exclure le pays dans la localisation. À saisir dans le CPA maximal du plan (surcharge = coût de plus par clic).
+## 4. Google surcharges by country (VÉRIFIÉ, support.google.com/google-ads/answer/9750227, opened on 28/11/2026)
+- France 2% then 3% on 01/01/2027; Italy 2.5% then 3% on 01/01/2027; Spain 3%; Austria 5%; United Kingdom 2%; Turkey 4.5% then 2.25% on 01/01/2027; Canada: removed (since 01/07/2025); India: removed (01/09/2024).
+- Billed according to impressions or clicks served in the country, whatever the seller's country; added at month end; VAT or tax is added on top; not refunded if the impression matches targeting; to avoid it, exclude the country in location. To enter in the plan's maximum CPA (surcharge = extra cost per click).
 
-## 5. Performance Max, Shopping et recherche par pays
-- Un budget de test jugé par pays : un petit budget réparti sur 4 pays ne juge rien (`google-ads-petit-compte.md`). Premier pays = celui où le propriétaire a vérifié paiement, livraison et taxes.
-- Mots de recherche dans la langue du pays, tirés des avis et de l'étude de cible du pays (`ecom-etude-cible/references/sources-avis-par-pays.md`) ; une traduction littérale d'un titre ne reprend pas le mot du client.
-- Coûts : CPC et CPA réels par pays inconnus avant tout compte (INCONNU) ; les pays à fort pouvoir d'achat ont des enchères plus hautes (HYPOTHÈSE d'opérateur) ; saisir une plage et la dater.
-- Enchère et mesure : la valeur de conversion est en devise du compte ; un compte multi-devises se lit par pays.
-- Exclusions : exclure les pays où les livraisons ne sont pas assurées (sinon le produit se promet sans possibilité de livraison : refus et plaintes).
+## 5. Performance Max, Shopping and search by country
+- A test budget judged per country: a small budget spread over 4 countries judges nothing (`google-ads-petit-compte.md`). First country = the one where the owner has verified payment, delivery and taxes.
+- Search words in the country's language, taken from reviews and the country's target study (`ecom-etude-cible/references/sources-avis-par-pays.md`); a literal translation of a title does not reuse the customer's word.
+- Costs: real CPC and CPA by country unknown before any account (INCONNU); high purchasing power countries have higher bids (operator HYPOTHÈSE); enter a range and date it.
+- Bidding and measurement: conversion value is in the account currency; a multi-currency account is read by country.
+- Exclusions: exclude countries where delivery is not ensured (otherwise the product is promised without possibility of delivery: rejection and complaints).
 
-## 6. Flux : attributs qui changent selon le pays
-- Vêtements : `age_group`, `gender`, `color`, `size` obligatoires dans la plupart des pays cibles (États-Unis, Royaume-Uni, France, Allemagne, Brésil, Japon et d'autres, ESTIMÉ) ; `controle_flux.py` les contrôle.
-- Identifiants : GTIN (UPC en Amérique du Nord, EAN en Europe) ; `identifier_exists` seulement pour un produit sans GTIN réel ; marque obligatoire ; MPN.
-- Titre et description dans la langue de la page ; langue du flux = langue de la page.
-- Énergie, taille, matière, prix de base par unité : exigés dans certains pays et catégories (ESTIMÉ ; UE : étiquette énergétique selon le produit).
-- Retours et livraison : renseignés dans Merchant Center pour chaque pays ; fiche légale accessible depuis le site (contact, retours, remboursements).
+## 6. Feed: attributes that change by country
+- Clothing: `age_group`, `gender`, `color`, `size` mandatory in most target countries (United States, United Kingdom, France, Germany, Brazil, Japan and others, ESTIMÉ); `controle_flux.py` checks them.
+- Identifiers: GTIN (UPC in North America, EAN in Europe); `identifier_exists` only for a product without a real GTIN; brand mandatory; MPN.
+- Title and description in the page's language; feed language = page language.
+- Energy, size, material, unit base price: required in certain countries and categories (ESTIMÉ; EU: energy label depending on product).
+- Returns and shipping: filled in Merchant Center for each country; legal sheet accessible from the site (contact, returns, refunds).
 
-## 7. Refus et suspensions : ce qui varie
-Politique de produits restreints par pays (alcool, tabac, santé, produits d'adulte, armes, contrefaçons, produits dangereux), pages légales du pays, conformité du paiement et du prix : voir `refus-suspensions.md`. Un produit accepté dans un pays peut être refusé dans un autre : exclure ce pays pour ce produit plutôt que le retirer du flux. Jamais de nouveau compte pour contourner une suspension.
+## 7. Rejections and suspensions: what varies
+Restricted products policy by country (alcohol, tobacco, health, adult products, weapons, counterfeits, dangerous products), the country's legal pages, payment and price compliance: see `refus-suspensions.md`. A product accepted in one country may be rejected in another: exclude that country for that product rather than removing it from the feed. Never a new account to get around a suspension.
 
-## 8. Reste INCONNU (au 2026-11-28)
-CPC et CPA réels par pays ; politique de retour obligatoire par pays (à lire dans l'aide) ; conditions Shopping de chaque pays hors liste ouverte ; règle exacte de TVA sur la dépense Google Ads selon le pays de facturation du compte (comptable ou `marches-monde.md`) ; revérifier la liste des pays chaque trimestre et les surcharges chaque 1er janvier (à enregistrer dans `expert-ecom/references/regles-datees.md` par son propriétaire).
+## 8. Still INCONNU (as of 2026-11-28)
+Real CPC and CPA by country; mandatory return policy by country (to read in help); Shopping conditions of each country outside the opened list; exact VAT rule on Google Ads spend according to account billing country (accountant or `marches-monde.md`); re-verify the country list every quarter and surcharges every 1 January (to be recorded in `expert-ecom/references/regles-datees.md` by its owner).

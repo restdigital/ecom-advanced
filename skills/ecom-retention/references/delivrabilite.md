@@ -1,40 +1,40 @@
-# Délivrabilité : que l'e-mail arrive en boîte de réception
+# Deliverability: getting the email into the inbox
 
-À charger pour « mes e-mails tombent en spam », avant le premier envoi, à tout changement d'outil ou de domaine. Rédigé le 2026-11-28 (0.1.0). Toucher au DNS ou aux réglages du compte = geste du propriétaire ; l'agent prépare les valeurs et le chemin, il ne saisit ni clé ni mot de passe.
+Load for "my emails go to spam", before the first send, on every change of tool or domain. Written on 2026-11-28 (0.1.0). Touching DNS or account settings = owner's action; the agent prepares the values and the path, it enters no key or password.
 
-## 1. Pourquoi c'est la première chose
-Un e-mail de commande ou d'expédition qui part en spam fabrique des « je n'ai aucune nouvelle », puis des contestations « non reçu » (15 € de frais chacune chez Shopify Payments France, `sav-retours-litiges.md` §4). La délivrabilité protège d'abord le transactionnel, ensuite le marketing.
+## 1. Why it comes first
+An order or shipping email that goes to spam creates "I have no news", then "not received" disputes (€15 fee each at Shopify Payments France, `sav-retours-litiges.md` §4). Deliverability protects transactional first, marketing second.
 
-## 2. Ce que les messageries exigent (règles datées)
-- **Gmail, tous les expéditeurs** : SPF ou DKIM sur le domaine d'envoi, DNS direct et inverse valides, connexion TLS, taux de spam sous 0,3 % dans Postmaster Tools. **Au-delà de 5 000 messages par jour vers Gmail** : SPF ET DKIM, DMARC (la politique `p=none` suffit), alignement du domaine « De » avec SPF ou DKIM, désinscription en un clic (en-têtes List-Unsubscribe et List-Unsubscribe-Post) et lien visible dans le corps. La même page conseille de rester sous 0,1 %. VÉRIFIÉ (support.google.com/a/answer/81126, ouverte le 28/11/2026 ; en vigueur depuis le 01/02/2024 ; revérifier le 2027-05-28).
-- **Yahoo** : exigences proches depuis 2024 ; **Microsoft (Outlook, Hotmail)** : exigences proches pour les gros expéditeurs depuis le 05/05/2025. ESTIMÉ (sources secondaires concordantes, recherche G du 28/11/2026 ; revérifier le 2027-05-28).
-- Règle : même à 50 envois par jour, on règle tout comme un gros expéditeur dès le premier envoi ; les filtres anti-spam notent chaque domaine, quel que soit son volume (ESTIMÉ, consensus).
+## 2. What mail providers require (dated rules)
+- **Gmail, all senders**: SPF or DKIM on the sending domain, valid forward and reverse DNS, TLS connection, spam rate under 0.3% in Postmaster Tools. **Above 5,000 messages per day to Gmail**: SPF AND DKIM, DMARC (policy `p=none` is enough), alignment of the "From" domain with SPF or DKIM, one-click unsubscribe (List-Unsubscribe and List-Unsubscribe-Post headers) and visible link in the body. The same page advises staying under 0.1%. VÉRIFIÉ (support.google.com/a/answer/81126, opened on 28/11/2026; in force since 01/02/2024; re-check on 2027-05-28).
+- **Yahoo**: similar requirements since 2024; **Microsoft (Outlook, Hotmail)**: similar requirements for large senders since 05/05/2025. ESTIMÉ (concordant secondary sources, research G of 28/11/2026; re-check on 2027-05-28).
+- Rule: even at 50 sends per day, set everything up like a large sender from the first send; anti-spam filters rate each domain, whatever its volume (ESTIMÉ, consensus).
 
-## 3. Réglages sur Shopify (le propriétaire fait, l'agent coche)
-1. **Adresse d'expéditeur au domaine de la boutique** (contact@<domaine>), jamais une adresse gmail ou outlook. Avec une adresse gratuite, Shopify envoie d'ordinaire depuis son propre domaine authentifié et met l'adresse du marchand en réponse (ESTIMÉ, aide Shopify « Setting up your email » vue en résultat de recherche le 28/11/2026, à vérifier) : les e-mails de commande arrivent, mais au nom de Shopify, avec une marque peu reconnaissable pour le client, et une adresse gratuite de messagerie grand public en expéditeur échouerait au contrôle DMARC de Gmail ; le marketing ne peut pas être authentifié au nom de la boutique. Une boutique qui affiche une adresse gratuite (gmail, outlook) la remplace avant l'ouverture.
-2. **Authentifier le domaine** : Paramètres > Notifications > E-mail de l'expéditeur > authentifier le domaine ; Shopify affiche des enregistrements CNAME (ils règlent à la fois SPF et DKIM), à coller chez le gestionnaire du domaine ; une coche verte confirme. ESTIMÉ (aide Shopify « Setting up your email » vue en résultat de recherche le 28/11/2026 ; nombre de CNAME variable, prendre ceux de l'admin ; chemin à vérifier, l'interface change). Domaine acheté chez Shopify : enregistrements posés automatiquement (ESTIMÉ, communauté).
-3. **DMARC** : un enregistrement TXT `_dmarc.<domaine>` de forme `v=DMARC1; p=none; rua=mailto:<A_REMPLIR>` ; passer à `p=quarantine` seulement après 4 semaines de rapports sans échec d'un expéditeur légitime (HYPOTHÈSE d'opérateur).
-4. **Un outil de plus = un domaine de plus à authentifier** (Klaviyo : sous-domaine d'envoi dédié, ESTIMÉ). Tant que l'enregistrement manque, l'outil n'envoie rien de marketing.
-5. **Test** : envoi d'essai vers une adresse Gmail et une Outlook du propriétaire ; en-têtes « SPF : PASS, DKIM : PASS, DMARC : PASS » lus dans « afficher l'original ». Sans les 3 PASS, pas d'activation.
+## 3. Settings on Shopify (the owner does, the agent ticks off)
+1. **Sender address on the store domain** (contact@<domain>), never a gmail or outlook address. With a free address, Shopify usually sends from its own authenticated domain and puts the merchant's address as reply-to (ESTIMÉ, Shopify help "Setting up your email" seen in a search result on 28/11/2026, to verify): order emails arrive, but in Shopify's name, with a brand barely recognisable to the customer, and a consumer free-mail address as sender would fail Gmail's DMARC check; marketing cannot be authenticated in the store's name. A store that displays a free address (gmail, outlook) replaces it before opening.
+2. **Authenticate the domain**: Settings > Notifications > Sender email > authenticate domain; Shopify displays CNAME records (they set both SPF and DKIM), to paste at the domain manager; a green check confirms. ESTIMÉ (Shopify help "Setting up your email" seen in a search result on 28/11/2026; number of CNAMEs varies, take those from admin; path to verify, the interface changes). Domain bought at Shopify: records set automatically (ESTIMÉ, community).
+3. **DMARC**: a TXT record `_dmarc.<domain>` of the form `v=DMARC1; p=none; rua=mailto:<A_REMPLIR>`; move to `p=quarantine` only after 4 weeks of reports without failure from a legitimate sender (operator HYPOTHÈSE).
+4. **One more tool = one more domain to authenticate** (Klaviyo: dedicated sending subdomain, ESTIMÉ). As long as the record is missing, the tool sends no marketing.
+5. **Test**: trial send to a Gmail and an Outlook address of the owner; headers "SPF: PASS, DKIM: PASS, DMARC: PASS" read in "show original". Without all 3 PASS, no activation.
 
-## 4. Seuils et gestes
-| Indicateur (par envoi) | Vert | Alerte : on réduit et on cherche | Arrêt des campagnes |
+## 4. Thresholds and actions
+| Indicator (per send) | Green | Alert: reduce and investigate | Stop campaigns |
 |---|---|---|---|
-| Plaintes (spam) | sous 0,1 % | 0,1 à 0,3 % | 0,3 % et plus (VÉRIFIÉ, Google) |
-| Désinscriptions | sous 0,3 % | 0,3 à 0,5 % | au-dessus de 0,5 % deux envois de suite (ESTIMÉ, repère d'opérateurs) |
-| Rebonds durs | sous 1 % | 1 à 2 % | au-dessus de 2 % : liste à nettoyer avant tout envoi (ESTIMÉ) |
-Le script `scripts/retention.py taux` calcule ces trois taux depuis le rapport de l'outil (états « vert », « ALERTE », « ROUGE » = les trois colonnes ; pour les désinscriptions, ROUGE sur deux envois de suite = arrêt). **Sous 1 000 envois, les taux ne se lisent pas** : on juge le nombre absolu par envoi (plaintes : 1 = lire la cause, 2 = alerte, 3 = arrêt ; désinscriptions : 3 = alerte, 6 = arrêt ; rebonds durs : 10 = alerte, 20 = arrêt), et le script rend « VOLUME INSUFFISANT » à la place d'un faux ROUGE (planchers HYPOTHÈSE d'opérateur, `mesure-suivi.md` §2). Postmaster Tools de Google (gratuit) se branche quand le volume quotidien le permet (ESTIMÉ).
+| Complaints (spam) | under 0.1% | 0.1 to 0.3% | 0.3% and more (VÉRIFIÉ, Google) |
+| Unsubscribes | under 0.3% | 0.3 to 0.5% | above 0.5% two sends in a row (ESTIMÉ, operator benchmark) |
+| Hard bounces | under 1% | 1 to 2% | above 2%: list to clean before any send (ESTIMÉ) |
+The script `scripts/retention.py taux` computes these three rates from the tool's report (states "vert", "ALERTE", "ROUGE" = the three columns; for unsubscribes, ROUGE on two sends in a row = stop). **Below 1,000 sends, the rates cannot be read**: judge the absolute number per send (complaints: 1 = read the cause, 2 = alert, 3 = stop; unsubscribes: 3 = alert, 6 = stop; hard bounces: 10 = alert, 20 = stop), and the script returns "VOLUME INSUFFISANT" instead of a false ROUGE (floors are operator HYPOTHÈSE, `mesure-suivi.md` §2). Google Postmaster Tools (free) is connected when daily volume allows (ESTIMÉ).
 
-## 5. Hygiène de liste
-- Jamais de liste achetée, louée ou importée sans consentement : illégal (`legal-email-sms.md` §1) et ruine la réputation du domaine.
-- Montée en charge (HYPOTHÈSE) : commencer par les inscrits des 30 derniers jours qui ont cliqué, puis ouvrir au reste de la liste sur 2 à 4 semaines.
-- Extinction des inactifs au clic (`flows-email.md` C4).
-- Double confirmation (double opt-in) pour les inscriptions hors achat : Paramètres > Notifications > Notifications client > Confirmation marketing client (VÉRIFIÉ, help.shopify.com « Collecting customer contact information », ouverte le 28/11/2026). Elle n'est pas exigée en France (ESTIMÉ, la CNIL demande un accord univoque), mais elle filtre les fausses adresses.
+## 5. List hygiene
+- Never a bought, rented or imported list without consent: illegal (`legal-email-sms.md` §1) and ruins the domain's reputation.
+- Ramp-up (HYPOTHÈSE): start with sign-ups of the last 30 days who clicked, then open to the rest of the list over 2 to 4 weeks.
+- Sunset click-inactive contacts (`flows-email.md` C4).
+- Double confirmation (double opt-in) for sign-ups outside purchase: Settings > Notifications > Customer notifications > Customer marketing confirmation (VÉRIFIÉ, help.shopify.com "Collecting customer contact information", opened on 28/11/2026). It is not required in France (ESTIMÉ, the CNIL asks for unambiguous consent), but it filters fake addresses.
 
-## 6. Diagnostic « mes e-mails tombent en spam », dans l'ordre
-1. Expéditeur gratuit ou domaine non authentifié ? Corriger d'abord (§3).
-2. SPF, DKIM, DMARC en PASS sur un envoi d'essai ?
-3. Plaintes ou rebonds au-dessus des seuils du §4 ? Couper les envois aux non-cliqueurs de 90 jours.
-4. Contenu : objet en majuscules ou rafale de « ! », une seule grosse image sans texte, lien raccourci, « Re: » trompeur : à retirer (`expert-ecom/references/copy/titres-et-formules.md` §5).
-5. Fréquence montée trop vite : revenir au rythme du §2 de `campagnes-segments.md`.
-Erreur de débutant : changer d'outil pour « repartir à zéro ». La réputation suit le domaine, pas l'outil.
+## 6. Diagnosis "my emails go to spam", in order
+1. Free sender or unauthenticated domain? Fix first (§3).
+2. SPF, DKIM, DMARC in PASS on a trial send?
+3. Complaints or bounces above the §4 thresholds? Stop sends to 90-day non-clickers.
+4. Content: subject in capitals or burst of "!", a single large image without text, shortened link, deceptive "Re:": remove (`expert-ecom/references/copy/titres-et-formules.md` §5).
+5. Frequency ramped too fast: go back to the rhythm of §2 of `campagnes-segments.md`.
+Beginner error: changing tool to "start from zero". Reputation follows the domain, not the tool.

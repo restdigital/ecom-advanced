@@ -1,47 +1,47 @@
-# Saisonnalité : courbe, fenêtres, date limite, plan hors saison
+# Seasonality: curve, windows, deadline, off-season plan
 
-À charger pour un produit saisonnier, une date de lancement, « je fais quoi en été ». Rédigé le 2026-11-28. Le calendrier des fêtes et des occasions de pub est dans ecom-ads ; la date limite de commande d'une fête se calcule avec `expert-ecom/references/pnl-tableau-de-bord.md` §5 (script `pnl.py`, bloc `date_limite`).
+Load for a seasonal product, a launch date, "what do I do in summer". Written on 2026-11-28. The calendar of holidays and ad occasions is in ecom-ads; a holiday's order deadline is calculated with `expert-ecom/references/pnl-tableau-de-bord.md` §5 (script `pnl.py`, block `date_limite`).
 
-## 1. Classer le produit (Google Trends, pays visé, 5 ans)
-1. Lire la courbe des 2 ou 3 mots du client sur 5 ans.
-2. Repérer le mois le plus haut (pic) et le plus bas (creux) de chaque année.
-3. Classer (HYPOTHÈSE de seuils, à recalibrer) :
-   - **toute l'année** : le creux reste au-dessus de la moitié du pic ;
-   - **saison longue** : 4 mois ou plus au-dessus de la moitié du pic, ou deux pics dans l'année ;
-   - **saison courte** : moins de 4 mois au-dessus de la moitié du pic.
-4. Tendance : comparer les pics d'une année sur l'autre (monte, stable, baisse). Un pic qui baisse 3 ans de suite = mode qui passe.
-Trends donne un indice relatif, pas des volumes : il classe, il ne chiffre pas une demande.
+## 1. Classify the product (Google Trends, target country, 5 years)
+1. Read the curve of the customer's 2 or 3 words over 5 years.
+2. Spot the highest month (peak) and lowest (trough) of each year.
+3. Classify (threshold HYPOTHÈSE, to recalibrate):
+   - **all year**: the trough stays above half the peak;
+   - **long season**: 4 months or more above half the peak, or two peaks in the year;
+   - **short season**: fewer than 4 months above half the peak.
+4. Trend: compare the peaks year to year (rising, stable, falling). A peak falling 3 years in a row = passing fad.
+Trends gives a relative index, not volumes: it classifies, it does not quantify demand.
 
-Même période, années passées (`veille-produit.md` §2 bis) : la courbe Trends dit QUAND, les dates de début et de fin des pubs de l'an passé disent QUI a payé à ce moment ; la bibliothèque Meta ne garde une pub UE qu'un an après sa dernière diffusion (DSA art. 39, VÉRIFIÉ le 28/11/2026).
+Same period, past years (`veille-produit.md` §2 bis): the Trends curve says WHEN, the start and end dates of last year's ads say WHO paid at that time; the Meta library only keeps an EU ad for one year after its last delivery (DSA art. 39, VÉRIFIÉ on 28/11/2026).
 
-## 2. Les fenêtres selon le type de saison (valable pour tout produit)
-| Type | Fenêtres typiques | Date limite de commande | Piège propre au type |
+## 2. Windows by season type (valid for any product)
+| Type | Typical windows | Order deadline | Trap specific to the type |
 |---|---|---|---|
-| Hiver, sport de neige | pic en décembre, creux en juin : ESTIMÉ (outils tiers résumant Google Trends, extrait du 28/11/2026) ; vacances d'hiver par zone | début de la fenêtre moins pire délai | contrôle direct Google Trends, France, 3 mots du client |
-| Cadeau de fête (Noël, Saint-Valentin, fête des mères et des pères, Halloween) | 2 à 4 semaines avant la date | date de la fête moins pire délai mesuré, traitement et marge | l'acheteur de cadeau achète tard : le délai affiché fait la vente ; offres : `ecom-offre/references/calendrier-offres.md` |
-| Rentrée, été, piscine, jardin | pic 4 à 8 semaines avant l'usage | idem | une saison qui démarre tard décale tout |
-| Toute l'année avec pics (beauté, animaux, maison) | deux pics, creux au-dessus de la moitié du pic | pas de date dure, mais un pic de rachat | la saison sert à placer les offres, pas à refuser |
-| Consommable qu'on rachète | cycle d'usage (30, 60, 90 jours) | stock : cycle moins délai | le vrai calendrier est celui du réachat (`recurrence-mrr.md`) |
-- Cadeau de fin d'année : date limite = 24/12 moins le pire délai mesuré, le traitement et une marge, calculée pour CHAQUE produit avec `expert-ecom/references/pnl-tableau-de-bord.md` §5 ; une date déjà passée se dit en tête.
-- Départs en vacances par zone (hiver 2027) : zone C du 06/02 au 22/02, zone A du 13/02 au 01/03, zone B du 20/02 au 08/03/2027. ESTIMÉ (sites de calendrier, dont vacances-scolaires.com, ouverts ou lus en extrait le 28/11/2026 ; education.gouv.fr et onisep.fr refusent la lecture automatique ; franceinfo donne une zone A du 07/02 au 23/02 : sources qui se contredisent, donc ESTIMÉ tant que data.education.gouv.fr n'est pas ouvert). Avant une date limite qui engage de l'argent : ouvrir le calendrier officiel, geste du propriétaire si la page refuse l'agent. Une ligne par zone dans `pnl.py` (bloc `date_limite`).
-- Contrôle pour tout produit saisonnier (30 min, gratuit, geste de l'agent) : bibliothèque Meta, pays visé, 3 mots du client, pubs diffusées pendant la saison passée (visibles jusqu'à un an après leur dernière diffusion) : annonceurs, mois de début, mois de fin ; puis Trends 5 ans. Résultat dans la fiche : la fenêtre choisie est-elle celle où les concurrents de l'an passé dépensaient ?
-- Le 4e trimestre est le plus gros en volume mais la pub y coûte plus cher ; le 1er trimestre est moins cher, surtout sensible pour les gros annonceurs. ESTIMÉ (annoncé par des formations). Un guide d'agence (2024, données surtout américaines) fait chauffer l'audience de septembre au 20 novembre, quand les CPM sont encore bas, et déconseille de tester une nouveauté pendant la semaine du Black Friday (ESTIMÉ, annoncé) : un produit neuf lancé fin novembre paie les CPM les plus hauts de l'année (HYPOTHÈSE cohérente).
-- Hémisphère sud : un produit d'hiver peut tourner en Australie pendant l'été européen (ESTIMÉ, avis d'auteur, vidéo de juin 2025) ; autre marché, autre porte 1, hors cap tant que la boutique 1 ne tourne pas seule.
+| Winter, snow sport | peak in December, trough in June: ESTIMÉ (third-party tools summarising Google Trends, excerpt of 28/11/2026); winter holidays by zone | start of window minus worst delivery time | check directly on Google Trends, France, customer's 3 words |
+| Holiday gift (Christmas, Valentine's, Mother's and Father's Day, Halloween) | 2 to 4 weeks before the date | holiday date minus worst measured delivery time, processing and margin | the gift buyer buys late: the displayed delivery time makes the sale; offers: `ecom-offre/references/calendrier-offres.md` |
+| Back to school, summer, pool, garden | peak 4 to 8 weeks before use | same | a season starting late shifts everything |
+| All year with peaks (beauty, pets, home) | two peaks, trough above half the peak | no hard date, but a repurchase peak | season serves to place offers, not to refuse |
+| Repurchased consumable | usage cycle (30, 60, 90 days) | stock: cycle minus lead time | the true calendar is repurchase (`recurrence-mrr.md`) |
+- Year-end gift: deadline = 24/12 minus the worst measured delivery time, processing and a margin, calculated for EACH product with `expert-ecom/references/pnl-tableau-de-bord.md` §5; a date already past is stated at the top.
+- Holiday departures by zone (winter 2027): zone C from 06/02 to 22/02, zone A from 13/02 to 01/03, zone B from 20/02 to 08/03/2027. ESTIMÉ (calendar sites, including vacances-scolaires.com, opened or read in excerpt on 28/11/2026; education.gouv.fr and onisep.fr refuse automatic reading; franceinfo gives zone A from 07/02 to 23/02: contradictory sources, hence ESTIMÉ until data.education.gouv.fr is opened). Before a deadline committing money: open the official calendar, owner's act if the page refuses the agent. One line per zone in `pnl.py` (block `date_limite`).
+- Check for any seasonal product (30 min, free, agent's act): Meta library, target country, customer's 3 words, ads delivered during last season (visible up to one year after last delivery): advertisers, start month, end month; then Trends 5 years. Result in the sheet: is the chosen window the one where last year's competitors were spending?
+- Q4 is the biggest in volume but ads cost more; Q1 is cheaper, especially noticeable for big advertisers. ESTIMÉ (announced by training courses). An agency guide (2024, mostly American data) warms the audience from September to 20 November, when CPMs are still low, and advises against testing a novelty during Black Friday week (ESTIMÉ, announced): a new product launched end of November pays the highest CPMs of the year (consistent HYPOTHÈSE).
+- Southern hemisphere: a winter product can run in Australia during the European summer (ESTIMÉ, author's opinion, video of June 2025); another market, another gate 1, out of scope as long as store 1 does not run on its own.
 
-## 3. Date de lancement utile (à rebours)
-Date de mise en ligne au plus tard = début de la fenêtre - pire délai de livraison - délai d'échantillon (commande + réception + 5 jours de contrôle) - délai de mise en ligne (page, publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check), commande test). Si cette date est passée : la fenêtre est perdue pour la pub payée ; on le dit en tête, on garde l'organique et on prépare la fenêtre suivante. Aucun plan payé « spécial fête » à moins de 7 jours de la date limite (`expert-ecom/SKILL.md` §6).
+## 3. Useful launch date (backwards)
+Latest go-live date = start of window - worst delivery time - sample lead time (order + receipt + 5 days of checking) - go-live time (page, publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check), test order). If this date has passed: the window is lost for paid ads; say so at the top, keep organic and prepare the next window. No "holiday special" paid plan within 7 days of the deadline (`expert-ecom/SKILL.md` §6).
 
-## 4. Plan hors saison (obligatoire pour une saison courte)
-Une des trois voies, écrite dans la fiche avec sa date de décision :
-1. **Gamme qui tient l'année** : les mêmes clients, une autre occasion (ex. un accessoire de ski : randonnée l'été ; un gadget de fête : mariages, enterrements de vie, anniversaires), à vérifier par une porte 1 propre à cet usage.
-2. **Saison de test assumée** : la saison sert à apprendre (accroches, page, SAV) ; la niche suivante se prépare pendant le creux (veille, portes 1 à 3), sans ouvrir de chantier avant que le propriétaire le décide (un seul projet).
-3. **Réachat de saison** : nouvelles références pour les mêmes clients à la saison suivante (`recurrence-mrr.md`), avec la liste e-mail gardée (ecom-retention).
-Idée notée, hors cap tant que la boutique 1 ne tourne pas seule : un produit d'hiver qui marche en France peut se vendre dans l'hémisphère sud pendant l'été européen (ESTIMÉ, avis d'auteur, vidéo de juin 2025) ; c'est un nouveau marché, avec sa propre porte 1, jamais une voie hors saison par défaut.
-Le plan s'écrit en entier même si le propriétaire n'a pas encore choisi : « aucun plan n'est écrit » ne remplit pas la fiche. Contenu : la voie proposée et pourquoi en une ligne ; 3 à 5 gestes datés (ex. date de décision CONTINUER ou STOP avant la dernière date limite de la saison, bilan du test à la fin de la saison avec `expert-ecom/references/erreurs-debutant.md`, veille de 30 min par semaine pendant le creux sur les portes 1 à 3, liste e-mail gardée pour la saison suivante) ; coût en euros et en heures ; la voie de secours ; la ligne « décision du propriétaire, à écrire dans DECISIONS.md avant le lancement du test ».
-Sans plan écrit, ou tant que le propriétaire ne l'a pas retenu, le red flag de saison (« vend quelques mois par an et rien n'est prévu pour les autres ») reste actif (`grille-produit.md` §3).
+## 4. Off-season plan (mandatory for a short season)
+One of three routes, written in the sheet with its decision date:
+1. **A range that lasts the year**: the same customers, another occasion (e.g. a ski accessory: hiking in summer; a party gadget: weddings, stag and hen parties, birthdays), to check with a gate 1 specific to this use.
+2. **Accepted test season**: the season serves to learn (hooks, page, support); the next niche is prepared during the trough (monitoring, gates 1 to 3), without opening a project before the owner decides it (a single project).
+3. **Seasonal repurchase**: new references for the same customers next season (`recurrence-mrr.md`), with the e-mail list kept (ecom-retention).
+Noted idea, out of scope as long as store 1 does not run on its own: a winter product that works in France can sell in the southern hemisphere during the European summer (ESTIMÉ, author's opinion, video of June 2025); it is a new market, with its own gate 1, never an off-season route by default.
+The plan is written in full even if the owner has not yet chosen: "no plan is written" does not fill the sheet. Content: the proposed route and why in one line; 3 to 5 dated actions (e.g. CONTINUER or STOP decision date before the season's last deadline, test review at end of season with `expert-ecom/references/erreurs-debutant.md`, 30 min weekly monitoring during the trough on gates 1 to 3, e-mail list kept for next season); cost in euros and hours; the fallback route; the line "owner's decision, to write in DECISIONS.md before launching the test".
+Without a written plan, or as long as the owner has not retained it, the season red flag ("sells a few months a year and nothing is planned for the others") stays active (`grille-produit.md` §3).
 
-## 5. Erreurs fréquentes
-- Lancer un produit d'hiver en décembre et conclure « ça ne marche pas » en février.
-- Acheter du stock à la fin d'une saison courte : il dort 9 mois.
-- Lire Trends sur un seul mot, ou dans le mauvais pays.
-- Oublier que le délai Chine mange la fin de la fenêtre : une fenêtre de 4 semaines avec 2 semaines de livraison n'en laisse que 2 de vente.
+## 5. Frequent errors
+- Launching a winter product in December and concluding "it doesn't work" in February.
+- Buying stock at the end of a short season: it sleeps 9 months.
+- Reading Trends on a single word, or in the wrong country.
+- Forgetting that the China delivery time eats the end of the window: a 4-week window with 2 weeks of delivery leaves only 2 to sell.

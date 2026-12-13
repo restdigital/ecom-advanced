@@ -1,31 +1,31 @@
-# Fiche : blocs, preuve, lots, panier (détail des §1, §2, §2 bis, §2 ter, §3)
+# Product page blocks, evidence, bundles and cart (details for §1, §2, §2 bis, §2 ter, §3)
 
-Lu depuis SKILL.md §2 et §3, avant d'écrire ou de contrôler un bloc de la fiche, les lots, les variantes ou le panier.
+Read this from SKILL.md §2 and §3 before writing or checking any product page block, bundle, variant or cart.
 
-## §1 Mesure du premier écran
-- Mesure avec le lot présélectionné ET le plus gros lot, à la plus petite hauteur connue ; produit à effet visuel : image 1 de 320 px au moins, la buybox descend, barre collante obligatoire.
+## §1 Measuring the first screen
+- Measure at the shortest known viewport height with the default bundle AND with the largest bundle. If the product sells on visual impact, give image 1 at least 320 px, move the buy box down and include a sticky bar.
 
-## §2 Règles des blocs
-- Un bloc sans son image ou son information est retiré ; chaque argument une fois ; une unité nommée partout, un mot distinct pour la variante ; infos logistiques selon `references/peu-de-texte.md` §3.
-- Page longue : un bouton après chaque objection levée, une ligne de réassurance vraie dessous ; barre collante sur téléphone.
+## §2 Rules for page blocks
+- Omit any block that lacks its image or information. Make each selling point once. Use the same name for the unit throughout and a different word for the variant. Follow `references/peu-de-texte.md` §3 for shipping and logistics information.
+- On long pages, place a button after each objection you resolve, with a truthful line of reassurance underneath. Use a sticky bar on mobile.
 
-## §2 Les 13 blocs dans l'ordre
-- 1 **Mini FAQ** (3 ou 4 objections) dans la buybox, et **fiche express** (matière, cm, entretien, expédition, fabricant et responsable UE). · 2 **Preuve 1** : presse seulement avec l'article archivé.
-- 3 **Preuve 2** : vidéos de vrais clients sous-titrées, sinon absent. · 4 **Le problème** : 3 lignes aux mots de l'étude, jamais la faute du client ; produit plaisir : la démonstration le remplace.
-- 5 **Le mécanisme** : déjà essayé (n/N), vraie raison, solution, 3 images, prouvé ; produit qui crée sa catégorie : « ce que c'est » d'abord. · 6 **Comment l'utiliser** : si l'étude le demande.
-- 7 **Bénéfices secondaires** : une image et une ligne chacun. · 8 **Preuve 3** : avis avec photo, chacun lève une objection différente, vraie moyenne et répartition 1 à 5 ; aucun avis : masqué.
-- 9 **Comparatif** contre les solutions de même usage comptées par l'étude, 5 critères dont le n°1 ; moins de 4 prouvés : absent. · 10 **« Pas pour toi si »** : 3 lignes honnêtes en chiffres.
-- 11 **Garantie** : encadré de 3 lignes d'OFFRE.md §5 ; le mot « garantie » seulement pour un engagement réel au-delà du légal (§5). · 12 **FAQ** : 6 à 8 objections mot pour mot, rien de logistique.
-- 13 **Bloc final** : promesse, lot sélectionné, bouton. Pied de page : vendeur avec « EI », contact réel, « Suivre ma commande », pages légales, fonction de rétractation.
+## §2 The 13 blocks in order
+- 1 **Mini FAQ** (3 or 4 objections) in the buy box, plus **quick facts** (material, dimensions in cm, care, shipping, manufacturer and EU responsible person). · 2 **Proof 1**. Include press coverage only if the article is archived.
+- 3 **Proof 2**. Show subtitled videos from real customers or omit this block. · 4 **The problem**. Use 3 lines in the language of the research. Never blame the customer. For pleasure purchases, show a demonstration instead.
+- 5 **How it works**. Explain what buyers have already tried (n/N), the underlying cause and the solution. Provide 3 images and evidence. If the product creates a new category, explain « ce que c'est » first. · 6 **How to use it**. Include this if the research indicates a need.
+- 7 **Secondary benefits**. Give each benefit an image and a line of copy. · 8 **Proof 3**. Each photo review should address a different objection. Show the real average and the distribution from 1 to 5. Hide the block if there are no reviews.
+- 9 **Comparison**. Compare alternatives for the same use counted in the research, using 5 criteria including the buyer's #1 criterion. Omit the block if fewer than 4 criteria have supporting evidence. · 10 **« Pas pour toi si »**. Write 3 honest lines with figures.
+- 11 **Guarantee**. Use the 3-line box from OFFRE.md §5. Reserve « garantie » for a genuine commitment beyond statutory obligations (§5). · 12 **FAQ**. Quote 6 to 8 objections verbatim. Exclude logistics.
+- 13 **Closing block**. Show the promise, selected bundle and button. In the footer, include the seller with « EI » (entrepreneur individuel, sole trader), a working contact method, « Suivre ma commande », legal pages and the withdrawal function.
 
-## §2 bis Zéro preuve et §2 ter Cadeau ou payeur non utilisateur
-- Zéro preuve : avis, presse, vidéos clients ABSENTS (ni étoiles ni « 0 avis ») ; à la place le fait vrai le plus fort, une démonstration filmée, les mesures ; zéro preuve + délai de plus de 10 jours + envoi hors UE cumulés : kit de confiance dans la buybox (`references/confiance-et-paiement.md` §2 bis).
-- Ligne de confiance : « Vendu par <marque>, <ville>, <pays réel de l'entreprise> · expédié depuis <pays> · frais à la réception : aucun (ou X €) », chaque morceau prouvé (même fichier, §7).
-- Cadeau ou payeur non utilisateur : date limite sur le délai MAXIMAL, taille traduite, « Pour offrir », test du parent (même fichier, §2 ter et §8).
+## §2 bis No proof and §2 ter Gifts or purchases for someone else
+- With no proof, OMIT reviews, press mentions and customer videos (no stars or « 0 avis »). Use the strongest verifiable fact, a filmed demonstration and measurements. If there is no proof, delivery takes more than 10 days AND the order ships from outside the EU, include the trust information in the buy box (`references/confiance-et-paiement.md` §2 bis).
+- Trust statement — « Vendu par <marque>, <ville>, <pays réel de l'entreprise> · expédié depuis <pays> · frais à la réception : aucun (ou X €) ». Substantiate each part (same file, §7).
+- For gifts or purchases for someone else, base the order cutoff on the MAXIMUM lead time, convert the size into familiar terms, include « Pour offrir » and run the parent test (same file, §2 ter and §8).
 
-## §3 Lots, variantes, galerie, panier
-- **Lots** : 2 ou 3 cartes d'OFFRE.md §2 (total, prix par article, économie en phrase, public) ; présélection d'OFFRE.md §3 (§9) ; 4 prix à payer au plus au premier écran (`references/offres-lots.md`).
-- Bonus absent d'OFFRE.md §4 jamais affiché ; prix d'une carte calculé, jamais tapé, sinon contrôle « total du panier = carte » daté (`references/mise-en-oeuvre-shopify.md` §4).
-- **Variantes** : vignettes photo qui changent l'image ; dans un lot, un choix de variante et de taille par unité ; liste de noms seuls interdite. **Galerie** : `references/shot-list.md`.
-- **Panier** : tiroir natif ; prix final, frais et dates avant le paiement ; commande sans compte ; express moins voyant ; une vente additionnelle avec « Non merci » ; rien de payant coché (L.121-17, VÉRIFIÉ).
-- Monoproduit sur trafic froid mobile : « Acheter maintenant » vers le paiement = test A/B n°4, au volume de `references/diagnostic.md` §5 ; chaque lot testé sur téléphone jusqu'au paiement.
+## §3 Bundles, variants, gallery and cart
+- **Bundles**. Show 2 or 3 cards from OFFRE.md §2 (total, unit price, savings in a sentence and intended buyer). Use the default from OFFRE.md §3 (§9). Show at most 4 payable prices on the first screen (`references/offres-lots.md`).
+- Never show a bonus missing from OFFRE.md §4. Calculate each card price automatically. If manual entry is unavoidable, date the « total du panier = carte » check (`references/mise-en-oeuvre-shopify.md` §4).
+- **Variants**. Use photo thumbnails that change the main image. Let buyers select the variant and size for each unit in a bundle. Never use a list of names alone. **Gallery**. See `references/shot-list.md`.
+- **Cart**. Use the native cart drawer. Show the final price, fees and dates before payment. Allow guest checkout and give express checkout less prominence. Include one upsell with « Non merci ». Never preselect paid extras (L.121-17, VÉRIFIÉ).
+- For a single-product store with cold mobile traffic, test « Acheter maintenant » linking directly to checkout in A/B test #4 once volume meets `references/diagnostic.md` §5. Test each bundle on a phone through to payment.

@@ -1,48 +1,48 @@
-# Titres, hooks écrits et objets : contrôle et moules par niveau de conscience
+# Headlines, written hooks and subject lines by awareness level
 
-Bibliothèque commune, lue par ecom-page-produit (titres, sous-titres), ecom-ads (texte à l'écran, texte primaire, statiques), ecom-google (titres Shopping, avec leurs propres limites) et ecom-retention (objets d'e-mail). Rédigé le 2026-11-28. Les moules sont des ordres d'idées, pas des phrases à remplir : chaque case se remplit avec un mot compté de l'étude de cible. Les exemples sont inventés (produit fictif, jamais une boutique réelle) et ne sont jamais des verbatims ; chaque règle vaut pour tout produit, la variante par type est dans `regard-critique-types.md`.
-Autre langue que le français : les moules sont des ORDRES d'idées et valent dans toute langue ; les exemples se réécrivent dans la langue du marché avec ses mots du client (anglais : `mots-en-us.md`, `mots-en-gb.md` ; autres : `mots-autres-langues.md`), jamais traduits mot à mot ; en anglais, compter 10 à 20 % de mots en moins qu'en français pour la même idée (ESTIMÉ, savoir d'opérateur), les limites de longueur ci-dessous restent en mots.
-Longueurs (arbitrage commun) : titre du produit sur la page 8 mots au plus ; texte à l'écran d'une pub 8 mots au plus ; phrase dite du hook 8 à 10 mots.
+Shared library for ecom-page-produit (headlines and subheadings), ecom-ads (on-screen text, primary text and static ads), ecom-google (Shopping titles with separate limits) and ecom-retention (email subject lines). Written 2026-11-28. Patterns specify the sequence of ideas. Build each part from customer wording counted in the audience study. Examples are fictional, based on a made-up product rather than a real store. Never treat them as customer quotes. The rules apply across products. See `regard-critique-types.md` for variations by type.
+For languages other than French, retain the ORDER of ideas. Rewrite examples in the market's language using local customer wording (English guides `mots-en-us.md`, `mots-en-gb.md`, other languages `mots-autres-langues.md`). Never translate literally. Expect English to use 10 to 20 % fewer words than French for the same idea (ESTIMÉ, practitioner knowledge). The limits below still count words.
+Shared length limits are 8 words for a product page title, 8 words for on-screen ad text and 8 to 10 words for a spoken hook.
 
-## 1. Contrôle d'un titre (dans cet ordre ; un « non » = on réécrit)
-1. **Trois secondes** : avec le titre et l'image seuls, on sait ce que c'est, pour qui, ce qu'on y gagne.
-2. **Note sur 16** : utile, urgent, unique, précis, de 1 à 4 chacun. On garde à partir de 12 ; « utile » à 1 élimine même un 15. Sur un produit d'impulsion vu au téléphone, utile et précis comptent plus qu'urgent.
-3. **« Et alors ? »** : poser la question au titre ; si la réponse est plus forte que le titre, elle devient le titre.
-4. **Spécificité** : un chiffre réel, un lieu, une durée, un objet nommé. Sinon on précise ou on coupe.
-5. **Mot du client** : le nom de l'objet est celui que le client écrit (section 6 de l'étude), pas celui du vendeur.
-6. **Concurrent** : collé sur la page du concurrent n°1, le titre reste vrai ? Alors il ne distingue rien (acceptable seulement en stade 1).
-7. **Légal et plateforme** : aucune caractéristique personnelle supposée du lecteur, aucune promesse de santé ou de protection, aucun « gratuit » faux, aucun superlatif invérifiable.
-8. **Congruence** : la page d'arrivée reprend le mot, la scène et l'offre de la pub.
+## 1. Headline checks (in order, rewrite after any failed check)
+1. **Three seconds.** The headline and image alone must convey the product, audience and benefit.
+2. **Score out of 16.** Rate usefulness, urgency, uniqueness and precision from 1 to 4 each. Keep scores of 12 or higher. A usefulness score of 1 disqualifies even a 15. For mobile impulse purchases, usefulness and precision matter more than urgency.
+3. **« Et alors ? »** Ask this about the headline. If the answer is stronger, use it as the headline.
+4. **Specificity.** Include a real number, place, duration or named object. Otherwise clarify or cut.
+5. **Customer vocabulary.** Use the customer's name for the object (study section 6) in preference to the seller's.
+6. **Competitor test.** Would the headline still be true on competitor no. 1's page? If so, it offers no differentiation. Accept this only at stage 1.
+7. **Legal and platform rules.** Avoid assumptions about readers' personal attributes, health or protection promises, false « gratuit » claims and unverifiable superlatives.
+8. **Consistency.** Carry the ad's wording, scene and offer through to the landing page.
 
-## 2. Le niveau de conscience choisit le TYPE de titre
-| Niveau | Ce que le titre fait | Moule (ordre des idées) | Exemple inventé (produit fictif : bouteille isotherme) |
+## 2. Choose the headline TYPE by awareness level
+| Level | Headline purpose | Pattern (order of ideas) | Fictional example (insulated bottle) |
 |---|---|---|---|
-| N1, il ne cherche rien | montrer une scène et la réaction des autres, à la 3e personne | qui, où, ce qui se passe autour | « Au bureau, tout le monde demande où elle l'a prise » (si filmé) |
-| N2, il connaît le problème | nommer le problème dans ses mots, puis sa vraie cause | problème vécu + cause qu'il ignore | seulement si l'étude compte une douleur réelle ; sinon rester en N1 |
-| N3, il connaît les solutions | comparer à ce qu'il a déjà essayé, sur le critère qui compte | sa tentative + notre produit + le critère | « Inox ou plastique : laquelle garde le froid jusqu'au soir ? » (si testé) |
-| N4, il connaît le produit | prouver et rassurer | objection n°1 + réponse chiffrée | « Trop lourde dans le sac ? Poids pesé sur l'échantillon » (si mesuré) |
-| N5, il attend l'offre | l'offre et la date, rien d'autre | offre + date réelle | « <lot> <prix d'OFFRE.md>, reçu avant <fête> » et la date limite dessous (calculée sur le pire délai) |
-Règles : le N1 n'énonce ni problème ni prix, le produit est à l'image ; un N2 avec un coupable faux ou invérifiable est refusé ; le N3 compare aux tentatives du client, jamais à une marque nommée ; un titre N4 sans preuve existante est interdit ; le N5 est réservé au reciblage, aux e-mails et aux fêtes.
+| N1, looking for nothing | Show a scene and others' reactions in the 3rd person | Who, where, what happens around them | « Au bureau, tout le monde demande où elle l'a prise » (if filmed) |
+| N2, problem-aware | Name the problem in the customer's words and identify its real cause | Lived problem + unfamiliar cause | Only when research quantifies genuine pain. Otherwise stay at N1. |
+| N3, solution-aware | Compare with previous attempts on the decisive criterion | Their attempt + our product + criterion | « Inox ou plastique : laquelle garde le froid jusqu'au soir ? » (if tested) |
+| N4, product-aware | Prove and reassure | Objection no. 1 + quantified answer | « Trop lourde dans le sac ? Poids pesé sur l'échantillon » (if measured) |
+| N5, waiting for the offer | Give only the offer and date | Offer + genuine date | « <lot> <prix d'OFFRE.md>, reçu avant <fête> » with the cutoff below (based on longest delivery time) |
+At N1 show the product visually without naming a problem or price. Reject N2 copy that blames a false or unverifiable cause. At N3 compare with customers' own attempts, never a named brand. Reject N4 headlines without existing proof. Reserve N5 for retargeting, emails and holidays.
 
-## 3. Le stade de sophistication choisit le REGISTRE
-| Stade | Registre | Signal pour le choisir |
+## 3. Choose the REGISTER by market sophistication
+| Stage | Register | Selection signal |
 |---|---|---|
-| 1 | promesse directe et simple | personne ne fait encore cette promesse |
-| 2 | promesse plus grande ou plus précise (chiffre, durée) | les concurrents disent la même chose en flou |
-| 3 | mécanisme nommé : pourquoi ça marche | toutes les promesses sont déjà dites (cas le plus courant des marchés dits saturés, ESTIMÉ) |
-| 4 | mécanisme affiné : pour qui, quand, plus simple | les mécanismes aussi sont usés |
-| 5 | identité, appartenance, ton | le public se méfie de toute promesse |
-Un mécanisme sans nom n'est qu'une explication : court, prononçable, vrai. Produit plaisir peu cher (accessoire fantaisie) : le registre d'appartenance (« la bande ») est souvent naturel même sur un marché jeune (HYPOTHÈSE à tester).
+| 1 | Simple, direct promise | Nobody else makes the promise yet |
+| 2 | Bigger or more precise promise (number, duration) | Competitors say the same thing vaguely |
+| 3 | Named mechanism explaining why it works | Every promise has been made (most common in so-called saturated markets, ESTIMÉ) |
+| 4 | Refined mechanism specifying who, when and how it is simpler | Mechanisms have also worn thin |
+| 5 | Identity, belonging, tone | The audience distrusts all promises |
+An unnamed mechanism is merely an explanation. Give it a short, pronounceable, truthful name. For inexpensive pleasure purchases (novelty accessories), belonging (« la bande ») often feels natural even in a young market (HYPOTHÈSE to test).
 
-## 4. Formes qui tiennent, à remplir avec nos preuves
-- **Chiffrer** : un nombre réel (mesure, avis, délai daté) rend une promesse crédible ; jamais un pourcentage de résultat sans source.
-- **Opposer l'effort et la simplicité** : ce que le client fait aujourd'hui contre le geste unique du produit (N2 et N3).
-- **Appeler par la situation** (« pour ceux qui... », 3e personne), jamais par un attribut (« tu es... »).
-- **Nouveauté vraie** : un modèle réellement nouveau ou de retour, daté.
+## 4. Reliable patterns to support with our evidence
+- **Quantify.** A real number (measurement, reviews, dated delivery estimate) lends credibility. Never give an outcome percentage without a source.
+- **Compare effort with simplicity.** Show what customers do today alongside the single step the product requires (N2 and N3).
+- **Address the situation** (« pour ceux qui... », 3rd person). Never target an attribute (« tu es... »).
+- **Genuine novelty.** Date an actual new release or returning model.
 
-## 5. Objets d'e-mail (complément pour ecom-retention)
-- Viser 25 à 45 caractères visibles au téléphone (HYPOTHÈSE, l'affichage varie).
-- Objet et aperçu font une phrase en deux temps : l'aperçu complète, il ne répète pas.
-- Familles : rappel personnel, question dans les mots du client, réponse à une objection, nouvelle vraie, date réelle.
-- Refusés : majuscules en série, points d'exclamation en rafale, « Re: » ou « Fwd: » trompeurs, promesse absente du corps.
-- On juge aux clics et aux achats, pas aux ouvertures.
+## 5. Email subject lines (supplement for ecom-retention)
+- Aim for 25 to 45 visible characters on phones (HYPOTHÈSE, display varies).
+- Treat subject and preview as two parts of one sentence. Use the preview to complete the thought without repetition.
+- Options include a personal reminder, a question in the customer's words, an answer to an objection, genuine news or a real date.
+- Reject repeated capitals, strings of exclamation marks, deceptive “Re:” or “Fwd:” and promises missing from the body.
+- Evaluate clicks and purchases. Open rates are insufficient.

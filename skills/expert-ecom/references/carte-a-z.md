@@ -1,71 +1,71 @@
-# Carte A à Z : les 10 étapes, leurs portes et leurs seuils de passage
+# End-to-end roadmap for the 10 stages, gates and progression thresholds
 
-À charger pour « par où je commence », « lance ma boutique de A à Z », « je fais quoi maintenant ». Rédigé le 2026-11-28, complété le 2026-11-28 (recherches H, I, J). Chaque étape lit le fichier de la précédente ; une étape sautée se dit. Les seuils de volume sont des repères d'opérateurs (ESTIMÉ), pas des promesses.
+Read for « par où je commence », « lance ma boutique de A à Z » and « je fais quoi maintenant ». Written 2026-11-28, expanded 2026-11-28 (research H, I, J). Each stage reads the previous stage's file. Disclose skipped stages. Volume thresholds are practitioner benchmarks (ESTIMÉ) without any guarantee.
 
-## 0. Comment s'en servir
-1. Lire STATE.md et DECISIONS.md du projet, la liste de `strategie/`. Cocher les étapes dont la porte est franchie (fichier daté présent, condition remplie).
-2. L'étape actuelle = la première porte non franchie. On ne travaille pas plus loin sans le dire (« on fait la page sans OFFRE.md : risque X »).
-3. Rendre : étape actuelle, ce qui manque pour passer, le skill à appeler, une seule action concrète.
+## 0. How to use this roadmap
+1. Read project STATE.md and DECISIONS.md and list `strategie/`. Check off stages whose gate has been passed (dated file present and condition met).
+2. The current stage is the first unmet gate. Disclose the risk before working beyond it (« on fait la page sans OFFRE.md : risque X »).
+3. Report the current stage, missing requirements, skill to call and one concrete action.
 
-## 1. Les étapes
-**1. Produit (ecom-recherche-produit).** Entrée : une idée ou une niche ; la veille des boutiques qui montent, la lecture des pubs et l'estimation du CA d'un concurrent (ordre de grandeur seulement, ESTIMÉ) sont faites par ce skill, un outil de veille payant attend l'accord du propriétaire. Porte : au moins 3 annonceurs distincts avec des pubs actives et durables DANS LE PAYS VISÉ (HYPOTHÈSE de seuil ; des pubs dans un autre pays ne franchissent pas la porte), véhicule financier calculé, différenciation écrite en une phrase, verdict VALIDÉ, À TESTER ou REFUSÉ. Piège : le produit qu'on aime.
-**2. Cible (ecom-etude-cible).** Entrée : la fiche produit, des avis réels. Porte : verbatims comptés vérifiés par script, désir principal, objection n°1, défaut BLOQUANT jugé, angles FROID et PAGE.
-**3. Offre (ecom-offre).** Entrée : étude, devis du colis commun par palier. Porte : CPA maximal positif à chaque palier proposé, présélection calculée en euros par commande, garantie et livraison écrites. Si le ROAS d'équilibre dépasse le plafond du propriétaire, on revient ici avant toute pub.
-**4. Marque (ecom-marque).** Porte : nom vérifié (avec l'accord du propriétaire pour toute recherche extérieure), ton, descripteur bancaire, pack de profil listé. Peut avancer en parallèle de l'étape 3.
-**5. Légal et statut (expert-ecom).** Porte : SIRET, paiements activés par le propriétaire, mentions EI, CGV avec politique de retours chiffrée et voie de rétractation choisie (scellé ou dépréciation, jamais « pas de retour si porté »), médiateur (adhésion payante : accord du propriétaire), fonction de rétractation, plateforme de réception des factures électroniques, informations avant commande, bouton « commande avec obligation de paiement », encadré des garanties, confidentialité et consentements (contrôlés par ecom-page-produit puis publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check) : tableau de `legal-vente-fr.md` §7), TVA du flux et TVA des services UE tranchées par écrit, aucun frais à la porte (IOSS ou droits acquittés écrit), opérateur GPSR nommé, REP textile et composition traitées (`legal-vente-fr.md` §4), échantillon reçu et délai mesuré. Tant que cette porte est fermée, la boutique ne s'ouvre pas au public, quoi qu'il arrive ailleurs.
-**6. Boutique (ecom-page-produit, puis publication-check).** Le type de page se choisit selon le produit, pas selon la mode : compris en 2 secondes = fiche ; beaucoup de variantes = collection ; catégorie nouvelle ou bien-être = page qui explique avant de vendre ; marché qui compare = listicle ; advertorial seulement marqué comme publicité, avec un vrai auteur (détail et structures : ecom-page-produit ; pratiques à refuser : `pratiques-refusees.md`). Porte : grille de la page notée, premier écran contrôlé à 390 px, publication-check PASSE, et **une commande test réelle de bout en bout** : un vrai paiement passé puis remboursé par le propriétaire, chaque étape cochée avec sa date (paiement accepté, e-mail de confirmation reçu et lisible, commande transmise au fournisseur ou à DSers, numéro de suivi reçu puis envoyé au client, remboursement visible sur le versement). Une étape non cochée = porte fermée.
-**7. Google (ecom-google).** Porte : Merchant Center propre (identité, politiques, prix, délais identiques au site), flux sans erreur, fiches gratuites seulement avant les premières ventes.
-**8. Pubs et organique (ecom-ads).** Porte : économie en tête du plan, budget dans le plafond, règles de coupe écrites avant le lancement, plan organique de la semaine. Lancement et paiement : Le propriétaire. Avant la création du compte pub (geste du propriétaire) : fuseau horaire = celui du pays de vente, devise = celle de la banque ; une fois le compte dépensé, ni l'un ni l'autre ne se change, il faut un nouveau compte et l'historique est perdu (ESTIMÉ, guides tiers concordants, 28/11/2026 ; aide Meta à ouvrir). Page Facebook remplie de quelques vrais posts avant la première pub.
-**9. Rétention et SAV (ecom-retention).** Porte : flows de base prêts (bienvenue, panier abandonné, paiement abandonné, après achat, demande d'avis), réponses SAV prêtes ; le propriétaire active et envoie.
-**10. Pilotage (expert-ecom).** Tableau chaque semaine, P&L chaque mois, une décision par mois.
+## 1. Stages
+**1. Product (ecom-recherche-produit).** Start with an idea or niche. This skill monitors growing stores, examines ads and estimates competitor revenue (order of magnitude only, ESTIMÉ). Paid monitoring requires owner approval. Require at least 3 distinct advertisers with sustained active ads IN THE TARGET COUNTRY (threshold HYPOTHÈSE, ads elsewhere do not qualify), a financial viability calculation, one sentence of differentiation and a verdict of VALIDÉ, À TESTER or REFUSÉ. Beware of personal attachment to a product.
+**2. Audience (ecom-etude-cible).** Start with the product record and genuine reviews. Require counted customer quotes checked by script, primary desire, objection no. 1, assessment of any BLOQUANT defect and FROID and PAGE angles.
+**3. Offer (ecom-offre).** Start with the study and combined-parcel quotes by tier. Require positive maximum CPA for each proposed tier, a default selection calculated in euros per order, and written guarantee and delivery terms. If break-even ROAS exceeds the owner's ceiling, return here before advertising.
+**4. Brand (ecom-marque).** Require a verified name (owner approval for all external searches), tone, bank statement descriptor and list of profile assets. This can run alongside stage 3.
+**5. Legal requirements and status (expert-ecom).** Require SIRET (establishment identifier), owner-activated payments, EI (sole trader) disclosures, CGV (terms of sale) with quantified returns policy and a chosen rétractation (withdrawal) procedure (seal or depreciation, never « pas de retour si porté »), a médiateur (consumer mediator, paid membership requires owner approval), withdrawal function, electronic invoice reception platform, pre-order information, « commande avec obligation de paiement » button, guarantee notice, privacy and consents (checked by ecom-page-produit then publication-check (optional skill if installed, https://github.com/horizonchapter/publication-check) using the table in `legal-vente-fr.md` §7). Document the TVA (VAT) treatment of transactions and EU services, ensure no charges on delivery (document IOSS or duties paid), name the GPSR operator, address REP textile (extended producer responsibility) and composition (`legal-vente-fr.md` §4), receive a sample and measure delivery time. Keep the store closed to the public until this gate passes, regardless of other progress.
+**6. Store (ecom-page-produit, then publication-check).** Choose the page type by product fit. Use a product page for items understood in 2 seconds, a collection for many variants, education before selling for new categories or wellness, and a listicle for comparison markets. Clearly label advertorials as advertising and use a real author (details and structures in ecom-page-produit, prohibited practices in `pratiques-refusees.md`). Require a scored page checklist, first viewport checked at 390 px, publication-check PASSE and **a real end-to-end test order**. The owner makes a real payment and then refunds it. Date and check each step (payment accepted, readable confirmation email received, order forwarded to supplier or DSers, tracking number received and sent to customer, refund visible in payout). Any unchecked step closes the gate.
+**7. Google (ecom-google).** Require a clean Merchant Center account (identity, policies, prices and lead times matching the site), an error-free feed and free listings only before initial sales.
+**8. Ads and organic traffic (ecom-ads).** Put economics at the top of the plan. Stay within the budget cap, write stopping rules before launch and prepare the week's organic plan. The owner launches and pays. Before the owner creates an ad account, match the time zone to the sales country and currency to the bank. Once spending begins, changing either requires a new account and loses history (ESTIMÉ, consistent third-party guides, 28/11/2026, Meta Help still to check). Publish a few genuine Facebook page posts before the first ad.
+**9. Retention and customer support (ecom-retention).** Prepare core flows (welcome, abandoned cart, abandoned checkout, post-purchase, review request) and support replies. The owner activates and sends.
+**10. Management (expert-ecom).** Prepare a weekly dashboard and monthly P&L. Make one decision per month.
 
-## 2. Avant et après la première vente
-- Avant : étapes 1 à 6 seulement, plus les fiches gratuites Google et les flows de base. Tout le reste (Google Ads, scaling, fidélité, SMS, deuxième produit, applis payantes) attend.
-- Après : on mesure ; les HYPOTHÈSES deviennent des chiffres ; la revue des skills se déclenche à 10 commandes ou 200 € de pub dépensés.
+## 2. Before and after the first sale
+- Before the first sale, limit work to stages 1 through 6 plus free Google listings and core flows. Defer Google Ads, scaling, loyalty, SMS, a second product and paid apps.
+- Afterward, replace HYPOTHÈSES with measurements. Review the skills at 10 orders or 200 € of ad spend.
 
-## 3. Seuils de passage (repères, ESTIMÉ, annoncés par des formations et des opérateurs)
-| Seuil | Ce qui change |
+## 3. Progression thresholds (ESTIMÉ benchmarks reported by trainers and practitioners)
+| Threshold | Change |
 |---|---|
-| 10 commandes, ou 200 € de pub | premiers vrais chiffres : revue des skills (phase 2), provision retours remplacée par le réel après 30 commandes |
-| Environ 10 commandes par jour, régulières | agent de sourcing privé au lieu d'une plateforme ; contrôle qualité par lot |
-| Environ 50 commandes par jour | stock tampon chez l'agent (trésorerie immobilisée à calculer) |
-| Plus de 100 commandes par jour, stables | stock ou logisticien dans l'UE, analyse de coût à faire |
-| Plafond micro à l'approche, ou dépenses durablement au-dessus de la moitié du CA | question du passage en société (`statut-fiscal-fr.md` §6) |
-| 1 000 à 5 000 commandes d'historique | seulement alors, un abonnement peut s'envisager (litiges au premier prélèvement) |
-| Deux personnes répondent au SAV | outil de tickets au lieu d'une boîte e-mail simple |
-| CA d'environ 5 000 à 10 000 € par mois | premier assistant SAV ; environ 10 000 à 30 000 €, un monteur vidéo (ESTIMÉ, annoncé par une formation) |
-| Premier produit rentable depuis plusieurs semaines | seulement alors un 2e produit, un 2e canal ou un 2e marché (voir §6) |
+| 10 orders or 200 € in ads | First real figures trigger skill review (phase 2). Replace the returns provision with actual data after 30 orders. |
+| About 10 orders daily, consistently | Switch from a platform to a private sourcing agent and check quality by batch. |
+| About 50 orders daily | Hold buffer stock with the agent and calculate cash tied up. |
+| Over 100 orders daily, consistently | Evaluate the cost of EU inventory or a logistics provider. |
+| Approaching the micro-entreprise ceiling or sustained expenses above half of revenue | Consider incorporating (`statut-fiscal-fr.md` §6). |
+| History of 1 000 to 5 000 orders | Only then consider subscriptions due to first-charge disputes. |
+| Two people handling support | Switch from a simple email inbox to ticketing software. |
+| Monthly revenue of about 5 000 to 10 000 € | First support assistant. At about 10 000 to 30 000 € add a video editor (ESTIMÉ, course claim). |
+| First product profitable for several weeks | Only then consider a 2nd product, 2nd channel or 2nd market (see §6). |
 
-## 4. Porte de montée : passer du test au scaling
-Repères d'opérateurs (ESTIMÉ, annoncés par des formations, reformulés et regroupés par nous) ; on ne monte pas tant qu'un groupe entier reste rouge.
-- **Économie** : plusieurs créas ET l'offre au-dessus du ROAS d'équilibre calculé (pas d'un ROAS de formation) depuis plusieurs jours ; conversion stable sur 7 jours ; panier moyen encore améliorable par les lots.
-- **Qualité** : remboursements sous 8 %, tickets SAV sous 5 % des commandes, litiges sous 1 % (`pnl-tableau-de-bord.md` §3).
-- **Opérations** : fournisseur ou agent capable de servir 2 à 3 fois le volume, délai réel tenu.
-- **Créas** : plus d'un angle qui gagne, pour ne pas tout perdre à l'usure d'une seule pub.
-- **Signaux rouges qui interdisent de monter** : tailles complexes qui font revenir les colis, produit fragile, promesse santé à la limite, produit pas compris en 3 secondes, marché très réglementé.
+## 4. Gate from testing to scaling
+These practitioner benchmarks are ESTIMÉ, adapted and grouped from training courses. Do not scale while any entire group remains red.
+- **Economics.** Multiple creatives AND the offer have exceeded calculated break-even ROAS for several days. Use store calculations rather than a course benchmark. Require stable conversion over 7 days and room to increase average order value with bundles.
+- **Quality.** Refunds below 8 %, support tickets below 5 % of orders and disputes below 1 % (`pnl-tableau-de-bord.md` §3).
+- **Operations.** Supplier or agent can handle 2 to 3 times the volume and meet actual delivery commitments.
+- **Creative.** Require more than one winning angle so a single fatigued ad cannot undermine everything.
+- **Red flags that prohibit scaling.** Complex sizing driving returns, fragile product, borderline health promise, product unclear after 3 seconds, heavily regulated market.
 
-## 5. L'état d'un projet
-L'état d'une boutique (étapes franchies, ce qui bloque) se lit CE JOUR dans STATE.md, DECISIONS.md et la fiche d'entreprise du dossier de la boutique (`administratif/MON-ENTREPRISE.md`), jamais dans ce fichier. Un état daté, lu comme contre-exemple : un cas réel non publié ici.
+## 5. Project status
+Read the store's completed stages and blockers TODAY in its STATE.md, DECISIONS.md and business record (`administratif/MON-ENTREPRISE.md`). Never infer status from this reference. A dated snapshot to use as a counterexample is a real case omitted from this publication.
 
-## 6. Paliers lointains (rien à faire avant un premier produit rentable)
-- **Posture** : on lance sans quitter ses études ou son travail ; le revenu extérieur paie les tests et le temps rare oblige à faire l'essentiel (ESTIMÉ, avis d'auteur). Aucun conseil de tout quitter.
-- **Portefeuille** : la stabilité vient de plusieurs produits, canaux et marchés qui tournent ensemble, mais un à la fois au début : le 2e produit arrive quand le 1er tourne et qu'une partie est déléguée (ESTIMÉ ; cohérent avec le principe d'un seul cap). Le modèle à suivre est un concurrent récent de taille moyenne qui dépense et qui tient, jamais une marque géante (trop loin en marketing).
-- **2e produit** : de préférence celui qui corrige un défaut que le premier crée (ESTIMÉ, repère de formateur), dans la même niche pour garder ce qu'on a appris ; chiffré comme un upsell (`economie-unitaire.md` §9).
-- **2e marché** : seulement sur un produit déjà rentable sur le 1er (`marche-pays.md`).
-- **Délégation, dans cet ordre** (ESTIMÉ, avis d'opérateurs) : SAV en interne, puis suivi financier et P&L, puis fiches produit et montage de test, puis achat média ; une agence peut convenir pour le montage, jamais pour l'achat média. Recrutement : annonce précise, petit test, puis test payé en conditions réelles, plusieurs candidats ; consignes courtes (vidéo de quelques minutes, captures annotées), objectifs chiffrés par rôle, récap écrit. Toute embauche, tout paiement : Le propriétaire.
+## 6. Later milestones (defer until the first product is profitable)
+- **Approach.** Launch while continuing studies or employment. Outside income funds tests and scarce time forces focus on essentials (ESTIMÉ, author's opinion). Never advise quitting everything.
+- **Portfolio.** Several products, channels and markets operating together provide stability. Start one at a time. Introduce a 2nd product once the 1st is running and partly delegated (ESTIMÉ, consistent with a single priority). Study a recent midsize competitor with sustained spending. Giant brands are too far ahead in marketing to serve as models.
+- **2nd product.** Prefer one that fixes a problem the first creates (ESTIMÉ, trainer benchmark). Stay in the same niche to retain learning and calculate it as an upsell (`economie-unitaire.md` §9).
+- **2nd market.** Expand only with a product already profitable in the 1st market (`marche-pays.md`).
+- **Delegation sequence** (ESTIMÉ, practitioner opinion). Start with in-house support, then financial tracking and P&L, product pages and test edits, then media buying. Agencies may suit editing but never media buying. Recruit several candidates with a precise posting, small test and paid real-world trial. Supply concise instructions (short video, annotated screenshots), numerical targets per role and a written recap. The owner handles all hiring and payments.
 
-## 7. Table de la carte A à Z (portes de sortie, skill, fichier)
-Lu depuis SKILL.md §2, avant de dire l'étape où en est un projet ou la porte à franchir.
-| # | Étape | Porte de sortie (on ne passe pas sans) | Skill | Fichier dans `strategie/` |
+## 7. End-to-end roadmap table (exit gates, skills and files)
+Read from SKILL.md §2 before identifying the current stage or next gate.
+| # | Stage | Required exit gate | Skill | File in `strategie/` |
 |---|---|---|---|---|
-| 1 | Produit | preuve de demande datée, véhicule financier jugé, verdict | ecom-recherche-produit | FICHE-PRODUIT-AAAA-MM-JJ.md |
-| 2 | Cible | verbatims comptés, angles FROID et PAGE, défaut BLOQUANT jugé | ecom-etude-cible | ETUDE-CIBLE-AAAA-MM-JJ.md |
-| 3 | Offre | marge par palier, CPA maximal > 0, présélection calculée | ecom-offre | OFFRE.md |
-| 4 | Marque | nom vérifié, ton, descripteur bancaire | ecom-marque | MARQUE.md |
-| 5 | Légal et statut | SIRET, TVA du flux, GPSR, pages légales, paiements tranchés | expert-ecom | case « tranché le, par » |
-| 6 | Boutique | grille de page notée, mobile 390 px, publication-check PASSE | ecom-page-produit | pages dans une copie du thème |
-| 7 | Google | Merchant Center propre, flux sans erreur | ecom-google | GOOGLE-AAAA-MM-JJ.md |
-| 8 | Pubs et organique | économie en tête, règles de coupe écrites avant | ecom-ads | PLAN-PUBS-AAAA-MM-JJ.md |
-| 9 | Rétention et SAV | flows prêts, réponses SAV prêtes (le propriétaire envoie) | ecom-retention | RETENTION-AAAA-MM-JJ.md |
-| 10 | Pilotage | tableau chaque semaine, P&L chaque mois | expert-ecom | TABLEAU-DE-BORD-AAAA-Sxx.md, PNL-AAAA-MM.md |
-Une étape sautée se dit en tête (« offre non écrite : la page affichera des prix sans marge connue »).
+| 1 | Product | Dated demand evidence, financial viability assessed, verdict | ecom-recherche-produit | FICHE-PRODUIT-AAAA-MM-JJ.md |
+| 2 | Audience | Counted quotes, FROID and PAGE angles, BLOQUANT defect assessed | ecom-etude-cible | ETUDE-CIBLE-AAAA-MM-JJ.md |
+| 3 | Offer | Margin per tier, maximum CPA > 0, calculated default selection | ecom-offre | OFFRE.md |
+| 4 | Brand | Verified name, tone, bank statement descriptor | ecom-marque | MARQUE.md |
+| 5 | Legal and status | SIRET, transaction VAT, GPSR, legal pages and payments resolved | expert-ecom | « tranché le, par » field |
+| 6 | Store | Page scored, mobile 390 px, publication-check PASSE | ecom-page-produit | Pages in a theme copy |
+| 7 | Google | Clean Merchant Center, error-free feed | ecom-google | GOOGLE-AAAA-MM-JJ.md |
+| 8 | Ads and organic | Economics first, stopping rules written in advance | ecom-ads | PLAN-PUBS-AAAA-MM-JJ.md |
+| 9 | Retention and support | Flows and replies ready (owner sends) | ecom-retention | RETENTION-AAAA-MM-JJ.md |
+| 10 | Management | Weekly dashboard, monthly P&L | expert-ecom | TABLEAU-DE-BORD-AAAA-Sxx.md, PNL-AAAA-MM.md |
+Report any skipped stage at the top (« offre non écrite : la page affichera des prix sans marge connue »).

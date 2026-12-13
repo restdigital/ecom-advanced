@@ -1,62 +1,62 @@
-# Décisions rapides : si X alors Y
+# Quick decisions: if X then Y
 
-À charger pour une situation chiffrée à trancher vite. Rédigé le 2026-11-28. Seuils de chiffres : ESTIMÉ (repères annoncés par des formations, `SOURCES.md`) sauf mention ; ils situent, la décision écrite du propriétaire et le calcul réel décident. Les seuils de coupe des pubs sont ceux d'ecom-ads, pas ceux-ci.
+Load for a numbered situation to settle fast. Written on 2026-11-28. Figure thresholds: ESTIMÉ (benchmarks stated by courses, `SOURCES.md`) unless mentioned; they situate, the owner's written decision and the real calculation decide. Ad cut thresholds are those of ecom-ads, not these.
 
-## 1. Avant l'échantillon
-| Si | Alors |
+## 1. Before the sample
+| If | Then |
 |---|---|
-| Moins de 3 annonceurs durables dans le pays visé (HYPOTHÈSE de seuil) | porte 1 ORANGE au mieux : chercher la raison, ou test organique seul, ou autre produit |
-| Pubs nombreuses dans un autre pays, presque rien dans le pays visé | ne pas conclure « place à prendre » : chercher pourquoi (TVA, saison, habitudes) et l'écrire avant tout test |
-| Le ROAS qu'il faut pour ne rien perdre dépasse le plafond de DECISIONS.md | pas de pub payante telle quelle : levier de coût, lot, prix, ou autre produit ; jamais « on verra en testant » |
-| Plafond sous 1,15 fois le plancher de la colonne de décision (micro avec TVA de pub, frais pondérés de la base : sous 2,09 tant que la TVA du flux n'est pas tranchée, sous 1,71 si elle est tranchée non due ; à relire dans la sortie du script) | ROUGE structurelle de fait, dite une fois en tête : deux choix écrits au propriétaire (`expert-ecom/references/economie-unitaire.md` §4) ; en mode (a), on classe quand même les candidats (`validation-5-portes.md` §2) |
-| Le même produit sort sur Google Lens à un prix rendu au plus égal à 50 % du nôtre (même quantité ; Solo à 89 € : 44,50 € ou moins) | porte 3 : mécanisme ou lot qui le contre ; sinon ROUGE en payant, ORANGE en organique déclaré (`validation-5-portes.md` §3) |
-| Une seule vieille pub chez l'annonceur, aucune créa neuve depuis des semaines | elle ne compte pas pour les 30 jours : pub « zombie » possible |
-| L'annonceur laisse actives presque toutes les pubs qu'il lance | il ne coupe rien : la durée ne prouve rien, on compte ses créas relancées et dupliquées (`veille-produit.md` §2 point 4 bis) |
-| Pire délai annoncé ou mesuré de plus de 20 jours ouvrés | red flag « délai long » en payant : ligne plus rapide ou entrepôt UE devisés, sinon organique seul (`validation-5-portes.md` §4) |
-| Produit sur la liste interdite du prestataire de paiement | REFUSÉ ; restreint : accord écrit préalable du prestataire, geste du propriétaire (`grille-produit.md` §3) |
-| Aucun lot ne fait passer le panier au-dessus de 30 € | réservé à l'organique, ou vendu comme produit d'entrée à côté d'un autre |
-| Fenêtre déjà ouverte pour un produit à saison courte | on apprend sans acheter de stock, et le titre du test le dit |
-| Red flag santé ou copie de marque | REFUSÉ, sans note |
-| Fournisseur qui ne répond pas sur les droits, le DDP ou l'IOSS, ou sur l'opérateur GPSR | le calcul garde le pire cas ; la porte 5 attend la réponse écrite (aucun frais à la porte, responsable UE nommé) |
-| Fiche fournisseur sous 20 avis | pas de classement par la note ; deux échantillons |
-| Le seul vendeur sérieux est une marque géante | chercher un concurrent récent et moyen qui vend aussi ; sinon mécanisme ou sous-public, sinon on passe (`grille-produit.md` §3) |
-| Le produit ne prend qu'aux États-Unis | risque « trop tôt » : porte 1 ORANGE, rien de payé avant une preuve dans le pays visé |
-| Aucune des deux fenêtres de temps (récente, même période) | porte 1 ORANGE au mieux ; on garde la ligne et on revoit au mois qui revient (`veille-produit.md` §2 bis) |
-| Case « TVA du flux tranchée » vide | décision sur la colonne pire cas de `scripts/porte2.py` (plancher 1,82 aux frais pondérés) ; la question au SIE ou à un expert-comptable est un geste du propriétaire, levier 4 de `validation-5-portes.md` §7 |
-| Un palier dépasse 150 € par colis | devis DDP écrit avant toute vente ; sans lui, pire cas du script ; proposer à ecom-offre un palier sous 150 € si le calcul le montre |
-| ROAS d'équilibre entre 0,9 et 1 fois le plafond | ORANGE « au bord », jamais VERTE : un écart de port ou de CPM retourne la décision |
-| Décision « organique seul » | portes 2 et 5 en organique (`validation-5-portes.md` §2 bis et §5 bis) ; heures par semaine demandées au propriétaire |
+| Fewer than 3 lasting advertisers in the target country (HYPOTHÈSE threshold) | gate 1 ORANGE at best: find the reason, or organic test only, or another product |
+| Many ads in another country, almost nothing in the target country | do not conclude "place up for grabs": find out why (VAT, season, habits) and write it before any test |
+| The ROAS needed to lose nothing exceeds the cap of DECISIONS.md | no paid ads as is: cost lever, bundle, price, or another product; never "we'll see by testing" |
+| Cap below 1.15 times the floor of the decision column (micro with ad VAT, base weighted fees: under 2.09 as long as flow VAT is not settled, under 1.71 if settled as not due; re-read in the script output) | de facto structural ROUGE, said once at the top: two written choices to the owner (`expert-ecom/references/economie-unitaire.md` §4); in mode (a), still rank the candidates (`validation-5-portes.md` §2) |
+| The same product shows on Google Lens at a landed price at most equal to 50% of ours (same quantity; Solo at €89: €44.50 or less) | gate 3: mechanism or bundle that counters it; otherwise ROUGE in paid, ORANGE in declared organic (`validation-5-portes.md` §3) |
+| A single old ad at the advertiser, no new creative for weeks | it does not count for the 30 days: possible "zombie" ad |
+| The advertiser leaves almost all their launched ads active | they cut nothing: duration proves nothing, count their relaunched and duplicated creatives (`veille-produit.md` §2 point 4 bis) |
+| Worst announced or measured lead time over 20 working days | "long lead time" red flag in paid: faster line or EU warehouse quoted, otherwise organic only (`validation-5-portes.md` §4) |
+| Product on the payment provider's prohibited list | REFUSÉ; restricted: prior written agreement of the provider, owner's action (`grille-produit.md` §3) |
+| No bundle takes the basket above €30 | reserved for organic, or sold as an entry product beside another |
+| Window already open for a short-season product | learn without buying stock, and the test title says so |
+| Health red flag or brand copy | REFUSÉ, without score |
+| Supplier not answering on duty, DDP or IOSS, or the GPSR operator | the calculation keeps the worst case; gate 5 waits for the written answer (no charges at the door, named EU responsible) |
+| Supplier listing under 20 reviews | no ranking by rating; two samples |
+| The only serious seller is a giant brand | look for a recent, mid-sized competitor that also sells; otherwise mechanism or sub-audience, otherwise pass (`grille-produit.md` §3) |
+| The product only takes off in the United States | "too early" risk: gate 1 ORANGE, nothing paid before proof in the target country |
+| Neither of the two time windows (recent, same period) | gate 1 ORANGE at best; keep the line and review in the month that comes back (`veille-produit.md` §2 bis) |
+| "TVA du flux tranchée" box empty | decision on the worst-case column of `scripts/porte2.py` (floor 1.82 at weighted fees); the question to the SIE or an accountant is an owner action, lever 4 of `validation-5-portes.md` §7 |
+| A tier exceeds €150 per parcel | written DDP quote before any sale; without it, script worst case; propose a tier under €150 to ecom-offre if the calculation shows it |
+| Break-even ROAS between 0.9 and 1 times the cap | ORANGE "au bord" (on the edge), never VERTE: a gap in shipping or CPM flips the decision |
+| "Organic only" decision | gates 2 and 5 as organic (`validation-5-portes.md` §2 bis and §5 bis); hours per week asked of the owner |
 
-## 2. Après l'échantillon
-| Si | Alors |
+## 2. After the sample
+| If | Then |
 |---|---|
-| Échantillon non conforme aux photos | REFUSÉ pour ce fournisseur, échantillon du fournisseur de secours |
-| Défaut BLOQUANT confirmé par la mesure | porte 4 ROUGE ; autre fournisseur ou autre produit |
-| Délai réel plus long que l'annonce du fournisseur | le délai affiché devient le délai mesuré ; la date limite de la fenêtre est recalculée |
-| Échantillon arrivé en express | qualité jugée ; délai encore ESTIMÉ jusqu'à un envoi à la ligne standard |
-| Taille unique qui ne va pas à tous | taille mesurée affichée en cm et public restreint écrit, ou REFUSÉ si la mesure contredit la promesse |
+| Sample not matching the photos | REFUSÉ for this supplier, sample from the backup supplier |
+| BLOQUANT defect confirmed by measurement | gate 4 ROUGE; other supplier or other product |
+| Real lead time longer than the supplier's announcement | the displayed lead time becomes the measured one; the window deadline is recomputed |
+| Sample arrived by express | quality judged; lead time still ESTIMÉ until a shipment on the standard line |
+| One size that does not fit everyone | measured size displayed in cm and restricted audience written, or REFUSÉ if the measurement contradicts the promise |
 
-## 3. Pendant le test sans stock (lecture des chiffres Shopify, les seuils de pub sont dans ecom-ads)
-| Si | Alors |
+## 3. During the test without stock (reading Shopify figures, ad thresholds are in ecom-ads)
+| If | Then |
 |---|---|
-| Clics mais pas d'ajout au panier | page ou confiance : ecom-page-produit |
-| Des paniers créés, aucun paiement | le blocage est au paiement (prix total, frais découverts tard, offre) : ecom-offre et ecom-page-produit |
-| Des ventes, mais un peu sous le point d'équilibre | on retouche d'abord l'offre ou le prix ; le produit ne s'arrête qu'après |
-| Plus de 8 % de remboursements, ou une note moyenne sous 3,5 | budget gelé à son niveau ; on cherche la cause dans le lot, la promesse ou le délai |
-| Litiges qui approchent 1 % | arrêter de monter, SAV proactif, suivi de colis |
-| Colis plus lents que le délai affiché | les clients en attente sont prévenus avant qu'ils écrivent (Le propriétaire envoie) ; on cesse de vendre avec ce délai affiché |
-| Cash à sec | toute la pub coupée, e-mails et SAV gardés (`expert-ecom/references/tresorerie.md`) |
-| Un concurrent reprend le produit | répondre par ce qu'il ne peut pas reprendre vite (nouvelles créas, preuve réelle, lot mieux pensé), jamais par une baisse de prix seule |
-| Chaque semaine du test | contrôle de valeur perçue, prix du marché et stock de la variante menée refaits (`veille-produit.md` §6 point 6) ; le verdict se relit dans la fiche suivante si l'un bouge |
-| Un vendeur du même produit apparaît au plus à 50 % de notre prix (même quantité, port compris) | porte 3 repasse ORANGE ; la pub froide ne monte plus tant que le mécanisme ou le lot qui le contre n'est pas écrit |
-| La variante menée est en rupture chez le fournisseur | pub de cette variante coupée (Le propriétaire), fournisseur de secours sollicité ; jamais vendue sans stock confirmé |
+| Clicks but no add to cart | page or trust: ecom-page-produit |
+| Carts created, no payment | the block is at payment (total price, fees discovered late, offer): ecom-offre and ecom-page-produit |
+| Sales, but slightly under break-even | first adjust the offer or price; the product is stopped only afterwards |
+| More than 8% refunds, or average rating under 3.5 | budget frozen at its level; look for the cause in the bundle, promise or lead time |
+| Disputes approaching 1% | stop scaling, proactive support, parcel tracking |
+| Parcels slower than the displayed lead time | waiting customers are warned before they write (the owner sends); stop selling with that displayed lead time |
+| Cash run dry | all ads cut, emails and support kept (`expert-ecom/references/tresorerie.md`) |
+| A competitor takes up the product | answer with what they cannot take up quickly (new creatives, real proof, better thought-out bundle), never with a price cut alone |
+| Every week of the test | perceived value check, market price and lead variant stock redone (`veille-produit.md` §6 point 6); the verdict is re-read in the next sheet if one moves |
+| A seller of the same product appears at most at 50% of our price (same quantity, shipping included) | gate 3 goes back to ORANGE; cold ads no longer scale until the mechanism or bundle countering it is written |
+| The lead variant is out of stock at the supplier | ads for that variant cut (the owner), backup supplier contacted; never sold without confirmed stock |
 
-## 4. Budgets des formations contre le plafond du propriétaire
-- Les formations annoncent 5 000 € de départ, 100 € par jour de test, 50 € par jour en campagne à budget partagé : ESTIMÉ (annoncés par des formations et des lives). Le guide d'opérateur lu le 28/11/2026 ajoute 2 000 € de trésorerie minimum (« loterie » en dessous) et dit qu'on ne lance rien sur Meta avec 300 € ; le même auteur donne 50 € par jour dans son texte et 100 € par jour dans sa vidéo ; sa procédure par créa coupe une créa à 50 € dépensés sans vente et à 100 € sous un ROAS de 1,2 (ESTIMÉ, annoncé). Le plafond se lit dans DECISIONS.md de chaque boutique, jamais recopié d'une autre (exemple : 150 € au total) ; sans plafond écrit, défaut de `expert-ecom/references/parametres-projet.md`.
-- Mise à jour lue le 28/11/2026 (vidéo du même auteur, décembre 2025, plus récente que la vidéo de 100 € par jour) : il dit préférer 50 € par jour après de nombreux lancements, et sa procédure ne rend son premier verdict de montée qu'au jour 4, à 200 € cumulés (ESTIMÉ, annoncé ; seuils jour par jour et nouveaux indicateurs : ecom-ads, `references/recettes-operateurs.md`). CALCUL : 150 € arrêtent ce test au jour 3, avant ce verdict.
-- Ce que 150 € achètent dans ces recettes (CALCUL du 28/11/2026) : 3 créas menées jusqu'au premier seuil de coupe de la procédure par créa, ou un jour et demi du test à 100 € par jour. Aucune de ces recettes n'est applicable : la fiche l'écrit en tête, l'écart est présenté au propriétaire, jamais imposé dans un sens ni dans l'autre (règle commune 5 : le plafond de DECISIONS.md fait foi). Le détail des recettes de test reste à ecom-ads.
-- Règle : avec 150 €, on apprend une accroche et un clic ; on ne valide ni ne condamne un produit. La fiche le dit avant tout plan, et la porte 5 ne peut pas être VERTE sur ce seul budget.
-- Un plan qui demande plus que le plafond : ramené dessous, ou marqué « dépasse le plafond, accord du propriétaire requis ».
+## 4. Course budgets against the owner's cap
+- Courses announce €5,000 to start, €100 per test day, €50 per day in a shared-budget campaign: ESTIMÉ (stated by courses and lives). The operator guide read on 28/11/2026 adds a minimum €2,000 cash ("lottery" below) and says nothing is launched on Meta with €300; the same author gives €50 per day in their text and €100 per day in their video; their per-creative procedure cuts a creative at €50 spent without sale and at €100 under a ROAS of 1.2 (ESTIMÉ, stated). The cap is read in each store's DECISIONS.md, never copied from another (example: €150 in total); without a written cap, default of `expert-ecom/references/parametres-projet.md`.
+- Update read on 28/11/2026 (video by the same author, December 2025, more recent than the €100 per day video): they say they prefer €50 per day after many launches, and their procedure only gives its first scaling verdict on day 4, at €200 cumulative (ESTIMÉ, stated; day-by-day thresholds and new indicators: ecom-ads, `references/recettes-operateurs.md`). CALCUL (calculation): €150 stops this test on day 3, before that verdict.
+- What €150 buys in these recipes (CALCUL of 28/11/2026): 3 creatives taken to the first cut threshold of the per-creative procedure, or a day and a half of the €100 per day test. None of these recipes is applicable: the sheet writes it at the top, the gap is presented to the owner, never imposed one way or the other (common rule 5: the cap of DECISIONS.md is authoritative). The detail of test recipes remains with ecom-ads.
+- Rule: with €150, you learn a hook and a click; you neither validate nor condemn a product. The sheet says so before any plan, and gate 5 cannot be VERTE on this budget alone.
+- A plan asking for more than the cap: brought under it, or marked "dépasse le plafond, accord du propriétaire requis".
 
-## 5. Arrêter un produit
-Le chiffre d'arrêt est posé par écrit avant la première dépense, et il est respecté le jour où il tombe ; s'attacher au produit et continuer de payer sans signal est l'erreur la plus chère après la trésorerie (`expert-ecom/references/erreurs-debutant.md`). Un arrêt est une décision du propriétaire, préparée par une fiche datée : ce qui a été appris, ce que ça a coûté, ce que la prochaine fiche change. Une journée sans vente ne fait pas un arrêt : le chiffre d'arrêt porte sur une durée ou un montant écrit d'avance (ecom-ads).
+## 5. Stopping a product
+The stop figure is set in writing before the first expense, and respected the day it is hit; getting attached to the product and continuing to pay without signal is the most expensive mistake after cash flow (`expert-ecom/references/erreurs-debutant.md`). A stop is an owner decision, prepared by a dated sheet: what was learned, what it cost, what the next sheet changes. A day without sales does not make a stop: the stop figure covers a duration or amount written in advance (ecom-ads).

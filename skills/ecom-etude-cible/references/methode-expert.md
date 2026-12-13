@@ -1,80 +1,92 @@
-# Méthode du stratège : les questions qu'il se pose, étape par étape
+# Strategist's method: the questions they ask themselves, step by step
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger pour remplir le désir, les avatars, les 4 forces, les identités, les croyances, le coupable et le mécanisme (sections 1, 2, 4, 8, 9, 10 de l'étude). Une question sans réponse prouvée devient la prochaine recherche, jamais une supposition.
-Les exemples marqués [contre-exemple] viennent d'une boutique d'exemple (accessoire d'impulsion à visage imprimé, France, étude du 27/11/2026), un produit qui ne convertit pas : ni règle générale, ni modèle. Les autres types : `exemples-par-type.md`.
+> Contents — Read through this list, then read the relevant range (offset/limit). Lines · heading.
+> - 20-21 · Principle
+> - 23-26 · Step 1. The market is defined by the problem, not by…
+> - 28-33 · Step 2. The dominant mass desire
+> - 35-41 · Step 3. Where the customer speaks freely, far from brands
+> - 43-51 · Step 4. The 4 forces of change (section 4 of…
+> - 53-66 · Step 5. The avatar sheet, one proven line at a time
+> - 68-74 · Step 6. The three identities (emotional viewpoint)
+> - 76-80 · Step 7. Beliefs (section 10)
+> - 82-87 · Step 8. Culprit and mechanism (sections 8 and 9)
+> - 89-94 · Step 9. Validate before spending
 
-## Principe
-La copy ne crée pas le désir, elle canalise un désir qui existe déjà vers un produit (Schwartz, lu en résumés : ESTIMÉ). Mieux on connaît l'avatar, plus la pub rapporte ; le temps de la copy va surtout à l'assemblage de la recherche, peu à l'écriture (repère ESTIMÉ, annoncé par une formation).
+Version: 0.17.0 (history: CHANGELOG.md). Load to fill desire, avatars, the 4 forces, identities, beliefs, culprit and mechanism (sections 1, 2, 4, 8, 9, 10 of the study). A question without a proven answer becomes the next research, never an assumption.
+Examples marked [counter-example] come from an example store (impulse accessory with a printed face, France, study of 27/11/2026), a product that does not convert: neither general rule nor model. Other types: `exemples-par-type.md`.
 
-## Étape 1. Le marché se définit par le problème, pas par le produit
-- Quel travail le client « embauche »-t-il ce produit pour faire ? Le client achète un progrès dans une situation, pas un objet (Jobs to Be Done, Christensen Institute, VÉRIFIÉ 28/11/2026).
-- Qui résout le même travail avec un autre produit ? Un concurrent est celui qui règle le même problème.
-- [contre-exemple] Le travail n'était pas « avoir chaud » mais « mettre un fou rire dans le séjour » ; concurrents réels : costumes, perruques, déguisements. Leçon d'ancien : un travail de cadeau drôle ne se rachète pas et se joue sur 2 saisons. D'autres travaux, pour comparer (HYPOTHÈSE, exemples) : soin capillaire = « sortir de chez soi sans y penser » ; lit pour chat = « que le chat ait SA place sans abîmer le canapé » ; gourde d'enfant = « ne plus retrouver les cahiers trempés ».
+## Principle
+Copy does not create desire, it channels an already existing desire towards a product (Schwartz, read in summaries: ESTIMÉ). The better the avatar is known, the more the ad earns; copy time goes mostly into assembling the research, little into writing (benchmark ESTIMÉ, announced by a training course).
 
-## Étape 2. Le désir de masse dominant
-- Quel désir existe déjà, sans que j'aie à le créer ?
-- Est-il intense (urgence), durable (il revient après l'achat), large (beaucoup de gens) ? Ce sont les trois dimensions du désir chez Schwartz (résumés, ESTIMÉ).
-- Force permanente (être aimé, drôle, appartenir, être en sécurité) ou force de changement (mode, tendance) ? La tendance s'use plus vite et se prévoit mal (résumés, ESTIMÉ).
-- Un seul désir mène le titre et la pub ; les autres soutiennent.
-- Méthode : demander « pourquoi ? » trois fois sur le verbatim le plus fréquent, jusqu'au résultat émotionnel, sans le dire à la place du client.
+## Step 1. The market is defined by the problem, not by the product
+- What job does the customer "hire" this product to do? The customer buys progress in a situation, not an object (Jobs to Be Done, Christensen Institute, VÉRIFIÉ 28/11/2026).
+- Who solves the same job with another product? A competitor is whoever solves the same problem.
+- [counter-example] The job was not "to be warm" but "to get a fit of laughter in the living room"; real competitors: costumes, wigs, disguises. Veteran's lesson: a funny-gift job is not bought again and plays out over 2 seasons. Other jobs, for comparison (HYPOTHÈSE, examples): hair care = "leave home without thinking about it"; cat bed = "let the cat have ITS place without ruining the sofa"; child's water bottle = "never again find soaked notebooks".
 
-## Étape 3. Où le client parle librement, loin des marques
-- Reddit, forums, groupes : monologue intérieur brut.
-- Avis 2 et 3 étoiles des concurrents : les plus argumentés, avec du pour et du contre (méthode dite de « review mining »).
-- Commentaires sous les pubs gagnantes des concurrents : objections en public, déjà ciblées par l'algorithme.
-- Formulaire après achat, 3 questions (`collecte.md` § 2) : la 3e, ce qui a failli l'empêcher d'acheter, donne l'objection qui a presque gagné.
-- Ce qu'on garde : la scène, la tentative ratée, le mot tel quel ; un compliment seul ne sert à rien. On ne traduit pas : la recherche se refait dans la langue du marché.
-- Un commentaire très aimé pèse plus que dix sans réaction : noter son nombre de réactions dans la colonne note, sans changer le comptage n/N.
+## Step 2. The dominant mass desire
+- What desire already exists, without my having to create it?
+- Is it intense (urgency), durable (it returns after purchase), broad (many people)? These are Schwartz's three dimensions of desire (summaries, ESTIMÉ).
+- Permanent force (being loved, funny, belonging, feeling safe) or change force (fashion, trend)? The trend wears out faster and is hard to predict (summaries, ESTIMÉ).
+- A single desire leads the headline and the ad; the others support.
+- Method: ask "why?" three times about the most frequent verbatim, down to the emotional result, without saying it in the customer's place.
 
-## Étape 4. Les 4 forces du changement (section 4 de l'étude)
-Le client passe à l'achat quand poussée + attraction dépassent anxiété + habitude (modèle des 4 forces, Bob Moesta et Chris Spiek, jobstobedone.org, ouvert le 28/11/2026, VÉRIFIÉ).
-| Force | Question de l'expert | Où la trouver dans les avis |
+## Step 3. Where the customer speaks freely, far from brands
+- Reddit, forums, groups: raw inner monologue.
+- Competitors' 2 and 3 star reviews: the most argued, with pros and cons (so-called "review mining" method).
+- Comments under competitors' winning ads: public objections, already targeted by the algorithm.
+- Post-purchase form, 3 questions (`collecte.md` § 2): the 3rd, what nearly stopped them buying, gives the objection that nearly won.
+- What we keep: the scene, the failed attempt, the word as is; a compliment alone is useless. We do not translate: research is redone in the market's language.
+- A highly liked comment weighs more than ten without reaction: note its number of reactions in the rating column, without changing the n/N count.
+
+## Step 4. The 4 forces of change (section 4 of the study)
+The customer moves to purchase when push + pull exceed anxiety + habit (4 forces model, Bob Moesta and Chris Spiek, jobstobedone.org, opened on 28/11/2026, VÉRIFIÉ).
+| Force | Expert's question | Where to find it in reviews |
 |---|---|---|
-| Poussée | Qu'est-ce qui le fait chercher MAINTENANT ? | DÉCLENCHEUR, DOULEUR |
-| Attraction | Quelle scène il imagine après l'achat ? | DÉSIR, RÉSULTAT |
-| Anxiété | Qu'est-ce qui lui fait peur dans CE choix ? | PEUR, OBJECTION PRODUIT, OBJECTION ACHAT |
-| Habitude | Que fait-il aujourd'hui à la place ? | DÉJÀ ESSAYÉ |
-Règle : la plupart des marques ne travaillent que l'attraction ; l'anxiété est la force la plus oubliée (jobstobedone.org et articles liés, ESTIMÉ (extraits)). Une anxiété BLOQUANTE passe avant tout angle ; le verdict d'un groupe se lit dans `codage.md` § 3 bis (trois chiffres, *non mesurable*, *fragile*, *minoritaire*), jamais recalculé ici.
+| Push | What makes them search NOW? | DÉCLENCHEUR, DOULEUR |
+| Pull | What scene do they imagine after purchase? | DÉSIR, RÉSULTAT |
+| Anxiety | What scares them in THIS choice? | PEUR, OBJECTION PRODUIT, OBJECTION ACHAT |
+| Habit | What do they do today instead? | DÉJÀ ESSAYÉ |
+Rule: most brands only work on pull; anxiety is the most forgotten force (jobstobedone.org and related articles, ESTIMÉ (excerpts)). A BLOQUANTE anxiety comes before any angle; a group's verdict is read in `codage.md` § 3 bis (three figures, *non mesurable*, *fragile*, *minoritaire*), never recalculated here.
 
-## Étape 5. La fiche avatar, une ligne prouvée à la fois
-Cinq blocs, chacun rempli de verbatims comptés :
-- **Ce qu'il vit** : sa situation, son point A dans ses mots, ses scènes et douleurs classées.
-- **Ce qu'il a déjà fait** : ses tentatives et la raison de leur échec (la ligne qui rapporte le plus), ce que rester sans solution lui coûte.
-- **Ce qu'il croit et dit** : ce qu'il croit de la cause, ses objections mot pour mot, son vocabulaire, les images qu'il emploie.
-- **Qui l'entoure** : qui l'influence, où il traîne, qui regarde sa douleur ou sa joie.
-- **Où il veut aller** : son point B concret, ce qui le fait passer à l'achat maintenant.
-**Utilisateur mineur** (jouet, gourde, déguisement d'enfant) : l'avatar qui mène est l'acheteur adulte, celui qui paie et décide ; l'enfant apparaît comme l'utilisateur dans la scène, jamais comme le destinataire du message. Aucun hook ne s'adresse à lui et aucun ciblage n'est proposé sur lui (§ 4 du SKILL.md).
-Questions en plus :
-- Qui regarde sa douleur ou sa joie (le spectateur) ? La douleur du proche qui ne peut pas aider est souvent plus forte que celle de la personne.
-- Qui paie, qui utilise, qui décide ? Pour un cadeau, celui qui paie n'est pas celui qui porte.
-- Quand achète-t-il dans l'année, et combien de jours avant l'usage ?
-- Un seul avatar mène le premier test ; les autres viennent au passage à l'échelle. À compte égal, celui dont les avis portent le plus de `valeur=réachat` ou `valeur=lot` mène (`codage.md` § 2).
-- Combien de gens vivent cette scène dans le pays ? La taille du public se note avec sa source et sa date, ou INCONNU (`angles.md`, Tableau de la section 12).
+## Step 5. The avatar sheet, one proven line at a time
+Five blocks, each filled with counted verbatims:
+- **What they live through**: their situation, their point A in their words, their scenes and pains ranked.
+- **What they have already done**: their attempts and why they failed (the line that pays the most), what staying without a solution costs them.
+- **What they believe and say**: what they believe about the cause, their objections word for word, their vocabulary, the images they use.
+- **Who surrounds them**: who influences them, where they hang out, who watches their pain or joy.
+- **Where they want to go**: their concrete point B, what makes them buy now.
+**Minor user** (toy, water bottle, children's costume): the leading avatar is the adult buyer, who pays and decides; the child appears as the user in the scene, never as the message's recipient. No hook addresses them and no targeting is proposed on them (§ 4 of SKILL.md).
+Additional questions:
+- Who watches their pain or joy (the spectator)? The pain of a relative who cannot help is often stronger than that of the person.
+- Who pays, who uses, who decides? For a gift, the payer is not the wearer.
+- When in the year do they buy, and how many days before use?
+- A single avatar leads the first test; others come at scaling. At equal count, the one whose reviews carry most `valeur=réachat` or `valeur=lot` leads (`codage.md` § 2).
+- How many people live this scene in the country? Audience size is noted with source and date, or INCONNU (`angles.md`, table of section 12).
 
-## Étape 6. Les trois identités (point de vue émotionnel)
-Origine théorique : théorie de l'écart à soi (Higgins 1987, *Psychological Review* 94(3), VÉRIFIÉ sur PubMed le 28/11/2026) ; application e-commerce reprise d'une formation.
-- Actual self (ce qu'il est) : fort quand la douleur est AVANT l'achat.
-- Ideal self (ce qu'il veut devenir) : fort quand le gain est APRÈS.
-- Ought self (ce qu'il pense devoir être) : rôle, devoir, responsabilité (parent, organisateur, témoin).
-Règle : la plupart des comptes ne parlent qu'à un des trois ; les deux autres sont trois audiences de plus pour le même produit. Ne jamais verbaliser l'identité à la place du client : la suggérer par la scène.
-Exemple de forme : produit drôle sans douleur avant l'achat dans les avis : actual self faible ; ideal self (celui grâce à qui le groupe a ri) et ought self de l'organisateur à tester, HYPOTHÈSE. Le compte réel se refait à chaque étude, jamais repris d'ici.
+## Step 6. The three identities (emotional viewpoint)
+Theoretical origin: self-discrepancy theory (Higgins 1987, *Psychological Review* 94(3), VÉRIFIÉ on PubMed on 28/11/2026); e-commerce application taken from a training course.
+- Actual self (who they are): strong when the pain is BEFORE purchase.
+- Ideal self (who they want to become): strong when the gain is AFTER.
+- Ought self (who they think they should be): role, duty, responsibility (parent, organiser, witness).
+Rule: most accounts speak to only one of the three; the other two are three more audiences for the same product. Never verbalise identity in the customer's place: suggest it through the scene.
+Form example: funny product with no pain before purchase in reviews: weak actual self; ideal self (the one thanks to whom the group laughed) and organiser's ought self to test, HYPOTHÈSE. The real count is redone at each study, never taken from here.
 
-## Étape 7. Croyances (section 10)
-- Que croit-il aujourd'hui de la cause, de la catégorie, de ce genre de site ? (catégorie CROYANCE du codage)
-- Quelles 6 croyances au plus doit-il avoir avant d'acheter, en « Je crois que... » ? (méthode reprise d'un document de formation)
-- Le chemin : partir d'une croyance qu'il accepte déjà et l'étendre pas à pas (« gradualisation » chez Schwartz, résumés, ESTIMÉ). On construit un argument, pas des mots.
-- Une croyance = un bloc de page ou une scène de pub qui l'installe.
+## Step 7. Beliefs (section 10)
+- What do they believe today about the cause, the category, this kind of site? (coding category CROYANCE)
+- Which 6 beliefs at most must they have before buying, as "I believe that..."? (method taken from a training document)
+- The path: start from a belief they already accept and extend it step by step ("gradualisation" in Schwartz, summaries, ESTIMÉ). We build an argument, not words.
+- One belief = one page block or ad scene that installs it.
 
-## Étape 8. Coupable et mécanisme (sections 8 et 9)
-- Coupable : ce qui cause vraiment le problème, hors du client, vrai ET nouveau pour lui. Une déculpabilisation sans information réelle sonne creux : le client sent qu'on le flatte au lieu de l'informer.
-- Mécanisme en deux temps : celui du problème (pourquoi ses tentatives ont raté), puis celui de la solution, nommé. Un mécanisme sans nom n'est qu'une explication.
-- Test de l'expert : vrai ? visible en 3 secondes ? propre à nous ? S'il est vrai chez tout le monde, c'est un argument de catégorie, pas un mécanisme unique.
-- Patron qui relie déjà essayé, coupable et mécanisme : « pas X, pas Y (ce que tu as essayé) ; la vraie raison ; la solution » (vu dans des pubs images « natives » décrites sur X en octobre 2026 ; efficacité non prouvée : HYPOTHÈSE).
-- Le mécanisme se place au stade 3 de sophistication : on passe de ce que fait le produit à comment il le fait (résumés de Schwartz, ESTIMÉ).
+## Step 8. Culprit and mechanism (sections 8 and 9)
+- Culprit: what really causes the problem, outside the customer, true AND new to them. Exoneration without real information rings hollow: the customer feels flattered instead of informed.
+- Two-stage mechanism: that of the problem (why their attempts failed), then that of the solution, named. A mechanism without a name is only an explanation.
+- Expert's test: true? visible in 3 seconds? ours alone? If true of everyone, it is a category argument, not a unique mechanism.
+- Pattern linking already tried, culprit and mechanism: "not X, not Y (what you tried); the real reason; the solution" (seen in "native" image ads described on X in October 2026; effectiveness not proven: HYPOTHÈSE).
+- The mechanism sits at sophistication stage 3: moving from what the product does to how it does it (Schwartz summaries, ESTIMÉ).
 
-## Étape 9. Valider avant de dépenser
-- Les scènes les plus comptées sur avis fiables deviennent des angles avant tout euro ; leur rôle (FROID ou PAGE) et leur ordre se décident dans `angles.md` (Rôle, Tableau de la section 12) : une réassurance très comptée va en PAGE, pas en tête d'une pub froide. Base trop mince : angles en HYPOTHÈSE, à tester par ecom-ads, aucun lancement par l'agent.
-- Écrire ce qui manque encore et la source où le chercher.
+## Step 9. Validate before spending
+- The most counted scenes on reliable reviews become angles before any euro; their role (FROID or PAGE) and order are decided in `angles.md` (Role, table of section 12): a highly counted reassurance goes in PAGE, not at the head of a cold ad. Base too thin: angles as HYPOTHÈSE, to test through ecom-ads, no launch by the agent.
+- Write what is still missing and the source where to look for it.
 
 
-Sources (URL, date, statut) : `SOURCES.md` à la racine du skill.
+Sources (URL, date, status): `SOURCES.md` at the skill root.

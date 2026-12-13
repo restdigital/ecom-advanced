@@ -1,89 +1,89 @@
-# Peu de texte : ce qui devient une image, une icône, une ligne, un accordéon ; puces, microcopy, FAQ
+# Little text: what becomes an image, an icon, a line, an accordion; bullets, microcopy, FAQ
 
-Version 0.16.0, 2026-11-28 (historique : `CHANGELOG.md`). Principe : si la page ne se comprend pas par ses titres et ses images seuls, elle est trop écrite, car le visiteur d'une pub survole (ESTIMÉ, annoncé par un praticien ; un repère de formation n'est jamais une garantie). La page la plus courte de l'échantillon (Doofus, 4 titres de section en tout, VÉRIFIÉ 28/11/2026) vend un produit d'impulsion avec 3 bénéfices d'une ligne. Les règles d'écriture communes au pack (titres, frameworks, preuves, mots) sont dans la base : `expert-ecom/references/copy/` ; ce fichier dit comment elles s'appliquent à la page.
+Version 0.16.0, 2026-11-28 (history: `CHANGELOG.md`). Principle: if the page cannot be understood from its headings and images alone, it is too wordy, because a visitor from an ad skims (ESTIMÉ, claimed by a practitioner; a training course benchmark is never a guarantee). The shortest page of the sample (Doofus, 4 section headings in all, VÉRIFIÉ 28/11/2026) sells an impulse product with 3 one-line benefits. The writing rules common to the pack (headlines, frameworks, proofs, words) are in the base: `expert-ecom/references/copy/`; this file says how they apply to the page.
 
-## 1. Test de chaque phrase
-Avant de garder une phrase, se demander dans l'ordre :
-1. Peut-elle devenir une image ? Alors image.
-2. Peut-elle devenir 2 à 4 mots sous une icône ? Alors icône.
-3. Répond-elle à une objection ou installe-t-elle une croyance de l'étude ? Non : on la retire.
-4. Tient-elle en une ligne de téléphone (35 à 40 caractères, ESTIMÉ) ? Sinon on coupe, ou elle va dans un accordéon.
-Contrôle de l'histoire : lire uniquement les intertitres, dans l'ordre ; à eux seuls ils doivent faire la vente (désir, preuve, objection levée, offre). Sinon on refait les titres avant de toucher au texte.
+## 1. Test for each sentence
+Before keeping a sentence, ask in order:
+1. Can it become an image? Then image.
+2. Can it become 2 to 4 words under an icon? Then icon.
+3. Does it answer an objection or install a belief from the study? No: remove it.
+4. Does it fit on one phone line (35 to 40 characters, ESTIMÉ)? Otherwise cut, or it goes in an accordion.
+Story check: read only the subheadings, in order; on their own they must make the sale (desire, proof, objection lifted, offer). Otherwise redo the headings before touching the text.
 
-## 2. Ce qui doit être une IMAGE, une ICÔNE, une LIGNE, un ACCORDÉON
-- **Image** : la scène du résultat (le moment que l'avatar veut vivre) ; la preuve que ça va (porté, en usage, de près) ; la comparaison avec ce que le client a déjà, côte à côte (Maison Corval montre « 2 fois plus compact » en image, VÉRIFIÉ 28/11/2026) ; le contenu du colis ; les variantes côte à côte. Une image = une idée, au plus 6 mots écrits dessus, lisibles à 390 px.
-- **Icône avec 2 à 4 mots** : livraison, retours, paiement sécurisé, garantie, usages (Loop, VÉRIFIÉ 28/11/2026), étapes d'utilisation (Snov, VÉRIFIÉ 28/11/2026), caractéristiques pratiques (lavable, taille en cm). Icônes sobres au trait du thème, jamais d'emoji.
-- **Une ligne** : titre (2 lignes au plus), promesse, chaque bénéfice, le prix et le prix unitaire, la garantie, la date de livraison, la première phrase de chaque réponse de FAQ.
-- **Accordéon fermé** : matière et entretien, dimensions détaillées, détails de livraison et de retour, FAQ complète. Baymard classe les sections repliées verticalement parmi les mises en page sûres sur mobile pour les fiches riches et déconseille les sous-pages (extraits de recherche, pages non ouvertes en entier : ESTIMÉ).
-- **Rien sur la fiche** : histoire de la marque en long (page À propos), texte SEO de 500 mots, message de bienvenue, liste de caractéristiques sans bénéfice, le même argument dans 3 sections.
+## 2. What must be an IMAGE, an ICON, a LINE, an ACCORDION
+- **Image**: the scene of the result (the moment the avatar wants to live); the proof that it fits (worn, in use, close up); the comparison with what the customer already has, side by side (Maison Corval shows « 2 fois plus compact » in an image, VÉRIFIÉ 28/11/2026); the parcel contents; the variants side by side. One image = one idea, at most 6 words written on it, readable at 390 px.
+- **Icon with 2 to 4 words**: delivery, returns, secure payment, guarantee, uses (Loop, VÉRIFIÉ 28/11/2026), usage steps (Snov, VÉRIFIÉ 28/11/2026), practical features (washable, size in cm). Sober icons in the theme's line weight, never emoji.
+- **A line**: title (2 lines at most), promise, each benefit, the price and unit price, the guarantee, the delivery date, the first sentence of each FAQ answer.
+- **Closed accordion**: material and care, detailed dimensions, delivery and return details, full FAQ. Baymard ranks vertically collapsed sections among the safe mobile layouts for rich product pages and advises against sub-pages (search excerpts, pages not opened in full: ESTIMÉ).
+- **Nothing on the product page**: long brand story (About page), 500-word SEO text, welcome message, list of features without benefit, the same argument in 3 sections.
 
-## 3. Règles chiffrées (ESTIMÉ, mise en situation du 28/11/2026)
-- Premier écran : environ 80 mots au plus, hors menu et barre d'annonce. Détail de ce qui compte : `premier-ecran.md`.
-- Paragraphes : 2 lignes au plus.
-- Bénéfices : 2 ou 3 dans le premier écran (2 tiennent dans 664 px de hauteur visible avec une buybox ordinaire, `premier-ecran.md`), 4 au plus dans la buybox ; un bénéfice n'est jamais un prix ni une caractéristique seule. Au-delà de 3 puces au-dessus du bouton, le bouton sort même de l'écran complet de 844 px sur une buybox ordinaire (calcul de la recherche I du pack sur une maquette de formation, ESTIMÉ).
-- Sous environ 50 € : 7 blocs au plus après la buybox (HYPOTHÈSE à tester) ; un bloc sans son image réelle est retiré, pas montré vide.
-- Une question, un argument : une seule fois sur la page (la mini FAQ ne se répète pas dans la FAQ). **Carte des infos logistiques** (règle du SKILL.md §2) : délai = barre d'annonce + ligne sous le bouton ; retours = ligne sous le bouton + encadré ; vendeur, expédition, frais à la réception = ligne de confiance + page d'aide. Pas de frise de livraison sur la fiche, bloc final sans date, date limite d'occasion à la place de la date de livraison et non en plus.
-- Une ligne dont l'information manque est retirée, comme un bloc : jamais un intitulé suivi d'un vide (« À payer à la livraison : » sans réponse a été lu comme un paiement surprise par la plupart des visiteurs du test de visiteurs simulés, ESTIMÉ).
-- Un chiffre vrai à la place d'un adjectif chaque fois que possible (LastObject : un chiffre d'usage concret plutôt qu'un adjectif, VÉRIFIÉ 28/11/2026).
-- Les mots du client, jamais traduits ; niveau de lecture d'un enfant de 8 à 10 ans (ESTIMÉ, annoncé par la formation un praticien) : phrase courte, mot courant, une idée par phrase.
-- Tutoiement ou vouvoiement : un seul sur toute la page, celui de l'acheteur réel (un cadeau acheté par un parent ou un grand-parent peut demander un ton neutre) ; la section « pour offrir » garde la même personne grammaticale.
-- Une seule unité commerciale nommée partout, et un mot distinct pour la variante (« la bouteille », « 8 couleurs »), le même partout ; jamais un mot de variante qui peut se lire comme une quantité d'articles.
+## 3. Numeric rules (ESTIMÉ, scenario of 28/11/2026)
+- First screen: about 80 words at most, excluding menu and announcement bar. Detail of what counts: `premier-ecran.md`.
+- Paragraphs: 2 lines at most.
+- Benefits: 2 or 3 on the first screen (2 fit in 664 px of visible height with an ordinary buybox, `premier-ecran.md`), 4 at most in the buybox; a benefit is never a price or a feature alone. Beyond 3 bullets above the button, the button even leaves the full 844 px screen on an ordinary buybox (calculation of research I of the pack on a training course mock-up, ESTIMÉ).
+- Under about 50 €: 7 blocks at most after the buybox (HYPOTHÈSE to test); a block without its real image is removed, not shown empty.
+- One question, one argument: only once on the page (the mini FAQ is not repeated in the FAQ). **Map of logistics information** (rule of SKILL.md §2): delivery time = announcement bar + line under the button; returns = line under the button + box; seller, shipping origin, fees on receipt = trust line + help page. No delivery timeline on the product page, final block without a date, occasion cut-off date in place of the delivery date and not in addition.
+- A line whose information is missing is removed, like a block: never a label followed by nothing (« À payer à la livraison : » without an answer was read as a surprise payment by most visitors of the simulated visitor test, ESTIMÉ).
+- A true figure instead of an adjective whenever possible (LastObject: a concrete usage figure rather than an adjective, VÉRIFIÉ 28/11/2026).
+- The customer's words, never translated; reading level of a child of 8 to 10 (ESTIMÉ, claimed by a practitioner's training course): short sentence, common word, one idea per sentence.
+- Informal « tu » or formal « vous »: a single one on the whole page, that of the real buyer (a gift bought by a parent or grandparent may call for a neutral tone); the "gift" section keeps the same grammatical person.
+- A single commercial unit named everywhere, and a distinct word for the variant (« la bouteille », « 8 couleurs »), the same everywhere; never a variant word that can be read as a number of items.
 
-## 4. Titre et sous-titre
-- **Titre (H1)** = le nom que le client tape + ce qui le distingue, 8 mots au plus (arbitrage commun) ; **sous-titre ou promesse** = le désir n°1 dans les mots du client. Jamais l'inverse : un bénéfice seul sans le nom du produit fait rater la compréhension et la recherche.
-- Contrôle du titre avant de le garder : `expert-ecom/references/copy/titres-et-formules.md` (spécificité, mot client, test « et alors ? », test du concurrent, conformité). Trois propositions livrées, le propriétaire tranche.
-- Ordre émotionnel puis rationnel : le haut de page continue l'émotion de la pub ; le bas fournit les arguments que l'acheteur se donnera pour se justifier (matière, mesures, garantie). Passer d'une pub qui fait rire à une fiche purement technique coupe l'envie (ESTIMÉ, repère d'une formation).
+## 4. Title and subtitle
+- **Title (H1)** = the name the customer types + what distinguishes it, 8 words at most (common arbitration); **subtitle or promise** = desire no. 1 in the customer's words. Never the reverse: a benefit alone without the product name breaks comprehension and search.
+- Check the title before keeping it: `expert-ecom/references/copy/titres-et-formules.md` (specificity, customer word, "so what?" test, competitor test, compliance). Three proposals delivered, the owner decides.
+- Emotional then rational order: the top of the page continues the ad's emotion; the bottom provides the arguments the buyer will give themselves to justify it (material, measurements, guarantee). Going from a funny ad to a purely technical product page kills the desire (ESTIMÉ, training course benchmark).
 
-## 5. Puces qui vendent
-- Forme : un **bénéfice ressenti** + le **comment** en 3 à 6 mots ou un chiffre. Exemples (produits fictifs, à écrire seulement si l'échantillon le prouve) : « Froid jusqu'au soir : double paroi inox » ; « Sans odeur de chien : tissu lavable à 40 ° » ; « Charge en 20 min : batterie de 5 000 mAh ».
-- Double test : enlever le bénéfice, il doit rester une caractéristique vraie ; enlever la caractéristique, le bénéfice doit rester crédible. Une puce qui échoue à l'un des deux sort.
-- Descendre de la caractéristique au bénéfice, puis au bénéfice du bénéfice, puis à l'émotion ; la puce s'arrête au bénéfice ; l'émotion, le lecteur la trouve sans qu'on la nomme (on écrit « on te reconnaît de loin », pas « tu seras fier »).
-- Une puce par désir ou objection comptée dans l'étude ; jamais deux puces qui disent la même chose ; jamais un prix dans une puce.
+## 5. Bullets that sell
+- Form: a **felt benefit** + the **how** in 3 to 6 words or a figure. Examples (fictional products, to write only if the sample proves it): « Froid jusqu'au soir : double paroi inox »; « Sans odeur de chien : tissu lavable à 40 ° »; « Charge en 20 min : batterie de 5 000 mAh ».
+- Double test: remove the benefit, a true feature must remain; remove the feature, the benefit must remain credible. A bullet that fails either one goes out.
+- Go down from the feature to the benefit, then to the benefit of the benefit, then to the emotion; the bullet stops at the benefit; the emotion, the reader finds it without it being named (write « on te reconnaît de loin », not « tu seras fier »).
+- One bullet per desire or objection counted in the study; never two bullets that say the same thing; never a price in a bullet.
 
-## 6. Fascinations (puces de curiosité) : usage limité
-- Une fascination annonce une réponse et la garde pour plus loin. Permise en page dédiée et en e-mail ; **interdite dans la buybox et le premier écran** (le visiteur doit tout comprendre sans cliquer).
-- Chaque fascination est tenue plus bas dans la même page ; une curiosité non tenue coûte la confiance. Jamais une fascination qui sous-entend un secret médical, une caractéristique personnelle du lecteur ou un résultat non prouvé.
+## 6. Fascinations (curiosity bullets): limited use
+- A fascination announces an answer and keeps it for later. Allowed on a dedicated page and in e-mail; **forbidden in the buybox and the first screen** (the visitor must understand everything without clicking).
+- Each fascination is delivered further down the same page; an unkept curiosity costs trust. Never a fascination that implies a medical secret, a personal characteristic of the reader or an unproven result.
 
-## 7. Microcopy (les petits textes qui font ou défont la vente)
-- **Bouton** : verbe + objet ou prix (« Ajouter au panier · 39,99 € »), jamais « Envoyer » ou « Valider ».
-- **Ligne sous le bouton** : les trois peurs d'achat en une ligne (paiement, date, retour avec qui paie), 14 px au moins, aussi lisible que le prix.
-- **Étiquette de lot** : qui elle sert (« Idéal à deux »), jamais un superlatif non prouvé (`offres-lots.md` règle 4).
-- **Champ et message d'erreur** (adresse, variante non choisie) : dire quoi corriger, poliment (« Choisis une couleur pour la 2e bouteille »).
-- **Page de remerciement** : rassurer, dire ce qui se passe ensuite, une seule offre (`structure-boutique.md` §5).
-- **Panier vide** : renvoyer vers le produit vedette en une ligne.
-- **Rupture d'une variante** : la vignette reste visible, barrée « épuisé », avec la date de retour seulement si elle est connue ; jamais un faux « plus que 2 ».
-- Le microcopy suit le registre de la page et le même mot pour l'objet partout.
+## 7. Microcopy (the small texts that make or break the sale)
+- **Button**: verb + object or price (« Ajouter au panier · 39,99 € »), never « Envoyer » or « Valider ».
+- **Line under the button**: the three purchase fears in one line (payment, date, return with who pays), at least 14 px, as readable as the price.
+- **Bundle label**: whom it serves (« Idéal à deux »), never an unproven superlative (`offres-lots.md` rule 4).
+- **Field and error message** (address, variant not chosen): say what to correct, politely (« Choisis une couleur pour la 2e bouteille »).
+- **Thank-you page**: reassure, say what happens next, a single offer (`structure-boutique.md` §5).
+- **Empty cart**: send back to the star product in one line.
+- **Stockout of a variant**: the thumbnail stays visible, struck « épuisé », with the return date only if known; never a fake « plus que 2 ».
+- The microcopy follows the page's register and uses the same word for the object everywhere.
 
-## 8. FAQ de vente (un entretien de vente écrit)
-- **Mini FAQ de la buybox** (3 ou 4) et **FAQ complète** (6 à 8) : les objections MOT POUR MOT de l'étude (verbatims comptés), pas une version propre de marque ; aucune question n'est en double entre les deux.
-- **Réponse en trois temps** : un fait (mesure, date, politique écrite), puis la preuve montrable (photo, vidéo, CGV), puis ce que ça change pour lui, en une ligne (`expert-ecom/references/copy/preuves-et-objections.md`).
-- **Aucune question logistique** dans la FAQ de vente (livraison, paiement, suivi) : elles vont dans la FAQ de service, en lien (`structure-boutique.md` §4).
-- **Test à voix haute** : une liste de questions confortable à lire à voix haute n'a pas trouvé les vraies objections (ESTIMÉ, annoncé par la formation un praticien).
-- Nommer la gêne mieux que le client ne le fait donne de l'autorité (une question qui décrit précisément le moment gênant convainc plus qu'une promesse).
-- Aucune question qui fait naître un doute absent de l'étude.
+## 8. Sales FAQ (a written sales conversation)
+- **Buybox mini FAQ** (3 or 4) and **full FAQ** (6 to 8): the study's objections WORD FOR WORD (counted verbatims), not a clean brand version; no question is duplicated between the two.
+- **Three-step answer**: a fact (measurement, date, written policy), then the showable proof (photo, video, terms of sale), then what it changes for them, in one line (`expert-ecom/references/copy/preuves-et-objections.md`).
+- **No logistics question** in the sales FAQ (delivery, payment, tracking): they go in the service FAQ, as a link (`structure-boutique.md` §4).
+- **Read-aloud test**: a list of questions comfortable to read aloud has not found the real objections (ESTIMÉ, claimed by a practitioner's training course).
+- Naming the discomfort better than the customer does gives authority (a question that precisely describes the awkward moment convinces more than a promise).
+- No question that creates a doubt absent from the study.
 
-## 9. Ton, langue et mots sensibles
-- Le ton reprend celui de la pub et de l'avatar : une pub drôle ne mène pas vers une page qui sonne comme un règlement.
-- Les limites et mentions légales restent exactes, en tournure d'usage neutre et plus bas dans la page (« pensée pour les pistes et les soirées », pas « la loi l'interdit » ; `legal-fr.md`). Une limite du produit se dit en mode d'emploi (« fine : se porte sous ta couche chaude ») plutôt qu'en aveu isolé.
-- Vérifier les mots qui inquiètent l'acheteur réel (un mot banal pour l'avatar peut faire peur à celui qui paie) et les signaler au propriétaire ; ne jamais remplacer le mot que le client tape par un mot que l'étude contredit.
-- Mots creux, mots qui sentent l'IA et mots qui exposent juridiquement (« gratuit », « garanti », « n°1 », « fabriqué en France », « éco ») : liste de `expert-ecom/references/copy/mots-fr.md` (ou, selon la langue du marché, `mots-en-us.md`, `mots-en-gb.md`, `mots-autres-langues.md`).
-- **Français obligatoire** pour tout texte de vente en France (loi Toubon, `legal-fr.md`) : un slogan ou un nom de variante en anglais a sa traduction française sur la page ; le nom de marque reste libre (HYPOTHÈSE juridique).
+## 9. Tone, language and sensitive words
+- The tone follows that of the ad and the avatar: a funny ad does not lead to a page that sounds like a rulebook.
+- Limits and legal notices stay exact, phrased as neutral usage and lower on the page (« pensée pour les pistes et les soirées », not « la loi l'interdit »; `legal-fr.md`). A product limit is said as usage instructions (« fine : se porte sous ta couche chaude ») rather than as an isolated admission.
+- Check the words that worry the real buyer (a word banal for the avatar may frighten the payer) and report them to the owner; never replace the word the customer types with a word the study contradicts.
+- Hollow words, words that smell of AI and words that expose legally (« gratuit », « garanti », « n°1 », « fabriqué en France », « éco »): list of `expert-ecom/references/copy/mots-fr.md` (or, depending on the market language, `mots-en-us.md`, `mots-en-gb.md`, `mots-autres-langues.md`).
+- **French mandatory** for any sales text in France (Toubon law, `legal-fr.md`): an English slogan or variant name has its French translation on the page; the brand name remains free (legal HYPOTHÈSE).
 
-## 10. Fiche express (accordéon près du bouton, 5 à 6 lignes)
-Matière et composition lues sur l'étiquette · mesures en cm · entretien et lavage · compatibilité avec l'équipement d'usage · lieu d'expédition · fabricant et responsable UE (nom et coordonnées, GPSR, `legal-fr.md`). Rien qui ne soit lu ou mesuré ; la ligne GPSR vide = page NON PUBLIABLE (grille, blocage 6), jamais retirée pour gagner de la place.
+## 10. Express sheet (accordion near the button, 5 to 6 lines)
+Material and composition read on the label · measurements in cm · care and washing · compatibility with usage equipment · shipping origin · manufacturer and EU responsible person (name and contact details, GPSR, `legal-fr.md`). Nothing that has not been read or measured; an empty GPSR line = page NON PUBLIABLE (grid, blocker 6), never removed to save space.
 
-## 11. Mécanisme en 3 lignes (patron)
-Patron vu sur des pubs images natives (ESTIMÉ comme règle de page) : « pas X, pas Y (ce que tu as déjà essayé) → la vraie raison → la solution ». Sur la page : une image par étape, une ligne sous chaque image, un nom pour le mécanisme. Le « déjà essayé » vient d'une tentative réelle comptée dans l'étude (n/N), sinon le bloc sort ; s'il ne concerne qu'un usage, le titre du bloc le dit. Le mécanisme doit être vrai, prouvé sur l'échantillon, visible en 3 secondes, et propre au produit ; s'il est vrai chez tout le monde, c'est un argument de catégorie. Non prouvé : `arbitrage-et-preparation.md`, section 5.
+## 11. Mechanism in 3 lines (pattern)
+Pattern seen on native image ads (ESTIMÉ as a page rule): "not X, not Y (what you already tried) → the real reason → the solution". On the page: one image per step, one line under each image, a name for the mechanism. The "already tried" comes from a real attempt counted in the study (n/N), otherwise the block goes out; if it only concerns one use, the block's heading says so. The mechanism must be true, proven on the sample, visible in 3 seconds, and specific to the product; if it is true for everyone, it is a category argument. Not proven: `arbitrage-et-preparation.md`, section 5.
 
-## 12. Mise en forme des blocs sous la buybox (lue sur une maquette de formation dessinée pour ordinateur, transposée au téléphone : HYPOTHÈSE à mesurer)
-- **Un point d'achat à portée après chaque argument** : sur une page longue, le visiteur décide où il veut ; sur téléphone c'est la barre collante (`premier-ecran.md`, ligne 14) ou un bouton sous les blocs bénéfice, preuve et FAQ, qui reprend le lot choisi (`offres-lots.md` §2, règle 13). Jamais deux boutons de poids égal dans le même écran.
-- **Bénéfices secondaires** : un bloc = une image + une ligne ; sur ordinateur, image et texte alternent de côté d'un bloc à l'autre ; sur téléphone, image d'abord puis la ligne. Un bloc peut porter la matière, si elle est lue sur l'étiquette.
-- **Comparatif lisible avant d'être lu** : la colonne de la marque se distingue par un fond neutre et une coche à chaque ligne prouvée ; jamais dans la couleur d'action, jamais une coche sur un critère non prouvé, jamais un concurrent nommé hors des règles de `pages-dediees.md` §6.
-- **Couleurs** : étoiles et pictos de confiance dans une couleur neutre, la couleur d'action reste au seul bouton (`premier-ecran.md`, ligne 11).
-- **Animation d'un bénéfice** : une vidéo courte, muette, en boucle, plutôt qu'un GIF lourd (`applis-vitesse.md` §5) ; elle montre le produit réel.
-- **Photos de vrais clients** : dès qu'il y en a, avec leur accord, elles vont en image 2 ou 3 de la galerie et dans la preuve 3 ; l'image 1 reste la scène du hook de la pub (SKILL.md §1). Un gabarit de formation les met en tête de galerie (ESTIMÉ) : à trancher par le test A/B de l'image 1, au volume de `diagnostic.md` §5.
-- **Produits recommandés en bas de fiche** : seulement dans une boutique de niche (catalogue), après le bloc final ; boutique à produit vedette : aucun, la page ne propose aucune sortie avant le bouton.
-- **Bruit du marché saturé** : « garanti », « vu à la télé », « dernière chance », « temps limité », « nouveau et amélioré » font ressembler à toutes les pages et trompent s'ils ne sont pas vrais ; une preuve montrée à l'image les remplace (liste des mots : `expert-ecom/references/copy/mots-fr.md` (ou, selon la langue du marché, `mots-en-us.md`, `mots-en-gb.md`, `mots-autres-langues.md`)).
-- **Ordre de retrait** quand plus de 7 blocs sont prouvés (numéros du SKILL.md §2) : garder ceux qui répondent aux objections les plus comptées (n/N de l'étude) ; à égalité, retirer dans l'ordre 9 (comparatif), 7 (bénéfices secondaires), 6 (mode d'emploi), 2 (presse), 4 (problème), 12 (FAQ complète) ; jamais retirés : 10 (« pas pour toi si »), 11 (garantie), 13 (bloc final) (HYPOTHÈSE de méthode).
-- **Les images racontent la page sans le texte** : sur les 17 pages à fort trafic lues le 28/11/2026, celles qui se lisent en défilant alternent usage, gros plan, schéma, photo client et comparatif ; deux images de suite du même type = une de trop.
-- Les ordres de blocs vus dans deux formations diffèrent après la buybox ; leur tronc commun (buybox complète, preuve juste dessous, bénéfices, objections, FAQ en bas, bouton repris) est déjà celui du SKILL.md §2 : l'ordre final suit l'objection n°1 de l'étude, jamais celui d'une formation.
+## 12. Layout of the blocks under the buybox (read on a training course mock-up drawn for desktop, transposed to phone: HYPOTHÈSE to measure)
+- **A purchase point within reach after each argument**: on a long page, the visitor decides where they want; on phone it is the sticky bar (`premier-ecran.md`, line 14) or a button under the benefit, proof and FAQ blocks, which carries the chosen bundle (`offres-lots.md` §2, rule 13). Never two buttons of equal weight on the same screen.
+- **Secondary benefits**: one block = one image + one line; on desktop, image and text alternate sides from one block to the next; on phone, image first then the line. A block may carry the material, if it is read on the label.
+- **Comparison readable before being read**: the brand's column stands out with a neutral background and a tick on each proven line; never in the action colour, never a tick on an unproven criterion, never a named competitor outside the rules of `pages-dediees.md` §6.
+- **Colours**: stars and trust icons in a neutral colour, the action colour stays for the button only (`premier-ecran.md`, line 11).
+- **Animation of a benefit**: a short, silent, looping video rather than a heavy GIF (`applis-vitesse.md` §5); it shows the real product.
+- **Real customer photos**: as soon as there are any, with their consent, they go in image 2 or 3 of the gallery and in proof 3; image 1 remains the scene of the ad's hook (SKILL.md §1). A training course template puts them at the head of the gallery (ESTIMÉ): to be settled by the A/B test of image 1, at the volume of `diagnostic.md` §5.
+- **Recommended products at the bottom of the product page**: only in a niche store (catalogue), after the final block; store with a star product: none, the page offers no exit before the button.
+- **Saturated market noise**: « garanti », « vu à la télé », « dernière chance », « temps limité », « nouveau et amélioré » make the page look like every other and mislead if not true; a proof shown in an image replaces them (word list: `expert-ecom/references/copy/mots-fr.md` (or, depending on the market language, `mots-en-us.md`, `mots-en-gb.md`, `mots-autres-langues.md`)).
+- **Order of removal** when more than 7 blocks are proven (numbers of SKILL.md §2): keep those that answer the most counted objections (study n/N); on a tie, remove in the order 9 (comparison), 7 (secondary benefits), 6 (instructions), 2 (press), 4 (problem), 12 (full FAQ); never removed: 10 ("not for you if"), 11 (guarantee), 13 (final block) (HYPOTHÈSE of method).
+- **The images tell the page without the text**: on the 17 high-traffic pages read on 28/11/2026, those that read by scrolling alternate use, close-up, diagram, customer photo and comparison; two images in a row of the same type = one too many.
+- The block orders seen in two training courses differ after the buybox; their common core (complete buybox, proof just below, benefits, objections, FAQ at the bottom, button repeated) is already that of SKILL.md §2: the final order follows objection no. 1 of the study, never that of a training course.

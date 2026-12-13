@@ -1,33 +1,33 @@
-# Peurs, objections et mise en confiance d'un acheteur américain
+# US buyers' fears, objections and reasons to trust a seller
 
-Version 0.21.0, rédigé le 2026-11-29 (gabarit : `sources-avis-par-pays.md` § 5). États-Unis, anglais américain. Charger pour les sections 4 et 5 d'une étude des États-Unis, à la place d'`objections-confiance-fr.md`. Revérifier le 2027-05-29.
-En bref :
-1. Le frein n°1 mesuré est le coût ajouté au paiement (taxe, port, frais) : il se règle sur la page et au checkout, pas dans la pub.
-2. Retour simple et garantie longue sont attendus ; le litige de carte (chargeback) est l'arme du client mécontent.
-3. Une étude américaine ne vaut ni pour le Canada ni pour le Royaume-Uni.
+Version 0.21.0, written 2026-11-29 (template in `sources-avis-par-pays.md` § 5). United States, American English. Load this file for sections 4 and 5 of a US study in place of `objections-confiance-fr.md`. Check again on 2027-05-29.
+Key points
+1. The no. 1 measured barrier is extra cost at checkout (tax, shipping, fees). Address it on the product page and at checkout. An ad cannot resolve it.
+2. Buyers expect easy returns and a long warranty. Dissatisfied customers can dispute the card payment through a chargeback.
+3. A US study does not apply to Canada or the UK.
 
-## 1. Faits de confiance (avec pays, source et étiquette)
-| Fait | Source et statut | Ce que ça change dans l'étude |
+## 1. Trust factors (country, source and evidence label)
+| Finding | Source and status | Implications for the study |
 |---|---|---|
-| Abandon au paiement : frais en plus 40 %, livraison lente 20 %, méfiance pour la carte 19 %, compte obligatoire 18 % | Baymard, page lue le 28/11/2026 : VÉRIFIÉ (`objections-confiance-fr.md`) | famille prix et vendeur : prix et port annoncés avant le checkout, achat sans compte |
-| 5 avis multiplient fortement la probabilité d'achat ; achat maximal entre 4,2 et 4,5 étoiles | Spiegel Research Center, vers 2017 : ESTIMÉ (page non ouverte) | une note parfaite sur peu d'avis se lit comme fausse ; jamais d'avis inventés |
-| Sales tax ajoutée au prix selon l'État, au checkout | `expert-ecom/references/marches-monde.md` § 3 : ESTIMÉ | « Why is the total higher? » : taxe annoncée « calculated at checkout » sur la page |
-| Taille ou coupe = 1re raison de retour en habillement (53 %) | Coresight 2023 : ESTIMÉ (page non ouverte) | guide des tailles et objection taille d'abord en mode |
-| Faux avis et témoignages interdits (règle de la FTC de 2024) | savoir d'opérateur, ftc.gov non rouverte : ESTIMÉ | aucun avis importé ou acheté ; témoignage avec lien matériel déclaré |
+| Checkout abandonment reasons include extra costs 40 %, slow delivery 20 %, card security concerns 19 % and mandatory account creation 18 % | Baymard, page reviewed 28/11/2026, VÉRIFIÉ (`objections-confiance-fr.md`) | For the price and seller categories, disclose price and shipping before checkout and allow guest checkout |
+| 5 reviews substantially increase purchase likelihood. Purchases peak between 4,2 and 4,5 stars | Spiegel Research Center, circa 2017, ESTIMÉ (page not opened) | A perfect score based on few reviews looks fake. Never fabricate reviews |
+| Sales tax is added at checkout and varies by state | `expert-ecom/references/marches-monde.md` § 3, ESTIMÉ | Anticipate “Why is the total higher?” by stating on the page that tax is “calculated at checkout” |
+| Size or fit ranks 1 among reasons for apparel returns (53 %) | Coresight 2023, ESTIMÉ (page not opened) | For fashion, prioritize the size guide and sizing objections |
+| Fake reviews and testimonials are prohibited (2024 FTC rule) | Practitioner knowledge, ftc.gov not revisited, ESTIMÉ | Never import or buy reviews. Disclose material connections in testimonials |
 
-## 2. Peurs propres au pays (en plus des 7 familles)
-| Peur (HYPOTHÈSE de formulation) | Famille | Réponse qui rassure | Preuve à montrer | Piège |
+## 2. Country-specific fears (in addition to the 7 categories)
+| Fear (wording is a HYPOTHÈSE) | Category | Reassuring response | Evidence to show | Pitfall |
 |---|---|---|---|---|
-| « Shipping and tax will double it » | prix | port offert ou annoncé, taxe dite avant le checkout | barre d'annonce, page produit | « free shipping » compensé par un prix gonflé caché |
-| « Is this a dropshipping scam? » | vendeur | adresse, délai réel, service client joignable, politique de retour | page Contact, avis datés | adresse américaine fictive |
-| « What if it breaks in a month? » | et si ça rate | garantie écrite (durée, ce qui est couvert) | page garantie | garantie que la marge ne paie pas (ecom-offre) |
-| « Ships from China, 3 weeks » | vendeur | délai mesuré affiché, stock local s'il existe | suivi | promesse de 3 à 5 jours non tenue (motif de litige) |
+| « Shipping and tax will double it » | Price | Offer free shipping or disclose the cost. Mention tax before checkout | Announcement bar, product page | Quietly inflating the price to cover « free shipping » |
+| « Is this a dropshipping scam? » | Seller | Provide an address, realistic delivery time, accessible customer service and a return policy | Contact page, dated reviews | Fictitious US address |
+| « What if it breaks in a month? » | What if it fails | Written warranty with duration and coverage | Warranty page | Offering a warranty the margin cannot cover (ecom-offre) |
+| « Ships from China, 3 weeks » | Seller | Display measured delivery times. Mention local stock if it exists | Shipment tracking | Failing to deliver within a promised 3 to 5 days (grounds for a dispute) |
 
-## 3. Ordre d'attaque (HYPOTHÈSE d'opérateur, à valider par les avis)
-1. Coût total sans surprise. 2. Retour et garantie. 3. Délai. 4. Avis vérifiés et preuve sociale. 5. Démonstration produit.
+## 3. Priority order (practitioner's HYPOTHÈSE, validate against reviews)
+1. Transparent total cost. 2. Returns and warranty. 3. Delivery time. 4. Verified reviews and social proof. 5. Product demo.
 
-## 4. Ton et langue
-Anglais américain (color, favorite, mail, sneakers) ; dollars, pouces et livres ; ton direct et enthousiaste accepté, superlatifs prouvés ou retirés (HYPOTHÈSE d'opérateur).
+## 4. Tone and language
+Use American English (color, favorite, mail, sneakers), dollars, inches and pounds. A direct, enthusiastic tone is acceptable. Substantiate superlatives or remove them (practitioner's HYPOTHÈSE).
 
-## 5. Reste INCONNU
-Écart entre États pour la confiance ; part de Shop Pay et du paiement fractionné par panier ; taux de chargeback par catégorie.
+## 5. What remains INCONNU
+Differences in trust across states, shares of Shop Pay and installment payments by order value, and chargeback rates by category.

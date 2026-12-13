@@ -1,54 +1,54 @@
-# Trouver un nom de marque
+# Finding a brand name
 
-À charger pour « trouve un nom de marque », « ce nom est bon ? », « nom de la boutique », et pour MARQUE.md §2. Rédigé le 2026-11-28. Le nom de marque signe ; le nom du produit reste le mot du client (ecom-etude-cible, section 6).
+Load for "find a brand name", "is this name good?", "store name", and for MARQUE.md §2. Written on 2026-11-28. The brand name signs; the product name remains the customer's word (ecom-etude-cible, section 6).
 
-## 1. Nom de marque contre nom du produit
-- Le titre de la fiche, du flux Google et des pubs porte le mot que le client tape (« bougie parfumée », « chaussette de compression », « litière » : le mot du client, pas un mot de la marque ni du fournisseur). Le nom de marque vient après, ou à côté.
-- Si le nom de marque décrit le produit, il ne se dépose pas et enferme la gamme ; s'il ne dit rien, la pub doit faire le lien : c'est le prix d'un nom fort.
-- Les noms des variantes (têtes, coloris) suivent une convention unique et ne sont jamais des marques d'autrui ni des noms sous licence (personnage, jeu, série). Chacun passe deux contrôles, écrits dans MARQUE.md §2 : marque proche pour des produits similaires (requête identique sur data.inpi.fr et eSearch plus, après accord si le nom est celui du projet ; un nom de lieu public peut se chercher sans accord) ; origine suggérée (un nom de lieu ou de région ne doit pas faire croire que le produit en vient : ni drapeau, ni « fabriqué à », ni appellation protégée).
-- **Nom d'un parc national, d'une collectivité, d'une entité publique ou d'une indication géographique** (marque ou variante) : leur titulaire peut former opposition au dépôt d'une marque qui porte atteinte au nom, à l'image ou à la renommée d'une collectivité, ou au nom d'une entité publique en cas de risque de confusion, ou à une indication géographique (art. L.712-4 du CPI, version en vigueur depuis le 15/12/2019 ; VÉRIFIÉ, Légifrance, ouvert le 28/11/2026). Les parcs nationaux ont en plus leurs propres marques collectives (art. L.331-29 du Code de l'environnement : ESTIMÉ, extraits de recherche, texte en vigueur non ouvert ; règles d'usage du nom et de l'emblème d'un parc : INCONNU). Règle : le texte propre au lieu se lit avant usage ; un tel nom n'est jamais la marque ni déposé ; en nom de variante, aucun emblème, logo, drapeau ni « fabriqué à », et la ligne s'écrit dans MARQUE.md §2 avec son étiquette.
+## 1. Brand name vs product name
+- The title of the listing, the Google feed and the ads carries the word the customer types ("bougie parfumée", "chaussette de compression", "litière": the customer's word, not a word of the brand or the supplier). The brand name comes after, or beside.
+- If the brand name describes the product, it cannot be registered and locks in the range; if it says nothing, the ad must make the link: that is the price of a strong name.
+- Variant names (heads, colours) follow a single convention and are never other people's trademarks or licensed names (character, game, series). Each passes two checks, written in MARQUE.md §2: close trademark for similar products (identical query on data.inpi.fr and eSearch plus, after consent if the name is the project's; a public place name may be searched without consent); suggested origin (a place or region name must not make people believe the product comes from there: no flag, no "made in", no protected designation).
+- **Name of a national park, local authority, public entity or geographical indication** (brand or variant): their holder may oppose the filing of a trademark that harms the name, image or reputation of a local authority, or the name of a public entity in case of risk of confusion, or a geographical indication (art. L.712-4 of the CPI, version in force since 15/12/2019; VÉRIFIÉ, Légifrance, opened on 28/11/2026). National parks also have their own collective marks (art. L.331-29 of the Environment Code: ESTIMÉ, search excerpts, text in force not opened; rules of use of a park's name and emblem: INCONNU). Rule: the text specific to the place is read before use; such a name is never the brand nor filed; as a variant name, no emblem, logo, flag or "made in", and the line is written in MARQUE.md §2 with its label.
 
-## 2. Ce qu'un nom doit cocher (filtre)
-1. 4 à 8 lettres, 1 à 3 syllabes (HYPOTHÈSE de praticien, aucune étude sur des boutiques).
-2. À l'oreille, une seule façon de l'écrire : qui l'entend dans une vidéo le tape sans erreur.
-3. Se dit sans hésiter en français comme en anglais ; aucun accent, « ç », chiffre, tiret, lettre doublée trompeuse.
-4. Aucun sens gênant (vulgaire, négatif, ridicule) en français, anglais, espagnol, allemand, et dans la langue de chaque marché visé.
-5. Pas descriptif du produit ni de sa qualité.
-6. Ne ferme pas la porte à un deuxième produit voisin : il couvre la niche écrite (DECISIONS.md, fiche produit) et survit au 2e et au 3e produit qu'on y vendrait, un mot du sport plutôt qu'un sport précis, un mot de la route plutôt que « moto » (avis d'opérateur, ESTIMÉ, recherche K). Une ville ajoutée au nom, habitude des marques de mode, seulement si la marque y a une vraie attache : sinon c'est une origine suggérée, refusée (§1).
-7. Aucune ressemblance de son, de sens ou d'image avec une marque connue de la même catégorie, ni avec le titre ou l'accroche d'un concurrent de l'étude (section 11).
-8. Libre en marque, domaine et réseaux (`verification-depot.md`).
-Les critères 1 à 3 se contrôlent par `python scripts/controle_marque.py --nom <nom1> <nom2>` ; 4 à 8 à la main.
-**Décision** : critères 1 à 3, un raté = réserve, deux = écarté. Critères 4 (sens gênant), 5 (descriptif), 7 (ressemblance) et 8 (pris) : un seul raté suffit à écarter. Critère 6 (porte fermée) : réserve, sauf si le propriétaire a écrit qu'il n'y aura qu'un produit.
-**Oreille française** : le script ne voit pas comment un Français écrit ce qu'il entend. Une terminaison anglaise (« oo », « ee », « y » final) s'écrit souvent « ou », « i » ou « é » : lister les graphies probables dans MARQUE.md §2 et faire du test des 5 personnes (§5) le contrôle prioritaire ; acheter ou rediriger la graphie la plus probable en domaine est une dépense à proposer, pas un réflexe.
-Pourquoi la prononciation compte : en bourse, des titres au nom simple à dire ont mieux démarré que les autres, puis l'écart a disparu (ESTIMÉ, Alter et Oppenheimer, Princeton, 2006, en extrait) ; c'est un indice sur la facilité de lecture, pas une preuve pour une boutique.
+## 2. What a name must tick (filter)
+1. 4 to 8 letters, 1 to 3 syllables (practitioner HYPOTHÈSE, no study on stores).
+2. By ear, only one way to write it: whoever hears it in a video types it without error.
+3. Said without hesitation in French as in English; no accent, "ç", digit, hyphen or misleading double letter.
+4. No awkward meaning (vulgar, negative, ridiculous) in French, English, Spanish, German, and in the language of each target market.
+5. Not descriptive of the product or its quality.
+6. Does not close the door to a second neighbouring product: it covers the written niche (DECISIONS.md, product sheet) and survives the 2nd and 3rd product one would sell there, a sport word rather than a precise sport, a road word rather than "moto" (operator opinion, ESTIMÉ, research K). A city added to the name, a habit of fashion brands, only if the brand has a real tie to it: otherwise it is a suggested origin, refused (§1).
+7. No resemblance in sound, meaning or image to a known brand of the same category, nor to the title or tagline of a competitor in the study (section 11).
+8. Free as trademark, domain and social handles (`verification-depot.md`).
+Criteria 1 to 3 are checked by `python scripts/controle_marque.py --nom <nom1> <nom2>`; 4 to 8 by hand.
+**Decision**: criteria 1 to 3, one miss = reserve, two = discarded. Criteria 4 (awkward meaning), 5 (descriptive), 7 (resemblance) and 8 (taken): a single miss is enough to discard. Criterion 6 (closed door): reserve, unless the owner wrote there will be only one product.
+**French ear**: the script does not see how a French person writes what they hear. An English ending ("oo", "ee", final "y") is often written "ou", "i" or "é": list the probable spellings in MARQUE.md §2 and make the 5-person test (§5) the priority check; buying or redirecting the most probable spelling as a domain is an expense to propose, not a reflex.
+Why pronunciation matters: on the stock market, stocks with names simple to say started better than others, then the gap disappeared (ESTIMÉ, Alter and Oppenheimer, Princeton, 2006, in excerpt); it is a hint about ease of reading, not proof for a store.
 
-## 3. Force d'un nom devant l'office
-Repère : l'échelle de distinctivité de l'office américain (ESTIMÉ, page USPTO « strong trademarks » lue en extrait le 28/11/2026), qui vaut aussi comme repère en France, où l'INPI refuse un signe sans caractère distinctif ou qui décrit une caractéristique du produit (art. L.711-2 du Code de la propriété intellectuelle, ESTIMÉ, publications INPI en extrait).
-- **Générique** (le nom de la catégorie) : jamais déposable. Refusé.
-- **Descriptif** (dit ce que fait le produit) : faible, presque impossible à défendre. Refusé.
-- **Évocateur** (fait penser à l'univers sans nommer le produit) : déposable, aide la pub. Le meilleur compromis au lancement.
-- **Arbitraire** (vrai mot sans lien avec le produit) : fort, demande plus de pub pour créer le lien.
-- **Inventé** (mot qui n'existe pas) : le plus fort, domaines et pseudos souvent libres ; à charger de sens par le contenu.
+## 3. Strength of a name before the office
+Benchmark: the US office's distinctiveness scale (ESTIMÉ, USPTO page "strong trademarks" read as excerpt on 28/11/2026), which also serves as a benchmark in France, where INPI refuses a sign with no distinctive character or that describes a characteristic of the product (art. L.711-2 of the Intellectual Property Code, ESTIMÉ, INPI publications in excerpt).
+- **Generic** (the category name): never registrable. Refused.
+- **Descriptive** (says what the product does): weak, almost impossible to defend. Refused.
+- **Evocative** (suggests the world without naming the product): registrable, helps the ad. The best compromise at launch.
+- **Arbitrary** (real word unrelated to the product): strong, needs more advertising to create the link.
+- **Invented** (word that does not exist): the strongest, domains and handles often free; to be loaded with meaning through content.
 
-## 4. Méthode (environ 2 heures)
-- Si l'étude de cible existe, partir de ses mots (sections 2 et 6) et du ton visé (`ton-de-marque.md`) ; sinon, le dire en tête et ne garder aucun nom avant l'étude.
-- Si un mot décrit la catégorie, il est banni des candidats : on part de l'usage, du geste, de l'émotion, d'un son.
-- Si la liste fait moins de 40 candidats, elle est trop courte pour qu'il en reste 3 après vérification : on continue. Procédés utiles : coller deux racines, couper un mot, changer une lettre, emprunter un mot étranger court.
-- Si un générateur sert (connecteur Shopify `generate-business-names`, modèle de langue), il donne des pistes, jamais le choix ; il envoie le brief dehors : accord du propriétaire d'abord si le brief contient le nom du projet.
-- Si un candidat rate un critère éliminatoire du §2, il tombe tout de suite, avec sa raison en une ligne. On vise 5 à 8 survivants, puis 3 à 5 vérifiés (`verification-depot.md`), puis le test du §5.
-- Sortie dans MARQUE.md §2 : le retenu, 2 réserves vérifiées, la raison de chaque chute.
+## 4. Method (about 2 hours)
+- If the audience study exists, start from its words (sections 2 and 6) and the targeted tone (`ton-de-marque.md`); otherwise, say so at the top and keep no name before the study.
+- If a word describes the category, it is banned from candidates: start from use, gesture, emotion, a sound.
+- If the list is under 40 candidates, it is too short for 3 to remain after verification: keep going. Useful processes: glue two roots, cut a word, change a letter, borrow a short foreign word.
+- If a generator is used (Shopify connector `generate-business-names`, language model), it gives leads, never the choice; it sends the brief outside: owner consent first if the brief contains the project name.
+- If a candidate fails an eliminatory criterion of §2, it falls immediately, with its reason in one line. Aim for 5 to 8 survivors, then 3 to 5 verified (`verification-depot.md`), then the §5 test.
+- Output in MARQUE.md §2: the chosen one, 2 verified reserves, the reason for each drop.
 
-## 5. Test des 5 personnes (le fait le propriétaire ; l'agent ne contacte personne)
-- Dire le nom à voix haute, sans l'écrire, à 5 personnes du public visé ; elles l'écrivent. Garder si au moins 4 sur 5 l'écrivent juste (seuil HYPOTHÈSE de praticien).
-- Leur montrer le wordmark à côté de celui du concurrent n°1 de l'étude : il ne doit pas paraître moins sérieux. Noter les mots qu'elles associent au nom ; un mot gênant cité 2 fois = nom en réserve.
-- Résultat écrit dans MARQUE.md §2 avec la date ; sans test, le nom est « retenu sous réserve ».
+## 5. 5-person test (done by the owner; the agent contacts no one)
+- Say the name aloud, without writing it, to 5 people of the target audience; they write it. Keep if at least 4 of 5 write it correctly (practitioner HYPOTHÈSE threshold).
+- Show them the wordmark next to that of the study's competitor no. 1: it must not look less serious. Note the words they associate with the name; an awkward word cited twice = name in reserve.
+- Result written in MARQUE.md §2 with the date; without a test, the name is "retained with reservation".
 
-## 6. Pièges
-- Tomber amoureux avant de vérifier, puis renommer après les premières ventes : avis, abonnés, pixel et domaine repartent de zéro.
-- Croire qu'une lettre changée suffit : face à une marque connue pour des produits voisins, c'est la confusion probable qui compte, pas l'identité exacte.
-- Nom anglais en France : permis ; un slogan ou une promesse en langue étrangère a sa traduction française (loi n° 94-665, art. 2, `expert-ecom/references/copy/mots-fr.md` §5).
-- Nom à la mode ou tiré d'une licence : il vieillit et appartient à un autre.
-- Changer le nom de la boutique dans Shopify ne change ni le domaine, ni les pseudos, ni le descripteur : tout se reprend à la main (pack, `pack-lancement.md`).
+## 6. Pitfalls
+- Falling in love before checking, then renaming after the first sales: reviews, followers, pixel and domain start from zero.
+- Believing that one changed letter is enough: against a brand known for neighbouring products, likely confusion counts, not exact identity.
+- English name in France: allowed; a slogan or promise in a foreign language has its French translation (law no. 94-665, art. 2, `expert-ecom/references/copy/mots-fr.md` §5).
+- Trendy name or drawn from a licence: it ages and belongs to someone else.
+- Changing the store name in Shopify changes neither the domain, the handles nor the descriptor: everything is redone by hand (pack, `pack-lancement.md`).
 
-## 7. Cas fictif (pour l'exemple, aucun nom vérifié)
-Boutique fictive : gourde pliable pour coureurs de trail, France. Brief : coureurs du dimanche qui détestent la gourde qui ballotte ; ton direct, tutoiement. Mots-sources : souffle, crête, léger, pli, gorgée. 48 candidats. Filtre éclair : « Plixo » (5 lettres, 2 syllabes, une orthographe) passe ; « Crête-Up » sort du script en RÉSERVE (accent et tiret), puis tombe à la main (se dit mal en anglais : deux critères ratés) ; « TrailBottle » sort en RÉSERVE (11 lettres), puis tombe à la main (descriptif) ; « Gorj » passe le script mais tombe à la main (à l'oreille, on écrit « gorge » : deux orthographes pour un son). Le script ne voit que les critères 1 à 3 : un OK du script n'est jamais un nom validé. Les 3 restants partent en vérification, puis au test des 5 personnes ; le retenu et 2 réserves vont dans MARQUE.md §2.
+## 7. Fictitious case (for illustration, no name verified)
+Fictitious store: foldable water flask for trail runners, France. Brief: weekend runners who hate a flask that sloshes; direct tone, informal "tu". Source words: souffle, crête, léger, pli, gorgée. 48 candidates. Lightning filter: "Plixo" (5 letters, 2 syllables, one spelling) passes; "Crête-Up" comes out of the script as RÉSERVE (accent and hyphen), then falls by hand (said badly in English: two missed criteria); "TrailBottle" comes out as RÉSERVE (11 letters), then falls by hand (descriptive); "Gorj" passes the script but falls by hand (by ear, one writes "gorge": two spellings for one sound). The script only sees criteria 1 to 3: a script OK is never a validated name. The 3 remaining go to verification, then to the 5-person test; the chosen one and 2 reserves go into MARQUE.md §2.

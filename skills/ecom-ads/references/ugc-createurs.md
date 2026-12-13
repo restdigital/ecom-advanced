@@ -1,55 +1,55 @@
-# UGC et créateurs : brief, prix, droits, mentions (0.16.0, 2026-11-28)
+# UGC and creators: brief, prices, rights, disclosures (0.16.0, 2026-11-28)
 
-À charger pour « UGC », « brief pour un créateur », « combien coûte un créateur », « Spark Ads d'un créateur ». Contacter un créateur, signer, payer, envoyer un produit : gestes du propriétaire (interdit de l'agent). L'agent écrit le brief et le calcul.
+Load for "UGC", "brief for a creator", "how much does a creator cost", "a creator's Spark Ads". Contacting a creator, signing, paying, sending a product: actions of the owner (forbidden to the agent). The agent writes the brief and the calculation.
 
-## 1. Quand prendre de l'UGC
-- L'UGC est 4e des types de visuels par taux de gagnantes chez Motion (VÉRIFIÉ, runneth.com, lu le 28/11/2026) : utile pour découvrir, pas magique.
-- Si le produit est drôle et visuel, et que la preuve EST la scène (exemple fictif Lisière : la lampe qui n'éclaire qu'une page pendant que l'autre dort), alors des personnes réelles qui portent le vrai produit valent mieux qu'un avatar IA. HYPOTHÈSE d'opérateur.
-- Si un créateur a déjà une vidéo qui marche en organique chez lui, alors la pousser en Spark Ads ou en pub partenaire AVANT d'en commander d'autres.
-- Choisir le créateur pour sa ressemblance avec l'avatar de l'étude (âge, style, scène), jamais pour son nombre d'abonnés.
-- Avant la première vente et avec un budget total de petit test (sous le seuil du titre obligatoire de `media-buying.md`, 300 dans la devise du compte) : pas d'UGC payé. Amis ou proches filmés réellement, avec accord écrit, ou affiliation au résultat plus tard.
+## 1. When to use UGC
+- UGC is 4th among visual types by winner rate at Motion (VÉRIFIÉ, runneth.com, read on 28/11/2026): useful for discovery, not magic.
+- If the product is funny and visual, and the proof IS the scene (fictional example Lisière: the lamp that lights only one page while the other person sleeps), then real people holding the real product are better than an AI avatar. Operator HYPOTHÈSE.
+- If a creator already has a video that works organically on their account, push it as a Spark Ad or partnership ad BEFORE ordering others.
+- Choose the creator for their resemblance to the study's avatar (age, style, scene), never for their follower count.
+- Before the first sale and with a small total test budget (under the threshold of the mandatory title of `media-buying.md`, 300 in the account currency): no paid UGC. Friends or relatives filmed for real, with written consent, or result-based affiliation later.
 
-## 1 bis. Envoi de produits aux micro-créateurs (seeding)
-- Geste : 10 à 30 produits envoyés sans contrat de publication à des créateurs du rayon (souvent 2 000 à 50 000 abonnés, ESTIMÉ, repère d'opérateur), choisis sur leurs commentaires et non sur leur nombre d'abonnés ; but : vidéos spontanées, mots du client, futurs créateurs payés, droits demandés ensuite pour la pub.
-- Coût réel = produit + port + temps de contact, par vidéo obtenue (souvent une sur trois à une sur cinq, HYPOTHÈSE à mesurer) ; il sort du plafond de dépense comme une pub (accord du propriétaire, interdit de l'agent) ; l'envoi et le contact sont des gestes du propriétaire.
-- Mentions : une publication après un produit offert reste une contrepartie, donc « Collaboration commerciale » (§4, HYPOTHÈSE juridique prudente) ; rien n'est exigé en échange (pas d'avis, pas de note) ; une vidéo reprise en pub demande une cession écrite (§4).
-- Mesure : code ou lien par créateur, vues, commentaires qui citent une objection, ventes attribuées ; on garde les 20 % qui produisent, on n'en relance aucun qui n'a pas répondu deux fois.
+## 1 bis. Sending products to micro-creators (seeding)
+- Action: 10 to 30 products sent without a publishing contract to creators in the category (often 2,000 to 50,000 followers, ESTIMÉ, operator benchmark), chosen on their comments and not on their follower count; goal: spontaneous videos, the customer's words, future paid creators, rights requested afterwards for ads.
+- Real cost = product + shipping + contact time, per video obtained (often one in three to one in five, HYPOTHÈSE to measure); it comes out of the spending ceiling like an ad (owner's approval, forbidden to the agent); sending and contact are actions of the owner.
+- Disclosures: a post after a gifted product is still a consideration, so "Collaboration commerciale" (§4, cautious legal HYPOTHÈSE); nothing is required in exchange (no review, no rating); a video reused as an ad requires a written assignment of rights (§4).
+- Measurement: code or link per creator, views, comments quoting an objection, attributed sales; keep the 20% that produce, never follow up again with anyone who has not replied twice.
 
-## 2. Le brief (une page, trois rubriques à nous)
-Le brief se juge à une question : la vidéo reçue prouvera-t-elle quelque chose, dans une scène que l'avatar reconnaît, avec le droit de la passer en pub ? D'où trois rubriques, dans cet ordre.
+## 2. The brief (one page, three sections of our own)
+The brief is judged on one question: will the received video prove something, in a scene the avatar recognizes, with the right to run it as an ad? Hence three sections, in this order.
 
-**La preuve (ce que la caméra doit montrer)**
-- Le produit en une ligne, et ce qu'il NE fait PAS (liste des phrases interdites : santé, sécurité, toute promesse de protection ou de performance sans preuve écrite du fournisseur, concurrents nommés ; « je l'ai acheté » si le produit est offert ; résultat inventé ; faux médecin ; marque d'un tiers).
-- Les plans sans lesquels on ne paie pas : le produit porté ou en usage, la matière de près, une réaction vraie (rire, surprise) filmée sans la jouer deux fois, l'objet du produit à l'image avant 3 s (ou EXCEPTION écrite), une image de fin qui se raccorde au début.
-- Tous les fichiers bruts en plus du montage : ils permettent de refaire l'ouverture ou de changer de visage sans retourner.
-- **Commander de la matière, pas une vidéo finie** : par créateur, 2 à 3 ouvertures, une banque de plans de coupe (de 10 à 25 selon le prix), 1 à 3 appels à l'action, et quelques photos pour les statiques. Avec 2 ou 3 créateurs, le monteur sort des dizaines de variantes (l'auteur du guide d'opérateur annonce une quarantaine pour 3 créatrices : ESTIMÉ). Chaque rush est couvert par les droits du §4.
+**The proof (what the camera must show)**
+- The product in one line, and what it does NOT do (list of banned phrases: health, safety, any promise of protection or performance without written proof from the supplier, named competitors; "I bought it" if the product is gifted; invented result; fake doctor; third-party brand).
+- The shots without which we do not pay: the product worn or in use, the material up close, a real reaction (laughter, surprise) filmed without acting it twice, the product object on screen before 3 s (or written EXCEPTION), an ending frame that connects to the beginning.
+- All raw files in addition to the edit: they allow redoing the opening or changing the face without reshooting.
+- **Order material, not a finished video**: per creator, 2 to 3 openings, a bank of cutaway shots (10 to 25 depending on price), 1 to 3 calls to action, and a few photos for static ads. With 2 or 3 creators, the editor produces dozens of variants (the author of the operator guide announces about forty for 3 female creators: ESTIMÉ). Every raw clip is covered by the rights of §4.
 
-**La scène (où l'avatar se reconnaît)**
-- Un seul angle de l'étude et une seule émotion par vidéo.
-- Qui, où, quand, dans quel état : pour l'exemple fictif Lisière, la chambre de nuit, la tête de lit, le train de nuit ; jamais un lieu où le produit ou son usage pose un problème légal ou de sécurité (`conformite-pub.md`, Mise en scène).
-- 3 à 5 ouvertures tournées en prises séparées (texte à l'écran, phrase dite, premier plan) sur la même suite : elles coûtent peu et donnent le test « Apprendre » suivant. Déroulé et durée cible écrits.
-- Technique : 9:16, 1080 x 1920, son propre sans musique du commerce, texte en français, sous-titres non incrustés si on monte nous-mêmes.
+**The scene (where the avatar recognizes themselves)**
+- A single angle from the study and a single emotion per video.
+- Who, where, when, in what state: for the fictional example Lisière, the bedroom at night, the headboard, the night train; never a place where the product or its use raises a legal or safety problem (`conformite-pub.md`, Mise en scène).
+- 3 to 5 openings shot as separate takes (on-screen text, spoken line, first shot) over the same continuation: they cost little and give the next "Apprendre" (Learn) test. Sequence and target duration written.
+- Technical: 9:16, 1080 x 1920, own sound without commercial music, text in French, subtitles not burned in if we edit ourselves.
 
-**Les droits et l'argent (ce qui rend la vidéo utilisable)**
-- Droits et mentions du §4, écrits avant le tournage.
-- Trois prix séparés (§3), nombre de retouches, délai : écrits ; contact, signature et paiement = gestes du propriétaire.
+**Rights and money (what makes the video usable)**
+- Rights and disclosures of §4, written before the shoot.
+- Three separate prices (§3), number of revisions, deadline: written; contact, signature and payment = actions of the owner.
 
-## 3. Prix en France (repères 2026, jamais des devis)
-- Vidéo de 15 à 30 s : environ 80 € en moyenne sur une plateforme de mise en relation, 150 à 320 € en agence, débutant souvent 75 à 200 €. ESTIMÉ (sites de prestataires qui vendent ce service, chiffres contradictoires, biais commercial).
-- Voix off pro, montage poussé, déclinaisons : 2 à 3 fois le prix. Diffusion depuis le compte du créateur : environ +20 à 30 % par tranche de 30 jours. Droits d'usage en pub : +20 à 150 % selon durée et étendue. ESTIMÉ (mêmes sources).
-- Affiliation TikTok Shop : commission de 5 à 20 % fixée par la marque. ESTIMÉ (guides tiers).
-- Règle : séparer TOUJOURS trois prix dans le calcul, création, droits (durée, supports, pays, pub payante ou non) et diffusion depuis le compte du créateur. Un UGC à 100 € qui ne peut pas passer en pub ne sert pas au media buying.
-- Une vidéo achetée se rentabilise si elle peut produire au moins une gagnante ou plusieurs itérations : la commander avec ses ouvertures et rushs.
-- Paquet « matière » : environ 150 € pour 3 ouvertures, une dizaine de plans et 1 à 2 appels, 200 € pour trouver plus facilement. ESTIMÉ (annoncé par le guide d'opérateur, marché français). Il ne se compare pas au prix d'une vidéo finie (environ 80 € ci-dessus) : on achète de quoi monter plusieurs pubs. UGC en volume (10 à 20 vidéos) seulement quand le produit est stable et rentable, jamais pour « trouver » un produit.
+## 3. Prices in France (2026 benchmarks, never quotes)
+- 15 to 30 s video: about 80 € on average on a matchmaking platform, 150 to 320 € at an agency, beginner often 75 to 200 €. ESTIMÉ (sites of providers who sell this service, contradictory figures, commercial bias).
+- Pro voice-over, advanced editing, variations: 2 to 3 times the price. Running ads from the creator's account: about +20 to 30% per 30-day block. Ad usage rights: +20 to 150% depending on duration and scope. ESTIMÉ (same sources).
+- TikTok Shop affiliation: commission of 5 to 20% set by the brand. ESTIMÉ (third-party guides).
+- Rule: ALWAYS separate three prices in the calculation, creation, rights (duration, media, countries, paid ad or not) and running from the creator's account. A 100 € UGC that cannot run as an ad is useless for media buying.
+- A bought video pays off if it can produce at least one winner or several iterations: order it with its openings and raw clips.
+- "Material" package: about 150 € for 3 openings, about ten shots and 1 to 2 calls, 200 € to find one more easily. ESTIMÉ (announced by the operator guide, French market). It cannot be compared with the price of a finished video (about 80 € above): you buy what is needed to edit several ads. Volume UGC (10 to 20 videos) only when the product is stable and profitable, never to "find" a product.
 
-## 4. Droits et mentions (France)
-- Contrat écrit : durée d'usage, supports (organique, Meta, TikTok, site), pays, pub payante ou non, diffusion depuis son compte ou non, exclusivité, accord écrit de chaque personne filmée.
-- S'il publie chez lui : mention « Publicité » ou « Collaboration commerciale », visible pendant toute la promotion (loi n° 2023-451 du 9 juin 2023, modifiée par l'ordonnance du 6 novembre 2024). VÉRIFIÉ (source secondaire : vie-publique.fr et economie.gouv.fr en extraits, 28/11/2026 ; Légifrance à relire).
-- Visage ou silhouette modifiés : « Image retouchée » ; générés par IA : « Image virtuelle » (même loi, même étiquette).
-- Produit offert sans paiement = contrepartie : la mention reste due s'il publie. HYPOTHÈSE juridique prudente, à faire valider.
-- Cession écrite LIMITÉE (durée, supports, pays, pub payante ou non), pas un « usage illimité » vague : une cession sans limites claires est fragile en droit français et se discute mal avec le créateur. HYPOTHÈSE juridique (cession de droits et droit à l'image), à faire valider avant le premier contrat.
-- Le brief ne fait jamais dire au créateur une caution qu'il n'a pas (« mon médecin, mon dermato, un kiné me l'a conseillé ») ni une expérience qu'il n'a pas vécue : fausse recommandation d'expert. Il dit ce qu'il a vraiment constaté avec le produit reçu.
-- Marque qui diffuse elle-même l'UGC en pub : la plateforme marque « Sponsorisé » ; mais un acteur payé joué comme un client spontané reste trompeur. HYPOTHÈSE juridique prudente.
+## 4. Rights and disclosures (France)
+- Written contract: usage duration, media (organic, Meta, TikTok, site), countries, paid ad or not, running from their account or not, exclusivity, written consent of every filmed person.
+- If they post on their own account: "Publicité" or "Collaboration commerciale" disclosure, visible for the whole promotion (law no. 2023-451 of 9 June 2023, amended by the ordinance of 6 November 2024). VÉRIFIÉ (secondary source: vie-publique.fr and economie.gouv.fr in excerpts, 28/11/2026; Légifrance to reread).
+- Altered face or silhouette: "Image retouchée"; AI-generated: "Image virtuelle" (same law, same label).
+- Gifted product without payment = consideration: the disclosure is still due if they post. Cautious legal HYPOTHÈSE, to have validated.
+- LIMITED written assignment (duration, media, countries, paid ad or not), not a vague "unlimited use": an assignment without clear limits is fragile under French law and hard to argue with the creator. Legal HYPOTHÈSE (assignment of rights and image rights), to have validated before the first contract.
+- The brief never makes the creator state an endorsement they do not have ("my doctor, my dermatologist, a physio recommended it to me") or an experience they did not live: fake expert recommendation. They say what they really observed with the product received.
+- Brand that runs the UGC as an ad itself: the platform marks it "Sponsorisé" (Sponsored); but a paid actor playing a spontaneous customer remains misleading. Cautious legal HYPOTHÈSE.
 
-## 5. UGC « IA » : la version honnête seulement
-Un témoignage d'une personne qui n'existe pas, présenté comme un vrai client, est un faux avis en France et visé par la règle FTC aux États-Unis (ESTIMÉ, extraits). Refusé : `expert-ecom/references/pratiques-refusees.md` §1. Permis : personnage IA ou acteur présenté comme une saynète, étiqueté IA, qui ne dit jamais « je l'ai acheté ».
+## 5. "AI" UGC: only the honest version
+A testimonial from a person who does not exist, presented as a real customer, is a fake review in France and targeted by the FTC rule in the United States (ESTIMÉ, excerpts). Rejected: `expert-ecom/references/pratiques-refusees.md` §1. Allowed: AI character or actor presented as a skit, labelled AI, who never says "I bought it".

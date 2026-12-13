@@ -1,81 +1,94 @@
-# Diagnostic d'une pub vidéo à partir de ses chiffres (0.16.0, 2026-11-28)
+# Diagnosing a video ad from its numbers (0.16.0, 2026-11-28)
 
-Les repères ci-dessous sont des ordres de grandeur d'usage courant, ESTIMÉS, pas des règles. Ils varient selon le produit, le prix, le pays et la période. La vraie référence est la médiane de TES propres pubs : dès 10 pubs suivies, comparer à cette médiane.
+> Contents — Read through this list, then read the relevant range (offset/limit). Lines · heading.
+> - 22-38 · Definitions (always state which one is used)
+> - 40-44 · Starting benchmarks (ESTIMÉS, unofficial sources)
+> - 46-53 · Account judges, above the ad
+> - 55-56 · Role rule (before cutting)
+> - 58-64 · Reading traps
+> - 66-68 · Sales basis
+> - 70-78 · Decision tree
+> - 80-81 · Organic diagnosis (before paying), read by the…
+> - 83-87 · Qualitative signals (free, to note with the…
+> - 89-93 · Weekly tracking (columns of…
+> - 95-96 · Output
 
-Principe : « le hook, c'est les 3/4 de la pub » est vrai pour les VUES, faux pour les VENTES. On lit les 4 chiffres dans l'ordre (accroche, rétention, clic, conversion) et on ne change que le premier maillon faible.
+The benchmarks below are common orders of magnitude, ESTIMÉS, not rules. They vary with product, price, country and period. The true reference is the median of YOUR own ads: from 10 tracked ads onward, compare to that median.
 
-## Définitions (toujours dire laquelle on utilise)
-| Mesure | Calcul | Ce qu'elle juge |
+Principle: "the hook is 3/4 of the ad" is true for VIEWS, false for SALES. Read the 4 numbers in order (hook, retention, click, conversion) and change only the first weak link.
+
+## Definitions (always state which one is used)
+| Metric | Calculation | What it judges |
 |---|---|---|
-| Hook rate | lectures de 3 secondes / impressions (Meta) ; vues de 2 secondes / impressions (TikTok) | les 2 à 3 premières secondes |
-| Hold rate | ThruPlay / lectures de 3 secondes (ThruPlay = vidéo vue jusqu'au bout ou au moins 15 s) | la suite de la vidéo, parmi ceux que le hook a retenus |
-| Courbe de rétention | part des spectateurs encore là à chaque seconde | la seconde exacte du drop |
-| CTR lien | clics sur le lien / impressions | l'envie d'en savoir plus, l'angle et l'offre |
-| CPM | dépense / impressions x 1 000 | le coût de l'audience, la qualité perçue de la pub |
-| CPC lien | dépense / clics sur le lien | CPM et CTR combinés |
-| Passage clic-vue | vues de la page de destination / clics sur le lien | la vitesse de la page sur mobile (sous 60 % : page en cause) |
-| Coût par vue de page | dépense / vues de la page de destination | le vrai coût d'un visiteur, à comparer au coût maximal par vue (`seuils-economie.md` §4) |
-| Taux d'ajout au panier | ajouts au panier / visites de la page | la page produit et l'offre |
-| Taux de conversion | achats / visites de la page | la page, l'offre, le paiement |
-| CPA | dépense / achats | à comparer au CPA maximal |
-| ROAS | chiffre d'affaires / dépense | à comparer au ROAS d'équilibre |
+| Hook rate | 3-second video plays / impressions (Meta); 2-second views / impressions (TikTok) | the first 2 to 3 seconds |
+| Hold rate | ThruPlay / 3-second video plays (ThruPlay = video watched to the end or at least 15 s) | the rest of the video, among those the hook retained |
+| Retention curve | share of viewers still there at each second | the exact second of the drop |
+| Link CTR | link clicks / impressions | the desire to know more, the angle and the offer |
+| CPM | spend / impressions x 1,000 | the cost of the audience, the perceived quality of the ad |
+| Link CPC | spend / link clicks | CPM and CTR combined |
+| Click-to-view rate | landing page views / link clicks | page speed on mobile (below 60%: page at fault) |
+| Cost per page view | spend / landing page views | the true cost of a visitor, to compare with the maximum cost per view (`seuils-economie.md` §4) |
+| Add-to-cart rate | add-to-carts / page visits | the product page and the offer |
+| Conversion rate | purchases / page visits | the page, the offer, the checkout |
+| CPA | spend / purchases | to compare with the maximum CPA |
+| ROAS | revenue / spend | to compare with the break-even ROAS |
 
-Hook rate et hold rate ne sont pas des mesures natives de Meta : ce sont des calculs personnalisés à créer dans le gestionnaire à partir de « lectures de 3 secondes », « ThruPlay » et « impressions » (définitions lues le 2026-11-27 dans l'aide Meta Business, « About Video Ad Metrics », en extrait). Certains comptes et certains prompts calculent le hold rate en ThruPlay / impressions : les valeurs sont alors bien plus basses. Écrire la formule utilisée en tête de chaque diagnostic et ne jamais comparer deux pubs calculées autrement. Le hook rate TikTok (2 s) gonfle par construction : ne jamais le comparer à celui de Meta (VÉRIFIÉ (source secondaire : recherche du chantier, 28/11/2026)).
+Hook rate and hold rate are not native Meta metrics: they are custom calculations to create in the manager from "3-second video plays", "ThruPlay" and "impressions" (definitions read on 2026-11-27 in Meta Business help, "About Video Ad Metrics", as an excerpt). Some accounts and some prompts calculate hold rate as ThruPlay / impressions: values are then much lower. Write the formula used at the top of every diagnosis and never compare two ads calculated differently. TikTok hook rate (2 s) is inflated by construction: never compare it with Meta's (VÉRIFIÉ (secondary source: project research, 28/11/2026)).
 
-## Repères de départ (ESTIMÉS, sources non officielles)
-Hook rate sous 25 % = faible, au-dessus de 30 % = solide (une moyenne de 25,44 % sur 88 329 pubs vidéo de vente Meta est citée par un fournisseur, 2026 : ESTIMÉ, source non ouverte). Hold rate (sur lectures de 3 s) : 10 à 15 % = correct, en dessous = faible ; les sources publient de 12 à 50 % et se contredisent : comparer à sa propre médiane. CTR lien sous 1 % = faible.
-Repères du PDF  (produit de 40 à 60 € en Europe, ESTIMÉ, lus dans ses tableaux le 28/11/2026) : ils recoupent ceux-ci (CTR sous 1 % faible ; CPM au-dessus d'environ 25 € cher) et ajoutent un CPC lien, bon sous environ 0,80 €, mauvais au-dessus d'environ 2 € ; un auteur de vidéo juge le premier jour d'une CBO à un CPC sous environ 1,30 à 1,40 € (ESTIMÉ, `recettes-operateurs.md` §1). Leurs bornes de CPA et de ROAS ne sont pas reprises : sans lien avec la marge, elles sont fausses pour un autre prix ; le juge reste le CPA maximal calculé. Ces repères classent un symptôme, ils ne coupent rien seuls (1 000 impressions à 1 % = 10 clics : bruit).
-Un seul repère par mesure. Le hold rate « sur impressions » vaut hook rate x hold rate (30 % x 15 % = 4,5 %) : un « 5 % sur impressions » lu ailleurs décrit donc une bonne pub, pas un minimum ; ne pas mélanger les deux bases. Taux de conversion d'une boutique à produit unique : très variable ; repère de boutique ÉTABLIE souvent entre 1 et 4 % ; boutique NEUVE sans avis : 0,5 à 2,5 %, central 1,2 % (ESTIMÉ, `expert-ecom/references/economie-unitaire.md` §5). Jamais le repère d'une boutique établie pour une boutique neuve.
-Pas de conclusion sous environ 1 000 impressions par pub pour le hook rate, ni sous une centaine de visites pour le taux de conversion, ni sur le CPA sous le nombre minimal d'achats écrit avant le test (repère ESTIMÉ : 5 par pub ; seuils-economie.md §5). Sous ces volumes : « pas assez de données », la dépense qui manque pour conclure, et la décision prise sur les indicateurs avancés (coût par ajout au panier et par paiement commencé, seuils-economie.md §4).
+## Starting benchmarks (ESTIMÉS, unofficial sources)
+Hook rate under 25% = weak, above 30% = solid (an average of 25.44% over 88,329 Meta sales video ads is cited by a vendor, 2026: ESTIMÉ, source not opened). Hold rate (on 3 s plays): 10 to 15% = fair, below = weak; sources publish 12 to 50% and contradict each other: compare with your own median. Link CTR under 1% = weak.
+Benchmarks from the PDF  (product at 40 to 60 € in Europe, ESTIMÉ, read in its tables on 28/11/2026): they agree with the above (CTR under 1% weak; CPM above about 25 € expensive) and add a link CPC, good below about 0.80 €, bad above about 2 €; a video author judges the first day of a CBO at a CPC below about 1.30 to 1.40 € (ESTIMÉ, `recettes-operateurs.md` §1). Their CPA and ROAS bounds are not reused: with no link to margin, they are wrong for another price; the judge remains the calculated maximum CPA. These benchmarks classify a symptom, they cut nothing on their own (1,000 impressions at 1% = 10 clicks: noise).
+One benchmark per metric. The "on impressions" hold rate equals hook rate x hold rate (30% x 15% = 4.5%): a "5% on impressions" read elsewhere therefore describes a good ad, not a minimum; do not mix the two bases. Conversion rate of a single-product store: very variable; benchmark for an ESTABLISHED store often between 1 and 4%; NEW store without reviews: 0.5 to 2.5%, central 1.2% (ESTIMÉ, `expert-ecom/references/economie-unitaire.md` §5). Never use an established store's benchmark for a new store.
+No conclusion under about 1,000 impressions per ad for hook rate, nor under a hundred or so visits for conversion rate, nor on CPA below the minimum number of purchases written before the test (benchmark ESTIMÉ: 5 per ad; seuils-economie.md §5). Below these volumes: "not enough data", the spend still missing to conclude, and the decision taken on leading indicators (cost per add-to-cart and per initiated checkout, seuils-economie.md §4).
 
-## Juges du compte, au-dessus de la pub
-| Mesure | Calcul | Ce qu'elle juge | Alerte |
+## Account judges, above the ad
+| Metric | Calculation | What it judges | Alert |
 |---|---|---|---|
-| MER | CA net Shopify / dépense marketing TTC de toutes les plateformes | la santé du compte entier : seul juge final avec le solde bancaire | sous le MER d'équilibre calculé (`expert-ecom/references/economie-unitaire.md` §2), jamais sous un « 2 » de formation |
-| Coût par nouveau client, MER nouveaux clients | dépense pub / nouveaux clients ; CA des premières commandes / dépense pub | si la pub recrute encore ou si le compte vit de ses anciens clients | coût par nouveau client au-dessus du CPA maximal de la 1re commande (`seuils-economie.md` §2 bis) |
-| Marge de contribution après pub | (CA - coût produit livré - autres coûts variables - pub) / CA | le profit réel par vente | danger sous environ 15 % (ESTIMÉ, guide d'opérateur) |
-| RPV et profit par visiteur | CA / sessions ; CM2 total / sessions | l'offre et le tunnel entier, ajouts après paiement compris | se compare entre deux offres (`ecom-offre/references/juge-rpv.md`), jamais la conversion seule |
-ROAS de la créa, ROAS de la campagne, ROAS du compte et MER ne disent pas la même chose : on décide de haut en bas (compte, campagne, créa), jamais l'inverse.
+| MER | Shopify net revenue / marketing spend incl. tax across all platforms | the health of the whole account: sole final judge along with the bank balance | below the calculated break-even MER (`expert-ecom/references/economie-unitaire.md` §2), never below a training course's "2" |
+| Cost per new customer, new-customer MER | ad spend / new customers; revenue from first orders / ad spend | whether ads still recruit or the account lives off its old customers | cost per new customer above the maximum CPA of the 1st order (`seuils-economie.md` §2 bis) |
+| Contribution margin after ads | (revenue - delivered product cost - other variable costs - ads) / revenue | the real profit per sale | danger below about 15% (ESTIMÉ, operator guide) |
+| RPV and profit per visitor | revenue / sessions; total CM2 / sessions | the offer and the whole funnel, post-purchase add-ons included | compares two offers (`ecom-offre/references/juge-rpv.md`), never conversion alone |
+Creative ROAS, campaign ROAS, account ROAS and MER do not say the same thing: decide top-down (account, campaign, creative), never the reverse.
 
-## Règle de rôle (avant de couper)
-Une créa se juge sur SON rôle : une TOFU sur hook rate, hold rate et CTR ; une BOFU sur le profit ; une statique d'offre en froid (compte sans reciblage, `media-buying.md` §5) sur le CTR lien et le CPC ou le coût par vue de page, jamais sur un hook rate. Une TOFU aux bons chiffres d'engagement qui nourrit les ventes d'une BOFU ne se coupe pas parce que son ROAS est moyen (`media-buying.md` §6). Si toute la dépense part sur une statique BOFU non rentable, alors ce sont les TOFU qui ne retiennent pas : on retravaille les vidéos.
+## Role rule (before cutting)
+A creative is judged on ITS role: a TOFU on hook rate, hold rate and CTR; a BOFU on profit; a static offer ad to cold traffic (account without retargeting, `media-buying.md` §5) on link CTR and CPC or cost per page view, never on a hook rate. A TOFU with good engagement numbers that feeds a BOFU's sales is not cut because its ROAS is average (`media-buying.md` §6). If all the spend goes to an unprofitable BOFU static, then the TOFUs are the ones not retaining: rework the videos.
 
-## Pièges de lecture
-1. Bon hook rate, zéro vente : accroche appât, sans lien avec la suite (`hooks.md` §0).
-2. CPA bas sur un produit souvent retourné : produit toxique ; lire remboursements et litiges avant de féliciter.
-3. « Meta dépense tout sur les TOFU puis bascule sur les BOFU » ne veut rien dire seul : ce schéma n'apparaît qu'après plusieurs milliers d'euros (ESTIMÉ, un praticien).
-4. Hook rate comparé à un repère public : un hook rate se compare à SON compte et à la même formule ; les moyennes publiées (25,44 % sur 88 329 pubs vidéo de vente, médiane de 30,5 % sur 60 marques) sont ESTIMÉ (annoncées par Billo et MHI Growth Engine, pages non ouvertes).
-5. Délai de livraison de 20 jours ou plus : il freine la conversion avant tout le reste (ESTIMÉ, un praticien) ; aucune pub ne corrige un délai.
-6. Pub qui prend toute la dépense 3 à 4 jours sans rentabilité : mécanisme mal compris ou appel faible, on l'itère avant de la couper.
+## Reading traps
+1. Good hook rate, zero sales: bait hook, unconnected to what follows (`hooks.md` §0).
+2. Low CPA on a frequently returned product: toxic product; read refunds and disputes before congratulating.
+3. "Meta spends everything on the TOFUs then switches to the BOFUs" means nothing on its own: this pattern only appears after several thousand euros (ESTIMÉ, one practitioner).
+4. Hook rate compared with a public benchmark: a hook rate is compared with ITS OWN account and the same formula; published averages (25.44% over 88,329 sales video ads, median of 30.5% over 60 brands) are ESTIMÉ (announced by Billo and MHI Growth Engine, pages not opened).
+5. Delivery time of 20 days or more: it slows conversion before anything else (ESTIMÉ, one practitioner); no ad fixes a delivery time.
+6. Ad that takes all the spend for 3 to 4 days without profitability: mechanism misunderstood or weak call, iterate it before cutting it.
 
-## Base des ventes
-Les deux bases se trompent en sens contraire (`structure-campagne.md` §3) : Meta (vue à 1 jour, conversions modélisées) compte souvent plus que Shopify ; les UTM en dernier clic comptent moins, surtout pour les TOFU. Donc : le compte se juge au MER ; chaque pub se lit sur les deux bases côte à côte, plus les réponses « comment nous avez-vous connus ? » ; une TOFU n'est jamais coupée sur la seule base UTM. Écrire les bases utilisées et la fenêtre d'attribution en tête du diagnostic.
-Valeur client : coût par nouveau client et MER sur nouveaux clients chaque semaine (`seuils-economie.md` §2 bis) ; réachat INCONNU tant que Shopify n'a pas 90 jours de clients ; aucun CPA jugé « rentable sur la durée » avant.
+## Sales basis
+The two bases err in opposite directions (`structure-campagne.md` §3): Meta (1-day view, modelled conversions) often counts more than Shopify; last-click UTMs count less, especially for TOFUs. So: the account is judged on MER; each ad is read on both bases side by side, plus the answers to "how did you hear about us?"; a TOFU is never cut on the UTM basis alone. Write the bases used and the attribution window at the top of the diagnosis.
+Customer value: cost per new customer and new-customer MER every week (`seuils-economie.md` §2 bis); repeat purchase INCONNU as long as Shopify does not have 90 days of customers; no CPA judged "profitable over the long run" before then.
 
-## Arbre de décision
-1. **Hook rate faible** : le souci est dans les 3 premières secondes. Vérifier dans l'ordre (grille de analyse-10s.md) : mouvement dès l'image 0, une seule chose à regarder, texte lisible en 1 seconde et hors interface, la cible se reconnaît dans la scène, émotion, curiosité, solution montrée trop tôt, mots du client, lien clair avec le produit, forme déjà vue partout dans la niche (usure). Action : 3 nouvelles OUVERTURES (hooks.md) de familles différentes sur la même suite (si le propriétaire écrit ses hooks : 3 briefs qui nomment le point raté et le type à essayer).
-2. **Hook rate correct, hold rate faible** : le hook promet quelque chose que la suite ne tient pas, ou la suite est lente. Lire la courbe : la seconde du drop. Action : resserrer 3 à 10 s, montrer le mécanisme au lieu de le dire, couper tout plan de plus de 2 secondes sans information, placer une relance (révélation, « VS », drop musical) avant le drop. Ne pas refaire le hook.
-3. **Hook et hold corrects, CTR lien faible** : on regarde mais on ne veut pas le produit, ou le moment produit est trop faible (le produit n'est pas la cause de la réaction). Action : tester un autre angle de l'étude, rendre le produit responsable de la chute, montrer l'offre et la garantie plus tôt.
-4. **CTR correct, peu d'ajouts au panier** : la page ne tient pas la promesse de la pub (message différent, prix surprise, page lente, taille ou livraison floues). Action : aligner le haut de page sur le hook gagnant (même mot, même scène, même prix), passer la grille de ecom-page-produit.
-5. **Ajouts au panier corrects, peu d'achats** : frais ou délai découverts tard, paiement express absent, manque de confiance. Action : frais et délai visibles dès la page, moyens de paiement, garantie près du bouton. Si la page est propre, c'est l'offre : changer l'offre ou le prix (ecom-offre ; un opérateur juge le changement 2 à 3 jours après, ESTIMÉ), jamais en cours de test.
-6. **Tout est correct mais CPA au-dessus du CPA maximal** : la pub fonctionne, c'est l'économie qui ne tient pas. Action : panier moyen (lots, présélection : règle d'ecom-page-produit, la carte à la plus forte marge en euros par commande parmi les lots qu'un acheteur ordinaire peut vouloir), prix, coût produit. Renvoyer à decision-business (skill optionnel, si installé : decision-business (not published)) ; refaire des pubs n'y changera rien.
-7. **CPM très haut avec de bons taux** : audience trop étroite, période chère (novembre et décembre : coefficient de saison, `seuils-economie.md` §7) ou pub mal notée. Action : élargir, comparer aux autres pubs de la même semaine et au CPM des 30 jours d'avant avant de conclure.
-8. **Résultats qui baissent sur une pub ou une échelle qui gagnait** : lire d'abord fréquence, portée et CPM, puis le ROAS. Fréquence des 7 derniers jours comparée à celle des 30 jours, jamais à un seuil fixe : fréquence en hausse, portée qui stagne et CTR en baisse = poche saturée ; CPM en hausse avec fréquence stable = enchère plus chère (saison, concurrence), pas la créa. Puis les signes d'usure-innovation.md (étiquette de fatigue, CTR en baisse plusieurs jours, hook rate en baisse) sur 7 jours contre 30 jours. Action : monter d'un niveau sur l'échelle d'innovation, ou ouvrir une nouvelle poche (`scaling.md` §4), au lieu de refaire la même pub ou de baisser le budget sur un seul mauvais jour.
+## Decision tree
+1. **Weak hook rate**: the problem is in the first 3 seconds. Check in order (grid of analyse-10s.md): movement from image 0, only one thing to look at, text legible in 1 second and outside the interface, the target recognises themselves in the scene, emotion, curiosity, solution shown too early, customer's words, clear link with the product, format already seen everywhere in the niche (fatigue). Action: 3 new OPENINGS (hooks.md) from different families on the same remainder (if the owner writes their hooks: 3 briefs naming the missed point and the type to try).
+2. **Fair hook rate, weak hold rate**: the hook promises something the rest does not deliver, or the rest is slow. Read the curve: the second of the drop. Action: tighten 3 to 10 s, show the mechanism instead of saying it, cut any shot of more than 2 seconds with no information, place a re-hook (reveal, "VS", musical drop) before the drop. Do not redo the hook.
+3. **Fair hook and hold, weak link CTR**: people watch but do not want the product, or the product moment is too weak (the product is not the cause of the reaction). Action: test another angle from the study, make the product responsible for the payoff, show the offer and guarantee earlier.
+4. **Fair CTR, few add-to-carts**: the page does not keep the ad's promise (different message, surprise price, slow page, vague size or delivery). Action: align the top of the page with the winning hook (same word, same scene, same price), run the grid of ecom-page-produit.
+5. **Fair add-to-carts, few purchases**: fees or delivery time discovered late, express checkout missing, lack of trust. Action: fees and delivery time visible from the page, payment methods, guarantee near the button. If the page is clean, it is the offer: change the offer or the price (ecom-offre; an operator judges the change 2 to 3 days later, ESTIMÉ), never during a test.
+6. **Everything is fair but CPA above the maximum CPA**: the ad works, it is the economics that do not hold. Action: average order value (bundles, preselection: rule of ecom-page-produit, the card with the highest margin in euros per order among the bundles an ordinary buyer might want), price, product cost. Refer to decision-business (optional skill, if installed: decision-business (not published)); remaking ads will not change anything.
+7. **Very high CPM with good rates**: audience too narrow, expensive period (November and December: season coefficient, `seuils-economie.md` §7) or poorly rated ad. Action: broaden, compare with the other ads of the same week and with the CPM of the previous 30 days before concluding.
+8. **Falling results on a winning ad or scale**: first read frequency, reach and CPM, then ROAS. Frequency of the last 7 days compared with that of 30 days, never with a fixed threshold: rising frequency, stagnant reach and falling CTR = saturated pocket; rising CPM with stable frequency = more expensive auction (season, competition), not the creative. Then the signs of usure-innovation.md (fatigue label, CTR falling several days, hook rate falling) over 7 days against 30 days. Action: go up one level on the innovation scale, or open a new pocket (`scaling.md` §4), instead of redoing the same ad or lowering the budget on a single bad day.
 
-## Diagnostic organique (avant de payer), lu par le propriétaire à J+2
-Statistiques TikTok et Instagram de NOS vidéos : durée moyenne vue et part vue en entier ; courbe de rétention (elle donne la vraie seconde du drop) ; sources de trafic, visites du profil, clics sur le lien en bio ; partages et commentaires par vue. Comparer à la médiane du compte. Seuil pour PROPOSER de pousser une vidéo en pub (ESTIMÉ, à régler sur 10 vidéos) : vues à J+2 au moins 2 fois la médiane du compte et part vue en entier au-dessus de la médiane, avec un son commercial ou sous licence (execution-video.md §3). Compte neuf : sous 3 vidéos publiées, aucune médiane, aucune proposition de pousser (publier d'abord) ; de 3 à 9 vidéos, médiane provisoire des vidéos publiées, étiquetée HYPOTHÈSE ; à 10, médiane du compte. Aucun seuil en vues absolues : il serait inventé. Le geste de payer reste celui du propriétaire.
+## Organic diagnosis (before paying), read by the owner at D+2
+TikTok and Instagram stats of OUR videos: average watch time and share watched in full; retention curve (it gives the true second of the drop); traffic sources, profile visits, clicks on the bio link; shares and comments per view. Compare with the account's median. Threshold to PROPOSE pushing a video as an ad (ESTIMÉ, to be tuned over 10 videos): views at D+2 at least 2 times the account median and share watched in full above the median, with a commercial or licensed sound (execution-video.md §3). New account: under 3 published videos, no median, no proposal to push (publish first); from 3 to 9 videos, provisional median of published videos, labelled HYPOTHÈSE; at 10, account median. No threshold in absolute views: it would be invented. The act of paying remains the owner's.
 
-## Signaux qualitatifs (gratuits, à noter avec les chiffres)
-- Commentaires qui réclament la suite : envie de série (format feuilleton).
-- Commentaires « déjà vu », « encore cette pub » : usure.
-- Questions répétées (taille, délai, prix) : objection à traiter dans la pub ET à côté du bouton de la page.
-- Beaucoup de vues, peu de clics, commentaires sur la blague et pas sur le produit : le moment produit est trop faible.
+## Qualitative signals (free, to note with the numbers)
+- Comments asking for more: appetite for a series (serial format).
+- "Already seen", "this ad again" comments: fatigue.
+- Repeated questions (size, delivery time, price): objection to address in the ad AND next to the page's button.
+- Many views, few clicks, comments about the joke and not about the product: the product moment is too weak.
 
-## Suivi hebdomadaire (colonnes de `strategie/SUIVI-PUBS.md`, rempli chaque lundi)
-- Une ligne par pub et par semaine : nom (`AAAAMMJJ_produit_angle_hookNN_format_vN`), page d'arrivée, dates, dépense affichée, impressions, portée, fréquence sur 7 jours, CPM, hook rate et hold rate (formules écrites), CTR lien, vues de page, ajouts au panier, paiements commencés, achats Meta (7 jours clic, 1 jour vue) et commandes Shopify par UTM côte à côte, nouveaux clients et coût par nouveau client, CPA et ROAS sur chaque base, score de retours clients.
-- Une ligne compte : MER, MER sur nouveaux clients, réponses à « comment nous avez-vous connus ? », colonnes d'attribution incrémentale si elles sont affichées (lecture directionnelle).
-- Un onglet pour les vidéos organiques (vues à J+2, part vue en entier, médiane du compte).
-- Comparaisons : 7 jours contre les 30 jours d'avant ; jamais un seuil fixe de fréquence ou de CPM.
+## Weekly tracking (columns of `strategie/SUIVI-PUBS.md`, filled every Monday)
+- One line per ad and per week: name (`AAAAMMJJ_produit_angle_hookNN_format_vN`), landing page, dates, displayed spend, impressions, reach, 7-day frequency, CPM, hook rate and hold rate (formulas written), link CTR, page views, add-to-carts, initiated checkouts, Meta purchases (7-day click, 1-day view) and Shopify orders by UTM side by side, new customers and cost per new customer, CPA and ROAS on each basis, customer feedback score.
+- One account line: MER, new-customer MER, answers to "how did you hear about us?", incremental attribution columns if displayed (directional reading).
+- One tab for organic videos (views at D+2, share watched in full, account median).
+- Comparisons: 7 days against the previous 30 days; never a fixed frequency or CPM threshold.
 
-## Rendu
-Formule utilisée · base des ventes (Shopify par UTM ou Meta) et fenêtre d'attribution · chiffres reçus (N/A pour les absents) · volume suffisant ou non · seconde du drop si la courbe est fournie · cause la plus probable en 1 phrase · preuve · 3 actions classées · ce qu'on ne peut pas conclure.
+## Output
+Formula used · sales basis (Shopify by UTM or Meta) and attribution window · numbers received (N/A for missing ones) · sufficient volume or not · second of the drop if the curve is provided · most probable cause in 1 sentence · evidence · 3 ranked actions · what cannot be concluded.

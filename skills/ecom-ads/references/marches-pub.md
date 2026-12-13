@@ -1,78 +1,78 @@
-# La pub selon le marché (tous les pays de vente en ligne)
+# Advertising by market (all online selling countries)
 
-Version 0.19.0, rédigé le 2026-11-28. À charger dès que le plan touche un pays, une devise ou une plateforme dont la règle change selon le pays. Profil complet des marchés (taille, paiements, droit, taxes, statut d'entreprise) : `expert-ecom/references/marches-monde.md` (écrit par un autre agent : renvoi au nom du fichier, jamais recopié ici). Ce fichier ne porte que ce qui change POUR LA PUB.
+Version 0.19.0, written on 2026-11-28. Load as soon as the plan touches a country, a currency or a platform whose rule changes by country. Full market profile (size, payments, law, taxes, business status): `expert-ecom/references/marches-monde.md` (written by another agent: refer to it by file name, never copy it here). This file only holds what changes FOR ADVERTISING.
 
-## 1. Le marché se lit, il ne se suppose pas
-- Marché(s) cible(s), devise, langue, statut du vendeur et pays de facturation du compte pub : lus dans DECISIONS.md, OFFRE.md, STATE.md et `administratif/` de LA boutique. Aucun de ces points n'a de valeur par défaut dans ce skill.
-- Un point absent : une question courte au propriétaire, ou les options avec leur conséquence (ex. « diffuser aux États-Unis : CPM le plus haut du tableau §2, taxe de vente à gérer, pas de frais Meta ; diffuser au Royaume-Uni : 2 % de frais Meta et de Google, TVA UK à prévoir »). Jamais « France » ni « franchise » écrits pour combler un trou.
-- Un plan multi-pays : un ensemble ou une campagne par pays ou par langue (les CPM, la TVA, les frais et la créa diffèrent) ; le script `plan_test.py` se lance une fois par pays, avec `pays`, `tva_pub_pct`, `devise`.
+## 1. The market is read, not assumed
+- Target market(s), currency, language, seller status and billing country of the ad account: read in DECISIONS.md, OFFRE.md, STATE.md and `administratif/` of THE store. None of these points has a default value in this skill.
+- A missing point: one short question to the owner, or the options with their consequence (e.g. "deliver in the United States: highest CPM in table §2, sales tax to handle, no Meta fees; deliver in the United Kingdom: 2% Meta and Google fees, UK VAT to plan for"). Never write "France" or "franchise" to fill a gap.
+- A multi-country plan: one ad set or campaign per country or per language (CPM, VAT, fees and creative differ); the `plan_test.py` script is run once per country, with `pays`, `tva_pub_pct`, `devise`.
 
-## 2. CPM indicatifs par pays (Meta, e-commerce)
-Source : Lebesgue, « Facebook Ads CPM by Country », benchmark e-commerce 2026, page datée du 27/07/2026, ouverte le 28/11/2026 (VÉRIFIÉ, source secondaire ; méthode, échantillon et période de calcul non publiés : ESTIMÉ pour tout usage de calcul). Valeurs en USD par 1 000 impressions.
-| Niveau | Pays (CPM) |
+## 2. Indicative CPM by country (Meta, e-commerce)
+Source: Lebesgue, "Facebook Ads CPM by Country", e-commerce benchmark 2026, page dated 27/07/2026, opened on 28/11/2026 (VÉRIFIÉ, secondary source; method, sample and calculation period not published: ESTIMÉ for any calculation use). Values in USD per 1,000 impressions.
+| Level | Countries (CPM) |
 |---|---|
-| Très haut | États-Unis 16,08 ; Qatar 12,67 ; Arabie saoudite 12,01 |
-| Haut | Royaume-Uni 11,81 ; Australie 11,63 ; Canada 11,47 ; Émirats 10,00 |
-| Moyen-haut | Allemagne 9,05 ; Nouvelle-Zélande 9,01 ; Danemark 8,74 ; Autriche 8,63 ; Pays-Bas 8,58 ; Suisse 8,40 ; Irlande 8,26 ; Suède 8,12 ; Belgique 7,96 ; Finlande 7,72 ; Norvège 7,31 |
-| Moyen | France 6,95 ; Espagne 6,65 ; Italie 6,06 ; Portugal 6,02 ; Japon 6,73 ; Singapour 7,21 ; Pologne 5,55 ; Tchéquie 5,70 |
-| Bas | Mexique 3,92 ; Brésil 2,63 ; Chili 2,44 ; Colombie 2,00 ; Inde 1,36 |
-- Un autre jeu de données (Superads, fenêtre glissante de 13 mois, ouverte via extrait) donne la France à 8,06 pour une moyenne mondiale de 20,59 : les deux sources ne se comparent pas (mesure et période différentes). Conclusion : l'ordre des pays est stable, la valeur absolue est une plage. Écrire « CPM X à Y, ESTIMÉ » et saisir `cpm` en trois cas dans le script ; remplacer par les CPM du compte dès le premier test.
-- Un CPM haut n'est pas un mauvais marché : le panier, la marge et la conversion décident (CPA maximal, `seuils-economie.md`). Un CPM bas avec panier bas et paiement à la livraison très répandu (Golfe, Amérique latine) donne souvent un CPA réel plus dur : le taux de livraison effective entre dans le calcul (ESTIMÉ).
-- Saison : novembre et décembre x 1,3 (règle du script), semaine Black Friday - Cyber Monday x 1,66 ; hors fêtes, les pics locaux (§8) comptent aussi.
+| Very high | United States 16.08; Qatar 12.67; Saudi Arabia 12.01 |
+| High | United Kingdom 11.81; Australia 11.63; Canada 11.47; Emirates 10.00 |
+| Medium-high | Germany 9.05; New Zealand 9.01; Denmark 8.74; Austria 8.63; Netherlands 8.58; Switzerland 8.40; Ireland 8.26; Sweden 8.12; Belgium 7.96; Finland 7.72; Norway 7.31 |
+| Medium | France 6.95; Spain 6.65; Italy 6.06; Portugal 6.02; Japan 6.73; Singapore 7.21; Poland 5.55; Czechia 5.70 |
+| Low | Mexico 3.92; Brazil 2.63; Chile 2.44; Colombia 2.00; India 1.36 |
+- Another dataset (Superads, 13-month rolling window, opened through an excerpt) gives France at 8.06 for a world average of 20.59: the two sources cannot be compared (different measure and period). Conclusion: the order of countries is stable, the absolute value is a range. Write "CPM X to Y, ESTIMÉ" and enter `cpm` in three cases in the script; replace with the account's CPM from the first test.
+- A high CPM is not a bad market: basket, margin and conversion decide (maximum CPA, `seuils-economie.md`). A low CPM with a low basket and very widespread cash on delivery (Gulf, Latin America) often gives a harsher real CPA: the effective delivery rate enters the calculation (ESTIMÉ).
+- Season: November and December x 1.3 (script rule), Black Friday - Cyber Monday week x 1.66; outside the holidays, local peaks (§8) also count.
 
-## 3. Frais et taxes que la plateforme ajoute selon le pays
-- **Meta, frais de localisation** : annoncés le 10/03/2026, en vigueur le 01/07/2026 : Royaume-Uni 2 %, France 3 %, Italie 3 %, Espagne 3 %, Autriche 5 %, Turquie 5 % (ESTIMÉ : presse spécialisée concordante via extraits de recherche, page d'aide Meta non ouverte). Calculés selon le pays de l'audience, pas celui du vendeur ; la TVA s'applique sur le total. Hors liste : 0 au 28/11/2026 ; revérifier chaque trimestre (le tableau `FRAIS_PAYS` du script).
-- **Google Ads, surcharges** (VÉRIFIÉ, support.google.com/google-ads/answer/9750227, ouverte le 28/11/2026) : France 2 % puis 3 % au 01/01/2027 ; Italie 2,5 % puis 3 % au 01/01/2027 ; Espagne 3 % ; Autriche 5 % ; Royaume-Uni 2 % ; Turquie 4,5 % puis 2,25 % au 01/01/2027 ; Canada et Inde : plus de surcharge (Canada : supprimée depuis le 01/07/2025, abrogation de la taxe confirmée le 26/03/2026). Facturées selon les impressions ou clics servis dans le pays, quel que soit le pays du vendeur.
-- **TVA ou taxe sur la pub** : facturée selon le pays de facturation du compte pub et le statut du vendeur ; elle devient un coût pour un vendeur non assujetti, et se récupère ou s'autoliquide pour un vendeur assujetti (règle exacte : `expert-ecom/references/marches-monde.md` et le comptable). Saisir `tva_pub_pct` : le script n'a plus de défaut sûr et compte 20 % avec alerte quand il est absent.
-- **Devise** : le compte pub a une devise ; elle ne se change pas après création (HYPOTHÈSE d'opérateur : à vérifier dans l'aide de la plateforme) ; un compte en USD qui diffuse en Europe expose le vendeur au change. Saisir `devise` dans le plan.
+## 3. Fees and taxes the platform adds depending on the country
+- **Meta, location fees**: announced on 10/03/2026, in force on 01/07/2026: United Kingdom 2%, France 3%, Italy 3%, Spain 3%, Austria 5%, Turkey 5% (ESTIMÉ: matching specialized press via search excerpts, Meta help page not opened). Computed by the country of the audience, not of the seller; VAT applies on the total. Not listed: 0 as of 28/11/2026; recheck every quarter (the script's `FRAIS_PAYS` table).
+- **Google Ads, surcharges** (VÉRIFIÉ, support.google.com/google-ads/answer/9750227, opened on 28/11/2026): France 2% then 3% on 01/01/2027; Italy 2.5% then 3% on 01/01/2027; Spain 3%; Austria 5%; United Kingdom 2%; Turkey 4.5% then 2.25% on 01/01/2027; Canada and India: no more surcharge (Canada: removed since 01/07/2025, repeal of the tax confirmed on 26/03/2026). Billed on impressions or clicks served in the country, whatever the seller's country.
+- **VAT or tax on advertising**: billed according to the billing country of the ad account and the seller's status; it becomes a cost for a non-VAT-registered seller, and is reclaimed or reverse-charged for a registered seller (exact rule: `expert-ecom/references/marches-monde.md` and the accountant). Enter `tva_pub_pct`: the script no longer has a safe default and counts 20% with a warning when it is absent.
+- **Currency**: the ad account has a currency; it cannot be changed after creation (operator's HYPOTHÈSE: verify in the platform's help); a USD account delivering in Europe exposes the seller to exchange risk. Enter `devise` in the plan.
 
-## 4. Règles publicitaires par marché (à ouvrir sur la source officielle avant usage ; tout ESTIMÉ ici = connaissance d'opérateur non rouverte ce jour)
-| Marché | Ce qui encadre la pub | Pièges propres |
+## 4. Advertising rules by market (open on the official source before use; everything ESTIMÉ here = operator knowledge not reopened that day)
+| Market | What governs advertising | Specific traps |
 |---|---|---|
-| États-Unis | FTC Act, Endorsement Guides (divulgation d'un lien matériel : #ad lisible), règle FTC sur les faux avis et témoignages (en vigueur depuis oct. 2024) ; lois d'État sur le renouvellement automatique ; FDA et FTC pour les allégations de santé ; TCPA pour SMS | « made in USA » : règle stricte ; avant/après exigeant des preuves ; prix affichés hors taxe de vente (normal) ; Prop 65 en Californie |
-| Royaume-Uni | Codes CAP et BCAP appliqués par l'ASA ; loi DMCC 2024 (pratiques commerciales, faux avis, prix, amendes proportionnelles au chiffre d'affaires) ; pubs alimentaires HFSS encadrées | prix TTC affichés ; « free » et comparatifs surveillés ; allégations santé : liste autorisée |
-| Union européenne | Directive pratiques commerciales déloyales et son annexe de pratiques toujours interdites ; directive Omnibus : prix barré = prix le plus bas des 30 jours précédents (ESTIMÉ, à ouvrir) ; règlement allégations nutrition et santé ; règles cosmétiques | chaque pays ajoute sa couche : Allemagne (UWG, concurrence déloyale ; avertissements payants entre concurrents, ESTIMÉ), France (L121-1 et suivants, existant dans `conformite-pub.md`), Italie, Espagne, Pays-Bas (ACM) |
-| Canada | Loi sur la concurrence (prix, déclarations trompeuses, prix à l'affichage) ; Québec : charte de la langue française, pub destinée aux moins de 13 ans interdite (ESTIMÉ) | bilinguisme au Québec ; prix en CAD hors taxes affichés selon la province |
-| Australie | Australian Consumer Law (ACCC) ; produits thérapeutiques : règles TGA très strictes sur la pub | allégations de santé ou de perte de poids : risque élevé ; garanties légales non excluables |
-| Nouvelle-Zélande | Fair Trading Act ; Advertising Standards Authority | prix TTC ; allégations vérifiables |
-| Suisse | Loi contre la concurrence déloyale ; ordonnance sur l'indication des prix | prix TTC en CHF ; trois langues nationales |
-| Golfe (Émirats, Arabie saoudite, Qatar, Koweït) | Licences ou permis pour les créateurs et la publicité par influence (Émirats : permis de publicité des créateurs ; Arabie saoudite : licence de créateur ; ESTIMÉ, à ouvrir) ; contenu soumis aux normes culturelles et religieuses | produits interdits ou restreints par pays ; paiement à la livraison très courant ; saison du Ramadan |
-| Amérique latine (Brésil, Mexique, Chili, Colombie) | Brésil : code de la consommation, droit de rétractation de 7 jours, autorégulation CONAR ; Mexique : PROFECO (ESTIMÉ) | paiement local (Pix, boleto, OXXO), livraison lente et douane lourde pour un envoi international, devises volatiles |
-Règle d'agent : pour un pays absent du tableau (Japon, Corée, Inde, Turquie, Afrique du Sud, Asie du Sud-Est...), écrire « règles non lues : INCONNU » et ne pas diffuser avant lecture de la source officielle du pays.
+| United States | FTC Act, Endorsement Guides (disclosure of a material connection: readable #ad), FTC rule on fake reviews and testimonials (in force since Oct. 2024); state laws on automatic renewal; FDA and FTC for health claims; TCPA for SMS | "made in USA": strict rule; before/after requires evidence; prices shown without sales tax (normal); Prop 65 in California |
+| United Kingdom | CAP and BCAP codes enforced by the ASA; DMCC Act 2024 (commercial practices, fake reviews, prices, fines proportional to turnover); HFSS food ads regulated | prices shown including VAT; "free" and comparisons watched; health claims: authorized list |
+| European Union | Unfair Commercial Practices Directive and its annex of always-banned practices; Omnibus directive: struck-through price = lowest price of the previous 30 days (ESTIMÉ, to open); nutrition and health claims regulation; cosmetics rules | each country adds its layer: Germany (UWG, unfair competition; paid warnings between competitors, ESTIMÉ), France (L121-1 and following, present in `conformite-pub.md`), Italy, Spain, Netherlands (ACM) |
+| Canada | Competition Act (prices, misleading representations, displayed prices); Quebec: Charter of the French Language, advertising aimed at children under 13 banned (ESTIMÉ) | bilingualism in Quebec; prices in CAD shown excluding taxes depending on the province |
+| Australia | Australian Consumer Law (ACCC); therapeutic goods: very strict TGA rules on advertising | health or weight-loss claims: high risk; statutory guarantees cannot be excluded |
+| New Zealand | Fair Trading Act; Advertising Standards Authority | prices including tax; verifiable claims |
+| Switzerland | Unfair Competition Act; price indication ordinance | prices including tax in CHF; three national languages |
+| Gulf (Emirates, Saudi Arabia, Qatar, Kuwait) | Licenses or permits for creators and influencer advertising (Emirates: creator advertising permit; Saudi Arabia: creator license; ESTIMÉ, to open); content subject to cultural and religious norms | banned or restricted products per country; cash on delivery very common; Ramadan season |
+| Latin America (Brazil, Mexico, Chile, Colombia) | Brazil: consumer code, 7-day right of withdrawal, CONAR self-regulation; Mexico: PROFECO (ESTIMÉ) | local payment (Pix, boleto, OXXO), slow delivery and heavy customs for international shipping, volatile currencies |
+Agent rule: for a country absent from the table (Japan, Korea, India, Turkey, South Africa, Southeast Asia...), write "rules not read: INCONNU" and do not deliver ads before reading the country's official source.
 
-## 5. Catégories sensibles : ce qui change d'un pays à l'autre
-| Catégorie | États-Unis | UE et Royaume-Uni | Australie, Canada | Golfe |
+## 5. Sensitive categories: what changes from one country to another
+| Category | United States | EU and United Kingdom | Australia, Canada | Gulf |
 |---|---|---|---|---|
-| Compléments, perte de poids, santé | allégations santé : FDA et FTC ; Meta et TikTok restreignent | listes d'allégations autorisées (UE : règlement 1924/2006, ESTIMÉ) ; Royaume-Uni : ASA | TGA (AU) très strict ; Santé Canada | souvent interdit ou licence |
-| Cosmétique | allégations de soin = produit réglementé (FDA, ESTIMÉ) | personne responsable et notification (UE : CPNP ; UK : SCPN) | règles propres | enregistrement par pays |
-| Alcool, vape, tabac, CBD | permis par État ; plateformes : interdit ou limité | UE : très encadré ; CBD : variable par pays | restrictions fortes | interdit en général |
-| Enfants et bébés | COPPA, CPSC | normes jouets et puériculture, GPSR | règles propres ; Québec : pub aux moins de 13 ans interdite | contrôles à l'import |
-| Armes et accessoires | interdit en pub chez Meta et TikTok | interdit | interdit | interdit |
-| Produits d'adulte, paris, crypto | restreints ou interdits ; licences | restreints ; licences nationales | restreints | interdits |
-Les catégories spéciales de Meta (crédit, emploi, logement, enjeux sociaux) limitent le ciblage aux États-Unis, au Canada et dans d'autres pays (ESTIMÉ) : une boutique de produits n'y entre normalement pas. Une pub refusée dans un pays peut passer dans un autre : jamais de contournement par un nouveau compte (`comptes-blocages.md`).
+| Supplements, weight loss, health | health claims: FDA and FTC; Meta and TikTok restrict | lists of authorized claims (EU: regulation 1924/2006, ESTIMÉ); United Kingdom: ASA | TGA (AU) very strict; Health Canada | often banned or licensed |
+| Cosmetics | treatment claims = regulated product (FDA, ESTIMÉ) | responsible person and notification (EU: CPNP; UK: SCPN) | own rules | registration per country |
+| Alcohol, vape, tobacco, CBD | permits by state; platforms: banned or limited | EU: tightly regulated; CBD: varies by country | strong restrictions | generally banned |
+| Children and babies | COPPA, CPSC | toy and childcare standards, GPSR | own rules; Quebec: ads to under-13s banned | import checks |
+| Weapons and accessories | banned in ads on Meta and TikTok | banned | banned | banned |
+| Adult products, gambling, crypto | restricted or banned; licenses | restricted; national licenses | restricted | banned |
+Meta's special categories (credit, employment, housing, social issues) limit targeting in the United States, Canada and other countries (ESTIMÉ): a product store normally does not fall into them. An ad rejected in one country may pass in another: never work around it with a new account (`comptes-blocages.md`).
 
-## 6. TikTok et TikTok Shop selon le pays
-- **Boutique TikTok Shop** : annonce TikTok du 28/05/2026 (newsroom, ouverte via extrait : ESTIMÉ) : Autriche, Belgique, Pays-Bas et Pologne rejoignent le 15/06/2026 la France, l'Allemagne, l'Irlande, l'Italie, l'Espagne et le Royaume-Uni, soit 10 pays d'Europe, avec un compte vendeur pour « Vendre à travers l'Europe » (ESTIMÉ). Autres marchés d'après des blogs qui se contredisent : États-Unis, Asie du Sud-Est (Indonésie, Malaisie, Philippines, Singapour, Thaïlande, Vietnam) ; Japon, Mexique, Brésil : programme d'affiliation ou boutique, INCONNU ; Canada et Australie : INCONNU (non confirmé). La liste bouge : ouvrir la page vendeur officielle du pays avant tout plan, et la dater.
-- **Conditions vendeur** (entité locale ou transfrontalière, documents, entrepôt, TVA) : propres à chaque pays, INCONNU tant que la page vendeur du pays n'est pas lue ; un statut d'entreprise qui n'existe pas dans le pays peut bloquer l'inscription.
-- **Pubs** : GMV Max seul type de pub TikTok Shop depuis juillet 2025 (VÉRIFIÉ, `organique.md` §8) ; le reste du plan TikTok (hors boutique) vaut dans tous les pays où l'appli est disponible. Règles de contenu, de catégories et de mention publicitaire : celles du pays de diffusion.
-- **Spark Ads et créateurs** : contrats et droits : droit du pays du créateur ; mention « Publicité » selon le pays (ASA, FTC, DGCCRF...).
+## 6. TikTok and TikTok Shop by country
+- **TikTok Shop**: TikTok announcement of 28/05/2026 (newsroom, opened through an excerpt: ESTIMÉ): Austria, Belgium, the Netherlands and Poland join on 15/06/2026 France, Germany, Ireland, Italy, Spain and the United Kingdom, i.e. 10 European countries, with a seller account for "Sell across Europe" (ESTIMÉ). Other markets according to blogs that contradict each other: United States, Southeast Asia (Indonesia, Malaysia, Philippines, Singapore, Thailand, Vietnam); Japan, Mexico, Brazil: affiliate program or shop, INCONNU; Canada and Australia: INCONNU (not confirmed). The list moves: open the country's official seller page before any plan, and date it.
+- **Seller conditions** (local or cross-border entity, documents, warehouse, VAT): specific to each country, INCONNU until the country's seller page is read; a business status that does not exist in the country can block registration.
+- **Ads**: GMV Max is the only TikTok Shop ad type since July 2025 (VÉRIFIÉ, `organique.md` §8); the rest of the TikTok plan (outside the shop) applies in every country where the app is available. Content, category and ad disclosure rules: those of the delivery country.
+- **Spark Ads and creators**: contracts and rights: law of the creator's country; "Publicité" (advertising) disclosure according to the country (ASA, FTC, DGCCRF...).
 
-## 7. Créa et page selon le marché
-- Langue du pays, pas une traduction littérale : l'étude de cible se fait dans la langue des avis (`ecom-etude-cible/references/sources-avis-par-pays.md`) ; hooks écrits dans le registre du pays (tu, vous, Sie, du, tu/usted) ; humour, unités (cm contre pouces, kg contre lb, °C contre °F), format de date, devise et symbole.
-- Prix : Amérique du Nord, prix hors taxe de vente ; UE, Royaume-Uni, Australie, Nouvelle-Zélande, Suisse, Golfe : prix toutes taxes comprises. Le prix de la pub est celui de la page et de la devise de la page.
-- Livraison : annoncer un délai réaliste vers LE pays (douane, transporteur local) ; un délai de 3 à 4 semaines convient mal à un marché habitué à 2 jours (États-Unis, Royaume-Uni, Allemagne) : le dire franchement ou changer de fournisseur ; l'accord de livraison n'est pas un argument créatif.
-- Paiement : montrer à la page les moyens du pays (`expert-ecom/references/marches-monde.md`) ; en Pologne, aux Pays-Bas, en Suisse ou en Allemagne, un checkout sans BLIK, iDEAL, Twint ou facture/Klarna perd des commandes (ESTIMÉ).
-- Créateurs et UGC : un créateur du pays, avec sa voix ; un produit tourné par un seul acteur pour dix marchés s'use dans chacun.
+## 7. Creative and page by market
+- The country's language, not a literal translation: the target study is done in the language of the reviews (`ecom-etude-cible/references/sources-avis-par-pays.md`); hooks written in the country's register (tu, vous, Sie, du, tu/usted); humor, units (cm versus inches, kg versus lb, °C versus °F), date format, currency and symbol.
+- Price: North America, price without sales tax; EU, United Kingdom, Australia, New Zealand, Switzerland, Gulf: price including all taxes. The ad price is that of the page and in the page's currency.
+- Shipping: announce a realistic delay to THE country (customs, local carrier); a 3 to 4 week delay suits poorly a market used to 2 days (United States, United Kingdom, Germany): say it frankly or change supplier; the delivery agreement is not a creative argument.
+- Payment: show on the page the country's methods (`expert-ecom/references/marches-monde.md`); in Poland, the Netherlands, Switzerland or Germany, a checkout without BLIK, iDEAL, Twint or invoice/Klarna loses orders (ESTIMÉ).
+- Creators and UGC: a creator from the country, with their own voice; a product shot by a single actor for ten markets wears out in each of them.
 
-## 8. Saison et calendrier par marché (dates à recalculer chaque année)
-- Commun : Black Friday et Cyber Monday (fin novembre) ; Noël ; Saint-Valentin (14/02) ; soldes réglementés dans certains pays (France : calendrier légal ; Allemagne : plus de soldes d'État ; Royaume-Uni : Boxing Day, 26/12 ; Australie : Boxing Day et Click Frenzy ; Chine et Asie : Singles Day, 11/11).
-- Fête des mères : États-Unis, Canada, Australie, Pays-Bas : mai ; Royaume-Uni et Irlande : mars ; France : fin mai ou juin ; Fête des pères : juin dans la plupart ; Australie : septembre ; Pays-Bas : Sinterklaas le 5/12 ; pays nordiques : Lucia le 13/12 (ESTIMÉ, dates à vérifier au calendrier du pays).
-- Hémisphère sud (Australie, Nouvelle-Zélande, Brésil, Chili, Afrique du Sud) : saisons inversées ; un produit d'hiver se vend en juin-août ; Noël tombe en été.
-- Ramadan et Aïd (Golfe) : période de forte achat et de CPM élevé ; le Ramadan 2027 commence autour du 8 février 2027 (ESTIMÉ, calcul astronomique, à confirmer par calendrier officiel).
-- Saison de pub = CPM : multiplier par le coefficient mesuré du pays dès qu'on a un compte ; sans mesure, `coef_saison` écrit avec sa source.
+## 8. Season and calendar by market (dates to recompute every year)
+- Common: Black Friday and Cyber Monday (end of November); Christmas; Valentine's Day (14/02); regulated sales in some countries (France: legal calendar; Germany: no more state sales; United Kingdom: Boxing Day, 26/12; Australia: Boxing Day and Click Frenzy; China and Asia: Singles Day, 11/11).
+- Mother's Day: United States, Canada, Australia, Netherlands: May; United Kingdom and Ireland: March; France: end of May or June; Father's Day: June in most; Australia: September; Netherlands: Sinterklaas on 5/12; Nordic countries: Lucia on 13/12 (ESTIMÉ, dates to check against the country's calendar).
+- Southern hemisphere (Australia, New Zealand, Brazil, Chile, South Africa): reversed seasons; a winter product sells in June-August; Christmas falls in summer.
+- Ramadan and Eid (Gulf): period of heavy buying and high CPM; Ramadan 2027 starts around 8 February 2027 (ESTIMÉ, astronomical calculation, to confirm with an official calendar).
+- Ad season = CPM: multiply by the country's measured coefficient as soon as you have an account; without a measurement, `coef_saison` written with its source.
 
-## 9. Ce qui ne change pas d'un pays à l'autre
-L'économie avant la créa, un test à la fois, la coupe et la garde écrites avant, le hook qui fait les vues et l'offre qui fait les ventes, rien de faux, le propriétaire seul lance et paie. Le script `plan_test.py` s'applique à tout pays, avec ses entrées (`pays`, `tva_pub_pct`, `devise`).
+## 9. What does not change from one country to another
+Economics before creative, one test at a time, cut and keep rules written beforehand, the hook that gets the views and the offer that makes the sales, nothing fake, only the owner launches and pays. The `plan_test.py` script applies to any country, with its inputs (`pays`, `tva_pub_pct`, `devise`).
 
-## 10. Reste INCONNU (au 2026-11-28)
-CPM réels par pays pour un produit donné (aucun compte) ; liste exacte et conditions de TikTok Shop hors Europe ; règles publicitaires du Japon, de la Corée, de l'Inde, d'Asie du Sud-Est, d'Afrique ; barèmes des permis de créateur du Golfe ; revérifier : Meta et TikTok 2027-02-28 (TikTok Shop) puis 2027-05-28 ; frais de localisation chaque trimestre ; surcharges Google chaque 1er janvier. À inscrire dans `expert-ecom/references/regles-datees.md` par l'agent qui en est propriétaire.
+## 10. Still INCONNU (as of 2026-11-28)
+Real CPMs per country for a given product (no account); exact list and conditions of TikTok Shop outside Europe; advertising rules of Japan, Korea, India, Southeast Asia, Africa; fee schedules of Gulf creator permits; recheck: Meta and TikTok 2027-02-28 (TikTok Shop) then 2027-05-28; location fees every quarter; Google surcharges every 1 January. To be recorded in `expert-ecom/references/regles-datees.md` by the agent who owns it.

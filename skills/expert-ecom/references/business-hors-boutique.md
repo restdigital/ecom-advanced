@@ -1,102 +1,102 @@
-# Business en ligne hors boutique : prestation, agence, freelance, prospection, produit digital
+# Online business beyond the store: services, agency, freelance, prospecting, digital product
 
-À charger quand la demande parle d'un business qui ne vend pas de produits physiques sur une boutique : prestation de services (création de sites, montage, rédaction, gestion de comptes), agence, freelance, offre B2B ou B2C, produit digital, et de TOUT ce qui sert à trouver des clients : prospection, démarchage, devis, closing, relances. Rédigé le 2026-11-29. Rien ici n'est un conseil juridique ni fiscal : chaque règle se relit sur la source citée avant usage, tout point ouvert part en question écrite au propriétaire. Étiquettes : celles de la règle commune 2 (VÉRIFIÉ source + date, ESTIMÉ, HYPOTHÈSE, INCONNU).
+Load when the request is about a business that does not sell physical products in a store: services (website creation, video editing, copywriting, account management), agency, freelance, B2B or B2C offer, digital product, and EVERYTHING used to find clients: prospecting, outreach, quotes, closing, follow-ups. Written on 2026-11-29. Nothing here is legal or tax advice: reread each rule at the cited source before use, and send every open point as a written question to the owner. Labels: those of common rule 2 (VÉRIFIÉ source + date, ESTIMÉ, HYPOTHÈSE, INCONNU).
 
-## 0. Principe de routage
-Le pack a été écrit pour une boutique ; les mécanismes (économie d'abord, preuve avant promesse, verdict honnête, règles datées) valent pour tout business. Trois cas :
-1. S'applique tel quel : voir §1.
-2. S'adapte : voir §2 (même méthode, vocabulaire de services).
-3. Manque au pack : §3 à §9, écrits ici.
-Les calculs de boutique (CPA maximal, ROAS d'équilibre, CM1 à CM3) n'ont pas de sens pour une prestation : on les remplace par les indicateurs du §8.
+## 0. Routing principle
+The pack was written for a store; its mechanisms (economics first, proof before promise, honest verdict, dated rules) apply to any business. Three cases:
+1. Applies as is: see §1.
+2. Adapts: see §2 (same method, services vocabulary).
+3. Missing from the pack: §3 to §9, written here.
+Store calculations (maximum CPA, break-even ROAS, CM1 to CM3) make no sense for a service: replace them with the indicators of §8.
 
-## 1. Fichiers du pack qui s'appliquent tels quels
-| Besoin | Fichier | Remarque |
+## 1. Pack files that apply as is
+| Need | File | Note |
 |---|---|---|
-| Règles d'écriture (titre, corps, preuves, objections, mots du marché) | `copy/titres-et-formules.md`, `copy/frameworks-corps.md`, `copy/preuves-et-objections.md`, `copy/mots-fr.md` (ou la langue du marché) | Valables pour un message de prospection, une page d'offre, un devis. |
-| Faire écrire par une IA sans tomber dans le texte générique | `copy/protocole-ia.md` | Un message de prospection générique est la première cause de silence. |
-| Ce qu'on ne fait jamais | `pratiques-refusees.md` | Faux témoignage, fausse rareté, faux « places limitées », fausse référence client, faux compteur : interdits aussi pour une agence. |
-| Résultat du mois, bénéfice, point mort | `pnl-tableau-de-bord.md` et `scripts/pnl.py` | Entrée sans ligne « produit » : mettre les prestations en chiffre d'affaires et les outils en coûts fixes ; le script refuse les clés inconnues, lire `mode-business.md` §3 avant. |
-| Réserve de cash, plan de crise | `tresorerie.md` | Une prestation encaisse souvent après livraison (délai de paiement) : compter le décalage. |
-| Statut, cotisations, TVA, plafonds | `statut-fiscal-fr.md` + §7 ci-dessous | Le fichier traite surtout la vente de marchandises ; les taux de services sont au §7. |
-| Règles qui changent | `regles-datees.md` | Toute règle citée ici porte sa date ; passée la date de revérification, la dire « à revérifier ». |
-| Marché et pays | `marches-monde.md`, `identite-par-pays.md` | Mentions obligatoires du prestataire par pays. |
-| Posture, erreurs de débutant | `SKILL.md` §1, `erreurs-debutant.md` | Un seul projet à la fois, le marché d'abord. |
+| Writing rules (headline, body, proof, objections, market words) | `copy/titres-et-formules.md`, `copy/frameworks-corps.md`, `copy/preuves-et-objections.md`, `copy/mots-fr.md` (or the market's language) | Valid for a prospecting message, an offer page, a quote. |
+| Have an AI write without falling into generic text | `copy/protocole-ia.md` | A generic prospecting message is the first cause of silence. |
+| What is never done | `pratiques-refusees.md` | Fake testimonial, fake scarcity, fake "limited spots", fake client reference, fake counter: also forbidden for an agency. |
+| Monthly result, profit, break-even | `pnl-tableau-de-bord.md` and `scripts/pnl.py` | Entry without a "product" line: put services as revenue and tools as fixed costs; the script rejects unknown keys, read `mode-business.md` §3 first. |
+| Cash reserve, crisis plan | `tresorerie.md` | A service is often paid after delivery (payment term): count the lag. |
+| Status, contributions, VAT, ceilings | `statut-fiscal-fr.md` + §7 below | The file mainly covers sales of goods; service rates are in §7. |
+| Rules that change | `regles-datees.md` | Every rule cited here carries its date; past the recheck date, call it "à revérifier" (to be rechecked). |
+| Market and country | `marches-monde.md`, `identite-par-pays.md` | Mandatory provider notices per country. |
+| Mindset, beginner mistakes | `SKILL.md` §1, `erreurs-debutant.md` | One project at a time, market first. |
 
-## 2. Fichiers à adapter à une offre de services
-- **ecom-offre** : paliers (3 formules : essentiel, standard, complet), ancrage (montrer d'abord la formule haute), garantie (satisfait ou retouches illimitées jusqu'à validation, remboursement partiel borné : une garantie se chiffre avant de se promettre), bonus, urgence VRAIE (créneau de production réel). Remplacer « lot » par « formule » et « marge produit » par « marge sur le temps passé » (prix divisé par heures réelles, jamais le temps estimé).
-- **ecom-marque** : nom (disponibilité du domaine, de l'INPI, des comptes sociaux), logo, pack de profil (photo, bio, lien, épingle), ton. Pour un freelance, la marque est souvent la personne : décider tôt entre nom propre et nom d'agence.
-- **ecom-retention** : relances après devis, suivi après livraison, demande d'avis Google ou de témoignage, parrainage, offre de maintenance mensuelle (le « abonnement » d'une agence), traitement d'une réclamation. Le consentement e-mail et les règles anti-spam par pays sont au §5.
-- **ecom-etude-cible** : comprendre un client à partir de ses avis (verbatims codés et comptés). Exemple fictif : pour un salon de coiffure de quartier, lire 60 avis Google du salon et de 4 concurrents proches ; coder « attente », « accueil », « résultat », « prix » ; si 14 avis sur 60 citent l'attente, l'angle de la prestation (prise de rendez-vous en ligne, rappel SMS) vient de là, avec le chiffre. Même méthode pour comprendre la cible d'un produit digital (avis des produits voisins).
-- **ecom-ads** : pubs d'acquisition pour l'agence elle-même ou pour un client ; économie d'abord, mais le plafond de dépense se calcule sur le coût d'acquisition d'un client signé (§8), pas sur un ROAS d'achat.
-- **ecom-page-produit** : une page d'offre de services suit la même grille (premier écran, objection n°1 au bouton, preuve) ; les critères mobiles s'appliquent tels quels.
-- **ecom-google** : fiche d'établissement Google et Search de marque servent une activité locale ; Merchant Center ne sert pas.
+## 2. Files to adapt to a service offer
+- **ecom-offre**: tiers (3 packages: essential, standard, complete), anchoring (show the top package first), guarantee (satisfaction or unlimited revisions until approval, capped partial refund: cost a guarantee before promising it), bonus, REAL urgency (real production slot). Replace "bundle" with "package" and "product margin" with "margin on time spent" (price divided by actual hours, never estimated time).
+- **ecom-marque**: name (availability of the domain, at INPI, of social accounts), logo, profile pack (photo, bio, link, pinned post), tone. For a freelancer, the brand is often the person: decide early between own name and agency name.
+- **ecom-retention**: follow-ups after a quote, follow-up after delivery, request for a Google review or testimonial, referral, monthly maintenance offer (an agency's "subscription"), complaint handling. E-mail consent and anti-spam rules per country are in §5.
+- **ecom-etude-cible**: understand a client from their reviews (verbatims coded and counted). Fictional example: for a neighborhood hair salon, read 60 Google reviews of the salon and 4 nearby competitors; code "wait", "welcome", "result", "price"; if 14 reviews out of 60 mention the wait, the service angle (online booking, SMS reminder) comes from there, with the figure. Same method to understand the target of a digital product (reviews of neighboring products).
+- **ecom-ads**: acquisition ads for the agency itself or for a client; economics first, but calculate the spend ceiling on the acquisition cost of a signed client (§8), not on a purchase ROAS.
+- **ecom-page-produit**: a service offer page follows the same grid (first screen, objection no. 1 at the button, proof); mobile criteria apply as is.
+- **ecom-google**: Google Business Profile and brand Search serve a local activity; Merchant Center is of no use.
 
-## 3. Méthode de prospection pas à pas
-1. **Cible.** Un seul segment au début : un métier + une zone + un problème visible (exemple fictif : restaurants indépendants d'une ville moyenne sans réservation en ligne). Critères d'exclusion écrits d'avance (déjà équipé, chaîne, fermé). Un segment trop large = message flou.
-2. **Liste.** Source publique (annuaire professionnel, cartes en ligne, registre des entreprises) ; 30 à 50 contacts pour un premier test, pas 500. Par ligne : nom de l'entreprise, adresse générique ou nominative professionnelle, preuve du problème (capture ou lien : « pas de site », « site non adapté au mobile »), date et source de la donnée. Aucune donnée privée de particulier hors cadre légal (§5).
-3. **Premier message** (court : 60 à 90 mots). Ordre : un fait précis observé chez ELLE ou LUI, la conséquence pour son business, une proposition claire et petite (appel de 15 minutes, démo d'une page, audit de 3 points offert), le moyen de refuser. Pas de pièce jointe, pas de liste de services, un seul appel à l'action. Modèle de structure, jamais de texte recopié.
-4. **Relances.** J+3 : un angle nouveau (une preuve, un exemple chiffré, une question simple). J+7 : fermeture polie (« je ne vous relance plus, la proposition reste valable jusqu'au <date> »). Pas de J+14 en froid ; fin de séquence = contact marqué « froid », pas supprimé (on déplace avec trace).
-5. **Appel de qualification** (15 à 20 min). Ordre : situation actuelle, ce qui coûte (temps, clients perdus), ce qui a déjà été essayé, délai et budget envisagés, qui décide. Ne jamais donner un prix avant d'avoir compris le problème et le décideur.
-6. **Devis.** §6. Envoyé sous 24 h, commenté en appel de 10 min, jamais lâché seul dans une boîte e-mail.
-7. **Closing.** Récapituler le problème dans les mots du client, la formule choisie, le résultat attendu, le calendrier, le paiement. Une objection = une question (« qu'est-ce qui vous retient ? »), pas une baisse de prix ; si une remise est offerte, elle est contre quelque chose (acompte, engagement, étendue réduite).
-8. **Suivi.** Livraison, vérification que tout fonctionne à J+7, demande d'avis à J+14 (ecom-retention), proposition de maintenance à J+30, parrainage à J+60. Chaque contact reçoit un statut daté dans le CRM : à contacter, contacté, répondu, rendez-vous, devis, signé, perdu (avec raison).
-Garde-fous : un lot de test se mesure avant de passer à l'échelle ; sous 3 % de réponse sur 40 messages bien ciblés, on change le ciblage ou le message avant d'ajouter du volume (HYPOTHÈSE de repère, à remplacer par les chiffres réels du propriétaire).
+## 3. Step-by-step prospecting method
+1. **Target.** One segment only at first: a trade + an area + a visible problem (fictional example: independent restaurants in a mid-size town without online booking). Exclusion criteria written in advance (already equipped, chain, closed). Too broad a segment = vague message.
+2. **List.** Public source (professional directory, online maps, business register); 30 to 50 contacts for a first test, not 500. Per line: company name, generic or professional named address, proof of the problem (screenshot or link: "no website", "site not mobile-friendly"), date and source of the data. No private data of individuals outside the legal framework (§5).
+3. **First message** (short: 60 to 90 words). Order: a precise fact observed about THEM, the consequence for their business, a clear and small proposal (15-minute call, one-page demo, free 3-point audit), the way to refuse. No attachment, no list of services, a single call to action. Structure model, never copied text.
+4. **Follow-ups.** D+3: a new angle (a proof, a figured example, a simple question). D+7: polite closing ("je ne vous relance plus, la proposition reste valable jusqu'au <date>"). No D+14 in cold outreach; end of sequence = contact marked "cold", not deleted (move it with a trace).
+5. **Qualification call** (15 to 20 min). Order: current situation, what it costs (time, lost clients), what has already been tried, timeline and budget envisaged, who decides. Never give a price before understanding the problem and the decision-maker.
+6. **Quote.** §6. Send within 24 h, walk through it in a 10-min call, never drop it alone into an inbox.
+7. **Closing.** Recap the problem in the client's words, the chosen package, the expected result, the schedule, the payment. One objection = one question ("qu'est-ce qui vous retient ?", what is holding you back?), not a price cut; if a discount is offered, it is in exchange for something (deposit, commitment, reduced scope).
+8. **Follow-through.** Delivery, check that everything works at D+7, review request at D+14 (ecom-retention), maintenance proposal at D+30, referral at D+60. Give each contact a dated status in the CRM: to contact, contacted, replied, meeting, quote, signed, lost (with reason).
+Guardrails: measure a test batch before scaling; below 3% replies on 40 well-targeted messages, change the targeting or the message before adding volume (HYPOTHÈSE benchmark, replace with the owner's real figures).
 
-## 4. Qui exécute (rôles d'agents possibles, le propriétaire garde chaque envoi)
-- Agent de recherche de prospects : trouve et note les entreprises locales à démarcher, alimente le CRM.
-- Agent de rédaction : écrit le message personnalisé et les relances J+3 et J+7 en BROUILLONS.
-- Agent de démo : prépare une démo d'une page pour un prospect du CRM.
-- Agent d'automatisation : construit relances, rappels, demandes d'avis pour les clients signés.
-Règle commune 4 : ces agents préparent ; aucun message n'est envoyé, aucun compte créé, rien n'est dépensé sans le geste du propriétaire. Chaque agent charge la règle légale du canal (§5) avant de rédiger.
+## 4. Who executes (possible agent roles, the owner keeps every send)
+- Prospect research agent: finds and records local businesses to approach, feeds the CRM.
+- Writing agent: writes the personalized message and the D+3 and D+7 follow-ups as DRAFTS.
+- Demo agent: prepares a one-page demo for a CRM prospect.
+- Automation agent: builds follow-ups, reminders, review requests for signed clients.
+Common rule 4: these agents prepare; no message is sent, no account created, nothing spent without the owner's action. Each agent loads the channel's legal rule (§5) before writing.
 
-## 5. Règles légales par canal et par marché (repères, à revérifier avant l'envoi)
+## 5. Legal rules per channel and market (benchmarks, recheck before sending)
 **France**
-- E-mail B2B : prospection possible sans consentement préalable si le message est en rapport avec la profession de la personne, avec information sur l'origine des données, identification de l'émetteur et moyen simple de s'opposer à chaque message ; les adresses génériques (contact@) sortent de ces principes. VÉRIFIÉ (cnil.fr, « La prospection commerciale par courrier électronique », lue le 29/11/2026).
-- E-mail ou SMS B2C : consentement préalable, libre, spécifique, éclairé, univoque, case non pré-cochée ; exception : clients existants pour des produits ou services similaires. VÉRIFIÉ (même page CNIL, 29/11/2026).
-- Téléphone B2C : depuis le 11 août 2026 l'appel commercial à un consommateur exige son accord préalable (opt-in) ; Bloctel (liste d'opposition) a pris fin à cette date. Amende maximale annoncée : 75 000 € (personne physique), 375 000 € (personne morale). ESTIMÉ (synthèses de presse et sites publics relevées par recherche le 29/11/2026, décret n° 2026-662 du 23/07/2026 cité, texte officiel non ouvert ; à relire sur economie.gouv.fr ou Légifrance avant tout appel). Téléphone B2B : hors consentement préalable selon les synthèses, RGPD applicable (ESTIMÉ, même lecture).
-- RGPD (tout canal, toute donnée de personne) : informer à la collecte ou au premier contact (qui, pourquoi, durée, droits), traiter une demande d'accès, de rectification ou d'opposition sous un mois, ne garder que la donnée utile, tenir un registre simple de traitements. VÉRIFIÉ pour l'information et le délai d'un mois (CNIL, 29/11/2026).
-- LinkedIn et réseaux : les conditions d'usage de la plateforme interdisent souvent l'automatisation de messages et le scraping en masse ; risque de compte restreint (HYPOTHÈSE de lecture, à relire dans les conditions de la plateforme avant tout outil). Message individuel, manuel, personnalisé : le plus sûr.
-**Autres marchés (repères, ESTIMÉ, chacun à vérifier à la source avant d'écrire à un contact de ce pays)**
-- Royaume-Uni : PECR et UK GDPR ; e-mail à une société (B2B) plus souple qu'à un particulier ; consentement pour un particulier ; opposition simple obligatoire.
-- États-Unis : CAN-SPAM, opt-out (identité claire, adresse postale physique, lien de désinscription honoré sous 10 jours ouvrés) ; SMS : TCPA, consentement écrit préalable.
-- Canada : CASL, consentement exprès ou implicite limité, opposition obligatoire ; régime strict, amendes élevées.
-- UE hors France : directive ePrivacy transposée pays par pays, B2C = consentement, B2B variable selon le pays ; appliquer le plus strict à défaut de lecture.
-Détail du consentement par pays pour les e-mails : `ecom-retention/SKILL.md`. Marché non lu = INCONNU, on n'écrit pas.
+- B2B e-mail: prospecting is possible without prior consent if the message relates to the person's profession, with information on the origin of the data, identification of the sender and a simple way to object in every message; generic addresses (contact@) fall outside these principles. VÉRIFIÉ (cnil.fr, "La prospection commerciale par courrier électronique", read on 29/11/2026).
+- B2C e-mail or SMS: prior, free, specific, informed, unambiguous consent, box not pre-ticked; exception: existing customers for similar products or services. VÉRIFIÉ (same CNIL page, 29/11/2026).
+- B2C phone: since 11 August 2026 a sales call to a consumer requires their prior agreement (opt-in); Bloctel (opt-out list) ended on that date. Claimed maximum fine: €75,000 (natural person), €375,000 (legal entity). ESTIMÉ (press summaries and public sites found by search on 29/11/2026, decree no. 2026-662 of 23/07/2026 cited, official text not opened; reread on economie.gouv.fr or Légifrance before any call). B2B phone: outside prior consent according to the summaries, GDPR applicable (ESTIMÉ, same reading).
+- GDPR (any channel, any personal data): inform at collection or first contact (who, why, duration, rights), handle an access, rectification or objection request within one month, keep only useful data, maintain a simple processing register. VÉRIFIÉ for the information and the one-month deadline (CNIL, 29/11/2026).
+- LinkedIn and social networks: platform terms of use often forbid message automation and mass scraping; risk of a restricted account (HYPOTHÈSE reading, reread in the platform terms before any tool). Individual, manual, personalized message: the safest.
+**Other markets (benchmarks, ESTIMÉ, verify each at the source before writing to a contact in that country)**
+- United Kingdom: PECR and UK GDPR; e-mail to a company (B2B) more flexible than to an individual; consent for an individual; simple opt-out mandatory.
+- United States: CAN-SPAM, opt-out (clear identity, physical postal address, unsubscribe link honored within 10 business days); SMS: TCPA, prior written consent.
+- Canada: CASL, express or limited implied consent, opt-out mandatory; strict regime, high fines.
+- EU outside France: ePrivacy directive transposed country by country, B2C = consent, B2B varies by country; apply the strictest if not read.
+Consent details per country for e-mails: `ecom-retention/SKILL.md`. Market not read = INCONNU, do not write.
 
-## 6. Devis et facturation d'une prestation
-- **Devis** : identité du prestataire (forme, SIREN ou équivalent), client, description précise du livrable et de ce qui est exclu, nombre de révisions incluses, calendrier, prix HT et mention de TVA (ou « TVA non applicable » avec l'article en France si franchise), échéancier (acompte courant 30 à 50 %, HYPOTHÈSE de pratique), durée de validité, conditions de paiement, propriété et cession des droits (à la livraison complète et au paiement). Signature ou « bon pour accord » datés.
-- **Facture** : numérotation continue sans trou, date, mêmes identités, détail, taux et montant de TVA ou mention d'exonération, date d'échéance, pénalités de retard et indemnité de recouvrement de 40 € entre professionnels (ESTIMÉ, règle connue du Code de commerce, à relire sur service-public.fr). Auto-entrepreneur : mention du statut et de la franchise de TVA le cas échéant.
-- **Client particulier** : un contrat conclu à distance ou hors établissement ouvre en principe un délai de rétractation de 14 jours, avec renonciation possible pour un service exécuté tout de suite à la demande expresse du client ; mention obligatoire dans le devis (ESTIMÉ, règle générale du Code de la consommation, `legal-vente-fr.md` §4 et §8 pour la mécanique côté vente).
-- **Client étranger** : TVA et mentions selon le pays et selon que le client est assujetti ou non (`statut-fiscal-fr.md` §9 à §12 ; INCONNU tant que non lu).
-- **Facturation électronique** : obligation française étalée à partir de septembre 2026 pour la réception, puis l'émission selon la taille ; date et calendrier à revérifier sur impots.gouv.fr avant la première facture (INCONNU : calendrier micro non lu).
-- Un agent prépare le devis et la facture en brouillon ; l'envoi, l'encaissement et toute déclaration restent au propriétaire.
+## 6. Quoting and invoicing a service
+- **Quote (devis)**: provider identity (legal form, SIREN or equivalent), client, precise description of the deliverable and of what is excluded, number of revisions included, schedule, price excl. tax and VAT notice (or "TVA non applicable" with the article in France if under franchise), payment schedule (usual deposit 30 to 50%, HYPOTHÈSE of practice), validity period, payment terms, ownership and assignment of rights (upon full delivery and payment). Dated signature or "bon pour accord" (approved).
+- **Invoice**: continuous numbering with no gap, date, same identities, details, VAT rate and amount or exemption notice, due date, late penalties and €40 recovery indemnity between professionals (ESTIMÉ, known rule of the Code de commerce, reread on service-public.fr). Auto-entrepreneur: state the status and the VAT franchise where applicable.
+- **Individual client**: a distance or off-premises contract opens in principle a 14-day withdrawal period, with possible waiver for a service performed immediately at the client's express request; mandatory notice in the quote (ESTIMÉ, general rule of the Code de la consommation, `legal-vente-fr.md` §4 and §8 for the sales-side mechanics).
+- **Foreign client**: VAT and notices depend on the country and on whether the client is VAT-registered (`statut-fiscal-fr.md` §9 to §12; INCONNU until read).
+- **E-invoicing**: French obligation phased in from September 2026 for reception, then issuance depending on size; recheck date and schedule on impots.gouv.fr before the first invoice (INCONNU: micro schedule not read).
+- An agent prepares the quote and invoice as drafts; sending, collecting and every filing stay with the owner.
 
-## 7. Statut et cotisations d'une activité de services
-Lire d'abord le statut réel du projet (`parametres-projet.md`) ; ce qui suit vaut seulement pour une micro-entreprise française.
-- Taux de cotisations 2026 (du CA encaissé) : prestations de services BIC 21,2 % (22,9 % avec versement libératoire) ; profession libérale non réglementée BNC 25,6 % (27,8 % avec libératoire) ; libérale réglementée Cipav 23,2 % (25,4 % avec libératoire) ; vente de marchandises 12,3 % pour comparaison. VÉRIFIÉ (entreprendre.service-public.gouv.fr F36232, « vérifié le 1er janvier 2026 », lue le 29/11/2026).
-- Plafond de CA micro 2026 : 83 600 € HT pour les services (BIC ou BNC), 203 100 € pour la vente de marchandises ; dépassement deux années de suite = régime réel l'année suivante. VÉRIFIÉ (F32353, lue le 29/11/2026). Activité mixte (vente + services) : plafonds combinés selon règles propres, INCONNU, à lire sur la fiche.
-- Classement BIC ou BNC : une création de sites, de la prestation technique ou de l'artisanat relève souvent du BIC prestation ou du BNC selon la nature (conception intellectuelle ou exécution) ; ne pas supposer, c'est une question écrite à l'URSSAF ou au guichet unique (INCONNU tant que non tranché).
-- Aucune charge déductible en micro (pub, outils, sous-traitance) : sur une prestation avec sous-traitant ou logiciels chers, la marge réelle se calcule APRÈS cotisations sur le CA brut (`statut-fiscal-fr.md` §1). Société (EURL, SASU) : charges déductibles mais comptabilité, frais de greffe, cotisations du dirigeant ; arbitrage chiffré par le propriétaire avec un expert (le pack ne tranche pas).
-- ACRE, CFE, compte dédié, TVA : `statut-fiscal-fr.md` §2, §3, §8 (seuils de franchise de TVA des services différents de ceux des marchandises : à lire sur entreprendre.service-public.gouv.fr avant la première facture, INCONNU ici).
-- Assurance responsabilité civile professionnelle : souvent attendue d'un prestataire par ses clients ; obligation selon l'activité INCONNUE, à demander.
+## 7. Status and contributions of a service activity
+First read the project's real status (`parametres-projet.md`); what follows applies only to a French micro-entreprise.
+- 2026 contribution rates (on revenue received): BIC services 21.2% (22.9% with versement libératoire, flat-rate income tax option); unregulated liberal profession BNC 25.6% (27.8% with libératoire); regulated liberal Cipav 23.2% (25.4% with libératoire); sale of goods 12.3% for comparison. VÉRIFIÉ (entreprendre.service-public.gouv.fr F36232, "vérifié le 1er janvier 2026", read on 29/11/2026).
+- 2026 micro revenue ceiling: €83,600 excl. tax for services (BIC or BNC), €203,100 for sale of goods; exceeding two years in a row = real regime the following year. VÉRIFIÉ (F32353, read on 29/11/2026). Mixed activity (sales + services): combined ceilings under their own rules, INCONNU, read on the sheet.
+- BIC or BNC classification: website creation, technical services or craft work often falls under BIC services or BNC depending on the nature (intellectual design or execution); do not assume, it is a written question to URSSAF or the guichet unique (single business formalities portal) (INCONNU until settled).
+- No deductible expense under micro (ads, tools, subcontracting): on a service with a subcontractor or expensive software, calculate the real margin AFTER contributions on gross revenue (`statut-fiscal-fr.md` §1). Company (EURL, SASU): deductible expenses but accounting, registry fees, director's contributions; figured trade-off made by the owner with an expert (the pack does not decide).
+- ACRE, CFE, dedicated account, VAT: `statut-fiscal-fr.md` §2, §3, §8 (VAT franchise thresholds for services differ from those for goods: read on entreprendre.service-public.gouv.fr before the first invoice, INCONNU here).
+- Professional liability insurance: often expected from a provider by their clients; obligation by activity INCONNU, ask.
 
-## 8. Indicateurs de prospection et d'acquisition
-| Indicateur | Définition | Repère de départ |
+## 8. Prospecting and acquisition indicators
+| Indicator | Definition | Starting benchmark |
 |---|---|---|
-| Taux de réponse | réponses / messages envoyés | HYPOTHÈSE : 5 à 15 % en B2B local bien ciblé ; mesurer le sien |
-| Taux de rendez-vous | rendez-vous tenus / messages envoyés | HYPOTHÈSE : 1 à 5 % |
-| Taux de signature | clients signés / devis envoyés | HYPOTHÈSE : 20 à 40 % |
-| Panier moyen | CA signé / nombre de clients | à mesurer ; formule haute d'abord pour l'ancrage |
-| Coût d'acquisition (CAC) | temps passé (heures x taux horaire visé) + outils + pub / clients signés | calculé, jamais estimé de tête |
-| Délai de signature | jours entre premier message et signature | à mesurer |
-| Valeur client | CA sur 12 mois par client (maintenance incluse) | à mesurer |
-Les repères ci-dessus sont des HYPOTHÈSES de départ sans source officielle ; le propriétaire les remplace par ses chiffres après 40 messages. Règle de décision : coût d'acquisition inférieur au tiers de la marge d'un client sur 12 mois, sinon on change segment, offre ou canal (même logique que `economie-unitaire.md` §1, vocabulaire de services). Un seul canal testé à la fois, mesuré en lot de 40.
+| Reply rate | replies / messages sent | HYPOTHÈSE: 5 to 15% in well-targeted local B2B; measure your own |
+| Meeting rate | meetings held / messages sent | HYPOTHÈSE: 1 to 5% |
+| Signature rate | clients signed / quotes sent | HYPOTHÈSE: 20 to 40% |
+| Average basket | signed revenue / number of clients | to measure; top package first for anchoring |
+| Acquisition cost (CAC) | time spent (hours x target hourly rate) + tools + ads / clients signed | calculated, never guessed |
+| Signature delay | days between first message and signature | to measure |
+| Client value | 12-month revenue per client (maintenance included) | to measure |
+The benchmarks above are starting HYPOTHÈSES with no official source; the owner replaces them with their own figures after 40 messages. Decision rule: acquisition cost below one third of a client's 12-month margin, otherwise change segment, offer or channel (same logic as `economie-unitaire.md` §1, services vocabulary). Test one channel at a time, measured in batches of 40.
 
-## 9. Produit digital (modèle, guide, template, formation courte)
-- Offre : une promesse, une cible, un prix d'entrée et un prix haut ; garantie chiffrée (taux de remboursement attendu inscrit dans le plan).
-- Marge : coût de production nul à l'unité, mais frais de plateforme et de paiement, temps de support et publicité ; calculer comme `economie-unitaire.md` avec coût produit à zéro et CAC réel.
-- Légal : rétractation et renonciation pour contenu numérique (mention et case de renonciation expresse) : `legal-vente-fr.md` §4 ; TVA des services électroniques vendus à des particuliers d'autres pays de l'UE : `statut-fiscal-fr.md` §5 (guichet OSS) ; licence d'usage écrite.
-- Preuve : aucun faux résultat chiffré, aucun témoignage inventé (`pratiques-refusees.md`) ; promesse de revenu interdite sans preuve.
+## 9. Digital product (model, guide, template, short course)
+- Offer: one promise, one target, one entry price and one high price; figured guarantee (expected refund rate written into the plan).
+- Margin: zero unit production cost, but platform and payment fees, support time and advertising; calculate as in `economie-unitaire.md` with product cost at zero and real CAC.
+- Legal: withdrawal and waiver for digital content (notice and express waiver box): `legal-vente-fr.md` §4; VAT on electronic services sold to consumers in other EU countries: `statut-fiscal-fr.md` §5 (OSS one-stop shop); written usage license.
+- Proof: no fake figured result, no invented testimonial (`pratiques-refusees.md`); income promise forbidden without proof.
 
-## 10. Avant de lancer : « on lance ? »
-La question « ce business vaut-il d'être lancé, ce segment ou cette offre ? » va à `decision-business` (verdict STOP, PIVOT ou CONTINUER avec test de 72 h) ; cette base fournit ensuite le plan de prospection, le statut et le devis. Garde-fou : un seul projet prioritaire, tout nouveau front de prospection est signalé comme dispersion.
+## 10. Before launching: "on lance ?" (do we launch?)
+The question "is this business worth launching, this segment or this offer?" goes to `decision-business` (verdict STOP, PIVOT or CONTINUER with a 72-h test); this base then provides the prospecting plan, the status and the quote. Guardrail: one priority project only, flag any new prospecting front as dispersion.

@@ -1,44 +1,44 @@
-# Performance Max avec un petit budget : le pas à pas
+# Performance Max on a small budget: step by step
 
-Version 0.8.0, rédigé le 2026-11-29. À charger dès que « PMax » est dit ET que le budget écrit est petit (quelques centaines d'unités de la devise). Complète `performance-max.md` (seuils de passage, structure, lecture). Ce que Google dit, VÉRIFIÉ le 2026-11-29 sur support.google.com/google-ads/answer/11546049 : aucune règle ne lie la taille du budget au CPA ou au ROAS cible ; regrouper en peu de campagnes ; séparer seulement pour un autre pays, une autre langue ou un autre budget ou ROAS ; un ROAS cible se choisit selon la marge réelle. Tout ce qui suit sur la taille du budget est donc une méthode d'opérateur : HYPOTHÈSE de méthode. Les écrans changent : chemin d'écran ESTIMÉ, lu dans l'interface du jour. Revérifier le 2027-05-29.
+Version 0.8.0, written on 2026-11-29. Load as soon as "PMax" is said AND the written budget is small (a few hundred currency units). Complements `performance-max.md` (switching thresholds, structure, reading). What Google says, VÉRIFIÉ on 2026-11-29 on support.google.com/google-ads/answer/11546049: no rule links budget size to the target CPA or ROAS; group into few campaigns; separate only for another country, another language or another budget or ROAS; a target ROAS is chosen according to the real margin. Everything below on budget size is therefore an operator method: method HYPOTHÈSE. Screens change: screen path ESTIMÉ, read in that day's interface. Re-check on 2027-05-29.
 
-## 1. Le calcul qui décide AVANT de créer la campagne (5 minutes)
-Entrées (toutes lues dans les fichiers de la boutique, jamais un exemple) : CPA maximal HT de l'offre que l'annonce montre ; conversion attendue du clic ; reste du plafond après les autres canaux ; CPC plafond (`google-ads-petit-compte.md` §3).
-1. Clics par jour = budget quotidien / CPC plafond.
-2. Conversions par jour = clics par jour x conversion attendue.
-3. Conversions sur 14 jours = conversions par jour x 14. **Moins de 10 : PMax non lancée** (HYPOTHÈSE de méthode : en dessous, les 15 conversions sur 30 jours de Google ne sont pas atteintes et l'algorithme n'apprend rien).
-4. Durée possible = reste du plafond / budget quotidien. **Moins de 42 jours : PMax non lancée** (six semaines de diffusion avant tout jugement, VÉRIFIÉ, `performance-max.md` §5).
-Exemple FICTIF (HYPOTHÈSE) : CPA maximal 25,66, conversion 1,2 %, CPC plafond 0,31, budget de 11 par jour : 35 clics, 0,43 conversion par jour, 6 conversions en 14 jours (moins de 10). Pour 10 conversions en 14 jours il faut environ 18,4 par jour, soit 258 sur 14 jours et 773 sur 42 jours ; avec un plafond de 150, la durée possible à 18,4 par jour est de 8 jours : PMax non lancée. Verdict écrit : « marche de Shopping standard ou fiches gratuites ; PMax quand le plafond couvre 42 jours à 18,4 par jour ».
-Si le résultat est « non lancée » : la fiche le dit en une ligne avec les deux nombres, propose la marche inférieure (`google-ads-petit-compte.md` §2) et fixe la date de revue ; elle ne propose pas de « petite PMax pour voir ».
+## 1. The calculation that decides BEFORE creating the campaign (5 minutes)
+Inputs (all read from the store's files, never an example): maximum CPA excl. tax of the offer the ad shows; expected click conversion; remaining cap after the other channels; max CPC (`google-ads-petit-compte.md` §3).
+1. Clicks per day = daily budget / max CPC.
+2. Conversions per day = clicks per day x expected conversion.
+3. Conversions over 14 days = conversions per day x 14. **Fewer than 10: PMax not launched** (method HYPOTHÈSE: below that, Google's 15 conversions over 30 days are not reached and the algorithm learns nothing).
+4. Possible duration = remaining cap / daily budget. **Fewer than 42 days: PMax not launched** (six weeks of delivery before any judgement, VÉRIFIÉ, `performance-max.md` §5).
+FICTITIOUS example (HYPOTHÈSE): maximum CPA 25.66, conversion 1.2%, max CPC 0.31, budget of 11 per day: 35 clicks, 0.43 conversions per day, 6 conversions in 14 days (fewer than 10). For 10 conversions in 14 days you need about 18.4 per day, i.e. 258 over 14 days and 773 over 42 days; with a cap of 150, the possible duration at 18.4 per day is 8 days: PMax not launched. Written verdict: "standard Shopping step or free listings; PMax when the cap covers 42 days at 18.4 per day".
+If the result is "not launched": the sheet says so in one line with both numbers, proposes the lower step (`google-ads-petit-compte.md` §2) and sets the review date; it does not propose a "small PMax to see".
 
-## 2. Si les deux seuils passent : la mise en place (gestes du propriétaire, avec ce qu'il voit)
-1. **Prérequis** : Merchant Center relié, flux sans BLOQUANT, mesure contrôlée par commande test, Search marque déjà en place ou décidée (`google-ads-petit-compte.md` §1).
-2. **Création** (chemin ESTIMÉ) : Campagnes > Nouvelle campagne > objectif Ventes > type Performance Max > source de flux Merchant Center du pays ; voir : la campagne liste les produits du flux.
-3. **Enchère de départ** : maximiser la valeur de conversion SANS ROAS cible ; ajouter le ROAS cible seulement après 15 conversions sur 30 jours (seuil de Google, VÉRIFIÉ 6268637, `performance-max.md` §1), à la valeur du ROAS d'équilibre de l'offre de référence (`mesure-google.md` §4).
-4. **Budget** : le budget quotidien du calcul du §1, jamais plus ; date de fin saisie (jour 42) ; aucun changement de plus de 20 % d'un coup pendant l'apprentissage (repère d'opérateur de blogs : un changement important relance l'apprentissage, ESTIMÉ : lu dans des guides tiers le 2026-11-29, non confirmé par Google).
-5. **Pays et langue** : un seul (`flux-multi-pays.md`) ; localisation « présence » (personnes dans le pays) plutôt que « intérêt » pour ne pas diffuser hors pays livrés.
-6. **Éléments** : une vraie vidéo verticale et une horizontale (ecom-ads), 3 titres, 2 descriptions sans promesse non prouvée, images de l'échantillon réel ; pas de « flux seul » sur un petit compte (`performance-max.md` §3).
-7. **Exclusion de marque et URL finale** : liste de marques exclue de la PMax, Search marque à part ; pages qui ne vendent pas (blog, contact, CGV) exclues de l'extension d'URL finale (`performance-max.md` §4).
-8. **Contrôle de lancement** : une capture de la campagne (budget, date de fin, pays, enchère), le texte exact des éléments et l'heure.
+## 2. If both thresholds pass: setup (owner's actions, with what they see)
+1. **Prerequisites**: Merchant Center linked, feed without BLOQUANT, measurement checked by a test order, brand Search already in place or decided (`google-ads-petit-compte.md` §1).
+2. **Creation** (path ESTIMÉ): Campaigns > New campaign > Sales objective > Performance Max type > country's Merchant Center feed source; see: the campaign lists the feed's products.
+3. **Starting bid**: maximise conversion value WITHOUT target ROAS; add the target ROAS only after 15 conversions over 30 days (Google's threshold, VÉRIFIÉ 6268637, `performance-max.md` §1), at the value of the reference offer's break-even ROAS (`mesure-google.md` §4).
+4. **Budget**: the daily budget of the §1 calculation, never more; end date entered (day 42); no change of more than 20% at once during learning (operator blog benchmark: a significant change restarts learning, ESTIMÉ: read in third-party guides on 2026-11-29, not confirmed by Google).
+5. **Country and language**: a single one (`flux-multi-pays.md`); "presence" location (people in the country) rather than "interest" so as not to deliver outside delivered countries.
+6. **Assets**: a real vertical video and a horizontal one (ecom-ads), 3 headlines, 2 descriptions with no unproven promise, images of the real sample; no "feed only" on a small account (`performance-max.md` §3).
+7. **Brand exclusion and final URL**: brand list excluded from PMax, brand Search separately; pages that do not sell (blog, contact, CGV) excluded from final URL expansion (`performance-max.md` §4).
+8. **Launch check**: a screenshot of the campaign (budget, end date, country, bid), the exact asset text and the time.
 
-## 3. Le calendrier de lecture (aucune décision avant le jour 42, sauf alerte)
-| Jour | Geste | Ce qu'on lit | Décision permise |
+## 3. The reading calendar (no decision before day 42, except alert)
+| Day | Action | What you read | Allowed decision |
 |---|---|---|---|
-| 0 | lancement, capture | budget, pays, date de fin | aucune |
-| 1 à 3 | ne rien modifier | produits refusés, dépense du jour (jamais plus de 2 fois le budget quotidien) | corriger un refus de flux, jamais l'enchère |
-| 7 | rapport des termes de recherche | part des conversions sur requêtes de marque, requêtes absurdes | ajouter un négatif ; couper si requêtes absurdes ou mesure cassée |
-| 14 | lecture des conversions | nombre de conversions, coût par conversion | aucune (apprentissage) ; noter l'écart avec le CPA maximal |
-| 28 | lecture du ROAS et de la marque | ROAS hors marque, nombre de nouveaux clients | ajouter le ROAS cible si 15 conversions ; sinon rien |
-| 42 | jugement | ROAS, MER du mois, nouveaux clients, dépense totale contre plafond | CONTINUER, PIVOTER (flux, titres) ou ARRÊTER, écrit dans le livrable |
-Alerte (coupe immédiate, même avant le jour 42) : dépense sur des requêtes sans rapport, valeur de conversion fausse (mesure cassée), produit refusé en cours d'examen, ou suspension : les trois premiers se règlent avant de relancer, le dernier relève de `refus-suspensions.md`.
+| 0 | launch, screenshot | budget, country, end date | none |
+| 1 to 3 | change nothing | refused products, day's spend (never more than 2 times the daily budget) | fix a feed refusal, never the bid |
+| 7 | search terms report | share of conversions on brand queries, absurd queries | add a negative; cut if absurd queries or broken measurement |
+| 14 | read conversions | number of conversions, cost per conversion | none (learning); note the gap with maximum CPA |
+| 28 | read ROAS and brand | non-brand ROAS, number of new customers | add target ROAS if 15 conversions; otherwise nothing |
+| 42 | judgement | ROAS, month's MER, new customers, total spend vs cap | CONTINUER, PIVOTER (feed, titles) or ARRÊTER, written in the deliverable |
+Alert (immediate cut, even before day 42): spend on unrelated queries, false conversion value (broken measurement), product refused while under review, or suspension: the first three are fixed before restarting, the last falls under `refus-suspensions.md`.
 
-## 4. Lire sans se mentir (cas qui font croire à tort que ça marche)
-- ROAS de 6 lu sur 14 jours avec 3 conversions : 3 conversions ne prouvent rien ; écrire « n = 3, INCONNU ».
-- ROAS bon et part de marque de 70 % : la PMax récolte la marque, pas de nouveaux clients ; la lecture honnête sépare marque et hors marque.
-- Conversion « ajout au panier » comptée comme vente : la valeur de conversion doit être l'achat avec la valeur payée (`mesure-google.md`).
-- ROAS correct mais remboursements du mois suivant : relire le MER à J+45 avec les retours.
+## 4. Reading without lying to yourself (cases that wrongly suggest it works)
+- ROAS of 6 read over 14 days with 3 conversions: 3 conversions prove nothing; write "n = 3, INCONNU".
+- Good ROAS and 70% brand share: PMax harvests the brand, not new customers; the honest reading separates brand and non-brand.
+- "Add to cart" conversion counted as a sale: the conversion value must be the purchase with the value paid (`mesure-google.md`).
+- ROAS correct but refunds the following month: re-read the MER at D+45 with returns.
 
-## 5. Quand arrêter, quand passer au palier suivant
-- ARRÊT : jour 42 atteint avec moins de 15 conversions ou un ROAS d'équilibre jamais approché : la marche inférieure reprend ; la fiche écrit le coût total (dépense, conversions) et pourquoi (flux, prix, page, délai).
-- PALIER SUIVANT : au moins 50 achats et 7 jours rentables d'affilée (seuil prudent d'agence, `performance-max.md` §1) : budget relevé de 20 % maximum par semaine ; deuxième pays seulement après (`flux-multi-pays.md` §1).
-- Avant tout relèvement : le plafond du propriétaire est relu ; au-delà, « dépasse le plafond, accord du propriétaire requis ».
+## 5. When to stop, when to move to the next step
+- STOP: day 42 reached with fewer than 15 conversions or a break-even ROAS never approached: the lower step resumes; the sheet writes the total cost (spend, conversions) and why (feed, price, page, delivery time).
+- NEXT STEP: at least 50 purchases and 7 profitable days in a row (prudent agency threshold, `performance-max.md` §1): budget raised by 20% at most per week; second country only after (`flux-multi-pays.md` §1).
+- Before any increase: the owner's cap is re-read; beyond it, "exceeds the cap, owner approval required".

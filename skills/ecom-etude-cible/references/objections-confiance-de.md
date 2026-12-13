@@ -1,34 +1,34 @@
-# Peurs, objections et mise en confiance d'un acheteur allemand ou autrichien
+# Fears, objections and trust-building for a German or Austrian buyer
 
-Version 0.21.0, rédigé le 2026-11-29 (gabarit : `sources-avis-par-pays.md` § 5). Allemagne, Autriche, allemand. Charger pour les sections 4 et 5 d'une étude en allemand, à la place d'`objections-confiance-fr.md`. Revérifier le 2027-05-29.
-En bref :
-1. Une étude pour l'Allemagne et l'Autriche tant que les avis viennent des mêmes sources (amazon.de surtout) ; l'Autriche s'écrit en une ligne HYPOTHÈSE en section 0. Deux études dès que prix, sources ou objections divergent.
-2. Peurs propres : boutique sans mentions légales complètes, paiement d'avance, retours payants, ton trop familier, livraison lente.
-3. Mots composés : `compter.py --sous-chaine` (*Plastik* compte « Plastikgeruch »).
+Version 0.21.0, written on 2026-11-29 (template: `sources-avis-par-pays.md` § 5). Germany, Austria, German. Load for sections 4 and 5 of a study in German, instead of `objections-confiance-fr.md`. Recheck on 2027-05-29.
+In short:
+1. One study for Germany and Austria as long as the reviews come from the same sources (amazon.de above all); Austria is written as one HYPOTHÈSE line in section 0. Two studies as soon as prices, sources or objections diverge.
+2. Own fears: store without complete legal notice, payment in advance, paid returns, too familiar a tone, slow delivery.
+3. Compound words: `compter.py --sous-chaine` (*Plastik* counts "Plastikgeruch").
 
-## 1. Faits de confiance (avec pays, source et étiquette)
-| Fait | Source et statut | Ce que ça change dans l'étude |
+## 1. Trust facts (with country, source and label)
+| Fact | Source and status | What it changes in the study |
 |---|---|---|
-| PayPal 28,5 % et achat sur facture 25,8 % du CA en ligne allemand 2024 | étude EHI via mobiflip.de, lue le 28/11/2026 : VÉRIFIÉ (source secondaire) | « Vorkasse » (paiement d'avance) seul = objection vendeur ; facture ou PayPal = réponse. Coût du paiement à saisir dans `porte2.py` (`mix_paiement`) |
-| Mentions légales complètes (Impressum) attendues sur chaque page ; avertissements payants entre concurrents (Abmahnung) | savoir d'opérateur, `expert-ecom/references/marches-monde.md` § 8.2 : ESTIMÉ | une boutique sans Impressum est lue comme une arnaque avant tout argument produit |
-| Labels de boutique lus : Trusted Shops, eKomi ; tests Stiftung Warentest pour les catégories testées | nom de départ d'opérateur (`sources-avis-par-pays.md` § 1) : ESTIMÉ | jamais un label affiché sans contrat réel (pratique refusée) ; un test Stiftung Warentest d'un concurrent fixe la barre de qualité |
-| Retours gratuits attendus, livraison en 1 à 3 jours pour un stock local | savoir d'opérateur : ESTIMÉ | délai depuis l'Asie dit avant le paiement ; « Rücksendung kostenlos » ou coût du retour écrit |
-| Autriche : même langue, même place de marché dominante, TVA 20 %, frais de pays Meta 5 % | `marches-monde.md` § 8 : ESTIMÉ et VÉRIFIÉ (source secondaire) | mêmes objections présumées ; prix TTC autrichien différent (20 % contre 19 %) |
+| PayPal 28.5% and purchase on invoice 25.8% of German online revenue 2024 | EHI study via mobiflip.de, read on 28/11/2026: VÉRIFIÉ (secondary source) | "Vorkasse" (payment in advance) only = seller objection; invoice or PayPal = answer. Payment cost to enter in `porte2.py` (`mix_paiement`) |
+| Complete legal notice (Impressum) expected on every page; paid warnings between competitors (Abmahnung) | operator knowledge, `expert-ecom/references/marches-monde.md` § 8.2: ESTIMÉ | a store without an Impressum is read as a scam before any product argument |
+| Store labels read: Trusted Shops, eKomi; Stiftung Warentest tests for tested categories | operator starting name (`sources-avis-par-pays.md` § 1): ESTIMÉ | never a label displayed without a real contract (rejected practice); a competitor's Stiftung Warentest test sets the quality bar |
+| Free returns expected, delivery in 1 to 3 days for local stock | operator knowledge: ESTIMÉ | delay from Asia stated before payment; "Rücksendung kostenlos" or return cost written |
+| Austria: same language, same dominant marketplace, VAT 20%, Meta country fee 5% | `marches-monde.md` § 8: ESTIMÉ and VÉRIFIÉ (secondary source) | same presumed objections; different Austrian price incl. VAT (20% versus 19%) |
 
-## 2. Peurs propres au pays (en plus des 7 familles)
-| Peur (HYPOTHÈSE de formulation) | Famille | Réponse qui rassure | Preuve à montrer | Piège |
+## 2. Country-specific fears (in addition to the 7 families)
+| Fear (HYPOTHÈSE wording) | Family | Reassuring answer | Proof to show | Trap |
 |---|---|---|---|---|
-| « Kein Impressum, wer steckt dahinter? » | vendeur | Impressum complet : nom, adresse, registre, numéro de TVA, contact | lien dans le pied de page | adresse ou registre inventés |
-| « Nur Vorkasse? Nein danke. » | vendeur | PayPal, facture (Klarna, Rechnung) | logos au checkout | logo d'un moyen non activé |
-| « Rücksendung auf eigene Kosten nach China? » | et si ça rate | adresse de retour dans l'UE ou coût écrit avant achat | politique de retour (Widerrufsbelehrung) | rétractation limitée sous 14 jours |
-| « Riecht nach Plastik / billig verarbeitet » | crédible | matière et test filmés, mesure de l'échantillon | vidéo, photo du produit reçu | promesse de qualité non mesurée |
-| « Lieferzeit 2 Wochen? » | vendeur | délai mesuré, date estimée | suivi DHL ou équivalent | délai affiché plus court que mesuré |
+| "Kein Impressum, wer steckt dahinter?" | seller | Complete Impressum: name, address, register, VAT number, contact | link in the footer | invented address or register |
+| "Nur Vorkasse? Nein danke." | seller | PayPal, invoice (Klarna, Rechnung) | logos at checkout | logo of a method not activated |
+| "Rücksendung auf eigene Kosten nach China?" | what if it goes wrong | return address in the EU or cost written before purchase | return policy (Widerrufsbelehrung) | withdrawal limited below 14 days |
+| "Riecht nach Plastik / billig verarbeitet" | credible | material and test filmed, sample measurement | video, photo of the received product | quality promise not measured |
+| "Lieferzeit 2 Wochen?" | seller | measured delay, estimated date | DHL tracking or equivalent | displayed delay shorter than measured |
 
-## 3. Ordre d'attaque (HYPOTHÈSE d'opérateur, à valider par les avis)
-1. Identité légale visible (Impressum). 2. Moyens de paiement sans avance. 3. Retours et rétractation clairs. 4. Délai honnête. 5. Preuve produit sobre et chiffrée.
+## 3. Order of attack (operator HYPOTHÈSE, to validate with the reviews)
+1. Visible legal identity (Impressum). 2. Payment methods without advance. 3. Clear returns and withdrawal. 4. Honest delay. 5. Sober, quantified product proof.
 
-## 4. Ton et langue
-Vouvoiement (Sie) par défaut en vente ; phrases précises, chiffres, matières et dimensions ; l'exagération et les points d'exclamation passent mal (HYPOTHÈSE d'opérateur). Autriche : vocabulaire parfois différent (Jänner, Paradeiser) ; le dire si les avis autrichiens le montrent.
+## 4. Tone and language
+Formal address (Sie) by default in sales; precise sentences, figures, materials and dimensions; exaggeration and exclamation marks go down badly (operator HYPOTHÈSE). Austria: vocabulary sometimes differs (Jänner, Paradeiser); say so if the Austrian reviews show it.
 
-## 5. Reste INCONNU
-Part de PayPal en Autriche ; poids réel de Trusted Shops dans la décision ; taux de retour par catégorie ; effet du bouton de rétractation obligatoire depuis le 19/06/2026 sur la confiance.
+## 5. Still INCONNU
+PayPal share in Austria; real weight of Trusted Shops in the decision; return rate per category; effect of the withdrawal button mandatory since 19/06/2026 on trust.

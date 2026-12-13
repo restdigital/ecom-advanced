@@ -1,89 +1,89 @@
-# Mode business : recoupement des blocages, lecture, calcul, cas limites
+# Business mode: blocker cross-check, reading, calculation, edge cases
 
-À charger dès que la base rend elle-même un livrable (P&L, tableau de la semaine, trésorerie, statut) et à la première réponse e-commerce du jour. Rédigé le 2026-11-28 (détail sorti de SKILL.md §0 et §5 pour l'alléger, puis complété : pas à pas exécutable et cas limites).
+Load as soon as the base itself produces a deliverable (P&L, weekly dashboard, cash, legal status) and at the first e-commerce answer of the day. Written 2026-11-28 (detail moved out of SKILL.md §0 and §5 to lighten it, then completed: executable step by step and edge cases).
 
-## 1. Recoupement des blocages (SKILL §0.4)
-- **Où** : dans le dossier du projet e-commerce, état = `STATE.md`, décisions = `DECISIONS.md`, entreprise = `administratif/MON-ENTREPRISE.md` ; dossier de la boutique = celui que nomme STATE.md, ses livrables dans `strategie/`, ses propres DECISIONS.md et STATE.md s'ils existent (ils priment pour cette boutique). Deux boutiques ou aucune nommée : le dire en tête et demander laquelle. Autre client ou autre projet : son dossier, jamais celui du propriétaire. Paramètre absent : défaut de `parametres-projet.md`, dit comme tel.
-- **Quand** : à la première réponse e-commerce du jour ; complet à nouveau en mode business, avant l'ouverture, ou quand le propriétaire annonce qu'un point a bougé.
-- **Comment** : chaque point « bloque » de STATE.md est confronté à sa source (MON-ENTREPRISE.md, `strategie/`, réglage lu par le connecteur en lecture). Levé = retiré, avec sa preuve. Texte prêt mais pas publié = « prêt, à poser ». Seul le manque réel « bloque ». Liste de référence : `legal-vente-fr.md` §7 (17 questions) et porte 5 de `carte-a-z.md`.
-- **Trace** : UNE ligne datée en fin de STATE.md du projet, « blocages recoupés le AAAA-MM-JJ par expert-ecom : bloque n, prêt n, à trancher n ». Les réponses suivantes du jour la réutilisent sans relire. C'est la seule écriture de la base hors de `strategie/` (règle propre à la base, à inscrire au contrat de lecture par le mainteneur du pack).
+## 1. Blocker cross-check (SKILL §0.4)
+- **Where**: in the e-commerce project folder, state = `STATE.md`, decisions = `DECISIONS.md`, company = `administratif/MON-ENTREPRISE.md`; store folder = the one STATE.md names, its deliverables in `strategie/`, its own DECISIONS.md and STATE.md if they exist (they take precedence for that store). Two stores or none named: say it at the top and ask which one. Other client or other project: its folder, never the owner's. Missing parameter: default from `parametres-projet.md`, stated as such.
+- **When**: at the first e-commerce answer of the day; full again in business mode, before opening, or when the owner announces that a point has moved.
+- **How**: check each "bloque" (blocks) item of STATE.md against its source (MON-ENTREPRISE.md, `strategie/`, setting read through the connector in read mode). Lifted = removed, with its proof. Text ready but not published = "prêt, à poser" (ready, to be placed). Only a real gap "bloque". Reference list: `legal-vente-fr.md` §7 (17 questions) and gate 5 of `carte-a-z.md`.
+- **Trace**: ONE dated line at the end of the project's STATE.md, "blocages recoupés le AAAA-MM-JJ par expert-ecom : bloque n, prêt n, à trancher n" (blockers cross-checked on date: blocking n, ready n, to decide n). Later answers of the day reuse it without rereading. It is the only write of the base outside `strategie/` (a rule of the base itself, to be added to the read contract by the pack maintainer).
 
-## 2. Lire CE JOUR, dans cet ordre
-1. STATE.md et DECISIONS.md du projet : plafonds, prix, marché ; la dernière ligne datée fait foi. Le livrable cite sa date et la valeur qu'elle remplace ; chaque valeur de l'entrée du script est comparée à ces lignes.
-2. `strategie/OFFRE.md` (prix, lots, port), puis MARQUE.md si le livrable cite le nom.
-3. MON-ENTREPRISE.md : SIRET, date de début, options (versement libératoire, rythme URSSAF), ACRE, CFE, compte dédié.
-4. Chiffres réels (`pnl-tableau-de-bord.md` §2) : rapport des ventes par le connecteur Shopify en lecture (ou export CSV du propriétaire), rapport des paiements par passerelle, export des versements, factures de pub (HT, TVA facturée ou non), commandes fournisseur.
-Un fichier absent est dit en tête, avec le skill qui le produit.
+## 2. Read TODAY, in this order
+1. The project's STATE.md and DECISIONS.md: caps, price, market; the latest dated line is authoritative. The deliverable cites its date and the value it replaces; compare each value of the script input with these lines.
+2. `strategie/OFFRE.md` (price, bundles, shipping), then MARQUE.md if the deliverable cites the name.
+3. MON-ENTREPRISE.md: SIRET, start date, options (versement libératoire (flat income tax payment), URSSAF frequency), ACRE (start-up contribution relief), CFE (business property tax), dedicated account.
+4. Real figures (`pnl-tableau-de-bord.md` §2): sales report through the Shopify connector in read mode (or the owner's CSV export), payments report by gateway, payouts export, ad invoices (excl. VAT, VAT charged or not), supplier orders.
+State a missing file at the top, with the skill that produces it.
 
-## 3. Règles du calcul et du livrable
-- `Terminé = <fichier> avec chaque poste étiqueté, verdict en une phrase (deux mots du script), cases « à trancher » nommées, une décision et son seuil`, écrit avant le travail.
-- Calcul par script, jamais de tête : `python scripts/pnl.py entree.json --pub-cpa-max --pire-cas-tva` (mois), `--commandes=N` (cas central et meilleur cas), `python scripts/pnl.py --unite unite.json` (par palier : CPA maximal, plafond, ROAS à -20 %, tranche cible, coût par ajout au panier), `python scripts/pnl.py --ecart <visiteurs> <taux %>` (avant tout test). `python scripts/pnl.py --test` affiche OK avant usage. Scénarios d'une décision : `decision-business/scripts/chiffrer.py` (même base de cotisations).
-- L'entrée du script s'écrit neuve, poste par poste, depuis les fichiers lus au §2 ; une entrée d'`exemples/` n'est jamais réutilisée, même pour le même produit.
-- Plafond de pub sans « HT » ni « TTC » écrit : lecture prudente = ce qui sort du compte (TTC, donc plafond / 1,2 diffusé), plan chiffré aux deux lectures, question dans les « à trancher ». Frais de paiement : `economie-unitaire.md` §1 point 7, jamais un taux de blog.
-- Fiscal ou social ouvert (TVA du flux, TVA des services UE, opérateur GPSR, REP textile) : jamais tranché par l'agent. TVA du flux ouverte = une LIGNE « TVA du flux d'import : à trancher (SIE), non chiffrée » sous le CA ET la colonne pire cas. Ligne « à trancher par un professionnel : <question écrite, prête à envoyer par le propriétaire> ».
-- Chaque P&L donne la prochaine échéance (ACRE, CFE, URSSAF, factures électroniques) et les jours restants (`statut-fiscal-fr.md` §8).
-- Fin du livrable : UNE décision proposée (deux choix écrits si le plafond ne tient pas), le seuil chiffré qui la ferait changer, la sensibilité aux deux postes les plus incertains.
-- Un seuil légal ou un taux est relu à sa date de revérification (`regles-datees.md`) ; passée la date : « à revérifier » et la source officielle à ouvrir.
+## 3. Rules of the calculation and deliverable
+- `Terminé = <file> with each item labelled, verdict in one sentence (two words from the script), "à trancher" boxes named, one decision and its threshold`, written before the work.
+- Calculate by script, never in your head: `python scripts/pnl.py entree.json --pub-cpa-max --pire-cas-tva` (month), `--commandes=N` (central case and best case), `python scripts/pnl.py --unite unite.json` (per tier: maximum CPA, cap, ROAS at -20%, target band, cost per add to cart), `python scripts/pnl.py --ecart <visiteurs> <taux %>` (before any test). `python scripts/pnl.py --test` prints OK before use. Scenarios of a decision: `decision-business/scripts/chiffrer.py` (same contribution basis).
+- Write the script input fresh, item by item, from the files read in §2; never reuse an input from `exemples/`, even for the same product.
+- Ad cap written without "HT" (excl. VAT) or "TTC" (incl. VAT): cautious reading = what leaves the account (TTC, so cap / 1.2 delivered), plan quantified under both readings, question in the "à trancher" items. Payment fees: `economie-unitaire.md` §1 point 7, never a blog rate.
+- Open tax or social point (VAT on the flow, VAT on EU services, GPSR operator, textile EPR): never decided by the agent. Open flow VAT = a LINE "TVA du flux d'import : à trancher (SIE), non chiffrée" (import flow VAT: to decide, not quantified) under revenue AND the worst-case column. Line "à trancher par un professionnel : <question written, ready for the owner to send>" (to be decided by a professional).
+- Each P&L gives the next deadline (ACRE, CFE, URSSAF, electronic invoices) and the days left (`statut-fiscal-fr.md` §8).
+- End of deliverable: ONE proposed decision (two written choices if the cap does not hold), the quantified threshold that would change it, sensitivity to the two most uncertain items.
+- Reread a legal threshold or rate on its recheck date (`regles-datees.md`); date passed: "à revérifier" (to recheck) and the official source to open.
 
-## 4. Pas à pas d'un P&L de mois réel (pour qui l'exécute la première fois)
-1. Écrire le « Terminé = ».
-2. Lancer `python scripts/pnl.py --test` : OK attendu.
-3. Lire les fichiers du §2 dans l'ordre ; noter leur date.
-4. Connecteur Shopify : `FROM sales SHOW gross_sales, discounts, returns, net_sales, shipping_charges, orders SINCE AAAA-MM-01 UNTIL AAAA-MM-JJ` ; puis la même requête `GROUP BY new_or_returning_customer` ; puis `FROM payments SHOW gross_payments, refunded_payments GROUP BY payment_gateway` sur les mêmes dates.
-5. Demander au propriétaire l'export des versements du mois et les factures de pub (l'agent ne se connecte à aucun compte).
-6. Écrire `strategie/entree-pnl-AAAA-MM.json` : une ligne par poste, avec valeur, étiquette et source ; 0 écrit quand le poste est vraiment nul.
-7. Lancer le script avec `--pub-cpa-max --pire-cas-tva` ; lire les alertes une par une.
-8. Écrire `strategie/PNL-AAAA-MM.md` dans la forme de `exemples/PNL-exemple-fictif-lampe-2027-01.md` (jamais ses chiffres).
-9. Ajouter l'échéance suivante, les « à trancher », la décision et son seuil.
-10. Relire avec la liste de SKILL §9, puis faire contrôler par un autre agent (contrôle par un autre agent).
+## 4. Step by step of a real monthly P&L (for whoever runs it the first time)
+1. Write the "Terminé = ".
+2. Run `python scripts/pnl.py --test`: OK expected.
+3. Read the §2 files in order; note their date.
+4. Shopify connector: `FROM sales SHOW gross_sales, discounts, returns, net_sales, shipping_charges, orders SINCE AAAA-MM-01 UNTIL AAAA-MM-JJ`; then the same query `GROUP BY new_or_returning_customer`; then `FROM payments SHOW gross_payments, refunded_payments GROUP BY payment_gateway` on the same dates.
+5. Ask the owner for the month's payouts export and the ad invoices (the agent logs into no account).
+6. Write `strategie/entree-pnl-AAAA-MM.json`: one line per item, with value, label and source; 0 written when the item is really nil.
+7. Run the script with `--pub-cpa-max --pire-cas-tva`; read the alerts one by one.
+8. Write `strategie/PNL-AAAA-MM.md` in the format of `exemples/PNL-exemple-fictif-lampe-2027-01.md` (never its figures).
+9. Add the next deadline, the "à trancher" items, the decision and its threshold.
+10. Proofread with the SKILL §9 list, then have another agent check it (check by another agent).
 
-## 5. Cas limites qui cassent un P&L (l'ancien les cherche d'abord)
-- **Commande test** de la porte 6 (payée puis remboursée par le propriétaire) : retirée des ventes ET des remboursements, écrite à part ; sinon le taux de remboursement explose.
-- **Remboursement d'une vente d'un mois précédent** : il compte dans le mois où il sort (Shopify le range ainsi) ; le dire, sinon le mois paraît pire qu'il n'est.
-- **Pub facturée le mois suivant** (seuil de facturation, facture mensuelle) : la dépense du mois se lit dans le gestionnaire de pubs, pas sur la facture.
-- **Litige ouvert** en fin de mois : montant contesté + frais comptés perdus tant que le gain n'est pas versé.
-- **Réserve ou retenue** du prestataire : ce n'est pas une perte mais du cash bloqué ; ligne de trésorerie, pas de P&L.
-- **Commandes non encore expédiées** : coût fournisseur payé ou dû ce mois, compté ; un fournisseur payé le mois suivant est quand même un coût du mois de la vente.
-- **Colis de plus de 150 €** (gros lot, upsell) : droits et TVA de droit commun, IOSS impossible (`economie-unitaire.md` §9).
-- **Mois à cheval sur l'ACRE** : colonne « si ACRE accordée » pour les seuls mois avant sa fin ; jamais comptée comme acquise.
-- **Devise** : fournisseur ou appli payés en dollars : frais de conversion de la banque, lus sur le relevé.
-- **Mois sans vente** : P&L quand même (abonnements, pub de test, CFE) ; résultat PERD écrit, déclaration URSSAF à 0 € rappelée.
-- **Repères chiffrés de départ** (tous ESTIMÉ ou HYPOTHÈSE, datés dans `regles-datees.md`) : CPM 7 à 15 €, CTR lien 0,8 à 1,5 %, part de session 60 à 85 %, conversion 0,5 à 2,5 %, provision retours 5 %, part PayPal 20 %, litige 15 € ; chacun remplacé par le réel dès 50 clics ou 30 commandes, avec la date du remplacement.
+## 5. Edge cases that break a P&L (the veteran looks for them first)
+- **Test order** of gate 6 (paid then refunded by the owner): removed from sales AND refunds, written apart; otherwise the refund rate explodes.
+- **Refund of a sale from an earlier month**: counts in the month it goes out (Shopify files it that way); say so, otherwise the month looks worse than it is.
+- **Ads invoiced the following month** (billing threshold, monthly invoice): read the month's spend in the ads manager, not on the invoice.
+- **Open dispute** at month end: contested amount + fees counted as lost until the win is paid out.
+- **Reserve or holdback** by the provider: not a loss but blocked cash; a cash-flow line, not P&L.
+- **Orders not yet shipped**: supplier cost paid or due this month, counted; a supplier paid the following month is still a cost of the month of the sale.
+- **Parcel over 150 €** (large bundle, upsell): standard duties and VAT, IOSS impossible (`economie-unitaire.md` §9).
+- **Month straddling ACRE**: column "si ACRE accordée" (if ACRE is granted) only for months before its end; never counted as secured.
+- **Currency**: supplier or apps paid in dollars: bank conversion fees, read on the statement.
+- **Month without sales**: P&L anyway (subscriptions, test ads, CFE); write the PERD (loses) result, remind of the 0 € URSSAF declaration.
+- **Starting figures** (all ESTIMÉ or HYPOTHÈSE, dated in `regles-datees.md`): CPM 7 to 15 €, link CTR 0.8 to 1.5%, session share 60 to 85%, conversion 0.5 to 2.5%, returns provision 5%, PayPal share 20%, dispute 15 €; replace each with the real one from 50 clicks or 30 orders, with the date of replacement.
 
-## 6. Quelle référence charger selon la question (SKILL.md §5 étape 3)
-3. Charger la référence de la question :
-   - marge, CM1 à CM3, CPA maximal et plausible, ROAS d'équilibre, cible et à -20 %, upsell, test fiable : `references/economie-unitaire.md` ;
-   - P&L, tableau de la semaine, entonnoir, où lire les chiffres, date limite d'une fête : `references/pnl-tableau-de-bord.md` ;
-   - cash, réserve, PayPal, plan de crise : `references/tresorerie.md` ;
-   - statut et fiscal : France (micro, cotisations, ACRE, CFE, compte dédié, TVA, OSS, IOSS) `references/statut-fiscal-fr.md` §1 à §8 ; tout autre pays, ouvrir à l'étranger, mécanismes de taxe (GST, sales tax, TVA britannique) même fichier §9 à §12 ;
-   - responsabilité, colis perdu, rétractation, retours, GPSR, assurance, textile, frais à la porte, boutique clone, accessibilité : `references/legal-vente-fr.md` (France §1 à §7, autres marchés §8) ;
-   - catégorie de produit à régime propre (cosmétique, électrique, piles, jouet, animal, bougie, contact alimentaire, mode, bijoux, bébé, sport, auto, jardin, abonnement) : `references/reglementation-par-type.md` (UE §1 à §9, autres marchés §10, niches §11) ;
-   - plafond, marché, fournisseur ou statut non écrits : `references/parametres-projet.md` ;
-   - choisir ou ordonner les marchés : `references/marche-pays.md` ; fiche d'un marché (États-Unis, Canada, Royaume-Uni, Australie, Nouvelle-Zélande, UE et ses grands pays, Suisse, Golfe, Amérique latine) et niches par marché : `references/marches-monde.md` ; outil payant : `references/outils-couts.md`.
+## 6. Which reference to load for the question (SKILL.md §5 step 3)
+3. Load the reference for the question:
+   - margin, CM1 to CM3, maximum and plausible CPA, break-even, target and -20% ROAS, upsell, reliable test: `references/economie-unitaire.md`;
+   - P&L, weekly dashboard, funnel, where to read figures, order deadline of a holiday: `references/pnl-tableau-de-bord.md`;
+   - cash, reserve, PayPal, crisis plan: `references/tresorerie.md`;
+   - legal status and tax: France (micro, contributions, ACRE, CFE, dedicated account, VAT, OSS, IOSS) `references/statut-fiscal-fr.md` §1 to §8; any other country, opening abroad, tax mechanisms (GST, sales tax, British VAT) same file §9 to §12;
+   - liability, lost parcel, withdrawal, returns, GPSR, insurance, textile, fees at the door, cloned store, accessibility: `references/legal-vente-fr.md` (France §1 to §7, other markets §8);
+   - product category with its own regime (cosmetic, electrical, batteries, toy, animal, candle, food contact, fashion, jewellery, baby, sport, car, garden, subscription): `references/reglementation-par-type.md` (EU §1 to §9, other markets §10, niches §11);
+   - cap, market, supplier or status not written: `references/parametres-projet.md`;
+   - choosing or ordering markets: `references/marche-pays.md`; sheet of a market (United States, Canada, United Kingdom, Australia, New Zealand, EU and its large countries, Switzerland, Gulf, Latin America) and niches by market: `references/marches-monde.md`; paid tool: `references/outils-couts.md`.
 
-## 7. Échéances courtes avant la première vente (SKILL.md §6)
-- Échéances courtes à ne pas rater, selon le statut et le pays LUS dans le projet : micro française : ACRE (60 jours), CFE, compte dédié (`references/statut-fiscal-fr.md` §8) ; LLC américaine : EIN, permis de sales tax par État de nexus, formulaire 5472 annuel si l'associé est étranger, rapport annuel de l'État (§11 bis) ; Ltd britannique ou vendeur étranger au Royaume-Uni : TVA britannique, EORI ; autre pays : fiche de `references/marches-monde.md` et §10 à §12 du statut.
+## 7. Short deadlines before the first sale (SKILL.md §6)
+- Short deadlines not to miss, depending on the status and country READ in the project: French micro: ACRE (60 days), CFE, dedicated account (`references/statut-fiscal-fr.md` §8); American LLC: EIN, sales tax permit per nexus state, annual form 5472 if the member is foreign, state annual report (§11 bis); British Ltd or foreign seller in the UK: British VAT, EORI; other country: sheet in `references/marches-monde.md` and §10 to §12 of the status file.
 
-## 8. Contrôle avant de rendre, texte complet (SKILL.md §9) et passages abrégés de SKILL.md §0, §3 et §6
-- Bloc de routage en puces de 25 mots au plus ; un seul verdict, une phrase de 40 mots au plus, au mot de son type (deux mots pour un calcul) ; blocages recoupés ce jour.
-- Aucune ligne, phrase ou montant repris d'`exemples/` ; chaque prix et plafond cite sa ligne datée de DECISIONS.md ; plafond HT ou TTC dit, ou chiffré aux deux lectures.
-- Chaque chiffre étiqueté, chaque règle datée ; aucun chiffre de formateur présenté comme une règle ; tout test dit son écart détectable.
-- Calculs sortis d'un script, entrée jointe ou citée ; aucun prévisionnel sans CPA plausible (part de session comprise) ni, tant qu'elle est ouverte, sans ligne « TVA du flux : à trancher » et colonne pire cas ; une décision et son seuil en fin de livrable.
-- Aucune pratique de `references/pratiques-refusees.md`, même « pour tester ».
-- Relu comme un débutant (chaque geste exécutable dans l'ordre : `references/mode-business.md` §4) et comme un ancien (cas limites : §5 du même fichier).
-5. DECISIONS.md de CE projet nomme un produit ou un chantier prioritaire : tout autre chantier (deuxième produit, Google Ads, refonte du logo, outil payant, fidélité) est signalé comme dispersion et attend l'accord du propriétaire. Rien de nommé (boutique neuve, autre client) : rien à signaler.
-6. Plafond de ROAS du propriétaire hors d'atteinte (`references/economie-unitaire.md` §4) : le dire en tête, avec le prix qui le tiendrait, deux choix écrits (relever le plafond, ou changer de produit ou de coût), et le verdict au plafond par défaut à côté (« REFUSÉ par le plafond seul » quand seul le plafond refuse).
-7. **Paramètres** (marché, devise, langue, statut, origine du fournisseur, plafonds) : lus dans les fichiers de la boutique ; rien d'écrit = question ou options côte à côte, jamais un pays ou un statut supposé (`references/parametres-projet.md` §0 et §3) ; jamais repris d'un autre projet ni d'un exemple. Le marché visé change tout (taxes, légal, paiement, port) : `references/marches-monde.md`.
-- Voisins hors pack : design-horizon (skill optionnel, si installé : https://github.com/horizonchapter/design-horizon) (dessin d'interface), publication-check (skill optionnel, si installé : https://github.com/horizonchapter/publication-check) (avant toute mise en ligne), skill optionnel copywriting-kit, si installé (textes longs), brand et design (fabrication du logo, skills optionnels), seo-audit (SEO du site).
-- Revue des skills (phase 2) : 10 commandes ou 200 € de pub dépensés, chiffres lus sur Shopify.
-- Une fête dans les 6 semaines : date limite calculée (`references/pnl-tableau-de-bord.md` §5) ; moins de 7 jours entre l'ouverture et cette date = pas de plan payé pour cette fête.
-5. Écrire `PNL-AAAA-MM.md` ou `TABLEAU-DE-BORD-AAAA-Sxx.md` dans `strategie/` ; forme seulement : `exemples/PNL-exemple-fictif-lampe-2027-01.md`, ses chiffres et ses phrases jamais repris. Un prévisionnel le dit dans son titre.
-6. Fiscal ouvert jamais tranché ; plafond HT ou TTC chiffré aux deux lectures ; fin = une décision, son seuil, deux sensibilités (`references/mode-business.md` §3).
-La tête d'un opérateur qui a déjà perdu et gagné de l'argent : il place la demande dans le business, appelle le bon skill, impose les règles communes et traite lui-même le business et le légal.
-4. Boutique pas encore ouverte : ce qui bloque l'ouverture passe en premier, recoupé ce jour avec sa source (chemins, méthode et ligne datée dans STATE.md : `references/mode-business.md` §1 ; liste : `references/legal-vente-fr.md` §7).
-| business hors boutique : prospection, démarcher des clients, offre de services, agence, freelance, devis, facture de prestation, closing, produit digital | `references/business-hors-boutique.md`, chargé par la base (exécutants possibles : un agent de recherche de prospects, un agent de rédaction, un agent de démo, un agent d'automatisation) ; « on lance ce business ? » : decision-business (skill optionnel, si installé : decision-business (not published)) |
-| trouver, noter, valider un produit, niche, veille des boutiques qui montent, fournisseur, agent, devis, échantillon, saison, produit réglementé ? | ecom-recherche-produit (régime du type : `references/reglementation-par-type.md`) |
-Glossaire du métier (plus de 160 termes) : `references/glossaire.md`. Un mot technique dit au propriétaire pour la première fois dans une réponse est suivi de sa définition courte entre parenthèses.
-3. Charger la référence de la question :
-Règle propre à la base (hors contrat de lecture, à y inscrire par le mainteneur du pack) : elle écrit aussi UNE ligne datée de recoupement dans STATE.md du projet (`references/mode-business.md` §1).
-- Deux skills nécessaires : l'amont d'abord (produit, cible, offre, marque, page, Google, pubs, rétention), et chacun lit le fichier du précédent.
+## 8. Check before delivering, full text (SKILL.md §9) and shortened passages of SKILL.md §0, §3 and §6
+- Routing block in bullets of at most 25 words; a single verdict, one sentence of at most 40 words, in the word of its type (two words for a calculation); blockers cross-checked today.
+- No line, sentence or amount taken from `exemples/`; each price and cap cites its dated line of DECISIONS.md; cap stated HT or TTC, or quantified under both readings.
+- Each figure labelled, each rule dated; no trainer's figure presented as a rule; every test states its detectable difference.
+- Calculations come from a script, input attached or cited; no forecast without a plausible CPA (session share included) nor, while it is open, without the line "TVA du flux : à trancher" and a worst-case column; one decision and its threshold at the end of the deliverable.
+- No practice of `references/pratiques-refusees.md`, even "to test".
+- Proofread as a beginner (each action executable in order: `references/mode-business.md` §4) and as a veteran (edge cases: §5 of the same file).
+5. DECISIONS.md of THIS project names a priority product or project: any other project (second product, Google Ads, logo redesign, paid tool, loyalty) is flagged as dispersion and waits for the owner's approval. Nothing named (new store, other client): nothing to flag.
+6. Owner's ROAS cap unreachable (`references/economie-unitaire.md` §4): say it at the top, with the price that would hold it, two written choices (raise the cap, or change product or cost), and the verdict at the default cap beside it ("REFUSÉ par le plafond seul" (refused by the cap alone) when only the cap refuses).
+7. **Parameters** (market, currency, language, status, supplier origin, caps): read in the store's files; nothing written = question or options side by side, never an assumed country or status (`references/parametres-projet.md` §0 and §3); never taken from another project or an example. The target market changes everything (taxes, law, payment, shipping): `references/marches-monde.md`.
+- Neighbors outside the pack: design-horizon (optional skill, if installed: https://github.com/horizonchapter/design-horizon) (interface drawing), publication-check (optional skill, if installed: https://github.com/horizonchapter/publication-check) (before any publication), optional skill copywriting-kit, if installed (long texts), brand and design (logo making, optional skills), seo-audit (site SEO).
+- Skills review (phase 2): 10 orders or 200 € of ads spent, figures read on Shopify.
+- A holiday within 6 weeks: order deadline calculated (`references/pnl-tableau-de-bord.md` §5); fewer than 7 days between opening and that date = no paid plan for that holiday.
+5. Write `PNL-AAAA-MM.md` or `TABLEAU-DE-BORD-AAAA-Sxx.md` in `strategie/`; format only: `exemples/PNL-exemple-fictif-lampe-2027-01.md`, its figures and sentences never reused. A forecast says so in its title.
+6. Open tax point never decided; HT or TTC cap quantified under both readings; end = one decision, its threshold, two sensitivities (`references/mode-business.md` §3).
+The mind of an operator who has already lost and made money: the operator places the request in the business, calls the right skill, imposes the common rules and handles business and legal matters personally.
+4. Store not yet open: what blocks the opening comes first, cross-checked today with its source (paths, method and dated line in STATE.md: `references/mode-business.md` §1; list: `references/legal-vente-fr.md` §7).
+| business outside the store ("business hors boutique"): prospecting, approaching clients, service offer, agency, freelance, quote, service invoice, closing, digital product | `references/business-hors-boutique.md`, loaded by the base (possible executors: a prospect research agent, a writing agent, a demo agent, an automation agent); "on lance ce business ?" (do we launch this business?): decision-business (optional skill, if installed: decision-business (not published)) |
+| find, note, validate a product, niche, watch of rising stores, supplier, agent, quote, sample, season, regulated product? | ecom-recherche-produit (regime of the type: `references/reglementation-par-type.md`) |
+Glossary of the trade (more than 160 terms): `references/glossaire.md`. A technical word said to the owner for the first time in an answer is followed by its short definition in brackets.
+3. Load the reference for the question:
+Rule of the base itself (outside the read contract, to be added to it by the pack maintainer): it also writes ONE dated cross-check line in the project's STATE.md (`references/mode-business.md` §1).
+- Two skills needed: upstream first (product, target, offer, brand, page, Google, ads, retention), and each reads the previous one's file.

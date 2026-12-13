@@ -1,86 +1,86 @@
-# Usure créative et innovation (0.16.0, 2026-11-28)
+# Creative fatigue and innovation (0.16.0, 2026-11-28)
 
-Sources : recherche HOOKS-FORMATS-TENDANCES du chantier de développement du pack (jonloomer.com 19/08/2025 maj 15/12/2025 ; precis.com 19/07/2026 ; runneth.com ; ads.tiktok.com juin 2025), repères de praticiens (chiffres ESTIMÉ), posts X d'octobre 2026 ; recherches E et F du chantier de développement du pack (28/11/2026) pour les §7 et §8.
+Sources: HOOKS-FORMATS-TENDANCES research of the pack's development project (jonloomer.com 19/08/2025 updated 15/12/2025; precis.com 19/07/2026; runneth.com; ads.tiktok.com June 2025), practitioners' benchmarks (figures ESTIMÉ), X posts of October 2026; research E and F of the pack's development project (28/11/2026) for §7 and §8.
 
-## 1. Ce qui a changé : la créa fait le ciblage (Meta)
-- Andromeda choisit quelles pubs sont candidates pour une personne avant le classement final (VÉRIFIÉ (source secondaire : jonloomer.com, citant les blogs Meta de déc. 2024 et mars 2025, 28/11/2026)).
-- Meta présente la diversité des créas comme le meilleur levier pour trouver les audiences (VÉRIFIÉ (source secondaire : jonloomer.com citant le blog Meta d'avril 2025, 28/11/2026)).
-- « Différent » = autre angle, autre personne, autre format ; changer un titre ou une couleur ne compte pas (VÉRIFIÉ (source secondaire : jonloomer.com et precis.com, 28/11/2026)).
-- Des pubs trop proches seraient regroupées et partageraient leur diffusion (VÉRIFIÉ (source secondaire : precis.com, 28/11/2026)). Le seuil de « 60 % de similarité » qui circule : HYPOTHÈSE, aucune source Meta.
-- Conséquence (ESTIMÉ) : changer le hook reste utile pour APPRENDRE, mais ne remplace pas de nouveaux concepts pour TROUVER.
+## 1. What changed: the creative does the targeting (Meta)
+- Andromeda chooses which ads are candidates for a person before the final ranking (VÉRIFIÉ (secondary source: jonloomer.com, quoting Meta's blogs of Dec. 2024 and March 2025, 28/11/2026)).
+- Meta presents creative diversity as the best lever to find audiences (VÉRIFIÉ (secondary source: jonloomer.com quoting Meta's blog of April 2025, 28/11/2026)).
+- "Different" = another angle, another person, another format; changing a headline or a colour does not count (VÉRIFIÉ (secondary source: jonloomer.com and precis.com, 28/11/2026)).
+- Ads that are too close would be grouped together and would share their delivery (VÉRIFIÉ (secondary source: precis.com, 28/11/2026)). The "60% similarity" threshold in circulation: HYPOTHÈSE, no Meta source.
+- Consequence (ESTIMÉ): changing the hook remains useful to LEARN, but does not replace new concepts to FIND.
 
-## 2. Signes qu'une créa, un hook ou un angle s'use
-| Signe | Où le voir | Ce qu'il veut dire | Statut |
+## 2. Signs that a creative, hook or angle is wearing out
+| Sign | Where to see it | What it means | Status |
 |---|---|---|---|
-| Diffusion qui baisse, peu de nouveaux utilisateurs par jour | TikTok Ads Manager | ajouter des créas neuves dans le groupe existant | VÉRIFIÉ ads.tiktok.com, juin 2025 |
-| Étiquette « Creative limited » puis « Creative fatigue » | colonne Diffusion de Meta | créa usée pour cette audience | VÉRIFIÉ (source secondaire : blogs, 28/11/2026) ; webhook `creative_fatigue` vu en résultat de recherche, page non ouverte |
-| Taux de clic en baisse plusieurs jours de suite (10 à 25 % d'une semaine à l'autre) | Ads Manager, fenêtre 7 à 10 jours | premier signal, avant le coût | VÉRIFIÉ (source secondaire : blogs, 28/11/2026), seuils variables |
-| Fréquence qui monte pendant que les résultats baissent | Ads Manager | audience saturée ; seuil de 2,5 à 3 cité sans source Meta : lecture relative, 7 jours contre 30 (`media-buying.md` §6) | HYPOTHÈSE sur le seuil |
-| CPM qui monte, CTR qui stagne | Ads Manager | pub moins favorisée | VÉRIFIÉ (source secondaire : blogs, 28/11/2026) |
-| Hook rate en baisse sur la même vidéo | Ads Manager | l'ouverture est vue et revue | ESTIMÉ |
-| « Encore cette pub », « déjà vu » en commentaires | sous la pub | angle saturé | ESTIMÉ |
-| La même forme chez 3 concurrents ou plus à la même date ; copies quasi mot pour mot | Bibliothèque Meta, TikTok | sortir du code de la niche | ESTIMÉ |
-| Un format viral repris par des coachs pour d'autres niches | TikTok (exemple réel du 28/11 : une pub d'accessoire reprise dans une vidéo de coach) | la forme circule et va s'user | HYPOTHÈSE sur la vitesse |
-| Un concurrent coupe un angle après l'avoir poussé | Bibliothèque Meta | angle peut-être mort (ou coupé pour une autre raison) | ESTIMÉ (annoncé par un praticien) |
-Contrepoint : une analyse System1 trouve peu de preuves d'usure réelle (VÉRIFIÉ (source secondaire : résultat de recherche, 28/11/2026), page non ouverte. Règle : juger sur SA courbe (7 jours contre 30 jours), pas sur un seuil universel.
+| Delivery dropping, few new users per day | TikTok Ads Manager | add new creatives to the existing ad group | VÉRIFIÉ ads.tiktok.com, June 2025 |
+| "Creative limited" then "Creative fatigue" label | Meta Delivery column | creative worn out for this audience | VÉRIFIÉ (secondary source: blogs, 28/11/2026); `creative_fatigue` webhook seen in a search result, page not opened |
+| Click-through rate falling several days in a row (10 to 25% week over week) | Ads Manager, 7 to 10 day window | first signal, before cost | VÉRIFIÉ (secondary source: blogs, 28/11/2026), variable thresholds |
+| Frequency rising while results fall | Ads Manager | saturated audience; threshold of 2.5 to 3 cited with no Meta source: relative reading, 7 days against 30 (`media-buying.md` §6) | HYPOTHÈSE on the threshold |
+| CPM rising, CTR stagnating | Ads Manager | ad less favoured | VÉRIFIÉ (secondary source: blogs, 28/11/2026) |
+| Hook rate falling on the same video | Ads Manager | the opening has been seen over and over | ESTIMÉ |
+| "This ad again", "already seen" in comments | under the ad | saturated angle | ESTIMÉ |
+| The same format at 3 competitors or more at the same date; near word-for-word copies | Meta Library, TikTok | break out of the niche's code | ESTIMÉ |
+| A viral format reused by coaches for other niches | TikTok (real example of 28/11: an accessory ad reused in a coach's video) | the format is circulating and will wear out | HYPOTHÈSE on the speed |
+| A competitor cuts an angle after pushing it | Meta Library | angle maybe dead (or cut for another reason) | ESTIMÉ (stated by a practitioner) |
+Counterpoint: a System1 analysis finds little evidence of real fatigue (VÉRIFIÉ (secondary source: search result, 28/11/2026), page not opened. Rule: judge on ITS OWN curve (7 days against 30 days), not on a universal threshold.
 
-## 3. Cycle de vie d'une créa (ESTIMÉ, durées indicatives)
-1. Jours 1 à 3 : apprentissage, on ne juge pas, sauf hook rate très bas.
-2. Jours 3 à 10 : montée.
-3. Pic et plateau : la gagnante prend une grosse part du budget (les gagnantes prennent environ 55 % des dépenses, VÉRIFIÉ (source secondaire : runneth.com, relevé par la recherche du chantier le 28/11/2026)).
-4. Déclin : 2 à 3 semaines sous Andromeda contre plus de 6 avant, ESTIMÉ (annoncé par des agences, non prouvé) ; renouvellement proposé toutes les 2 semaines (precis.com, 19/07/2026).
-5. Recyclage : reciblage, ou retour plus tard avec une autre ouverture.
+## 3. Life cycle of a creative (ESTIMÉ, indicative durations)
+1. Days 1 to 3: learning, do not judge, unless the hook rate is very low.
+2. Days 3 to 10: ramp-up.
+3. Peak and plateau: the winner takes a large share of the budget (winners take about 55% of spend, VÉRIFIÉ (secondary source: runneth.com, recorded by the project's research on 28/11/2026)).
+4. Decline: 2 to 3 weeks under Andromeda against more than 6 before, ESTIMÉ (stated by agencies, not proven); renewal proposed every 2 weeks (precis.com, 19/07/2026).
+5. Recycling: retargeting, or coming back later with another opening.
 
-## 4. Échelle d'innovation (monter d'un niveau quand le précédent plafonne)
-| Niveau | On change | Coût | Quand |
+## 4. Innovation ladder (go up one level when the previous one plateaus)
+| Level | What changes | Cost | When |
 |---|---|---|---|
-| 1. Variation d'accroche | les 3 premières secondes | très faible | le corps retient, l'ouverture faiblit |
-| 2. Nouvelle personne, nouvelle voix | qui porte, qui parle, âge, groupe, visage inattendu | faible | toucher un autre avatar, casser le motif |
-| 3. Nouveau format, même angle | UGC, démo, sketch, déballage, dessin animé | moyen | l'angle marche, le format plafonne |
-| 4. Nouvel angle | le désir ou la peur | moyen | l'angle s'use dans la niche |
-| 5. Nouveau concept | tout, souvent emprunté à une autre niche | élevé | tout est saturé |
-Règles (ESTIMÉ) : changer UNE chose pour apprendre ; réserver une part du budget aux niveaux 3 à 5. Deux répartitions, sur deux axes différents, qui s'appliquent ensemble à partir d'environ 10 concepts (ou sur un trimestre) : (a) un praticien conseille environ 50 % d'itération (niveaux 1 et 2 de cette échelle) et 50 % d'idées neuves (niveaux 3 à 5) (ESTIMÉ (annoncé par un praticien, 18/11/2026)) ; (b) le portefeuille 70 / 20 / 10 classe les FORMATS (échelle, volatil, gros pari), en HYPOTHÈSE. Sous 10 concepts : au moins 1 itération, au moins 1 idée neuve, au moins 1 format volatil, 0 ou 1 gros pari.
-Mélanges qui créent du neuf (ESTIMÉ) : réaction + démonstration ; avant / après + déballage ; POV + réponse à un commentaire ; texte seul en ouverture + UGC derrière ; idée ratée + même cadre toutes les variantes.
+| 1. Hook variation | the first 3 seconds | very low | the body holds, the opening weakens |
+| 2. New person, new voice | who carries, who speaks, age, group, unexpected face | low | reach another avatar, break the pattern |
+| 3. New format, same angle | UGC, demo, skit, unboxing, cartoon | medium | the angle works, the format plateaus |
+| 4. New angle | the desire or the fear | medium | the angle is wearing out in the niche |
+| 5. New concept | everything, often borrowed from another niche | high | everything is saturated |
+Rules (ESTIMÉ): change ONE thing to learn; reserve part of the budget for levels 3 to 5. Two splits, on two different axes, which apply together from about 10 concepts (or over a quarter): (a) a practitioner advises about 50% iteration (levels 1 and 2 of this ladder) and 50% new ideas (levels 3 to 5) (ESTIMÉ (stated by a practitioner, 18/11/2026)); (b) the 70 / 20 / 10 portfolio ranks FORMATS (scale, volatile, big bet), as HYPOTHÈSE. Under 10 concepts: at least 1 iteration, at least 1 new idea, at least 1 volatile format, 0 or 1 big bet.
+Mixes that create something new (ESTIMÉ): reaction + demonstration; before / after + unboxing; POV + reply to a comment; text only as opening + UGC behind; failed idea + same framing for all variants.
 
-## 5. Où taper ensuite (méthode de l'expert)
-**Ordre unique de remplacement** (ce fichier en est le propriétaire ; hooks.md et les autres skills e-commerce y renvoient) : garder l'angle et changer dans cet ordre, en montant d'un cran seulement quand le précédent plafonne : 1. l'ouverture (autre famille de hooks.md) ; 2. le porteur (personne, voix, visage, groupe) ; 3. le format ; 4. le point de vue émotionnel ou le moment d'usage, puis l'angle ; 5. le concept entier. C'est l'échelle du §4 (ESTIMÉ).
-Méthode pour trouver quoi mettre à chaque cran :
-1. Relever ce que fait TOUTE la niche : visage, âge, décor, ton, format, texte en haut. Écrire « l'angle mort » (ce que personne ne fait).
-2. Chercher des pubs qui durent sur la même CIBLE dans d'autres niches, et reprendre le mécanisme (jamais le script, les images, la musique ou le montage).
-3. Lire les commentaires des pubs virales concurrentes, pas leurs pubs : on y trouve le public que personne ne cible et ses mots.
-4. Changer de porteur de l'émotion (celui qui offre, le spectateur, le proche) ou de moment d'usage (autre occasion, autre saison).
-5. Être tôt, pas premier : tester une forme quand elle a 2 à 3 preuves, l'abandonner quand toute la niche l'a (ESTIMÉ).
+## 5. Where to hit next (the expert's method)
+**Single replacement order** (this file owns it; hooks.md and the other e-commerce skills refer to it): keep the angle and change in this order, going up a step only when the previous one plateaus: 1. the opening (another family from hooks.md); 2. the carrier (person, voice, face, group); 3. the format; 4. the emotional point of view or the moment of use, then the angle; 5. the whole concept. This is the ladder of §4 (ESTIMÉ).
+Method to find what to put at each step:
+1. Record what the WHOLE niche does: face, age, setting, tone, format, text at the top. Write "the blind spot" (what nobody does).
+2. Look for long-running ads on the same TARGET in other niches, and reuse the mechanism (never the script, images, music or editing).
+3. Read the comments of competitors' viral ads, not their ads: that is where you find the audience nobody targets and its words.
+4. Change the carrier of the emotion (the giver, the viewer, the loved one) or the moment of use (another occasion, another season).
+5. Be early, not first: test a format when it has 2 to 3 proofs, drop it when the whole niche has it (ESTIMÉ).
 
-## 5 bis. Lire un concurrent dans la Bibliothèque publicitaire (veille, ESTIMÉ : avis d'un auteur qui démontre un outil de veille, mai 2025)
-- Toutes ses pubs restent actives : il tourne en CBO ou Advantage+ et la survie d'une pub ne prouve rien ; regarder plutôt les créas relancées plusieurs fois ET dupliquées. S'il coupe ses pubs, celles qui restent sont celles qui rapportent.
-- Plus de 95 % de vidéos chez un concurrent qui monte : tester en vidéo d'abord.
-- Noter vers quelle page vont ses pubs (fiche, accueil, pages par profil ou par âge) avant de choisir la nôtre (`media-buying.md` §5 bis).
-- Plusieurs fiches pour un même produit, ou produit ajouté longtemps avant ses pubs actuelles : offres et pages testées, temps qu'il a mis à trouver ; noter aussi les angles et offres abandonnés.
-- Hors Union européenne, la portée n'est pas publiée ; pour la France, la Bibliothèque suffit. Un outil de veille payant n'est jamais un prérequis (achat = accord du propriétaire).
-- Vocabulaire : chercher le mot-clé dans les textes des pubs et des sites de boutiques VOISINES (même cible, autre produit), pas seulement chez les concurrents directs ; reprendre le mot, jamais la pub.
+## 5 bis. Reading a competitor in the Ad Library (monitoring, ESTIMÉ: opinion of an author who demonstrates a monitoring tool, May 2025)
+- All their ads stay active: they run CBO or Advantage+ and an ad's survival proves nothing; look instead at creatives relaunched several times AND duplicated. If they cut their ads, those that remain are the ones that earn.
+- More than 95% video at a rising competitor: test video first.
+- Note which page their ads go to (product page, home page, pages by profile or age) before choosing ours (`media-buying.md` §5 bis).
+- Several product pages for the same product, or a product added long before its current ads: tested offers and pages, time it took them to find; also note abandoned angles and offers.
+- Outside the European Union, reach is not published; for France, the Library is enough. A paid monitoring tool is never a prerequisite (purchase = owner's agreement).
+- Vocabulary: search for the keyword in the texts of ads and sites of NEIGHBOURING stores (same target, other product), not only direct competitors; reuse the word, never the ad.
 
-## 6. Repérer une forme qui monte (gratuit)
-1. TikTok Creative Center : meilleures pubs, mots-clés, sons, tendances ; regarder la courbe, pas le volume.
-2. Bibliothèque Meta : une forme qui apparaît chez 3 annonceurs de secteurs différents en 2 à 3 semaines et qui reste active monte (ESTIMÉ). Pour les pubs diffusées en UE, la Bibliothèque montre toutes les pubs avec leurs dates et des données de diffusion (règlement DSA ; VÉRIFIÉ (source secondaire : annonce Meta d'août 2023, about.fb.com, relevée en résultat de recherche par l'avis contradictoire, 28/11/2026) ; détails par âge et pays décrits par des sources secondaires) : relever la portée estimée et sa date, plus parlante que la seule durée.
-3. Organique : une vidéo qui fait beaucoup plus de vues que le compte n'a d'abonnés annonce souvent une forme qui passera en pub (ESTIMÉ).
-4. Commentaires : le langage de la communauté donne les mots des prochaines accroches (TikTok Next 2026, 14/01/2026, VÉRIFIÉ).
+## 6. Spotting a rising format (free)
+1. TikTok Creative Center: top ads, keywords, sounds, trends; look at the curve, not the volume.
+2. Meta Library: a format that appears at 3 advertisers in different sectors within 2 to 3 weeks and stays active is rising (ESTIMÉ). For ads shown in the EU, the Library shows all ads with their dates and delivery data (DSA regulation; VÉRIFIÉ (secondary source: Meta announcement of August 2023, about.fb.com, noted in a search result by the dissenting review, 28/11/2026); details by age and country described by secondary sources): record the estimated reach and its date, more telling than duration alone.
+3. Organic: a video that gets far more views than the account has followers often announces a format that will work as an ad (ESTIMÉ).
+4. Comments: the community's language gives the words of the next hooks (TikTok Next 2026, 14/01/2026, VÉRIFIÉ).
 
-## 7. Itérer une gagnante
-- **Avant d'itérer, vérifier que c'est une gagnante** (`media-buying.md` §7) : un bon ROAS sur 5 à 20 € de dépense est un faux gagnant ; on lui donne de la dépense ou on attend.
-- **Ordre des variables** : 1. l'ouverture (nouvelles accroches sur le même corps) ; 2. le visage à l'écran (même profil d'avatar, autre personne : la plateforme la voit comme une créa neuve alors que le message ne change pas, ce qui relance souvent une créa usée) ; 3. l'appel à l'action ; **le corps reste intact au début, c'est lui qui a fait gagner**. ESTIMÉ (annoncé par un praticien, lives d'octobre 2026). C'est l'échelle du §4, niveaux 1 et 2.
-- **Par format** : statique = changer le titre ; UGC = l'ouverture ; vidéo longue explicative = l'ouverture, les plans de coupe, le porteur ; pub « native » portée par son texte = le visuel d'abord, le texte en dernier (c'est le texte qui vend). Changer de format (explicatif vers dessin animé) n'est plus une itération : c'est un concept, testé dans un batch de concepts. ESTIMÉ (un praticien).
-- **Lot d'itération type** sur les 3 angles les plus solides : 4 variantes d'ouverture, 3 de visage ou de composition, 3 de preuve ; une seule variable majeure par créa, avec la créa source, ce qui est gardé, ce qui change et l'hypothèse écrits (règle du skill).
-- **Après une vingtaine d'itérations d'une même gagnante** : garder l'élément le plus fort et changer tout le reste (nouveau concept). ESTIMÉ (guide d'opérateur).
-- En parallèle, garder la capacité d'injecter un NOUVEL angle chaque semaine : l'itération seule finit par s'user.
+## 7. Iterating a winner
+- **Before iterating, check that it is a winner** (`media-buying.md` §7): a good ROAS on €5 to €20 of spend is a false winner; give it spend or wait.
+- **Order of variables**: 1. the opening (new hooks on the same body); 2. the face on screen (same avatar profile, another person: the platform sees it as a new creative while the message does not change, which often revives a worn creative); 3. the call to action; **the body stays intact at first, it is what made it win**. ESTIMÉ (stated by a practitioner, lives of October 2026). This is the ladder of §4, levels 1 and 2.
+- **By format**: static = change the headline; UGC = the opening; long explainer video = the opening, the cutaways, the carrier; "native" ad carried by its text = the visual first, the text last (the text is what sells). Changing format (explainer to cartoon) is no longer an iteration: it is a concept, tested in a concept batch. ESTIMÉ (a practitioner).
+- **Typical iteration batch** on the 3 strongest angles: 4 opening variants, 3 of face or composition, 3 of proof; a single major variable per creative, with the source creative, what is kept, what changes and the hypothesis written down (skill rule).
+- **After about twenty iterations of the same winner**: keep the strongest element and change everything else (new concept). ESTIMÉ (operator guide).
+- In parallel, keep the ability to inject a NEW angle every week: iteration alone eventually wears out.
 
-## 8. Ne pas couper le milieu de gamme
-Au palier Micro de Motion (moins de 10 k$ par mois), environ la moitié des créas sont coupées avant 28 jours, les créas « milieu de gamme » (28 jours ou plus de dépense sans être gagnantes) portent 45,6 % de la dépense et les gagnantes 23 %. VÉRIFIÉ (Motion Creative Benchmarks 2026, annexe de données du rapport, copie du chantier relue par le rédacteur le 28/11/2026). Règle : une pub qui tient son CPA 28 jours sans exploser se garde ; un petit compte vit d'abord de pubs correctes et durables. Ces données décrivent des comptes bien plus gros qu'un compte à 150 € : ordre de grandeur seulement (HYPOTHÈSE de prudence).
+## 8. Do not cut the mid-range
+At Motion's Micro tier (under $10k per month), about half the creatives are cut before 28 days, "mid-range" creatives (28 days or more of spend without being winners) carry 45.6% of spend and winners 23%. VÉRIFIÉ (Motion Creative Benchmarks 2026, data appendix of the report, project copy re-read by the writer on 28/11/2026). Rule: an ad that holds its CPA for 28 days without exploding is kept; a small account lives first on decent, durable ads. These data describe accounts far bigger than a €150 account: order of magnitude only (HYPOTHÈSE of caution).
 
-## 9. Feuille de route des créas par palier, et test « produit compatible statiques »
-Idée reprise du guide d'opérateur et de ses vidéos, réécrite en version LÉGALE (le guide lance en traduisant les pubs des concurrents et monte des vidéos récupérées : refusé, `expert-ecom/references/pratiques-refusees.md` §3). Paliers de CA : ESTIMÉ (annoncés par l'auteur), jamais un objectif.
-1. **Test du produit** : on ne produit pas une campagne de marque pour un produit qui ne prendra peut-être pas. On re-tourne, avec le produit reçu, des CONCEPTS déjà prouvés sur d'autres marchés (structure, angle, type d'ouverture, type de démonstration), relevés dans la Bibliothèque Meta (portée UE et dates). Idée gardée : vérifier la demande avant d'investir dans la création ; moyen refusé : la pub d'un autre traduite.
-2. **Première traction** : relever les concepts qui tiennent, canal par canal (pubs Meta, TikTok, organique) et dans plusieurs pays, avec un seuil plus large qu'au choix du produit (l'auteur retient dès environ 200 000 de portée UE ou 40 €/jour de dépense estimée ; ESTIMÉ, et la dépense d'une extension est elle-même une estimation : `analyse-10s.md` §4), et les classer dans `VEILLE-PUBS-<date>.md` par angle et format. On garde l'idée, jamais le fichier.
-3. **Statiques** : tester si le produit se vend en image (moins cher à produire et à décliner). Deux repères du même auteur, côte à côte : sur un lot d'environ 70 statiques, sous 3 % de rentables on met l'image de côté, de 3 à 7 % on itère ce qui marche et on démarre la vidéo, au-dessus de 7 % on double la cadence des statiques (guide) ; ne pas juger le format avant 100 à 150 statiques, 5 à 7 % = levier, 1 à 3 % = rester sur la vidéo (vidéo d'opérateur). Recoupement : Motion mesure environ 4 à 5 % de gagnantes en moyenne (VÉRIFIÉ, `tendances.md`), cohérent avec ces bornes.
-4. **Vidéo** : recombiner ouvertures, corps et appels à l'action à partir de NOS rushs (échantillon filmé, UGC sous contrat, IA étiquetée), jamais de mashup de vidéos de tiers.
-5. **UGC** : banque de plans commandée à des créateurs (`ugc-createurs.md` §2), photos comprises pour les statiques ; l'auteur ne l'achète en volume qu'à plusieurs milliers d'euros de CA par jour.
-**Version petit budget** (HYPOTHÈSE de méthode, règle du skill) : un « taux de statiques rentables » est inatteignable à 150 € (aucune statique n'atteint 5 achats). On lance 5 à 10 statiques vraiment différentes (angle, composition, preuve) et on les classe entre elles par CTR lien et CPC, au-delà de 30 clics chacune (`media-buying.md` §6) ; le résultat dit « l'image accroche ou non », jamais « le produit est compatible statiques ». La même limite vaut pour toute recette de `recettes-operateurs.md`.
+## 9. Creative roadmap by tier, and "static-compatible product" test
+Idea taken from the operator guide and its videos, rewritten in a LEGAL version (the guide launches by translating competitors' ads and edits recovered videos: refused, `expert-ecom/references/pratiques-refusees.md` §3). Revenue tiers: ESTIMÉ (stated by the author), never a target.
+1. **Product test**: you do not produce a brand campaign for a product that may not take off. Re-shoot, with the product received, CONCEPTS already proven on other markets (structure, angle, opening type, demonstration type), recorded in the Meta Library (EU reach and dates). Idea kept: check demand before investing in creation; means refused: someone else's ad translated.
+2. **First traction**: record the concepts that hold, channel by channel (Meta ads, TikTok, organic) and in several countries, with a wider threshold than for choosing the product (the author keeps from about 200,000 EU reach or €40/day of estimated spend; ESTIMÉ, and an extension's spend is itself an estimate: `analyse-10s.md` §4), and file them in `VEILLE-PUBS-<date>.md` by angle and format. You keep the idea, never the file.
+3. **Statics**: test whether the product sells as an image (cheaper to produce and vary). Two benchmarks from the same author, side by side: on a batch of about 70 statics, under 3% profitable you set images aside, from 3 to 7% you iterate what works and start video, above 7% you double the static cadence (guide); do not judge the format before 100 to 150 statics, 5 to 7% = lever, 1 to 3% = stay on video (operator video). Cross-check: Motion measures about 4 to 5% winners on average (VÉRIFIÉ, `tendances.md`), consistent with these bounds.
+4. **Video**: recombine openings, bodies and calls to action from OUR rushes (filmed sample, contracted UGC, labelled AI), never mashups of third-party videos.
+5. **UGC**: bank of shots ordered from creators (`ugc-createurs.md` §2), photos included for statics; the author only buys it in volume at several thousand euros of revenue per day.
+**Small budget version** (HYPOTHÈSE of method, skill rule): a "rate of profitable statics" is unreachable at €150 (no static reaches 5 purchases). Launch 5 to 10 genuinely different statics (angle, composition, proof) and rank them against each other on link CTR and CPC, beyond 30 clicks each (`media-buying.md` §6); the result says "the image hooks or not", never "the product is static-compatible". The same limit applies to any recipe in `recettes-operateurs.md`.

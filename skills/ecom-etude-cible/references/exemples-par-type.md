@@ -1,32 +1,32 @@
-# Études de cible par type de produit : ce qu'on cherche d'abord, et pourquoi ils n'achètent pas
+# Target studies by product type: what to look for first, and why they don't buy
 
-Version 0.17.1 (documentation), rédigé le 2026-11-28. Charger pour mener une étude sur un type de produit qu'on connaît mal, ou pour diagnostiquer une boutique qui ne convertit pas. Un exemple montre un GENRE, jamais un modèle à copier. Les pages citées sont des captures de 2024-2025 lues par la recherche K (28/11/2026) : état actuel INCONNU, efficacité ESTIMÉ. Les pubs réelles lues en 2026 sont dans `exemples-marche.md` (animaux, impulsion, voiture, beauté). Le produit à visage imprimé d'une boutique d'exemple est un CONTRE-EXEMPLE (§ 3), jamais un modèle.
+Version 0.17.1 (documentation), written on 2026-11-28. Load to run a study on a poorly known product type, or to diagnose a store that does not convert. An example shows a GENRE, never a model to copy. The pages cited are 2024-2025 captures read by research K (28/11/2026): current state INCONNU, effectiveness ESTIMÉ. The real ads read in 2026 are in `exemples-marche.md` (pets, impulse, car, beauty). The printed-face product of an example store is a COUNTER-EXAMPLE (§ 3), never a model.
 
-## 1. Huit types : désir, peur, preuve, premier angle à chercher
-| Type | Exemple réel lu | Désir typique | Peur ou objection typique | Preuve qui rassure | Angle à compter en premier |
+## 1. Eight types: desire, fear, proof, first angle to look for
+| Type | Real example read | Typical desire | Typical fear or objection | Reassuring proof | Angle to count first |
 |---|---|---|---|---|---|
-| Beauté et soin | Blissy (taie en soie), Luminance (poudre), Zephta (soin capillaire) | être belle sans effort, gagner du temps | « ça va abîmer ma peau », « encore une promesse » | photos de clientes sur plusieurs types de peau ou de cheveux, ingrédient expliqué | scène du geste en une minute ; peau sensible |
-| Maison | The Pillow Home (oreiller) | mieux dormir, un objet qui dure | confort inconnu avant l'achat, retour compliqué | garantie en grand, schéma de position, housse lavable | scène du réveil douloureux ; entretien |
-| Animaux | Lunoopets (lit mural pour chat, `exemples-marche.md`) | un animal heureux | « ça va tenir ? », « mon animal va-t-il s'en servir ? » | l'animal qui adopte le produit en vidéo | scène de l'animal ; sécurité |
-| Mode et accessoires utiles | Everstride (chaussettes de compression), Armadilo (sabots), Saguaro (barefoot) | l'utilité vue en 3 secondes | taille, confort, retour | photos portées sur plusieurs personnes, guide des tailles près du sélecteur | scène de gêne résolue ; taille |
-| Gadget tech, objet nouveau | PlantWave | « qu'est-ce que c'est ? » puis usage | « ça marche vraiment ? » | démonstration, usages par contexte, prix après | scène d'usage ; norme et durée de vie |
-| Produit cher (plus de 100 €) | aucun lu : règle d'opérateur (ESTIMÉ) | une décision durable | peur de se tromper, de payer pour rien | garantie, avis vidéo, livraison datée, paiement fractionné | peur d'abord, désir ensuite |
-| Consommable qu'on rachète | ARMRA, Happy Mammoth, Waterdrop | un rituel facile, un résultat répété | « j'ai déjà tout essayé », goût, allégation | mécanisme expliqué, mode d'emploi en 3 étapes, forfaits 1, 2 et 4 | scène de rachat (`valeur=réachat`) |
-| Cadeau saisonnier | Cubforest (peluches, impulsion, `exemples-marche.md`) | offrir, faire plaisir | « ça arrivera à temps ? » | délai affiché et daté, emballage cadeau | acheteur différent de l'utilisateur ; date limite |
+| Beauty and care | Blissy (silk pillowcase), Luminance (powder), Zephta (hair care) | be beautiful effortlessly, save time | "it will damage my skin", "yet another promise" | customer photos on several skin or hair types, ingredient explained | one-minute gesture scene; sensitive skin |
+| Home | The Pillow Home (pillow) | sleep better, an object that lasts | unknown comfort before purchase, complicated return | large guarantee, position diagram, washable cover | painful waking scene; upkeep |
+| Pets | Lunoopets (wall bed for cats, `exemples-marche.md`) | a happy animal | "will it hold?", "will my animal use it?" | the animal adopting the product on video | animal scene; safety |
+| Fashion and useful accessories | Everstride (compression socks), Armadilo (clogs), Saguaro (barefoot) | usefulness seen in 3 seconds | size, comfort, return | photos worn on several people, size guide near the selector | discomfort scene solved; size |
+| Tech gadget, new object | PlantWave | "what is it?" then use | "does it really work?" | demonstration, uses by context, price after | usage scene; standard and lifespan |
+| Expensive product (over 100 €) | none read: operator rule (ESTIMÉ) | a lasting decision | fear of being wrong, of paying for nothing | guarantee, video reviews, dated delivery, instalment payment | fear first, desire second |
+| Repurchased consumable | ARMRA, Happy Mammoth, Waterdrop | an easy ritual, a repeated result | "I've tried everything already", taste, claim | mechanism explained, 3-step instructions, packs of 1, 2 and 4 | repurchase scene (`valeur=réachat`) |
+| Seasonal gift | Cubforest (plush toys, impulse, `exemples-marche.md`) | give, please | "will it arrive in time?" | displayed and dated delivery time, gift wrap | buyer different from user; deadline |
 
-Pratiques de ces pages à REFUSER (faux médecin, faux média, fausse urgence, chiffres de clients sans source, allégations de santé) : `expert-ecom/references/pratiques-refusees.md`. 7 pages sur 17 en contiennent au moins une.
+Practices from these pages to REFUSE (fake doctor, fake media, fake urgency, unsourced customer numbers, health claims): `expert-ecom/references/pratiques-refusees.md`. 7 pages out of 17 contain at least one.
 
-**Produit à régime propre** (régime et documents : `expert-ecom/references/reglementation-par-type.md`). Ce que ça change dans l'étude : cosmétique, coder à part les peurs de réaction et d'irritation et le « déjà essayé » (souvent dominants, HYPOTHÈSE à compter) ; accessoire d'animal porté, coder la taille, l'évasion et la solidité, et le gabarit cité (race, poids) ; électrique, coder panne, autonomie et durée de vie ; objet d'ambiance, coder le rendu chez soi et la comparaison de prix. Une peur qui touche à la sécurité (brûlure, rupture, réaction) se mesure à l'échantillon avant d'être un angle.
+**Product with its own regime** (regime and documents: `expert-ecom/references/reglementation-par-type.md`). What it changes in the study: cosmetic, code separately the fears of reaction and irritation and the "already tried" (often dominant, HYPOTHÈSE to count); worn pet accessory, code size, escape and sturdiness, and the measurements cited (breed, weight); electrical, code breakdown, battery life and lifespan; mood object, code how it looks at home and price comparison. A fear touching safety (burn, breakage, reaction) is measured on the sample before being an angle.
 
-## 2. Diagnostic : pourquoi ils n'achètent pas (ordre d'un ancien)
-Ne pas valider ce qui existe ; chercher le suspect, le prouver par les avis comptés, l'écrire :
-1. La **peur** n'est pas levée au bouton : objection n°1 sans preuve visible (section 5).
-2. **Mauvaise conscience** : on parle du produit à qui ignore son problème (section 7).
-3. **Marché saturé** : même promesse que cinq concurrents (stade de sophistication, section 7) ; sortir par le mécanisme ou l'angle neuf (section 14).
-4. **Mauvais avatar** : l'acheteur n'est pas l'utilisateur (cadeau, enfant, animal) et la pub parle à l'utilisateur.
-5. **Défaut BLOQUANT** non réglé (`codage.md` § 3 bis).
-6. **Prix** trouvé moins cher en 10 secondes (`ecom-recherche-produit`, porte 3).
-7. **Désir trop faible** : aucun verbatim de manque, seulement de curiosité.
+## 2. Diagnosis: why they don't buy (a veteran's order)
+Do not validate what exists; look for the suspect, prove it with counted reviews, write it:
+1. The **fear** is not lifted at the button: objection no. 1 without visible proof (section 5).
+2. **Wrong awareness**: talking about the product to someone unaware of their problem (section 7).
+3. **Saturated market**: same promise as five competitors (sophistication stage, section 7); get out via mechanism or new angle (section 14).
+4. **Wrong avatar**: the buyer is not the user (gift, child, animal) and the ad talks to the user.
+5. **BLOQUANT flaw** not fixed (`codage.md` § 3 bis).
+6. **Price** found cheaper in 10 seconds (`ecom-recherche-produit`, gate 3).
+7. **Desire too weak**: no verbatim of lack, only of curiosity.
 
-## 3. Contre-exemple joué : produit à visage imprimé (boutique d'exemple)
-Constat d'une boutique d'exemple : elle « convertit pas du tout ». Lecture d'ancien (HYPOTHÈSE, à confirmer en comptant les avis) : suspects 4, 7 et 3 ensemble. Cadeau pour un groupe, désir de fou rire (curiosité plus que manque), promesse reprise par des costumes et des déguisements. Test : compter dans les avis les scènes de manque contre les scènes de curiosité. Les angles de cette étude (`angles.md` colonne Exemple, `methode-expert.md` étape 1 [contre-exemple]) restent des exercices d'écriture, pas des angles GAGNANTS ; seul le marché le dirait.
+## 3. Played counter-example: printed-face product (example store)
+Finding from an example store: it "doesn't convert at all". Veteran's reading (HYPOTHÈSE, to confirm by counting reviews): suspects 4, 7 and 3 together. Gift for a group, desire for a fit of laughter (curiosity more than lack), promise taken over by costumes and disguises. Test: count in reviews the lack scenes against the curiosity scenes. The angles of this study (`angles.md` Example column, `methode-expert.md` step 1 [counter-example]) remain writing exercises, not GAGNANT angles; only the market would tell.

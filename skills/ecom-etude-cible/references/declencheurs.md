@@ -1,59 +1,59 @@
-# Déclencheurs d'achat : cadeau, groupe, impulsion
+# Purchase triggers: gift, group, impulse
 
-Version : 0.17.0 (historique : CHANGELOG.md). Charger pour un produit qui s'offre, se porte ou s'utilise à plusieurs, ou s'achète sans réfléchir (section 13 de l'étude). Tout déclencheur reste HYPOTHÈSE tant qu'il n'est pas compté dans les avis (catégorie DÉCLENCHEUR du codage).
+Version: 0.17.0 (history: CHANGELOG.md). Load for a product that is given as a gift, worn or used by several people, or bought without thinking (section 13 of the study). Every trigger stays HYPOTHÈSE until counted in reviews (coding category DÉCLENCHEUR).
 
-## 1. Le cadeau
-Recherche : celui qui offre surestime le moment du déballage ; celui qui reçoit juge l'utilité dans la durée ; l'offreur croit qu'un cadeau cher paraît plus attentionné, ce que le receveur ne pense pas en général (Galak, Givi et Williams, 2016, *Current Directions in Psychological Science* 25, p. 380-385 ; VÉRIFIÉ sur les communiqués Carnegie Mellon et APS le 28/11/2026, article complet non lu).
-Conséquences :
-- Montrer le déballage (ce que l'acheteur imagine) ET l'usage après (ce qui rend le cadeau bon).
-- Vendre « le cadeau juste » (drôle, porté, utile), pas « le cadeau cher ».
-- Deux avatars distincts : celui qui paie et celui qui reçoit ; l'étude dit lequel la pub vise.
-| Déclencheur | Question de l'expert | Réponse page ou pub |
+## 1. The gift
+Research: the giver overestimates the unwrapping moment; the receiver judges usefulness over time; the giver believes an expensive gift seems more thoughtful, which the receiver generally does not (Galak, Givi and Williams, 2016, *Current Directions in Psychological Science* 25, p. 380-385; VÉRIFIÉ on the Carnegie Mellon and APS press releases on 28/11/2026, full article not read).
+Consequences:
+- Show the unwrapping (what the buyer imagines) AND the use afterwards (what makes the gift good).
+- Sell "the right gift" (funny, worn, useful), not "the expensive gift".
+- Two distinct avatars: the one who pays and the one who receives; the study states which one the ad targets.
+| Trigger | Expert's question | Page or ad response |
 |---|---|---|
-| Une date (Noël, anniversaire, départ, Secret Santa) | Combien de jours avant la date achète-t-il ? | Délai réel écrit ; solution si la date ne tient plus (ex. carte cadeau imprimable) |
-| La panne d'idée | Que tape-t-il ? (« idée cadeau + passion ») | Bloc ou page qui répond à cette recherche |
-| Le budget fixé | Quel budget pour ce type de cadeau ? | Une offre dans le budget, sans faux prix |
-| La peur du mauvais cadeau | Qu'est-ce qui le ferait passer pour radin ou à côté ? | Échange simple après les fêtes (seulement si vrai) |
-| Le prêt-à-offrir | Faut-il emballer, envoyer au receveur ? | Emballage, message, envoi direct si le prestataire le permet |
-| La réaction espérée | Quelle scène veut-il provoquer ? | La réaction filmée (angle 4) |
-Signal vu le 28/11/2026 : sur 8 pubs produit qui marchent, 3 ouvrent sur un emballage ou un sac cadeau (Doofus, Cubforest, Brick, lot présenté comme à partager et à offrir) : VÉRIFIÉ sur ces exemples, fréquence générale INCONNUE.
+| A date (Christmas, birthday, departure, Secret Santa) | How many days before the date do they buy? | Real delivery time written; solution if the date no longer holds (e.g. printable gift card) |
+| Out of ideas | What do they type? ("idée cadeau + passion") | Block or page answering this search |
+| The set budget | What budget for this kind of gift? | An offer within budget, without fake price |
+| Fear of the wrong gift | What would make them look cheap or off target? | Simple exchange after the holidays (only if true) |
+| Ready to give | Does it need wrapping, sending to the receiver? | Wrapping, message, direct shipping if the provider allows it |
+| The hoped-for reaction | What scene do they want to provoke? | The reaction filmed (angle 4) |
+Signal seen on 28/11/2026: out of 8 product ads that work, 3 open on a package or gift bag (Doofus, Cubforest, Brick, bundle presented as to share and to give): VÉRIFIÉ on these examples, general frequency INCONNUE.
 
-## 2. L'achat de groupe
-Aucune étude académique ouverte sur ce point le 28/11/2026 : tout ce qui suit est HYPOTHÈSE d'expert, à vérifier dans les avis.
-| Déclencheur | Mécanisme | Ce que ça change |
+## 2. Group buying
+No academic study opened on this point on 28/11/2026: everything below is expert HYPOTHÈSE, to check in reviews.
+| Trigger | Mechanism | What it changes |
 |---|---|---|
-| L'organisateur | Une personne commande pour tous | Lui parler : lot, prix par tête, délai avant la date commune |
-| Le coût de coordination | Faire choisir 4 personnes est pénible | Un lot prêt et un choix simple |
-| L'unité du groupe | Tout le monde doit en avoir un, sinon un est exclu | Des lots qui ne laissent personne dehors |
-| La différence dans le groupe | Chacun veut le sien | Les variantes, « qui est qui » (angle 37) |
-| Le partage des frais | Il avance puis se fait rembourser | Prix par personne lisible (angle 30) |
-| La preuve dans la conversation | La photo envoyée dans le groupe de messages | Montrer le résultat partageable |
-| La deadline commune | La date du départ ou de l'événement | Délai réel écrit |
-Règle d'offre : chaque offre a son public ; celui qui équipe sa bande n'est pas touché par l'offre faite à l'acheteur seul (idée reprise d'une formation). Le lot de groupe est donc un angle à part, avec sa pub à part ; les lots eux-mêmes se décident dans OFFRE.md (ecom-offre).
+| The organiser | One person orders for everyone | Talk to them: bundle, price per head, delivery time before the shared date |
+| Coordination cost | Getting 4 people to choose is tedious | A ready bundle and a simple choice |
+| Group unity | Everyone must have one, otherwise one is excluded | Bundles that leave no one out |
+| Difference within the group | Each wants their own | Variants, "who's who" (angle 37) |
+| Cost sharing | They advance, then get reimbursed | Readable price per person (angle 30) |
+| Proof in the conversation | The photo sent in the group chat | Show the shareable result |
+| Shared deadline | Departure or event date | Real delivery time written |
+Offer rule: each offer has its audience; the person equipping their gang is not reached by the offer made to the lone buyer (idea taken from a training course). The group bundle is therefore a separate angle, with its own ad; the bundles themselves are decided in OFFRE.md (ecom-offre).
 
-## 3. L'achat d'impulsion
-Définition : une envie soudaine, forte et persistante d'acheter tout de suite (Rook, 1987, *Journal of Consumer Research* 14(2), p. 189-199 ; VÉRIFIÉ sur les sources qui citent l'article). Une méta-analyse (Journal of the Academy of Marketing Science, 2019) classe les déclencheurs en traits de la personne, motifs, ressources (temps, argent) et stimuli marketing, le contrôle de soi et l'humeur jouant entre les deux (ESTIMÉ (extrait), article non lu).
-Ce que l'expert en tire (HYPOTHÈSE à tester) :
-- Le stimulus est l'émotion en 1 seconde (rire, mignon, surprise) : la pub fait ressentir avant d'expliquer.
-- La ressource : un prix qui ne fait pas réfléchir et un paiement en un geste sur mobile (moyens express si actifs).
-- Le frein n°1 est la micro-réflexion (repère ESTIMÉ, annoncé par une formation) : toute question non réglée (taille, délai) casse l'élan ; la réponse est au-dessus du bouton.
-- Le revers : plus de regrets et de retours ; le droit de rétractation de 14 jours s'applique et la page le dit sans peur.
-- L'humeur et le moment (avant les vacances, pendant l'événement) se mesurent en pub, ne se supposent pas.
+## 3. Impulse buying
+Definition: a sudden, strong and persistent urge to buy right away (Rook, 1987, *Journal of Consumer Research* 14(2), p. 189-199; VÉRIFIÉ on sources citing the article). A meta-analysis (Journal of the Academy of Marketing Science, 2019) classifies triggers into personal traits, motives, resources (time, money) and marketing stimuli, with self-control and mood playing between the two (ESTIMÉ (excerpt), article not read).
+What the expert draws from it (HYPOTHÈSE to test):
+- The stimulus is the emotion in 1 second (laugh, cute, surprise): the ad makes people feel before explaining.
+- The resource: a price that needs no thought and a one-tap mobile payment (express methods if active).
+- Brake no. 1 is micro-reflection (benchmark ESTIMÉ, announced by a training course): any unsettled question (size, delivery time) breaks the momentum; the answer is above the button.
+- The downside: more regrets and returns; the 14-day right of withdrawal applies and the page says so without fear.
+- Mood and moment (before holidays, during the event) are measured in ads, not assumed.
 
-## 4. Saison et fête commerciale (Noël, Black Friday, départs)
-- Le moment d'achat se mesure, il ne se suppose pas : verbatims DÉCLENCHEUR qui nomment la fête ou la saison (`n/N`), puis dates de début et de fin des pubs du marché relevées dans les bibliothèques (`analyse-concurrents.md` § 1 : historique d'un an au plus) ; le mois où elles reviennent chaque année est le moment où le marché achète (ESTIMÉ, méthode d'un praticien).
-- Un produit qui a pris à la même période l'an passé a une fenêtre qui peut revenir ; un produit qui n'a jamais pris dans le pays visé n'en a pas encore (ESTIMÉ).
-- L'étude rend la date d'usage, le délai et la date limite de commande (règle ci-dessous, « Ce que l'étude rend »). Le calendrier des offres de la saison (date de lancement d'une offre, liste prioritaire, remises) se décide dans ecom-offre, jamais ici ; une remise annoncée y suit la règle du prix de référence (`ecom-page-produit/references/legal-fr.md`).
+## 4. Season and commercial celebration (Christmas, Black Friday, departures)
+- The buying moment is measured, not assumed: DÉCLENCHEUR verbatims naming the celebration or season (`n/N`), then start and end dates of market ads recorded in the libraries (`analyse-concurrents.md` § 1: one year of history at most); the month they return every year is the moment the market buys (ESTIMÉ, a practitioner's method).
+- A product that took off in the same period last year has a window that may come back; a product that never took off in the target country does not have one yet (ESTIMÉ).
+- The study returns the use date, delivery time and order deadline (rule below, "What the study returns"). The season's offer calendar (offer launch date, priority list, discounts) is decided in ecom-offre, never here; an announced discount there follows the reference-price rule (`ecom-page-produit/references/legal-fr.md`).
 
-## 5. Réachat et complément (lus par ecom-offre pour l'offre après paiement)
-- **Réachat** : avis qui disent avoir racheté, en avoir repris pour un proche, ou attendre la recharge (`valeur=réachat`, `codage.md` § 2), comptés `n/N`. Un produit qui se rachète appelle une offre du même produit juste après le paiement ; un produit qui ne se rachète pas, un complément (repère d'un praticien, ESTIMÉ).
-- **Complément** : scène où le produit CRÉE un problème (traces, buée, odeur, rangement, recharge, taille d'un accessoire) : note `complément` dans le codage. Le complément le plus fort règle un défaut que le premier produit crée (ESTIMÉ, repère d'un praticien). L'étude écrit la scène, son `n/N` et le complément qui la réglerait ; ecom-offre décide s'il existe et à quel prix. Un défaut qui rend le produit inutilisable n'est jamais vendu en complément : c'est un groupe du BLOQUANT.
-- Sans avis qui le disent : *réachat INCONNU*, *aucun complément compté* ; jamais supposé.
+## 5. Repeat purchase and add-on (read by ecom-offre for the post-purchase offer)
+- **Repeat purchase**: reviews saying they bought again, got one for a relative, or are waiting for the refill (`valeur=réachat`, `codage.md` § 2), counted `n/N`. A product that is bought again calls for an offer of the same product right after payment; a product that is not bought again, an add-on (a practitioner's benchmark, ESTIMÉ).
+- **Add-on**: scene where the product CREATES a problem (marks, fogging, smell, storage, refill, size of an accessory): note `complément` in the coding. The strongest add-on fixes a flaw the first product creates (ESTIMÉ, a practitioner's benchmark). The study writes the scene, its `n/N` and the add-on that would fix it; ecom-offre decides whether it exists and at what price. A flaw that makes the product unusable is never sold as an add-on: it is a BLOQUANT group.
+- Without reviews saying so: *réachat INCONNU*, *aucun complément compté*; never assumed.
 
-## Ce que l'étude rend (section 13)
-- Déclencheurs : date ou occasion, cadeau, groupe, impulsion (`n/N` ou HYPOTHÈSE) ; unités par commande (`n/N`, lu par ecom-offre) ; délai entre achat et usage ; réachat et complément (§ 5, `n/N` ou INCONNU).
-- **Date limite de commande par fête** (ESTIMÉ, calcul) : sur le pire délai de livraison de la décision la plus récente (OFFRE.md ou DECISIONS.md), jours ouvrables x 7/5 arrondi au-dessus, plus les jours fériés de la période ; date de la fête moins ce total. Les autres délais du dossier sont écrits à côté.
+## What the study returns (section 13)
+- Triggers: date or occasion, gift, group, impulse (`n/N` or HYPOTHÈSE); units per order (`n/N`, read by ecom-offre); delay between purchase and use; repeat purchase and add-on (§ 5, `n/N` or INCONNU).
+- **Order deadline per celebration** (ESTIMÉ, calculation): on the worst delivery time of the most recent decision (OFFRE.md or DECISIONS.md), working days x 7/5 rounded up, plus the public holidays of the period; celebration date minus this total. The file's other delivery times are written alongside.
 `déclencheur | n/N (dont fiables) ou HYPOTHÈSE | verbatim [id] | qui paie, qui utilise | délai avant la date | ce que la page et la pub doivent montrer`
 
 
-Sources (URL, date, statut) : `SOURCES.md` à la racine du skill.
+Sources (URL, date, status): `SOURCES.md` at the skill root.

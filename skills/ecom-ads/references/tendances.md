@@ -1,50 +1,50 @@
-# Tendances datées (0.16.0, relevé du 2026-11-28)
+# Dated trends (0.16.0, recorded 2026-11-28)
 
-Règle : une tendance n'est vraie qu'à sa date et pour sa source. Propriétaire : ecom-ads ; la veille hebdomadaire (SKILL.md §3) met ce fichier à jour (date, source, statut) à chaque passage, en plus de `VEILLE-PUBS-<date>.md`. Relecture complète au plus tard le **2027-02-28** ; une ligne non revérifiée depuis plus de 3 mois se cite comme « tendance de <mois>, à revérifier ». Sans source : HYPOTHÈSE. Sources : recherche HOOKS-FORMATS-TENDANCES et POSTS-X du chantier de développement du pack, lues le 28/11/2026.
+Rule: a trend is true only at its date and for its source. Owner: ecom-ads; the weekly monitoring (SKILL.md §3) updates this file (date, source, status) at each pass, in addition to `VEILLE-PUBS-<date>.md`. Full reread by **2027-02-28** at the latest; a row not reverified for more than 3 months is cited as « tendance de <mois>, à revérifier ». Without a source: HYPOTHÈSE. Sources: HOOKS-FORMATS-TENDANCES and POSTS-X research of the pack development project, read on 28/11/2026.
 
-## Repères de coût (à mettre à jour à chaque veille)
-| Repère | Valeur | Date | Source | Statut |
+## Cost benchmarks (update at each monitoring pass)
+| Benchmark | Value | Date | Source | Status |
 |---|---|---|---|---|
-| CPM Meta France | environ 6 à 20 € ; hausse du 4e trimestre : repère unique d'expert-ecom (x 1,3 par défaut, x 1,66 la semaine du Black Friday, `seuils-economie.md` §7) | relevé du 28/11/2026 | influee.co, blog.iambeezy.app, superads.ai, adligator.com (blogs de vendeurs, pages NON ouvertes, résultats de recherche du test sur un cas de boutique d'exemple) | ESTIMÉ ; remplacé par le CPM du compte dès le premier test |
-| CPM TikTok France | environ 3 à 10 € (TopView, format premium : 15 à 25 €) | relevé du 28/11/2026 | blog.iambeezy.app, adintime.com, influee.co (blogs d'agences ou d'outils, méthodes non décrites, pages NON ouvertes, résultats de recherche) | ESTIMÉ (annoncé par ces blogs) ; remplacé par le CPM du compte dès le premier test |
+| Meta CPM France | about 6 to 20 €; 4th-quarter rise: single benchmark from expert-ecom (x 1.3 by default, x 1.66 in Black Friday week, `seuils-economie.md` §7) | recorded 28/11/2026 | influee.co, blog.iambeezy.app, superads.ai, adligator.com (vendor blogs, pages NOT opened, search results from the test on an example case) | ESTIMÉ; replaced by the account's CPM from the first test |
+| TikTok CPM France | about 3 to 10 € (TopView, premium format: 15 to 25 €) | recorded 28/11/2026 | blog.iambeezy.app, adintime.com, influee.co (agency or tool blogs, methods not described, pages NOT opened, search results) | ESTIMÉ (announced by these blogs); replaced by the account's CPM from the first test |
 
-## Encore vide au 2026-11-28 (à relever à la prochaine veille)
-- Relevé réel daté de la Bibliothèque Meta (France, 3 verticaux, pubs actives depuis plus de 30 jours, variantes, portée UE) et du TikTok Creative Center (meilleures pubs, sons, mots-clés pour la France) : NON FAIT.
-- Composition observée de pubs gagnantes (place du produit, taille et couleur du texte, première seconde, ratio, sous-titres, offre affichée) : INCONNU ; les PDF de formation lus le 28/11/2026 n'en montrent aucune, et les 20 dossiers de pubs d'exemple liés depuis le guide d'opérateur sont des fichiers de tiers non regardés. À relever sur des pubs réelles datées.
-- Tendances TikTok France (sons, formats du moment) : NON RELEVÉES. Le tableau ci-dessous est surtout Meta et runneth.
-- Relevé partiel du 28/11/2026 : CPM TikTok France (ligne ci-dessus, ESTIMÉ) et règle de zone sûre TikTok (execution-video.md §2, VÉRIFIÉ ads.tiktok.com) ; le reste de la liste ci-dessus reste à faire.
+## Still empty on 2026-11-28 (record at the next monitoring pass)
+- Real dated record from the Meta Ad Library (France, 3 verticals, ads active for more than 30 days, variants, EU reach) and from TikTok Creative Center (top ads, sounds, keywords for France): NOT DONE.
+- Observed composition of winning ads (product placement, text size and colour, first second, ratio, subtitles, offer shown): INCONNU; the course PDFs read on 28/11/2026 show none, and the 20 example-ad folders linked from the operator guide are third-party files not looked at. To record on real dated ads.
+- TikTok France trends (sounds, current formats): NOT RECORDED. The table below is mostly Meta and runneth.
+- Partial record of 28/11/2026: TikTok CPM France (row above, ESTIMÉ) and TikTok safe-zone rule (execution-video.md §2, VÉRIFIÉ ads.tiktok.com); the rest of the list above remains to be done.
 
-## Volume de test par palier (Motion Creative Benchmarks 2026, Meta, 01/09/2025 au 01/01/2026 ; VÉRIFIÉ, annexe de données relue le 28/11/2026)
-- Entre 3,7 et 8,2 % des créas sont gagnantes selon le palier ; taux de gagnantes de 4,0 % au palier Micro (moins de 10 k$ de dépense Meta par mois) contre 8,8 % au palier Enterprise. Au palier Micro, 2,8 créas lancées par semaine en moyenne, 4,8 pour le quart des comptes qui en lancent le plus.
-- Lecture : à 4 %, environ 1 gagnante pour 25 créas ; à 2,8 créas par semaine, environ 9 semaines pour en voir une en moyenne (calcul, variance énorme). Un compte à 150 € est très en dessous du palier Micro : ordre de grandeur, jamais une cible.
-- Biais : fenêtre Black Friday comprise ; données de dépense, pas de ROAS ; associations, pas causes (la source le dit).
+## Test volume by tier (Motion Creative Benchmarks 2026, Meta, 01/09/2025 to 01/01/2026; VÉRIFIÉ, data appendix reread on 28/11/2026)
+- Between 3.7 and 8.2 % of creatives are winners depending on the tier; winner rate of 4.0 % at the Micro tier (under 10 k$ of Meta spend per month) versus 8.8 % at the Enterprise tier. At the Micro tier, 2.8 creatives launched per week on average, 4.8 for the quarter of accounts that launches the most.
+- Reading: at 4 %, about 1 winner per 25 creatives; at 2.8 creatives per week, about 9 weeks to see one on average (calculation, huge variance). A 150 € account is far below the Micro tier: order of magnitude, never a target.
+- Bias: window includes Black Friday; spend data, no ROAS; associations, not causes (the source says so).
 
-## Plateformes, changements datés à surveiller (lus le 28/11/2026, revérifier le 2027-05-28)
-| Changement | Date | Source | Statut | Ce qu'on en fait |
+## Platforms, dated changes to watch (read on 28/11/2026, reverify on 2027-05-28)
+| Change | Date | Source | Status | What we do with it |
 |---|---|---|---|---|
-| Instagram retire des recommandations les comptes qui republient surtout le contenu d'autres (reels, photos, carrousels) | 30/04/2026 | tubefilter.com, techcrunch.com | VÉRIFIÉ (source secondaire, 28/11/2026) | contenus originaux seulement (`organique.md` §3) |
-| Meta : étiquette « Infos IA » déplacée dans « À propos de cette pub », détection automatique des pubs faites avec des outils IA tiers | 01/06/2026 | about.fb.com (mise à jour du billet du 03/02/2025) | VÉRIFIÉ (lu le 28/11/2026) | étiquetage dans `conformite-pub.md` |
-| Fenêtres d'attribution après vue de 7 et 28 jours retirées de l'API Meta | 12/01/2026 | developers.facebook.com | VÉRIFIÉ | suivi en 7 jours clic + 1 jour vue |
-| TikTok Shop : commission vendeur passée à 9 % | 08/01/2026 | ecommerce-nation.fr et guides tiers | ESTIMÉ | `organique.md` §8 |
+| Instagram removes from recommendations accounts that mostly repost others' content (reels, photos, carousels) | 30/04/2026 | tubefilter.com, techcrunch.com | VÉRIFIÉ (secondary source, 28/11/2026) | original content only (`organique.md` §3) |
+| Meta: "AI info" label moved into "About this ad", automatic detection of ads made with third-party AI tools | 01/06/2026 | about.fb.com (update of the 03/02/2025 post) | VÉRIFIÉ (read 28/11/2026) | labelling in `conformite-pub.md` |
+| 7- and 28-day view attribution windows removed from the Meta API | 12/01/2026 | developers.facebook.com | VÉRIFIÉ | track at 7-day click + 1-day view |
+| TikTok Shop: seller commission raised to 9 % | 08/01/2026 | ecommerce-nation.fr and third-party guides | ESTIMÉ | `organique.md` §8 |
 
-## Tendances
+## Trends
 
-| Tendance | Date | Source | Statut | Ce qu'on en fait |
+| Trend | Date | Source | Status | What we do with it |
 |---|---|---|---|---|
-| La créa fait le ciblage ; diversifier angle, personne, format | blog Meta avril 2025 ; analyses jusqu'au 19/07/2026 | jonloomer.com, precis.com | VÉRIFIÉ (source secondaire : jonloomer.com, precis.com, 28/11/2026) | moins de groupes, plus de concepts différents |
-| Nouveauté, annonce de solde, ancrage de prix, urgence : accroches aux meilleurs taux de gagnantes (6 à 11 % contre 4 à 8 % en moyenne) ; « offre d'abord » en tête des formats | sept. 2025 à janv. 2026 (Black Friday compris) | runneth.com (Motion) | VÉRIFIÉ pour l'ordre des accroches, la fourchette et « offre d'abord » (relu le 28/11/2026, hooks.md §0 bis, formats.md §1) ; saisonnier | en novembre-décembre, une version « offre d'abord » de chaque concept, prix réels |
-| « Texte seul » et « produit + texte » en tête des visuels ; offre d'abord 8,6 % de gagnantes et 29,3 % de la dépense | même période | runneth.com (« Top asset types », « Top visual formats ») | VÉRIFIÉ (relu par le rédacteur le 28/11/2026, formats.md §1) ; saisonnier | tester une version texte seul ; une version offre d'abord en novembre-décembre |
-| Gros paris : célébrité, lettre, texte inhabituel, post-it | avril 2026 | runneth.com | ESTIMÉ (annoncé par la conférence Motion d'avril 2026, non retrouvé sur la page) | environ 10 % des tests ; jamais de célébrité sans contrat |
-| Affirmation forte classée bas et dite en baisse | avril 2026 | runneth.com | VÉRIFIÉ (rang 14e sur 25, relu le 28/11/2026) ; ESTIMÉ (« en baisse », annoncé par la conférence Motion d'avril 2026 ; le 7,19 % n'est pas sur la page) ; HYPOTHÈSE (cause) | éviter les promesses fortes |
-| Ouvertures plus travaillées : texte derrière le sujet, graphismes sur l'UGC, changement de format, transitions | déc. 2025 | runneth.com (prévision de praticien) | VÉRIFIÉ (prévision) | un effet d'ouverture par vidéo, pas plus |
-| IA pour une courte ouverture plutôt que la vidéo entière | déc. 2025 | runneth.com (prévision) | VÉRIFIÉ (prévision) | avec étiquette IA |
-| « Signal d'effort » : montrer que des humains ont fait le travail | déc. 2025 | runneth.com | VÉRIFIÉ (avis de praticienne) | coulisses réelles, fondateur, vrais amis |
-| Le réel plutôt que la perfection ; 81 % des utilisateurs disent que TikTok leur montre l'usage réel des produits (Ipsos 2024) | 14/01/2026 | newsroom.tiktok.com, TikTok Next 2026 | VÉRIFIÉ | montrer l'usage réel, dire pourquoi l'acheter |
-| L'organique devient la pub (Spark Ads, créateurs) | 14/01/2026 | newsroom.tiktok.com | VÉRIFIÉ | publier d'abord, payer sur ce qui marche |
-| Pubs « laides », lo-fi, natives | avril 2026 | Search Engine Land (titre vu, non ouvert) | VÉRIFIÉ (source secondaire : titre Search Engine Land, 28/11/2026) | le lo-fi doit être vrai |
-| Renouvellement environ toutes les 2 semaines | 19/07/2026 | precis.com | VÉRIFIÉ (avis d'agence) | 2 à 3 nouveaux concepts toutes les 2 semaines en test |
-| Structure « l'idée ratée / VS / le résultat » | 27/08 et 23/11/2026 | 2 vidéos TikTok de marques différentes (exemples-pubs.md) | VÉRIFIÉ sur 2 cas, fréquence INCONNUE | essayer tôt, surveiller l'usure |
-| Vidéos natives sans voix off, une phrase en haut, 9 à 25 s | oct.-nov. 2026 | 8 pubs produit vues le 28/11 | VÉRIFIÉ sur 8 cas | gabarit de départ TikTok |
-| Drama ads (feuilleton émotionnel), pubs IA dessin animé et explicatives | octobre 2026 | 3 comptes X qui vendent des tutoriels | HYPOTHÈSE de tendance | confirmer dans la Bibliothèque Meta avant d'en faire une règle |
-| Visages inattendus (grands-parents) en UGC | 23/10/2026 | 1 compte X (chiffres ESTIMÉ (annoncé par l'auteur)) | HYPOTHÈSE | test « même script, autre visage » |
-| Transparence européenne : règlement IA, article 50, applicable depuis le 02/08/2026 (signaler tout contenu réaliste généré par IA) ; étiquetage propre à Meta et TikTok | 02/08/2026 | cabinets d'avocats (août 2026) ; ads.tiktok.com (maj nov. 2026) ; about.fb.com (maj 01/06/2026) | VÉRIFIÉ (source secondaire : cabinets d'avocats et artificialintelligenceact.eu, 28/11/2026) (règlement) ; VÉRIFIÉ (pages TikTok et Meta lues le 28/11/2026) (plateformes) | règle dure dans conformite-pub.md ; relire EUR-Lex |
+| The creative does the targeting; diversify angle, person, format | Meta blog April 2025; analyses up to 19/07/2026 | jonloomer.com, precis.com | VÉRIFIÉ (secondary source: jonloomer.com, precis.com, 28/11/2026) | fewer ad sets, more different concepts |
+| Novelty, sale announcement, price anchoring, urgency: hooks with the best winner rates (6 to 11 % versus 4 to 8 % on average); "offer first" tops the formats | Sept. 2025 to Jan. 2026 (Black Friday included) | runneth.com (Motion) | VÉRIFIÉ for the hook order, the range and "offer first" (reread 28/11/2026, hooks.md §0 bis, formats.md §1); seasonal | in November-December, an "offer first" version of each concept, real prices |
+| "Text only" and "product + text" top the visuals; offer first 8.6 % of winners and 29.3 % of spend | same period | runneth.com ("Top asset types", "Top visual formats") | VÉRIFIÉ (reread by the writer on 28/11/2026, formats.md §1); seasonal | test a text-only version; an offer-first version in November-December |
+| Big bets: celebrity, letter, unusual text, sticky note | April 2026 | runneth.com | ESTIMÉ (announced by the Motion conference of April 2026, not found on the page) | about 10 % of tests; never a celebrity without a contract |
+| Strong claim ranked low and said to be declining | April 2026 | runneth.com | VÉRIFIÉ (rank 14th of 25, reread 28/11/2026); ESTIMÉ ("declining", announced by the Motion conference of April 2026; the 7.19 % is not on the page); HYPOTHÈSE (cause) | avoid strong promises |
+| More crafted openings: text behind the subject, graphics on UGC, format change, transitions | Dec. 2025 | runneth.com (practitioner forecast) | VÉRIFIÉ (forecast) | one opening effect per video, no more |
+| AI for a short opening rather than the whole video | Dec. 2025 | runneth.com (forecast) | VÉRIFIÉ (forecast) | with AI label |
+| "Effort signal": show that humans did the work | Dec. 2025 | runneth.com | VÉRIFIÉ (practitioner's opinion) | real behind-the-scenes, founder, real friends |
+| Real over perfect; 81 % of users say TikTok shows them real product use (Ipsos 2024) | 14/01/2026 | newsroom.tiktok.com, TikTok Next 2026 | VÉRIFIÉ | show real use, say why to buy it |
+| Organic becomes the ad (Spark Ads, creators) | 14/01/2026 | newsroom.tiktok.com | VÉRIFIÉ | publish first, pay on what works |
+| "Ugly", lo-fi, native ads | April 2026 | Search Engine Land (title seen, not opened) | VÉRIFIÉ (secondary source: Search Engine Land title, 28/11/2026) | the lo-fi must be real |
+| Refresh about every 2 weeks | 19/07/2026 | precis.com | VÉRIFIÉ (agency opinion) | 2 to 3 new concepts every 2 weeks in test |
+| "The failed idea / VS / the result" structure | 27/08 and 23/11/2026 | 2 TikTok videos from different brands (exemples-pubs.md) | VÉRIFIÉ on 2 cases, frequency INCONNUE | try early, watch wear-out |
+| Native videos without voice-over, one sentence at the top, 9 to 25 s | Oct.-Nov. 2026 | 8 product ads seen on 28/11 | VÉRIFIÉ on 8 cases | TikTok starting template |
+| Drama ads (emotional serial), AI cartoon and explainer ads | October 2026 | 3 X accounts that sell tutorials | HYPOTHÈSE of a trend | confirm in the Meta Library before making it a rule |
+| Unexpected faces (grandparents) in UGC | 23/10/2026 | 1 X account (figures ESTIMÉ (announced by the author)) | HYPOTHÈSE | test "same script, other face" |
+| European transparency: AI Act, article 50, applicable since 02/08/2026 (flag any realistic AI-generated content); labelling specific to Meta and TikTok | 02/08/2026 | law firms (August 2026); ads.tiktok.com (updated Nov. 2026); about.fb.com (updated 01/06/2026) | VÉRIFIÉ (secondary source: law firms and artificialintelligenceact.eu, 28/11/2026) (regulation); VÉRIFIÉ (TikTok and Meta pages read 28/11/2026) (platforms) | hard rule in conformite-pub.md; reread EUR-Lex |

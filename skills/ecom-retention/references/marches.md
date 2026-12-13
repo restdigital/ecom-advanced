@@ -1,82 +1,82 @@
-Version 0.6.0, 2026-11-28. À charger dès qu'un e-mail, un SMS, une relance, un avis ou une réponse SAV part vers un client d'un marché que le projet nomme (ou ne nomme pas) : `legal-email-sms.md` est écrit pour la France (CNIL, L34-5, FAQ du 22/07/2026) et ne vaut pas ailleurs. Marché, langue, statut fiscal, plateforme d'envoi : lus dans le projet, jamais « France » par défaut ; rien d'écrit : poser la question ou présenter les options (§1). Atlas général : `expert-ecom/references/marches-monde.md` (autre agent ; absent : le dire). Étiquettes : VÉRIFIÉ seulement pour une page ouverte ce jour ; le reste est ESTIMÉ (connaissance d'opérateur ou extrait non ouvert : à rouvrir avant usage, surtout les amendes) ; HYPOTHÈSE ; INCONNU. L'agent écrit les messages et les règles ; il n'envoie rien (le propriétaire envoie, règle commune 4) et ne donne pas d'avis juridique : un point juridique douteux part à un conseil.
+Version 0.6.0, 2026-11-28. Load as soon as an email, SMS, reminder, review or customer service reply goes to a customer of a market the project names (or does not name): `legal-email-sms.md` is written for France (CNIL, L34-5, FAQ of 22/07/2026) and is not valid elsewhere. Market, language, tax status, sending platform: read in the project, never "France" by default; nothing written: ask or present the options (§1). General atlas: `expert-ecom/references/marches-monde.md` (other agent; missing: say so). Labels: VÉRIFIÉ only for a page opened that day; the rest is ESTIMÉ (operator knowledge or unopened excerpt: to reopen before use, especially fines); HYPOTHÈSE; INCONNU. The agent writes messages and rules; it sends nothing (the owner sends, common rule 4) and gives no legal advice: a doubtful legal point goes to counsel.
 
-# La rétention selon le marché
+# Retention by market
 
-## 1. Question d'entrée
-« À qui écrit-on, de quel pays, et par quel canal ? » La base légale dépend du PAYS DU DESTINATAIRE (pas de celui de la boutique) : une boutique française qui écrit à des Américains doit respecter les règles américaines et réciproquement. Options à présenter : un seul pays (un jeu de règles) ; plusieurs pays (le plus strict s'applique à toute la liste jusqu'à segmentation par pays, avec l'étiquette du pays enregistrée à la collecte) ; ne pas collecter d'adresse de pays non instruit. La liste est segmentée par pays dès la collecte.
+## 1. Entry question
+"Who are we writing to, from which country, and through which channel?" The legal basis depends on the RECIPIENT'S COUNTRY (not the store's): a French store writing to Americans must respect US rules and vice versa. Options to present: a single country (one set of rules); several countries (the strictest applies to the whole list until segmented by country, with the country label recorded at collection); do not collect addresses from an uninvestigated country. The list is segmented by country from collection.
 
-## 2. E-mail : base légale, désinscription, sanction, par zone
-| Zone | Principe | Ce que chaque e-mail porte | Sanctions (ESTIMÉ, à rouvrir) |
+## 2. Email: legal basis, unsubscribe, sanction, by zone
+| Zone | Principle | What each email carries | Sanctions (ESTIMÉ, to reopen) |
 |---|---|---|---|
-| États-Unis (CAN-SPAM) | on peut écrire sans consentement préalable (opt-out), mais ni objet trompeur ni adresse d'expéditeur masquée ; désinscription honorée sous 10 jours ouvrés | adresse postale physique de l'expéditeur, lien de désinscription clair, objet honnête ; pas de vente de la liste d'un désinscrit | amende civile par e-mail, plus de 50 000 $ par message : ESTIMÉ ; les États (Californie : CCPA/CPRA) ajoutent des droits sur les données |
-| Canada (CASL) | opt-in : consentement exprès, ou implicite dans des cas limités (relation d'affaires : en pratique 2 ans après un achat, 6 mois après une demande, ESTIMÉ) ; la preuve du consentement incombe à l'expéditeur | identité de l'expéditeur, coordonnées, désinscription en un clic honorée sous 10 jours ouvrés | amendes administratives pouvant atteindre 10 millions de dollars canadiens par violation pour une entreprise : la loi, non confirmée par l'extrait de recherche du 28/11/2026 (ESTIMÉ) ; plus forte pénalité individuelle vue : 75 000 CAD (2021, extrait non ouvert) |
-| Royaume-Uni (UK GDPR, PECR) | opt-in pour le prospect ; « soft opt-in » pour un client existant : produits similaires, choix de se désinscrire offert à la collecte ET à chaque message | identité, désinscription simple et gratuite | amende pouvant aller jusqu'à 17,5 M£ ou 4 % du chiffre d'affaires mondial sous UK GDPR (ESTIMÉ) ; la loi de 2025 sur les données (DUAA) rapproche les amendes PECR de ce niveau : ESTIMÉ |
-| UE (RGPD, ePrivacy) | opt-in ; exception de « client existant pour produits similaires » transposée à des degrés différents selon les pays (voir §3) | identité de l'expéditeur, désinscription en un clic, base légale et durée de conservation dans la politique de confidentialité | amende RGPD jusqu'à 20 M€ ou 4 % du chiffre d'affaires mondial (ESTIMÉ) ; sanctions nationales supplémentaires |
-| Suisse | opt-in, avec exception pour les clients existants ; mention de l'expéditeur ; désinscription gratuite (loi contre la concurrence déloyale, ESTIMÉ) | idem | amende pénale (INCONNU ici) |
-| Australie (Spam Act 2003) | consentement exprès ou déduit (relation existante) ; désinscription honorée sous 5 jours ouvrés | identité, désinscription | sanctions civiles élevées (INCONNU ici) |
-| Nouvelle-Zélande (Unsolicited Electronic Messages Act 2007) | consentement exprès ou déduit ; désinscription | idem | INCONNU |
-| Golfe | lois de protection des données récentes (Émirats : décret-loi 45 de 2021 ; Arabie saoudite : loi en vigueur depuis septembre 2024, ESTIMÉ) ; consentement attendu ; langue arabe | idem | INCONNU |
-| Brésil (LGPD) | base légale à documenter (consentement ou intérêt légitime) ; droits d'accès et d'effacement | idem | INCONNU |
-Pour toute zone : consentement horodaté et conservé ; pas de liste achetée ; pas de collecte par case précochée ; désinscription = désinscription de TOUTES les listes de marketing sauf message transactionnel ; un abandon de panier n'est pas transactionnel dans l'UE (France : FAQ CNIL du 22/07/2026 ; ailleurs : base écrite par pays).
+| United States (CAN-SPAM) | you may write without prior consent (opt-out), but no deceptive subject or masked sender address; unsubscribe honoured within 10 business days | sender's physical postal address, clear unsubscribe link, honest subject; no sale of an unsubscriber's list | civil fine per email, over $50,000 per message: ESTIMÉ; states (California: CCPA/CPRA) add data rights |
+| Canada (CASL) | opt-in: express consent, or implied in limited cases (business relationship: in practice 2 years after a purchase, 6 months after an inquiry, ESTIMÉ); proof of consent is on the sender | sender identity, contact details, one-click unsubscribe honoured within 10 business days | administrative fines possibly up to 10 million Canadian dollars per violation for a business: the law, not confirmed by the search excerpt of 28/11/2026 (ESTIMÉ); largest individual penalty seen: 75,000 CAD (2021, unopened excerpt) |
+| United Kingdom (UK GDPR, PECR) | opt-in for prospects; "soft opt-in" for existing customers: similar products, choice to unsubscribe offered at collection AND on each message | identity, simple and free unsubscribe | fine up to £17.5M or 4% of worldwide turnover under UK GDPR (ESTIMÉ); the 2025 data law (DUAA) brings PECR fines close to that level: ESTIMÉ |
+| EU (GDPR, ePrivacy) | opt-in; "existing customer for similar products" exception transposed to different degrees by country (see §3) | sender identity, one-click unsubscribe, legal basis and retention period in the privacy policy | GDPR fine up to €20M or 4% of worldwide turnover (ESTIMÉ); additional national sanctions |
+| Switzerland | opt-in, with exception for existing customers; sender mention; free unsubscribe (unfair competition law, ESTIMÉ) | same | criminal fine (INCONNU here) |
+| Australia (Spam Act 2003) | express or inferred consent (existing relationship); unsubscribe honoured within 5 business days | identity, unsubscribe | high civil sanctions (INCONNU here) |
+| New Zealand (Unsolicited Electronic Messages Act 2007) | express or inferred consent; unsubscribe | same | INCONNU |
+| Gulf | recent data protection laws (Emirates: decree-law 45 of 2021; Saudi Arabia: law in force since September 2024, ESTIMÉ); consent expected; Arabic language | same | INCONNU |
+| Brazil (LGPD) | legal basis to document (consent or legitimate interest); access and erasure rights | same | INCONNU |
+For every zone: consent timestamped and kept; no bought list; no collection by pre-ticked box; unsubscribe = unsubscribe from ALL marketing lists except transactional messages; a cart abandonment is not transactional in the EU (France: CNIL FAQ of 22/07/2026; elsewhere: written basis by country).
 
-## 3. UE : ce que les pays changent
-| Pays | Point d'attention (ESTIMÉ) |
+## 3. EU: what countries change
+| Country | Point of attention (ESTIMÉ) |
 |---|---|
-| France | opt-in, exception « produits similaires » ; voir `legal-email-sms.md` |
-| Allemagne | double opt-in (confirmation par e-mail) exigé en pratique par la jurisprudence ; § 7 de la loi contre la concurrence déloyale ; mises en demeure de concurrents |
-| Espagne | consentement préalable (loi LSSI), exception pour les clients ; autorité de protection des données (AEPD) active |
-| Italie | opt-in strict ; autorité Garante active, amendes élevées en démarchage |
-| Pays-Bas | exception pour clients existants (même produit ou service, désinscription offerte) |
-| Belgique | consentement ; exception limitée |
-| Pays nordiques | consentement ; exception pour clients existants en Suède (loi marketing) ; Norvège : hors UE mais dans l'EEE |
-| Pologne | consentement préalable à tout démarchage électronique |
-Règle de conduite : un double opt-in pour tout nouveau pays UE (coût : un clic de plus, gain : preuve de consentement) ; l'agent écrit le flux et laisse le propriétaire trancher.
+| France | opt-in, "similar products" exception; see `legal-email-sms.md` |
+| Germany | double opt-in (email confirmation) required in practice by case law; § 7 of the unfair competition law; formal notices from competitors |
+| Spain | prior consent (LSSI law), exception for customers; active data protection authority (AEPD) |
+| Italy | strict opt-in; active Garante authority, high fines in cold outreach |
+| Netherlands | exception for existing customers (same product or service, unsubscribe offered) |
+| Belgium | consent; limited exception |
+| Nordics | consent; exception for existing customers in Sweden (marketing law); Norway: outside EU but in the EEA |
+| Poland | prior consent for any electronic outreach |
+Rule of conduct: a double opt-in for every new EU country (cost: one more click, gain: proof of consent); the agent writes the flow and lets the owner decide.
 
-## 4. SMS et messageries
-| Zone | Règles principales (ESTIMÉ) |
+## 4. SMS and messaging
+| Zone | Main rules (ESTIMÉ) |
 |---|---|
-| États-Unis | loi TCPA : consentement écrit préalable avec mention claire pour le marketing, heures autorisées 8 h à 21 h dans le fuseau du DESTINATAIRE, STOP honoré (tout moyen raisonnable de révocation, à jour de la règle fédérale d'avril 2025), dommages-intérêts légaux élevés par message (ordre de grandeur de 500 à 1 500 $ : ESTIMÉ), lois d'État additionnelles (Floride, Oklahoma, Maryland...) ; opérateurs : enregistrement 10DLC ou numéro court obligatoire ; coût par SMS plus élevé qu'en Europe (INCONNU à la date) |
-| Canada | CASL aussi pour les SMS ; consentement exprès conservé |
-| Royaume-Uni | PECR : consentement ou soft opt-in ; identifiant d'expéditeur |
-| UE | consentement ; plages horaires et jours selon le pays (France : voir `sms.md`) ; Allemagne : double opt-in en pratique |
-| Australie | Spam Act, désinscription ; plages à lire |
-| Golfe | identifiants d'expéditeur enregistrés auprès de l'autorité locale (Émirats : TDRA ; Arabie saoudite : CST ; ESTIMÉ) ; liens et messages promotionnels filtrés |
-| Amérique latine, Espagne, Italie | WhatsApp Business prédomine sur le SMS : opt-in obligatoire, modèles de messages approuvés, politique de la plateforme à lire ; coût par conversation (INCONNU à la date) |
-Le script `retention.py` lit la plage horaire et le mot de désinscription dans l'entrée JSON : `{"marche": "...", "sms": {"mot_stop": "...", "plage": ["08:00", "20:00"]}}`. Sans `marche`, il alerte : jamais de plage ou de mot par défaut présentés comme une règle du pays.
+| United States | TCPA law: prior written consent with clear disclosure for marketing, allowed hours 8 am to 9 pm in the RECIPIENT's time zone, STOP honoured (any reasonable means of revocation, per the federal rule of April 2025), high statutory damages per message (order of $500 to $1,500: ESTIMÉ), additional state laws (Florida, Oklahoma, Maryland...); carriers: 10DLC registration or short code mandatory; cost per SMS higher than in Europe (INCONNU at date) |
+| Canada | CASL also for SMS; express consent kept |
+| United Kingdom | PECR: consent or soft opt-in; sender ID |
+| EU | consent; time windows and days by country (France: see `sms.md`); Germany: double opt-in in practice |
+| Australia | Spam Act, unsubscribe; windows to read |
+| Gulf | sender IDs registered with the local authority (Emirates: TDRA; Saudi Arabia: CST; ESTIMÉ); promotional links and messages filtered |
+| Latin America, Spain, Italy | WhatsApp Business dominates over SMS: opt-in mandatory, approved message templates, platform policy to read; cost per conversation (INCONNU at date) |
+The script `retention.py` reads the time window and unsubscribe word from the input JSON: `{"marche": "...", "sms": {"mot_stop": "...", "plage": ["08:00", "20:00"]}}`. Without `marche`, it alerts: never a default window or word presented as a country's rule.
 
-## 5. Délivrabilité : règles des fournisseurs de messagerie (valables pour tous les marchés)
-Depuis février 2024, Gmail et Yahoo exigent des expéditeurs de masse (plus de 5 000 messages par jour : ESTIMÉ) SPF, DKIM, DMARC, désinscription en un clic, taux de plainte sous 0,3 % (ESTIMÉ ; détails et seuils de la boutique : `delivrabilite.md`). Une boutique qui écrit dans plusieurs pays garde un domaine d'envoi séparé du domaine de boutique et surveille la réputation par fournisseur. Heures d'envoi par fuseau du destinataire, jamais l'heure de la boutique.
+## 5. Deliverability: mail provider rules (valid for all markets)
+Since February 2024, Gmail and Yahoo require of bulk senders (more than 5,000 messages per day: ESTIMÉ) SPF, DKIM, DMARC, one-click unsubscribe, complaint rate under 0.3% (ESTIMÉ; details and store thresholds: `delivrabilite.md`). A store writing to several countries keeps a sending domain separate from the store domain and monitors reputation by provider. Send times by recipient's time zone, never the store's time.
 
-## 6. Transfert de données et sous-traitants
-Les outils d'e-mail et SMS américains traitent des données de personnes de l'UE : transfert encadré (cadre de protection des données UE-États-Unis, validé par la Commission en 2023, contesté devant la justice européenne : état à relire, ESTIMÉ) ; politique de confidentialité à jour ; contrat de sous-traitance avec l'outil (accord de traitement des données). Le propriétaire signe, jamais l'agent.
+## 6. Data transfer and processors
+US email and SMS tools process data of EU persons: framed transfer (EU-US Data Privacy Framework, validated by the Commission in 2023, challenged before European courts: state to re-read, ESTIMÉ); up-to-date privacy policy; processing contract with the tool (data processing agreement). The owner signs, never the agent.
 
-## 7. Abonnement, résiliation et renouvellement automatique
-| Zone | Règle (ESTIMÉ) |
+## 7. Subscription, cancellation and automatic renewal
+| Zone | Rule (ESTIMÉ) |
 |---|---|
-| UE générique | information claire avant l'achat, résiliation facile ; France : résiliation en ligne (L.215-1-1) ; Allemagne : bouton de résiliation (depuis juillet 2022) |
-| Royaume-Uni | régime d'abonnement de la loi DMCC 2024 : entrée en vigueur à relire (INCONNU à la date) |
-| États-Unis | loi fédérale ROSCA (consentement clair, résiliation simple), lois d'État de renouvellement automatique (Californie et d'autres) ; la règle fédérale « cliquer pour résilier » a été annulée le 8 juillet 2025 par un tribunal d'appel (extrait de recherche non ouvert, ESTIMÉ) et l'autorité de la concurrence américaine cherche à la remettre en vigueur (extrait de mai 2026, non confirmé) |
-| Canada, Australie | lois provinciales ou fédérales sur les contrats en ligne et garanties : à lire par pays |
-Rappel de renouvellement : e-mail avant la date quand la loi du pays l'exige (INCONNU : la liste des pays) ; abonnement : pause et saut proposés avant la résiliation (`ltv-fidelite.md`).
+| Generic EU | clear information before purchase, easy cancellation; France: online cancellation (L.215-1-1); Germany: cancel button (since July 2022) |
+| United Kingdom | DMCC Act 2024 subscription regime: entry into force to re-read (INCONNU at date) |
+| United States | federal ROSCA law (clear consent, simple cancellation), state automatic renewal laws (California and others); the federal "click to cancel" rule was vacated on 8 July 2025 by an appeals court (unopened search excerpt, ESTIMÉ) and the US competition authority seeks to reinstate it (excerpt of May 2026, not confirmed) |
+| Canada, Australia | provincial or federal laws on online contracts and guarantees: to read by country |
+Renewal reminder: email before the date when the country's law requires it (INCONNU: the list of countries); subscription: pause and skip offered before cancellation (`ltv-fidelite.md`).
 
-## 8. Avis clients : règles par zone
-Faux avis, avis achetés, avis conditionnés à une note, ou masquage d'avis négatifs : interdits et sanctionnés dans toutes les zones ci-dessous. États-Unis : règle de la FTC sur les avis et témoignages (en vigueur depuis octobre 2024, courriers d'avertissement en décembre 2025, pénalité civile de plus de 50 000 $ par infraction : extraits de recherche non ouverts, ESTIMÉ). Royaume-Uni : faux avis interdits par la loi DMCC (depuis le 6 avril 2025, ESTIMÉ). UE : directive Omnibus (information sur la vérification des avis ; France : L.111-7-2, déjà lu). Une demande d'avis partout : la même à tous (jamais réservée aux clients satisfaits) ; le fait de remercier d'un avis par une remise : à lire par zone (INCONNU pour plusieurs pays).
+## 8. Customer reviews: rules by zone
+Fake reviews, bought reviews, reviews conditional on a score, or hiding negative reviews: banned and sanctioned in all the zones below. United States: FTC rule on reviews and testimonials (in force since October 2024, warning letters in December 2025, civil penalty over $50,000 per violation: unopened search excerpts, ESTIMÉ). United Kingdom: fake reviews banned by the DMCC law (since 6 April 2025, ESTIMÉ). EU: Omnibus directive (information on review verification; France: L.111-7-2, already read). Everywhere, one review request: the same to all (never reserved for satisfied customers); thanking for a review with a discount: to read by zone (INCONNU for several countries).
 
-## 9. SAV, retours et litiges par zone
-| Zone | Ce que le SAV doit savoir (ESTIMÉ) |
+## 9. Customer service, returns and disputes by zone
+| Zone | What customer service must know (ESTIMÉ) |
 |---|---|
-| UE | rétractation 14 jours, bouton en ligne depuis le 19 juin 2026 (VÉRIFIÉ, source secondaire : hlc.com, 28/11/2026), remboursement sous 14 jours après la rétractation, garantie légale de 2 ans |
-| Royaume-Uni | annulation 14 jours ; droits du Consumer Rights Act ; remboursement sans délai injustifié |
-| États-Unis | politique de retour écrite, tenue ; litiges par carte (rétrofacturation) : réponse dans les délais du réseau ; plaintes à l'autorité de l'État |
-| Australie | garanties du consommateur non excluables ; remboursement ou remplacement pour défaut majeur |
-| Hors zone | règles locales : INCONNU |
-Frais de douane à la livraison, colis non retiré, remboursement invisible : trames de `sav-retours-litiges.md` §3, à adapter au marché (devise, transporteur du pays, langue). Réponses dans la langue du client ; délai de réponse annoncé tenable (HYPOTHÈSE : 24 h ouvrées) ; fuseaux : horaires du support écrits.
+| EU | 14-day withdrawal, online button since 19 June 2026 (VÉRIFIÉ, secondary source: hlc.com, 28/11/2026), refund within 14 days after withdrawal, 2-year legal guarantee |
+| United Kingdom | 14-day cancellation; Consumer Rights Act rights; refund without undue delay |
+| United States | written return policy, kept; card disputes (chargeback): reply within network deadlines; complaints to state authority |
+| Australia | non-excludable consumer guarantees; refund or replacement for major defect |
+| Outside zone | local rules: INCONNU |
+Customs fees on delivery, unclaimed parcel, invisible refund: templates of `sav-retours-litiges.md` §3, to adapt to the market (currency, country carrier, language). Replies in the customer's language; announced reply time tenable (HYPOTHÈSE: 24 business hours); time zones: support hours written.
 
-## 10. Calendrier de rétention par marché
-Les flows saisonniers suivent le calendrier du marché (`ecom-offre/references/marches.md` §6) : Black Friday partout, Boxing Day dans le Commonwealth, Saint-Nicolas aux Pays-Bas et en Belgique, Ramadan dans le Golfe, fêtes des mères et des pères à des dates différentes, saisons inversées dans l'hémisphère sud. Jamais un flow écrit pour la France réutilisé tel quel ailleurs.
+## 10. Retention calendar by market
+Seasonal flows follow the market calendar (`ecom-offre/references/marches.md` §6): Black Friday everywhere, Boxing Day in the Commonwealth, Saint Nicholas in the Netherlands and Belgium, Ramadan in the Gulf, Mother's and Father's Day on different dates, inverted seasons in the southern hemisphere. Never a flow written for France reused as is elsewhere.
 
-## 11. Règles datées de ce fichier (à reporter dans `expert-ecom/references/regles-datees.md`)
-Bouton de rétractation UE (VÉRIFIÉ, 2026-11-28, revérifier 2027-02-01) ; règle de la FTC sur les avis, annulation de la règle d'abonnement, montants d'amendes CAN-SPAM, CASL, TCPA, UK GDPR (ESTIMÉ, 2026-11-28, 2027-03-01) ; exigences des fournisseurs de messagerie (ESTIMÉ, 2027-03-01) ; cadre de transfert UE-États-Unis (ESTIMÉ, 2027-01-15).
+## 11. Dated rules of this file (to carry over to `expert-ecom/references/regles-datees.md`)
+EU withdrawal button (VÉRIFIÉ, 2026-11-28, re-check 2027-02-01); FTC review rule, vacating of the subscription rule, CAN-SPAM, CASL, TCPA, UK GDPR fine amounts (ESTIMÉ, 2026-11-28, 2027-03-01); mail provider requirements (ESTIMÉ, 2027-03-01); EU-US transfer framework (ESTIMÉ, 2027-01-15).
 
 ## 12. INCONNU
-Amendes et décisions récentes hors États-Unis, Canada, Royaume-Uni et UE ; détail des règles horaires du SMS hors États-Unis et France ; coûts réels des SMS et de WhatsApp par pays ; régime d'abonnement britannique à la date ; exigences d'enregistrement d'une boutique étrangère dans le Golfe.
+Recent fines and decisions outside the United States, Canada, United Kingdom and EU; detail of SMS time rules outside the United States and France; real SMS and WhatsApp costs by country; British subscription regime at date; registration requirements for a foreign store in the Gulf.

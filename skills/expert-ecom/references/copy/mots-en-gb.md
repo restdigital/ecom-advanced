@@ -1,26 +1,26 @@
-# Mots en anglais britannique (et Irlande, Australie, Nouvelle-Zélande) : registre, unités, mots à risque
+# British English, Ireland, Australia and New Zealand (register, units and risky wording)
 
-Lu par tout skill qui écrit un texte public pour une boutique qui vend au Royaume-Uni, en Irlande, en Australie ou en Nouvelle-Zélande. Rédigé le 2026-11-28. Étiquettes : règle commune 2 ; « savoir d'opérateur » = ESTIMÉ, non relu ce jour. Le mot du client compté dans l'étude gagne toujours. Revérifier : 2027-05-28.
+Use for any public copy for a store selling in the United Kingdom, Ireland, Australia or New Zealand. Written 2026-11-28. Apply shared labelling rule 2. Practitioner knowledge is ESTIMÉ and was not rechecked that day. Counted customer wording from the study always takes precedence. Recheck on 2027-05-28.
 
-## 1. Registre et forme
-- Anglais du pays, jamais l'américain recopié : colour, centre, favourite, organise ou organize (les deux existent au Royaume-Uni, une seule forme par page), grey, jewellery, aluminium, catalogue, « trainers » (pas sneakers), « postcode », « basket » à côté de « cart ».
-- Unités : métrique en premier (cm, kg, ml, °C) ; au Royaume-Uni, pouces encore lus pour les écrans et la taille des personnes ; tailles de vêtements UK (UK 10) et de chaussures UK, différentes des tailles US et AU.
-- Dates jour/mois/année (28/11/2026) ; heure sur 24 h ou am/pm.
-- Prix TTC obligatoire pour le consommateur (« £29 », TVA incluse) ; écrire « inc. VAT » si utile ; Australie et Nouvelle-Zélande : prix GST incluse (« $29 AUD inc. GST »).
-- Ton : plus mesuré qu'aux États-Unis au Royaume-Uni, ironie légère acceptée ; Australie : détendu, direct ; superlatifs américains perçus comme exagérés.
-- Saisons et fêtes : Mother's Day britannique au 4e dimanche du carême (mars), différente des États-Unis et de l'Australie (mai) ; Boxing Day ; Australie et Nouvelle-Zélande : Noël en été, Click Frenzy, EOFY (fin d'exercice au 30 juin) (ESTIMÉ, savoir d'opérateur ; dates recalculées chaque année).
+## 1. Register and formatting
+- Write in local English without copying US usage. Examples include colour, centre, favourite, organise or organize (both occur in the UK, choose one per page), grey, jewellery, aluminium, catalogue, “trainers” over sneakers, “postcode” and “basket” alongside “cart”.
+- Lead with metric units (cm, kg, ml, °C). UK readers still use inches for screens and personal height. Use UK clothing (UK 10) and shoe sizes, which differ from US and AU sizing.
+- Use day/month/year (28/11/2026) and either a 24 h clock or am/pm.
+- Consumer prices must include tax (TTC), e.g. “£29” including VAT. Add “inc. VAT” if useful. Include GST in Australian and New Zealand prices (“$29 AUD inc. GST”).
+- Use a more restrained tone in the UK than in the US. Light irony works. Keep Australian copy relaxed and direct. American superlatives can sound exaggerated.
+- Seasons and holidays include UK Mother's Day on the 4th Sunday of Lent (March), unlike the US and Australia (May), and Boxing Day. In Australia and New Zealand consider Christmas in summer, Click Frenzy and EOFY (financial year ending 30 June). ESTIMÉ from practitioner knowledge. Recalculate dates annually.
 
-## 2. Mots juridiquement risqués (à n'écrire qu'avec la preuve)
-| Mot ou pratique | Royaume-Uni | Australie et Nouvelle-Zélande |
+## 2. Legally risky wording (use only with evidence)
+| Term or practice | United Kingdom | Australia and New Zealand |
 |---|---|---|
-| « Free » | code de la publicité CAP (ASA) : « free » seulement si le client ne paie que l'inévitable (port au coût réel), sans hausse cachée (ESTIMÉ) | trompeur au sens de la loi de la consommation si le prix couvre le « cadeau » (ACCC, Commerce Commission) |
-| « Was £49, now £29 » | prix de référence réel, pratiqué assez longtemps, règles de la loi de 2024 sur les marchés numériques et la protection du consommateur (DMCCA) et de l'ASA (ESTIMÉ) | prix « was » trompeur poursuivi par l'ACCC (ESTIMÉ) |
-| Avis et notes | DMCCA 2024 : faux avis, avis achetés et avis cachés interdits (pratique interdite en soi), application par la CMA depuis avril 2025 (ESTIMÉ, `../marches-monde.md` §5) | trompeur si faux ou trié (ESTIMÉ) |
-| Prix partiel (« drip pricing ») | frais obligatoires cachés jusqu'au paiement interdits par la DMCCA (ESTIMÉ) | prix total à afficher (« component pricing », loi australienne, ESTIMÉ) |
-| « No refunds », « all sales final » | interdit d'exclure le droit de rejet d'un bien défectueux (Consumer Rights Act 2015) et la rétractation de 14 jours (ESTIMÉ) | illégal : les garanties légales ne s'excluent pas (ACL, Consumer Guarantees Act) |
-| Santé, minceur, « clinically proven » | allégations encadrées par l'ASA et la MHRA pour les produits de santé (ESTIMÉ) | TGA pour les produits thérapeutiques (ESTIMÉ) |
-| « Eco », « sustainable » | guide de la CMA sur les allégations vertes et pouvoirs de sanction de la DMCCA (ESTIMÉ) | ACCC : allégations environnementales à prouver (ESTIMÉ) |
-| « Made in Britain », « Australian made » | origine vraie et documentée ; logo « Australian Made » sous licence seulement (ESTIMÉ) | idem |
+| “Free” | The CAP advertising code (ASA) allows “free” only for unavoidable charges (delivery at actual cost) without hidden increases (ESTIMÉ). | Misleading under consumer law if the price covers the “gift” (ACCC, Commerce Commission). |
+| “Was £49, now £29” | Require a genuine reference price charged for a sufficient period under the Digital Markets, Competition and Consumers Act 2024 (DMCCA) and ASA rules (ESTIMÉ). | The ACCC pursues misleading “was” prices (ESTIMÉ). |
+| Reviews and ratings | DMCCA 2024 prohibits fake, purchased and hidden reviews as inherently prohibited practices. CMA enforcement since April 2025 (ESTIMÉ, `../marches-monde.md` §5). | Fabricated or selectively displayed reviews are misleading (ESTIMÉ). |
+| Partial prices (“drip pricing”) | The DMCCA prohibits hiding mandatory fees until checkout (ESTIMÉ). | Show the total price (“component pricing”, Australian law, ESTIMÉ). |
+| “No refunds”, “all sales final” | Sellers cannot exclude the right to reject faulty goods (Consumer Rights Act 2015) or the 14-day cancellation right (ESTIMÉ). | Unlawful because statutory guarantees cannot be excluded (ACL, Consumer Guarantees Act). |
+| Health, weight loss, “clinically proven” | ASA and MHRA regulate claims for health products (ESTIMÉ). | TGA for therapeutic goods (ESTIMÉ). |
+| “Eco”, “sustainable” | CMA green claims guidance and DMCCA enforcement powers (ESTIMÉ). | ACCC requires evidence for environmental claims (ESTIMÉ). |
+| “Made in Britain”, “Australian made” | Require genuine, documented origin and a licence for the “Australian Made” logo (ESTIMÉ). | Same requirements. |
 
-## 3. Données et e-mail
-Royaume-Uni : UK GDPR et PECR (consentement pour l'e-mail et le SMS, exception du client existant) ; Australie : Spam Act 2003 ; Nouvelle-Zélande : loi sur les messages électroniques non sollicités (ecom-retention, `../marches-monde.md`).
+## 3. Data and email
+The UK applies UK GDPR and PECR (consent for email and SMS, existing customer exception). Australia applies the Spam Act 2003. New Zealand applies the Unsolicited Electronic Messages Act (ecom-retention, `../marches-monde.md`).

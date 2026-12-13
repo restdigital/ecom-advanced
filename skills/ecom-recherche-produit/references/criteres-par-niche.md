@@ -1,38 +1,38 @@
-# Critères par niche : ce qu'on mesure, ce qu'on teste, ce qui tue
+# Criteria by niche: what you measure, what you test, what kills
 
-Version 0.6.0, rédigé le 2026-11-29. À charger avec `niches-etendues.md` (règle d'entrée, drapeaux, saison) dès que la niche est connue. Ici, ce que `niches-etendues.md` ne dit pas : la question qui tranche la niche, le test de l'échantillon propre à la niche (porte 4), ce qu'on compte dans les avis 1 à 3 étoiles, et le signe de saturation. Tout est ESTIMÉ (règle d'opérateur) : un résultat réel de la fiche prime. Aucun marché ni statut ici : `recherche-par-marche.md`. Une niche absente de la liste : prendre la ligne la plus proche et le dire.
+Version 0.6.0, written on 2026-11-29. Load with `niches-etendues.md` (entry rule, flags, season) as soon as the niche is known. Here, what `niches-etendues.md` does not say: the question that settles the niche, the niche-specific sample test (gate 4), what you count in 1 to 3 star reviews, and the saturation sign. Everything is ESTIMÉ (operator rule): a real result from the product sheet prevails. No market or status here: `recherche-par-marche.md`. A niche absent from the list: take the closest line and say so.
 
-## 1. Le seuil de prix de départ, valable partout
-Prix rendu minimal d'un test payant = (coût rendu du colis + paiement + provision de retours) / (1 - part de marge visée) ; en pratique, lancer `scripts/porte2.py` et lire le ROAS d'équilibre : au-dessus de 2 sur le palier mené, la pub froide a peu de chance (HYPOTHÈSE d'opérateur, `validation-5-portes.md` §2). Règle de pouce pour écarter vite : prix client inférieur à 3 fois le coût rendu (achat + port + droits, avant paiement et pub) = presque toujours ROUGE en payant ; entre 3 et 4 = à calculer ; au-dessus de 4 = marge de manoeuvre (HYPOTHÈSE d'opérateur, à recalibrer après 3 produits). Un produit qui ne passe pas ce seuil passe parfois en lot (`ecom-offre`) : le dire, ne pas fixer le prix.
+## 1. The starting price threshold, valid everywhere
+Minimum landed price of a paid test = (parcel landed cost + payment + returns provision) / (1 - targeted margin share); in practice, run `scripts/porte2.py` and read the break-even ROAS: above 2 on the lead tier, a cold ad has little chance (operator HYPOTHÈSE, `validation-5-portes.md` §2). Rule of thumb to rule out fast: customer price below 3 times landed cost (purchase + shipping + duty, before payment and ads) = almost always ROUGE (red) on paid; between 3 and 4 = to calculate; above 4 = room for manoeuvre (operator HYPOTHÈSE, to recalibrate after 3 products). A product that fails this threshold sometimes passes as a bundle (`ecom-offre`): say so, do not set the price.
 
-## 2. Table par niche
-| Niche | Question qui tranche | Test d'échantillon (porte 4) | À compter dans les avis 1 à 3 étoiles | Signe de saturation |
+## 2. Table by niche
+| Niche | Question that settles it | Sample test (gate 4) | To count in 1 to 3 star reviews | Saturation sign |
 |---|---|---|---|---|
-| Bijoux et accessoires | la finition tient-elle un gros plan et 2 semaines de port ? | porter 7 jours dont une douche ; couleur après sueur ; test nickel avec kit ; poids pesé contre la fiche | « ternit », « allergie », « taille » | 30 annonces à la photo identique sur la place de marché |
-| Cuisine et art de la table | gain de temps ou de place démontrable en 5 secondes ? | cycle lave-vaisselle 10 fois ; odeur à chaud ; contact alimentaire : document du fournisseur lu | « odeur », « déforme », « rouille » | le produit est dans les promotions fixes des grandes surfaces |
-| Santé et bien-être non médical | une promesse sans allégation de santé est-elle encore vendable ? | usage 5 jours ; lire l'étiquette : aucune promesse non prouvée | « sans effet », « douleur augmentée » | pub dont tout le texte est une allégation |
-| Sport et outdoor | l'usage est-il précis (mécanisme visible) ? | usage en conditions réelles (froid, pluie) ; couture et fermeture sous charge ; taille mesurée | « taille », « se décolle », « casse en 2 sorties » | catégorie dominée par 3 marques établies |
-| Auto et moto | la compatibilité exacte tient-elle en une liste lisible ? | essai sur le modèle cité ; fixation après 100 km | « ne va pas sur mon modèle » | compatibilité floue chez tous les annonceurs |
-| Jardin et plein air | le colis reste-t-il petit et solide ? | pesée et dimension emballée ; test pluie 48 h ; UV si extérieur | « casse au transport », « rouille » | saison finie : volume de recherche à moins de la moitié du pic |
-| Bébé et enfant | les documents de conformité existent-ils AVANT la commande ? | rapport d'essai lu et daté ; petites pièces ; odeur ; test de traction | « petite pièce », « odeur chimique » | tout le marché est dans une marque ancienne et rassurante |
-| Électronique et accessoires | une norme de radio, de batterie ou de charge est-elle écrite ? | chargement complet ; température après 30 min ; capacité mesurée contre l'annonce | « ne charge pas », « chauffe », « batterie faible » | copie à moitié prix trouvée en moins de 6 semaines |
-| Mode et chaussures | la taille se règle-t-elle sans retour (guide mesuré, 2 tailles de fiche) ? | 3 lavages ; mesures au mètre ; essayage par 3 personnes de tailles différentes | « taille trop petite », « tissu fin », « couleur différente » | retours annoncés au-dessus de 25 % chez les annonceurs |
-| Animaux | matière en contact avec l'animal et l'aliment prouvée ? | odeur ; solidité sous mâchage ; test de renversement ; substances demandées au devis | « le chien l'a cassé », « odeur » | le produit est copié par des marques de la grande distribution |
-| Beauté et soin | personne responsable, rapport de sécurité et notification avant la vente ? | essai sur la peau d'au moins 3 personnes ; liste d'ingrédients lue | « irritation », « effet nul » | allégations identiques chez 10 annonceurs |
-| Cadeaux, personnalisés | le délai de fabrication tient-il la date limite ? | épreuve de personnalisation ; délai réel de bout en bout | « arrivé trop tard », « faute d'orthographe » | décembre sans date limite affichée chez les concurrents |
-| Produits chers (plus de 300 €) | la confiance se prouve-t-elle (garantie, financement, avis vérifiés) ? | usage de 14 jours ; contact au support fournisseur | « support absent », « panne » | un seul annonceur d'envergure, qui s'en sort par sa marque |
-| Consommables et abonnements | un 2e achat est-il mesurable avant l'ouverture ? | usage jusqu'à épuisement ; durée du contenant mesurée | « ne dure pas », « goût », « intolérance » | prix du réachat sous le coût de l'acquisition chez tous |
-| Produits digitaux en appoint | la valeur est-elle livrée sans service après-vente humain ? | parcours d'achat à partir de zéro, test de remboursement | « ne marche pas sur mon appareil » | gratuit équivalent trouvé en 10 secondes |
-| Maison et déco | l'objet change-t-il une pièce en une photo ? | couleur sous 2 lumières ; mesure ; stabilité ; odeur | « couleur différente », « plus petit » | rayon couvert par des photos d'ambiance identiques |
+| Jewellery and accessories | does the finish withstand a close-up and 2 weeks of wear? | wear 7 days including a shower; colour after sweat; nickel test with kit; weight weighed against the listing | "ternit" (tarnishes), "allergie", "taille" (size) | 30 listings with the identical photo on the marketplace |
+| Kitchen and tableware | time or space saving demonstrable in 5 seconds? | 10 dishwasher cycles; smell when hot; food contact: supplier document read | "odeur" (smell), "déforme" (deforms), "rouille" (rust) | the product is in big retailers' permanent promotions |
+| Non-medical health and wellness | is a promise without health claim still sellable? | 5 days of use; read the label: no unproven promise | "sans effet" (no effect), "douleur augmentée" (more pain) | ad whose whole text is a claim |
+| Sport and outdoor | is the usage precise (visible mechanism)? | use in real conditions (cold, rain); seam and closure under load; size measured | "taille", "se décolle" (comes unstuck), "casse en 2 sorties" (breaks in 2 outings) | category dominated by 3 established brands |
+| Auto and motorbike | does exact compatibility fit in a readable list? | trial on the cited model; mounting after 100 km | "ne va pas sur mon modèle" (does not fit my model) | vague compatibility at all advertisers |
+| Garden and outdoor | does the parcel stay small and sturdy? | weighing and packed dimension; 48 h rain test; UV if outdoor | "casse au transport" (broke in transit), "rouille" | season over: search volume under half of peak |
+| Baby and child | do compliance documents exist BEFORE ordering? | test report read and dated; small parts; smell; pull test | "petite pièce" (small part), "odeur chimique" (chemical smell) | the whole market is in an old, reassuring brand |
+| Electronics and accessories | is a radio, battery or charging standard written? | full charge; temperature after 30 min; capacity measured against the listing | "ne charge pas" (does not charge), "chauffe" (heats), "batterie faible" (weak battery) | half-price copy found in under 6 weeks |
+| Fashion and shoes | is size settled without return (measured guide, 2 listed sizes)? | 3 washes; tape measurements; fitting by 3 people of different sizes | "taille trop petite" (too small), "tissu fin" (thin fabric), "couleur différente" (different colour) | returns announced above 25% at advertisers |
+| Pets | is the material in contact with the animal and food proven? | smell; sturdiness under chewing; tipping test; substances requested in the quote | "le chien l'a cassé" (the dog broke it), "odeur" | the product is copied by supermarket brands |
+| Beauty and care | responsible person, safety report and notification before sale? | skin trial on at least 3 people; ingredient list read | "irritation", "effet nul" (no effect) | identical claims at 10 advertisers |
+| Gifts, personalised | does the manufacturing time meet the deadline? | personalisation proof; real end-to-end lead time | "arrivé trop tard" (arrived too late), "faute d'orthographe" (spelling mistake) | December with no deadline displayed at competitors |
+| Expensive products (over €300) | can trust be proven (guarantee, financing, verified reviews)? | 14 days of use; contact with supplier support | "support absent" (no support), "panne" (breakdown) | a single major advertiser, surviving through its brand |
+| Consumables and subscriptions | is a 2nd purchase measurable before opening? | use until depletion; container duration measured | "ne dure pas" (does not last), "goût" (taste), "intolérance" | repurchase price below acquisition cost at everyone |
+| Add-on digital products | is the value delivered without human after-sales service? | purchase journey from scratch, refund test | "ne marche pas sur mon appareil" (does not work on my device) | free equivalent found in 10 seconds |
+| Home and decor | does the object change a room in one photo? | colour under 2 lights; measurement; stability; smell | "couleur différente", "plus petit" (smaller) | category covered with identical ambience photos |
 
-## 3. Comment s'en servir
-1. Geste 1 du skill : lire la ligne de la niche, noter la question qui tranche dans la fiche (section 0) avec sa réponse du jour ou « non réponse ».
-2. Porte 4 : le test de la ligne s'ajoute au protocole de `sourcing.md` §4 ; un résultat négatif sur ce test est un BLOQUANT présumé (même règle que le défaut BLOQUANT du SKILL).
-3. Étude des avis : les mots de la colonne « À compter » se comptent en n/N (`ecom-etude-cible`) ; plus de 25 % d'un même défaut = BLOQUANT.
-4. Saturation : un signe de la colonne dernière ligne = porte 3 ORANGE au mieux, mécanisme ou lot écrit exigé.
-5. Une niche où la question qui tranche reste sans réponse après la porte 1 : verdict « À TESTER sous condition », condition = la preuve qui la tranche.
+## 3. How to use it
+1. Skill action 1: read the niche's line, note the question that settles it in the sheet (section 0) with today's answer or "non réponse" (no answer).
+2. Gate 4: the line's test adds to the protocol of `sourcing.md` §4; a negative result on this test is a presumed BLOQUANT (same rule as the BLOQUANT defect of SKILL).
+3. Review study: the words of the "To count" column are counted as n/N (`ecom-etude-cible`); more than 25% of the same defect = BLOQUANT.
+4. Saturation: a sign from the last column = gate 3 ORANGE at best, written mechanism or bundle required.
+5. A niche where the settling question stays unanswered after gate 1: verdict "À TESTER sous condition", condition = the proof that settles it.
 
-## 4. Cas limites
-- Produit qui couvre deux niches (objet de maison pour animal) : les deux lignes, la plus stricte gagne pour le test et la conformité.
-- Niche absente des 16 : prendre la ligne de l'objet le plus proche et ajouter une ligne « test propre à ce produit » dans la fiche ; la proposer au mainteneur du pack comme ajout.
-- Produit à régime propre (cosmétique, électrique, jouet, contact alimentaire) : `expert-ecom/references/reglementation-par-type.md` avant tout test.
+## 4. Edge cases
+- Product covering two niches (home object for a pet): both lines, the strictest wins for test and compliance.
+- Niche absent from the 16: take the line of the closest object and add a "test specific to this product" line in the sheet; propose it to the pack maintainer as an addition.
+- Product with its own regime (cosmetic, electrical, toy, food contact): `expert-ecom/references/reglementation-par-type.md` before any test.
