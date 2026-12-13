@@ -5,7 +5,7 @@ Load at action 1 of the procedure (SKILL §2), before any new or reworked offer.
 ## 1. Files to read, in this order, and what to look for
 1. The project's `STATE.md` and `DECISIONS.md`: prices, tiers, shipping, guarantee, wheel, gift, ceilings, market. The latest written decision is authoritative.
 2. The project's `DECISIONS.md`: budget and ROAS ceiling, targeted market, with their date.
-3. **`retours.md` of 02-ecommerce and of the store folder**: the owner's exact words on prices, packs, guarantee, shipping, the wheel. They weigh as much as written decisions (common rule 3). Search at least for: « pack », « bande », « offert », « remise », « rembours », « jours », « roue », « barré ». Each word taken up goes on a line of section 0: date, short quote, what it decides.
+3. **`retours.md` of the ecommerce project and of the store folder**: the owner's exact words on prices, packs, guarantee, shipping, the wheel. They weigh as much as written decisions (common rule 3). Search at least for: « pack », « bande », « offert », « remise », « rembours », « jours », « roue », « barré ». Each word taken up goes on a line of section 0: date, short quote, what it decides.
 4. The existing OFFRE.md (version date), the study (sections 0, 5, 12, 13 and 15 only), the FICHE-PRODUIT, MARQUE.md, FOURNISSEUR.md or the quote.
 5. The online store (§2), when a read-capable Shopify connector exists.
 6. `administratif/MON-ENTREPRISE.md` (or its equivalent): legal status, social contributions, versement libératoire, ACRE, for the sum `cotisations_pct` (`couts-par-palier.md` §1).
