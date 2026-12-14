@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Ecom Advanced" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
+    <img src="assets/logo-dark.svg" width="240" alt="Ecom Advanced">
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-2F5BFF?style=flat-square">
-  <img alt="9 Claude skills" src="https://img.shields.io/badge/Claude-9%20skills-060A14?style=flat-square">
-  <img alt="Status 0.x" src="https://img.shields.io/badge/status-0.x%20not%20validated%20on%20real%20sales-8E9AB2?style=flat-square">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ffffff?style=flat-square&labelColor=151515">
+  <img alt="9 Claude skills" src="https://img.shields.io/badge/Claude-9%20skills-ffffff?style=flat-square&labelColor=151515">
+  <img alt="Status 0.x" src="https://img.shields.io/badge/status-0.x%20not%20validated%20on%20real%20sales-ffffff?style=flat-square&labelColor=151515">
 </p>
 
 # Ecom Advanced
