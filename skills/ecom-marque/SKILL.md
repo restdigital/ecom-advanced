@@ -50,7 +50,7 @@ Steps in order: 1 model and tier · 2 40 to 60 names filtered to 5 (`--nom`) · 
 **Verdict** line, then: 0 Head · 1 Model and tier · 2 Brand and product name · 3 Check · 4 Filing · 5 Logo · 6 Colors and fonts · 7 Voice · 8 Descriptor, senders · 9 Packaging · 10 Legal identity of the country · 11 Pack · 12 6-screen test · 13 For the owner to decide (`references/sortie-et-controle.md`).
 
 ## 9. Does not do
-The interface (optional skill design-horizon, if installed: https://github.com/restdot/design-horizon); a video channel signature (outside the pack); producing the files (optional brand and design skills, if installed, or a designer); the product name (ecom-etude-cible); page, ad or email copy; the feed `brand` attribute (ecom-google). The agent files no trademark, domain, account, purchase or message.
+The interface (optional skill design-horizon, if installed: https://github.com/restdigital/design-horizon); a video channel signature (outside the pack); producing the files (optional brand and design skills, if installed, or a designer); the product name (ecom-etude-cible); page, ad or email copy; the feed `brand` attribute (ecom-google). The agent files no trademark, domain, account, purchase or message.
 
 Vocabulary: `expert-ecom/references/glossaire.md` §7 and §8; wordmark = a logo made of the written name alone.
 
